@@ -7,6 +7,10 @@ import {VideoVR, VRProps} from './vr/Video';
 import {TOTAL as TOTAL_VR} from './vr/timeline';
 import {KUProps, VideoKU} from './ku/Video';
 import {TOTAL as TOTAL_KU} from './ku/timeline';
+import {IVProps, VideoIV} from './iv/Video';
+import {TOTAL as TOTAL_IV} from './iv/timeline';
+import {Styleguide} from './ds/Styleguide';
+import * as DS from './ds/tokens';
 
 const base = {component: Video, durationInFrames: Math.round(TOTAL * FPS), fps: FPS, width: W, height: H};
 
@@ -14,8 +18,13 @@ const baseVR = {component: VideoVR, durationInFrames: Math.round(TOTAL_VR * FPS)
 
 const baseKU = {component: VideoKU, durationInFrames: Math.round(TOTAL_KU * FPS), fps: FPS, width: W, height: H};
 
+const baseIV = {component: VideoIV, durationInFrames: Math.round(TOTAL_IV * DS.FPS), fps: DS.FPS, width: DS.W, height: DS.H};
+
 export const Root: React.FC = () => (
   <>
+    <Composition id="InApp-Eigenvektoren" {...baseIV} defaultProps={{music: true} as IVProps} />
+    <Composition id="InApp-Eigenvektoren-ohneMusik" {...baseIV} defaultProps={{music: false} as IVProps} />
+    <Composition id="InApp-Styleguide" component={Styleguide} durationInFrames={60} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="Eigenvektoren" {...base} defaultProps={{music: true, voice: true} as VideoProps} />
     <Composition id="Eigenvektoren-ohneMusik" {...base} defaultProps={{music: false, voice: true} as VideoProps} />
     <Composition id="Vektorraeume" {...baseVR} defaultProps={{music: true, voice: true} as VRProps} />

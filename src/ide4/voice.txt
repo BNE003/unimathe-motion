@@ -1,0 +1,13 @@
+Zwei Abbildungen: B hat die Determinante drei, A die Determinante zwei. Was passiert, wenn wir erst B und dann A anwenden?
+
+B macht aus dem Einheitsquadrat ein Parallelogramm mit der Fläche drei. A streckt alles in X-Richtung auf das Doppelte, also auch dieses Parallelogramm. Am Ende hat es die Fläche sechs.
+
+Die Determinante von A mal B ist also die Determinante von A mal die Determinante von B. Flächenfaktoren werden multipliziert, egal in welcher Reihenfolge.
+
+Daraus folgt gleich mehr. Die Inverse von A muss die Verdopplung rückgängig machen, also halbiert sie jede Fläche. Ihre Determinante ist ein Halb, der Kehrwert.
+
+Und eine Falle: Wer die ganze Matrix verdoppelt, streckt in beide Richtungen. Das Quadrat wird zwei breit und zwei hoch, seine Fläche ist vier, nicht zwei. In der Ebene ist die Determinante von zwei A also viermal die Determinante von A.
+
+Schließlich hängt der Flächenfaktor nicht davon ab, mit welchem Gitter man misst. Darum hat dieselbe Abbildung in jeder Basis dieselbe Determinante.
+
+Merke: Bei Produkten multiplizieren sich die Determinanten. Bei Summen gilt das nicht.

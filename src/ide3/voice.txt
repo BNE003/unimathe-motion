@@ -1,0 +1,11 @@
+Im Raum spannen drei Spalten einen Spat auf, einen schiefen Kasten. Die Matrix mit den Spalten zwei, eins, eins, dann eins, zwei, eins und eins, eins, zwei liefert diesen hier. Wie groß ist sein Volumen?
+
+Wir benutzen dieselbe Regel wie in der Ebene: Eine Spalte um ein Vielfaches einer anderen zu verschieben, ändert das Volumen nicht. Der Kasten wird nur geschert.
+
+Zuerst ziehen wir von der zweiten und der dritten Spalte je die Hälfte der ersten ab. Beide liegen danach in der Ebene, in der X null ist. Dann ziehen wir von der dritten ein Drittel der zweiten ab. Jetzt zeigt sie gerade nach oben, mit der Höhe vier Drittel.
+
+Mit weiteren Scherungen schieben wir auch die anderen Spalten auf die Achsen: zwei, dann drei Halbe, dann vier Drittel. Aus dem schiefen Spat ist ein Quader geworden, mit demselben Volumen wie vorher.
+
+Sein Volumen ist zwei mal drei Halbe mal vier Drittel, also vier. Die Determinante der Matrix ist vier.
+
+Das ist das Gauß-Verfahren als Bild: Scherungen ändern das Volumen nicht, und bei einer Dreiecksmatrix liest man es als Produkt der Diagonale ab. Nur Vertauschungen kippen das Vorzeichen.

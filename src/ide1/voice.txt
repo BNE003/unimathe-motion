@@ -1,0 +1,11 @@
+Die Matrix A hat die Spalten drei, eins und eins, zwei. Sie macht aus dem Einheitsquadrat ein Parallelogramm. Seine Fläche ist drei mal zwei minus eins mal eins, also fünf.
+
+Und nicht nur das Quadrat wird fünfmal so groß. Jedes Kästchen des Gitters wird zu einem Parallelogramm mit der Fläche fünf. Eine Figur aus vielen Kästchen wächst deshalb ebenfalls um den Faktor fünf, ganz egal, welche Form sie hat. Die Determinante ist der Flächenfaktor der Abbildung.
+
+Jetzt drehen wir die zweite Spalte langsam um den Ursprung. Die Fläche wird kleiner, und wenn beide Spalten auf einer Geraden liegen, ist sie null. Dreht man weiter, wächst die Fläche wieder, aber die Determinante ist jetzt negativ.
+
+Was bedeutet das Minus? Vorher führte der Weg von der ersten zur zweiten Spalte gegen den Uhrzeigersinn. Jetzt führt er im Uhrzeigersinn. Die Abbildung hat die Ebene umgedreht wie ein Blatt Papier.
+
+Bei Determinante null liegt alles auf einer Geraden. Jede Fläche wird null, verschiedene Punkte landen am selben Ort, und die Abbildung lässt sich nicht umkehren.
+
+Der Betrag der Determinante ist also der Flächenfaktor, ihr Vorzeichen die Orientierung. Und null heißt: nicht invertierbar.

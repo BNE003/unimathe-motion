@@ -1,0 +1,5 @@
+Jede quadratische Matrix hat eine Zahl, die erstaunlich viel über sie verrät: ihre Determinante. Sie sagt, um welchen Faktor die Abbildung Flächen vergrößert. Ihr Vorzeichen sagt, ob die Ebene dabei umgedreht wird. Und ist sie null, dann quetscht die Matrix alles zusammen, und es gibt keine Umkehrung.
+
+In dieser Lektion siehst du, warum die Determinante ein Flächenfaktor ist. Welche drei Regeln sie festlegen. Wie man sie mit Scherungen ausrechnet. Und warum sich Flächenfaktoren beim Hintereinanderausführen multiplizieren.
+
+Fangen wir mit zwei Spalten an.

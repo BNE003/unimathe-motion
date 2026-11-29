@@ -1,0 +1,7 @@
+Fast jeder Satz der Mathematik ist aus zwei Bausteinen gebaut. Der erste ist das Sammeln: Man fasst Dinge zu einer Menge zusammen. Der zweite ist das Zuordnen: Eine Abbildung schickt jedes Element einer Menge an genau eine Stelle einer anderen.
+
+Mehr braucht es nicht. Vektorräume, Funktionen, Wahrscheinlichkeiten, alles ist daraus gebaut.
+
+In dieser Lektion siehst du, warum bei einer Menge nur eine einzige Frage zählt. Warum die Teilmengen von drei Dingen die Ecken eines Würfels sind. Wie aus Pfeilen Punkte in einem Gitter werden, an denen man injektiv und surjektiv einfach abzählt. Und wie Streifen in diesem Gitter die ganzen Zahlen in drei Klassen zerlegen.
+
+Fangen wir an.

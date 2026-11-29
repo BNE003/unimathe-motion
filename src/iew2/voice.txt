@@ -1,0 +1,11 @@
+Mit dem Auge findet man Eigenvektoren nur selten. Wir brauchen eine Rechnung. Bringt man in A V gleich Lambda V alles auf eine Seite, steht da: A minus Lambda I, angewandt auf V, ist null.
+
+Die Matrix A minus Lambda I muss also einen Pfeil, der nicht null ist, auf null schicken. Das kann sie nur, wenn sie die Ebene zusammenquetscht. Ihre Determinante muss null sein.
+
+Schauen wir zu. Links siehst du, was A minus Lambda I mit dem Gitter macht, rechts ihre Determinante. Bei Lambda gleich null ist das einfach A, mit der Determinante drei. Jetzt lassen wir Lambda wachsen. Das Parallelogramm wird flacher, die Determinante sinkt.
+
+Bei Lambda gleich eins liegt alles auf einer Geraden. Und die Richtung minus eins, eins wird dabei ganz auf null geschickt. Das ist genau unsere Eigenrichtung zum Eigenwert eins.
+
+Danach wird die Determinante negativ, die Orientierung ist umgedreht. Bei Lambda gleich zwei ist A minus zwei I sogar die Spiegelung an der Diagonalen. Bei Lambda gleich drei klappt die Ebene noch einmal zusammen, und diesmal verschwindet die Richtung eins, eins.
+
+Rechts ist eine Parabel entstanden: Lambda Quadrat minus vier Lambda plus drei, das charakteristische Polynom. Seine Nullstellen eins und drei sind die Eigenwerte. Und was A minus Lambda I dort auf null schickt, also ihr Kern, das sind die Eigenvektoren.

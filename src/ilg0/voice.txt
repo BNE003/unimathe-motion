@@ -1,0 +1,7 @@
+Jeder Satz der Mathematik ist entweder wahr oder falsch. Ein Drittes gibt es nicht. Und doch stolpert fast jeder im ersten Semester über dieselben Fragen: Was folgt woraus? Wie verneint man richtig? Und wann ist etwas wirklich bewiesen?
+
+Die Logik hat dafür ein einfaches Werkzeug. Jede Aussage über Zahlen ist eine Menge, nämlich die Menge der Zahlen, für die sie stimmt.
+
+In dieser Lektion siehst du, warum eine Wahrheitstafel nichts anderes ist als ein Mengenbild. Wer ein Versprechen wirklich brechen kann. Wie Spalten und Zeilen verraten, in welcher Reihenfolge man für alle und es gibt lesen muss. Wie man einen Grenzwert als Spiel gewinnt. Und warum vierzig richtige Beispiele nichts beweisen.
+
+Fangen wir an.

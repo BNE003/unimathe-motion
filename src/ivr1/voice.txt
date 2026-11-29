@@ -1,0 +1,16 @@
+Im letzten Schritt hast du zwei Pfeile addiert: V eins mit den Einträgen zwei und eins, und V zwei mit den Einträgen eins und zwei. Zusammen ergeben sie den Pfeil drei, drei. Diese Rechnung sehen wir uns jetzt noch einmal an, diesmal ohne Pfeile.
+
+Ein Pfeil in der Ebene ist durch zwei Zahlen festgelegt: wie weit er nach rechts geht und wie weit nach oben. Diese beiden Zahlen stellen wir als Balken nebeneinander. Bei V eins ist der erste Balken zwei hoch und der zweite eins. Bei V zwei ist es umgekehrt: eins und zwei.
+
+Jetzt addieren wir. Links hängen wir die Pfeile aneinander. Rechts setzen wir an jeder Stelle den Balken von V zwei auf den Balken von V eins. An der ersten Stelle zwei plus eins, an der zweiten eins plus zwei. Beide Male drei, genau die Spitze des Summenpfeils.
+Beim Strecken mit zwei wird jeder Balken doppelt so hoch: vier und zwei. Das ist zwei mal V eins.
+
+Im Raum hat ein Pfeil drei Einträge, zum Beispiel zwei, eins, drei. Das sind drei Balken. Ab vier Einträgen können wir keinen Pfeil mehr zeichnen, die Balken aber schon. Ein Vektor im R N ist eine Reihe aus N Zahlen, und gerechnet wird Stelle für Stelle.
+
+Nun ein Polynom: zwei plus X. Seine Koeffizienten sind zwei und eins, also genau die Balken von V eins. Das Polynom eins plus zwei X hat die Balken von V zwei. Wer die beiden Polynome addiert, addiert ihre Koeffizienten und erhält drei plus drei X. Es ist dieselbe Rechnung wie bei den Pfeilen.
+Eine Zwei-mal-zwei-Matrix hat vier Einträge, also vier Balken. Auch Matrizen addiert man Eintrag für Eintrag.
+
+Und eine Funktion? Die Funktion Eff ordnet jeder Stelle X zwischen null und eins einen Wert zu. Diese Werte stellen wir als Balken auf: an vier Stellen, an acht, an immer mehr. Aus den Balken wird der Graph. Eine Funktion ist eine Reihe von Zahlen mit einem Eintrag für jede Stelle X.
+Nun addieren wir G, die Funktion, die jedem X den Wert X zuordnet. An jeder Stelle setzt sich der Balken von G auf den von Eff. Bei X gleich ein Viertel: eins Komma fünf plus null Komma zwei fünf, also eins Komma sieben fünf. Stelle für Stelle entsteht der Graph von Eff plus G.
+
+Pfeile, Polynome, Matrizen und Funktionen sehen verschieden aus. Gerechnet wird aber in allen Beispielen nach demselben Muster, und überall gelten dieselben Regeln: Die Reihenfolge beim Addieren ist egal, man darf ausklammern, und es gibt eine Null, die nichts verändert. Auf diese Regeln kommt es an, nicht auf das Aussehen. Deshalb heißt jedes Element einer Menge, in der man so addieren und skalieren kann, ein Vektor. Welche Regeln das genau sind, schreiben wir als Nächstes auf.

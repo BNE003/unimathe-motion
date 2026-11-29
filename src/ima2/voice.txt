@@ -1,0 +1,14 @@
+Die Matrix D streckt die Ebene in X-Richtung auf das Doppelte. Die Matrix R dreht sie um neunzig Grad gegen den Uhrzeigersinn. Was passiert, wenn wir erst D anwenden und danach R?
+
+Wir verfolgen die beiden Basisvektoren E eins und E zwei. E eins wird von D auf zwei, null gestreckt, und R dreht diesen Pfeil nach oben, auf null, zwei. E zwei lässt D unverändert, und R dreht ihn nach links, auf minus eins, null. Das ganze Gitter macht beide Schritte mit.
+
+Aus Kapitel drei wissen wir: Die Bilder der Basisvektoren sind die Spalten der Matrix. Die Abbildung „erst D, dann R“ hat also die Spalten null, zwei und minus eins, null. Sie ist wieder eine Matrix, und wir nennen sie R mal D. Probe mit dem Punkt eins, eins: D macht daraus zwei, eins, und R dreht ihn auf minus eins, zwei. R mal D schickt ihn in einem einzigen Schritt genau dorthin.
+
+Für zwei beliebige Matrizen A und B gilt dasselbe. Die Spalten von B sind die Bilder der Basisvektoren nach dem ersten Schritt. A bildet jede dieser Spalten weiter ab. Jede Spalte von A mal B ist also A mal die passende Spalte von B. Und A mal eine Spalte rechnet man Zeile für Zeile aus, wie in Kapitel drei. Deshalb ist jeder Eintrag des Produkts eine Zeile von A mal eine Spalte von B. In R mal D steht unten links eine Zwei: die zweite Zeile von R, eins, null, mal die erste Spalte von D, zwei, null. Die Regel Zeile mal Spalte ist also keine Vereinbarung. Sie folgt daraus, dass das Produkt zwei Abbildungen nacheinander ausführt.
+
+Gelesen wird das Produkt von rechts nach links: In R mal D wirkt zuerst D. Tauschen wir die Reihenfolge, dreht R zuerst, und D streckt danach. Aus dem Quadrat wird ein breites Rechteck statt eines hohen. D mal R ist eine andere Matrix als R mal D.
+
+Noch etwas, das es bei Zahlen nicht gibt. Die Matrix N schickt E zwei auf E eins und E eins auf null. Beim ersten Anwenden fällt die ganze Ebene auf die X-Achse. Beim zweiten Mal fällt die Achse auf den Nullpunkt. N mal N ist die Nullmatrix, obwohl N selbst nicht null ist.
+
+Matrizen multiplizieren heißt also: Abbildungen nacheinander ausführen. Daraus folgen die Regel Zeile mal Spalte, die Leserichtung von rechts nach links und die Tatsache, dass es auf die Reihenfolge ankommt.
+

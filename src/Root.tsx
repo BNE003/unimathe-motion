@@ -10,6 +10,8 @@ import {TOTAL as TOTAL_KU} from './ku/timeline';
 import {IVProps, VideoIV} from './iv/Video';
 import {TOTAL as TOTAL_IV} from './iv/timeline';
 import {Styleguide} from './ds/Styleguide';
+import {VideoIVR2} from './ivr2/Video';
+import {TOTAL as TOTAL_IVR2} from './ivr2/timeline';
 import * as DS from './ds/tokens';
 
 const base = {component: Video, durationInFrames: Math.round(TOTAL * FPS), fps: FPS, width: W, height: H};
@@ -24,6 +26,7 @@ export const Root: React.FC = () => (
   <>
     <Composition id="InApp-Eigenvektoren" {...baseIV} defaultProps={{music: true} as IVProps} />
     <Composition id="InApp-Eigenvektoren-ohneMusik" {...baseIV} defaultProps={{music: false} as IVProps} />
+    <Composition id="InApp-VR-V2" component={VideoIVR2} durationInFrames={Math.round(TOTAL_IVR2 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-Styleguide" component={Styleguide} durationInFrames={60} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="Eigenvektoren" {...base} defaultProps={{music: true, voice: true} as VideoProps} />
     <Composition id="Eigenvektoren-ohneMusik" {...base} defaultProps={{music: false, voice: true} as VideoProps} />

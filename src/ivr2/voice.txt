@@ -1,0 +1,17 @@
+Die Ebene E kennst du bisher nur als Gleichung: Z gleich X plus Y. Jetzt bauen wir sie im Raum auf, und zwar auf zwei verschiedene Arten. Der Boden ist die X-Y-Ebene, die Z-Achse zeigt nach oben.
+
+Die Gleichung ist eine Regel für die Höhe. Über jedem Punkt X, Y des Bodens liegt der Punkt von E in der Höhe X plus Y. Über eins, zwei also in Höhe drei. Über eins, minus eins in Höhe null: Dort berührt die Ebene den Boden. Und wo X plus Y negativ ist, liegt sie unter dem Boden.
+Die Spitzen aller Säulen bilden eine schräge Ebene. Sie geht durch den Ursprung, denn über null, null ist die Höhe null.
+
+Jetzt die zweite Beschreibung. Wir nehmen nur zwei Pfeile: B eins mit den Einträgen eins, null, eins und B zwei mit null, eins, eins. Und wir bauen damit, wie in Kapitel vier: skalieren und addieren.
+Mit ganzzahligen Koeffizienten entsteht ein Gitter aus Knoten. Lassen wir alle reellen Zahlen zu, schließt sich das Gitter zu einer Fläche. Das ist der Spann von B eins und B zwei.
+Und diese Fläche liegt genau auf der Ebene aus den Säulen.
+
+Warum passt das so genau? Schau auf den Schatten am Boden. Ein Schritt mit B eins schiebt den Schatten um eins in X-Richtung und hebt den Punkt um eins. Ein Schritt mit B zwei schiebt den Schatten um eins in Y-Richtung und hebt ihn ebenfalls um eins.
+Für einmal B eins plus zweimal B zwei liegt der Schatten bei eins, zwei, und die Höhe ist eins plus zwei, also drei. Die Koeffizienten sind genau die Bodenkoordinaten, und die Höhe ist automatisch ihre Summe. Genau das verlangt die Gleichung.
+
+Den Punkt eins, eins, eins erreicht man dagegen nicht. Sein Schatten liegt bei eins, eins, also müssten beide Koeffizienten eins sein. Die liefern aber die Höhe zwei. Der Punkt liegt eine Einheit unter der Ebene, und ein anderes Koeffizientenpaar gibt es nicht, weil der Schatten die Koeffizienten schon festlegt.
+
+Senken wir die ganze Ebene um eins ab, entsteht G aus Kapitel drei. Der Punkt eins, eins, eins liegt jetzt darauf, aber der Ursprung nicht mehr. Und G lässt sich aus keinen Pfeilen weben: Null mal jeder Pfeil ergibt den Ursprung, also enthält jeder Spann den Ursprung.
+
+Eine Ebene, zwei Beschreibungen. Die Gleichung prüft, ob ein Punkt dazugehört. Der Spann sagt, wie man jeden Punkt baut. Dass beide wirklich dieselbe Menge sind, schreiben wir im nächsten Schritt als Beweis in zwei Richtungen auf.

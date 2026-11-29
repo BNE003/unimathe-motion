@@ -1,0 +1,7 @@
+Eine Matrix schickt jeden Pfeil der Ebene an einen neuen Ort. Fast alle kippen dabei aus ihrer Richtung. Fast alle, aber nicht alle. Pfeile auf zwei besonderen Geraden bleiben auf ihrer Geraden. Sie werden nur länger, kürzer oder umgeklappt.
+
+Diese Richtungen heißen Eigenvektoren, die Streckfaktoren Eigenwerte. Wer sie kennt, versteht die ganze Matrix.
+
+In dieser Lektion suchst du sie erst mit dem Auge, dann mit einer Rechnung, die genau dort zusammenklappt, wo sie liegen. Du siehst, warum ein doppelter Eigenwert manchmal eine ganze Ebene liefert und manchmal nur eine Gerade. Und wie man damit die zehnte Potenz einer Matrix ausrechnet, ohne zu multiplizieren.
+
+Gehen wir auf die Suche.

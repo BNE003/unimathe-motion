@@ -1,0 +1,11 @@
+In der Analysis wirst du diesem Satz ständig begegnen. Eine Folge konvergiert gegen null, wenn es zu jedem Epsilon größer null ein groß N gibt, sodass für alle klein n ab groß N der Betrag von a n kleiner ist als Epsilon. Drei Quantoren hintereinander. Spielen wir das Spiel.
+
+Die Folge ist eins durch n. Der Gegner wählt zuerst ein Epsilon, also einen Schlauch um die Null. Sagen wir null Komma drei. Jetzt wählst du ein N. Mit N gleich vier liegen alle späteren Glieder im Schlauch, denn ein Viertel ist kleiner als null Komma drei. Der Gegner macht den Schlauch enger, null Komma eins. Du antwortest mit N gleich elf. Egal wie eng der Schlauch wird, du hast immer eine Antwort. Die Folge konvergiert gegen null.
+
+Jetzt eine andere Folge: null, eins, null, eins, immer abwechselnd. Konvergiert sie gegen null? Um das zu widerlegen, brauchen wir die Verneinung, und wir bilden sie von außen nach innen. Für jedes Epsilon wird zu: Es gibt ein Epsilon. Es gibt ein N wird zu: für jedes N. Für alle klein n wird zu: Es gibt ein klein n. Und innen wird aus kleiner ein größer gleich.
+
+Was nicht verneint wird, sind die Bereiche. Epsilon größer null bleibt Epsilon größer null, und klein n ab groß N bleibt klein n ab groß N.
+
+Jetzt sind die Rollen getauscht. Wer widerlegen will, wählt den Schlauch, zum Beispiel mit Epsilon gleich einhalb. Welches N der andere auch nennt, dahinter kommt eine gerade Stelle, und dort steht die Eins, außerhalb des Schlauchs. Die Folge konvergiert nicht gegen null.
+
+Wer Quantoren als Spiel liest, verneint ohne Fehler: Rollen tauschen, Bereiche behalten, innen verneinen.

@@ -1,0 +1,17 @@
+Zwei Ebenen durch den Ursprung: unsere Ebene E und der Boden W, also alle Vektoren mit Z gleich null.
+
+Wo treffen sie sich? Auf dem Boden ist Z gleich null, in E ist Z gleich X plus Y. Beides zugleich gilt, wenn X plus Y null ist. Das ist die Gerade durch den Punkt eins, minus eins, null. Der Schnitt von E und W ist eine Gerade, ein Untervektorraum der Dimension eins.
+
+Erreicht man mit Vektoren aus E und aus W zusammen jeden Punkt im Raum? Nimm V gleich eins, zwei, fünf. In E kommt man auf jede Höhe, zum Beispiel zum Punkt eins, vier, fünf. Von dort fehlt nur noch ein waagerechtes Stück, null, minus zwei, null, und waagerechte Vektoren liegen in W. Also ist V ein Vektor aus E plus ein Vektor aus W. Das klappt mit jedem Punkt: E plus W ist der ganze Raum.
+
+Eindeutig ist diese Zerlegung aber nicht. Den Punkt in E kann man entlang dieser Linie verschieben, und das waagerechte Stück passt sich an. Die Linie verläuft parallel zur gelben Schnittgeraden. Was in beiden Ebenen liegt, kann man zwischen den beiden Anteilen hin und her schieben.
+
+Zählen wir Richtungen. E bringt zwei mit, W ebenfalls zwei. Das wären vier, aber der Raum hat nur drei. Die Richtung der Schnittgeraden haben wir doppelt gezählt, denn sie liegt in beiden. Also: zwei plus zwei minus eins gleich drei. Das ist die Dimensionsformel.
+
+Die Formel sagt noch mehr. Zwei verschiedene Ebenen durch den Ursprung spannen zusammen mehr auf als eine Ebene, also den ganzen Raum. Dann hat ihr Schnitt die Dimension zwei plus zwei minus drei, also eins. Wie man die Ebene auch dreht: Sie trifft den Boden immer in einer Geraden.
+
+Ersetzen wir den Boden durch die Z-Achse. Sie durchstößt E nur im Ursprung, der Schnitt besteht nur aus dem Nullvektor.
+Wir zerlegen V noch einmal. Von V gehen wir senkrecht nach unten, bis wir E treffen: im Punkt eins, zwei, drei, der Spitze der Säule über eins, zwei. Der Rest, null, null, zwei, liegt auf der Z-Achse. Diesmal gibt es nichts zu verschieben, denn die Senkrechte trifft E genau einmal. Die Zerlegung ist eindeutig.
+Weil der Schnitt nur der Nullvektor ist, heißt diese Summe direkt. R drei ist die direkte Summe von E und Z, und die Formel liefert zwei plus eins minus null, also wieder drei.
+
+Der Schnitt entscheidet also zweierlei: wie viel beim Zählen doppelt ist und ob die Zerlegung eindeutig ist.

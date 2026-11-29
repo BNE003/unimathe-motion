@@ -1,0 +1,7 @@
+Eine Abbildung schickt jeden Punkt der Ebene an einen neuen Ort. Die meisten verbiegen dabei alles: Gerade Linien werden krumm, und der Ursprung rutscht weg.
+
+Lineare Abbildungen sind anders. Gitterlinien bleiben gerade, parallel und gleichmäßig verteilt, und der Ursprung bleibt, wo er ist. Darum genügt es zu wissen, wohin zwei Pfeile gehen. Der Rest folgt von selbst.
+
+In dieser Lektion siehst du, woran man lineare Abbildungen erkennt. Warum zwei Pfeile die ganze Abbildung festlegen. Was bei einer Abbildung verschwindet und was ankommt. Und warum dieselbe Abbildung in einer anderen Basis ganz einfach aussehen kann.
+
+Fangen wir mit der Definition an.

@@ -1,0 +1,11 @@
+Im Gitter einer Abbildung liegt in jeder Spalte genau ein Punkt. Jetzt zählen wir die Punkte in jeder Zeile.
+
+Liegen in einer Zeile zwei Punkte, haben zwei verschiedene Elemente dasselbe Ziel. Kommt das nie vor, liegt also höchstens ein Punkt in jeder Zeile, heißt die Abbildung injektiv. Ist dagegen keine Zeile leer, wird jedes Ziel getroffen, und die Abbildung heißt surjektiv. Liegt in jeder Zeile genau ein Punkt, ist sie beides: bijektiv.
+
+Bei der Normalparabel auf den reellen Zahlen fahren wir mit einer waagerechten Linie über das Bild. Auf Höhe eins trifft sie zwei Punkte, auf Höhe minus eins keinen. Diese Abbildung ist also weder injektiv noch surjektiv.
+
+Jetzt ändern wir nur das Fenster. Nehmen wir als Zielmenge nur die Zahlen ab null, verschwinden die leeren Zeilen, und die Abbildung wird surjektiv. Nehmen wir auch als Definitionsmenge nur die Zahlen ab null, verschwindet die linke Hälfte. Jetzt liegt in jeder Zeile genau ein Punkt. Dieselbe Formel, aber eine andere Abbildung, und diese ist bijektiv.
+
+Auch Beweise kann man im Gitter lesen. Injektiv zeigen heißt: Liegen zwei Punkte in derselben Zeile, dann auch in derselben Spalte. Aus F von X eins gleich F von X zwei folgt X eins gleich X zwei. Surjektiv zeigen heißt: Zu jeder Zeile einen Punkt finden. Bei zwei X plus drei löst man nach X auf und erhält Y minus drei, geteilt durch zwei.
+
+Zum Schluss spiegeln wir das Gitter an der Diagonalen. Aus Zeilen werden Spalten. Eine Abbildung entsteht dabei nur, wenn vorher in jeder Zeile genau ein Punkt lag. Umkehrbar heißt also bijektiv. Die gespiegelte halbe Parabel ist die Wurzelfunktion.

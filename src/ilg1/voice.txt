@@ -1,0 +1,9 @@
+Eine Aussage ist wahr oder falsch. Ein Satz wie N ist gerade dagegen hängt von N ab. Das ist eine Aussageform. Setzen wir die Zahlen von eins bis zwölf ein, fällt jede in eine von zwei Gruppen. Für sechs Zahlen stimmt die Aussage, für sechs nicht. Die erste Gruppe ist eine Menge, die Wahrheitsmenge.
+
+Nehmen wir eine zweite Aussageform dazu: N ist durch drei teilbar. Jetzt gibt es vier Felder. Sechs und zwölf erfüllen beide Aussagen. Zwei, vier, acht und zehn nur die erste, drei und neun nur die zweite, und eins, fünf, sieben und elf keine. Diese vier Felder sind genau die vier Zeilen der Wahrheitstafel: wahr wahr, wahr falsch, falsch wahr, falsch falsch.
+
+Jetzt wird Logik zum Färben. Nicht A färbt alles außerhalb von A. A und B färbt nur die Mitte, die Schnittmenge. A oder B färbt alles, was in mindestens einem Kreis liegt, die Vereinigung. Auch die Mitte gehört dazu. Die Sechs ist durch zwei oder durch drei teilbar, obwohl sie beides ist. Das mathematische Oder schließt den Fall beide ein.
+
+Mit diesem Bild sieht man auch die Regel von De Morgan. Nicht, A und B, färbt alles außer der Mitte. Nicht A oder nicht B färbt dieselben drei Felder. Gleiches Bild, also gleiche Aussage.
+
+Bei drei Aussageformen gibt es acht Felder und acht Zeilen. Jede Zeile ist eine Ecke des Würfels aus der letzten Lektion. Wahr, falsch, wahr ist die Ecke eins, null, eins. Eine Formel färbt einfach einige dieser Ecken. Bei N Aussagen sind es zwei hoch N Zeilen.

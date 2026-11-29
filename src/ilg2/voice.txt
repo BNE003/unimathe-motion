@@ -1,0 +1,11 @@
+Wenn eine Zahl durch vier teilbar ist, dann ist sie gerade. Dieser Satz ist wahr, für jede ganze Zahl. Prüfen wir ihn an den Zahlen von eins bis zwölf und sortieren jede Zahl in die vier Zeilen der Tafel.
+
+Vier, acht und zwölf sind durch vier teilbar und gerade. Zwei, sechs und zehn sind gerade, aber nicht durch vier teilbar. Die ungeraden Zahlen sind keins von beidem. Und die Zeile durch vier teilbar, aber ungerade? Sie bleibt leer.
+
+Genau diese Zeile ist die einzige, die den Satz brechen könnte. Über Zahlen, die nicht durch vier teilbar sind, verspricht der Satz nichts. Die Sechs und die Drei halten das Versprechen also nicht, aber sie brechen es auch nicht. Würden wir die Implikation für sie falsch nennen, wäre ein wahrer Satz plötzlich falsch. Darum ist A impliziert B in drei Zeilen wahr und nur in einer falsch: A wahr, B falsch.
+
+Im Mengenbild heißt das: Das Feld A ohne B ist leer. Der Kreis A liegt ganz im Kreis B. Implikation heißt Teilmenge.
+
+Jetzt lässt sich alles ablesen. Was außerhalb von B liegt, liegt auch außerhalb von A. Eine ungerade Zahl ist nie durch vier teilbar. Das ist die Kontraposition, und sie beschreibt dasselbe leere Feld. Die Umkehrung dagegen behauptet, B liege in A, und die Sechs widerlegt das. Durch vier teilbar ist also hinreichend dafür, gerade zu sein. Gerade zu sein ist notwendig. Liegen beide Kreise genau aufeinander, gelten beide Richtungen. Das ist eine Äquivalenz.
+
+Und die Verneinung? Wer eine Implikation widerlegen will, muss einen Bewohner des leeren Feldes finden: A und nicht B. Die Verneinung einer Implikation ist also keine Implikation, sondern ein Und.

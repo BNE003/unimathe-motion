@@ -1,0 +1,13 @@
+Was ist A hoch zehn mal eins, null? Zehnmal multiplizieren müssen wir nicht. Die Eigenvektoren nehmen uns die Arbeit ab.
+
+Zuerst übersetzen wir. Wir zerlegen den Pfeil eins, null in zwei Anteile entlang der Eigenrichtungen: ein halb mal eins, eins und minus ein halb mal minus eins, eins.
+
+Jetzt wirkt A, und zwar auf jeden Anteil getrennt. Der Anteil auf eins, eins wird verdreifacht, der andere bleibt, wie er ist. Zusammengesetzt ergibt das zwei, eins, genau die erste Spalte von A.
+
+Und noch einmal, und noch einmal. Der erste Anteil wird jedes Mal verdreifacht, der zweite bleibt gleich. Nach drei Schritten sind wir bei vierzehn, dreizehn. Der Pfeil dreht sich immer weiter zur Richtung eins, eins, denn der größte Eigenwert setzt sich durch.
+
+In Matrizen geschrieben: P hoch minus eins übersetzt in Eigenkoordinaten. D streckt, und wer k-mal streckt, nimmt einfach drei hoch k und eins hoch k. P übersetzt zurück. A hoch k ist also P mal D hoch k mal P hoch minus eins.
+
+Für k gleich zehn steht das Ergebnis da: zwei Zahlen knapp unter dreißigtausend, die sich nur um eins unterscheiden. Ohne eine einzige Matrixmultiplikation.
+
+Diagonalisieren heißt also: die Richtungen finden, in denen eine Matrix nur streckt. Dort wird jede Potenz zu einfacher Zahlenrechnung.

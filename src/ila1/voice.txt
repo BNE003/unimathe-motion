@@ -1,0 +1,11 @@
+Eine Abbildung heißt linear, wenn zwei Dinge gelten. Erst addieren und dann abbilden ergibt dasselbe wie erst abbilden und dann addieren. Und Strecken darf man vor oder nach der Abbildung. Wie sieht man einer Abbildung das an?
+
+Nehmen wir die Abbildung Eff, die X, Y auf zwei X plus Y und Y schickt. Dazu zwei Pfeile: U gleich eins, null und V gleich null, zwei. Sie spannen ein Parallelogramm auf, und seine Diagonale ist U plus V. Nach der Abbildung spannen Eff von U und Eff von V wieder ein Parallelogramm auf. Seine Diagonale ist genau Eff von U plus V. Beide Wege enden im selben Punkt, vier, zwei.
+
+Dasselbe passiert im ganzen Gitter. Jeder Gitterpunkt ist eine Summe von Vielfachen von E eins und E zwei. Darum landen die Gitterlinien wieder auf geraden, parallelen Linien mit gleichen Abständen. Und der Ursprung bleibt, wo er ist, denn Eff von null ist null.
+
+Jetzt eine Verschiebung um eins nach rechts. Die Linien bleiben gerade, aber der Ursprung wandert weg. Eff von null ist nicht null, also ist die Verschiebung nicht linear.
+
+Und diese Abbildung? Sie lässt jeden Punkt in seiner Spalte und hebt ihn um die Hälfte von X Quadrat an. Der Ursprung bleibt fest, aber die waagerechten Linien werden krumm. Strecken wir U vorher auf das Doppelte, landen wir bei zwei, zwei. Strecken wir erst danach, landen wir bei zwei, eins. Eff von null gleich null reicht also nicht.
+
+Linear heißt im Bild: Das Gitter bleibt gerade, parallel und gleichmäßig, und der Ursprung bleibt fest. Wer weiß, wohin E eins und E zwei gehen, weiß dann, wohin das ganze Gitter geht.

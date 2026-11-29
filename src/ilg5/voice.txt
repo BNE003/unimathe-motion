@@ -1,0 +1,11 @@
+Ein Beweis beginnt mit Definitionen. Gerade heißt: Die Zahl ist das Doppelte einer ganzen Zahl. Als Punkte gelegt passt eine gerade Zahl in zwei gleich lange Reihen. Bei einer ungeraden bleibt ein Punkt übrig.
+
+Satz: Ist N gerade, dann auch N Quadrat. Ein direkter Beweis. N ist zwei K. Dann ist N Quadrat ein Quadrat aus Punkten mit der Seite zwei K, und es zerfällt in zwei gleiche Hälften. Also ist N Quadrat gerade, und zwar für jedes K, nicht nur für dieses Bild.
+
+Die Umkehrung, ist N Quadrat gerade, dann auch N, ist direkt schwer zu zeigen. Wir zeigen stattdessen die Kontraposition: Ist N ungerade, dann auch N Quadrat. Ein ungerades N ist zwei K plus eins. Sein Quadrat besteht aus einem geraden Block, zwei gleichen Streifen und einem einzigen Punkt in der Ecke. Paart man alles, bleibt genau dieser Punkt übrig. N Quadrat ist ungerade.
+
+Damit beweisen wir einen berühmten Satz durch Widerspruch: Wurzel zwei ist irrational. Angenommen, Wurzel zwei wäre ein gekürzter Bruch P durch Q. Dann ist P Quadrat gleich zwei Q Quadrat, also gerade, und nach unserem Satz ist P gerade. Setzt man das ein, wird auch Q gerade. Ein gekürzter Bruch, bei dem Zähler und Nenner gerade sind, ist unmöglich. Also war die Annahme falsch.
+
+Warum der ganze Aufwand? Warum nicht einfach Beispiele prüfen? Der Ausdruck N Quadrat plus N plus einundvierzig liefert für N gleich null, eins, zwei, bis neununddreißig nur Primzahlen. Vierzig Treffer in Folge. Doch bei N gleich vierzig entsteht vierzig mal einundvierzig plus einundvierzig, und das ist einundvierzig mal einundvierzig. Ein Quadrat, keine Primzahl.
+
+Beispiele helfen beim Finden. Beweisen kann nur ein Argument, das für jedes N gilt.

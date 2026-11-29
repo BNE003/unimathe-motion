@@ -1,0 +1,18 @@
+V drei ist V eins plus V zwei. Umgestellt heißt das: V eins plus V zwei minus V drei ergibt null. Was bedeutet eine solche Gleichung im Bild?
+
+Lies die linke Seite als Wegbeschreibung. Erst V eins gehen, dann V zwei, dann V drei rückwärts. Du landest wieder im Ursprung. Eine Linearkombination, die null ergibt, ist eine Rundreise: Sie führt vom Ursprung zurück zum Ursprung. Die Koeffizienten eins, eins und minus eins sind ihre Wegbeschreibung.
+
+Mit doppelten Schritten klappt es genauso: zwei, zwei, minus zwei. Mit halben auch. Gibt es eine Rundreise, dann gibt es gleich unendlich viele.
+
+Eine Rundreise gibt es übrigens immer: gar nicht erst losgehen. Alle Koeffizienten null. Diese triviale Rundreise sagt nichts aus. Die Frage ist, ob es eine echte gibt, bei der man sich bewegt.
+
+Mit V eins und V zwei allein geht das nicht. Gehst du A mal V eins, dann kannst du danach nur noch in Richtung V zwei laufen, also auf dieser gestrichelten Geraden. Sie führt am Ursprung vorbei, egal wie du A wählst. Nur bei A gleich null geht sie durch den Ursprung, und dann muss auch B null sein.
+V eins und V zwei haben keine echte Rundreise. Genau das heißt: Sie sind linear unabhängig.
+
+Vorsicht bei einem naheliegenden Schluss. Von den drei Pfeilen sind keine zwei parallel. Trotzdem schließt sich mit allen dreien eine Rundreise. Paarweise zu prüfen reicht also nicht.
+
+Im Raum funktioniert dieselbe Idee. B eins, B zwei und der Vektor eins, eins, zwei liegen alle in der Ebene E. Dort gibt es eine Rundreise: minus B eins, minus B zwei, plus eins, eins, zwei.
+Nimm stattdessen den Vektor eins, eins, null. Er zeigt aus der Ebene heraus und liegt zwei Einheiten unter ihr, senkrecht gemessen. Jeder Schritt mit B eins oder B zwei bleibt in der Ebene. Nur der neue Vektor ändert den Abstand zur Ebene. Im Ursprung ist der Abstand null. Also darf der neue Vektor in einer Rundreise gar nicht vorkommen. Dann bleiben B eins und B zwei, und die haben keine echte Rundreise.
+Die drei Vektoren B eins, B zwei und eins, eins, null sind linear unabhängig.
+
+Zum Schluss eine Folge, die wir bei der Basis brauchen. Zurück in die Ebene, zum Punkt W gleich vier, fünf. Dorthin führen jetzt zwei Wege: einmal V eins plus zweimal V zwei, oder V zwei plus V drei. Der Unterschied zwischen beiden Wegen ist genau unsere Rundreise. Wo es eine echte Rundreise gibt, ist der Weg zu einem Punkt nicht eindeutig.

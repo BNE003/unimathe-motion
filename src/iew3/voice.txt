@@ -1,0 +1,11 @@
+Im Raum hat die Matrix B das charakteristische Polynom drei minus Lambda zum Quadrat mal fünf minus Lambda. Der Eigenwert fünf ist einfach, der Eigenwert drei kommt doppelt vor. Was bedeutet doppelt?
+
+Zuerst die fünf. Auf der Geraden durch eins, zwei, eins streckt B jeden Pfeil auf das Fünffache. Ein Pfeil außerhalb, etwa E eins, kippt dagegen weg.
+
+Jetzt die drei. Hier bleibt nicht nur eine Gerade, sondern eine ganze Ebene. Jeder Pfeil in ihr wird verdreifacht und bleibt in der Ebene, egal in welche Richtung er zeigt. Der Eigenraum zum Eigenwert drei ist zweidimensional.
+
+Die doppelte Nullstelle liefert hier also zwei unabhängige Eigenvektoren. Man sagt: Die algebraische und die geometrische Vielfachheit sind beide zwei.
+
+Aber das ist kein Gesetz. Die Scherung mit den Zeilen eins, eins und null, eins hat ebenfalls eine doppelte Nullstelle, beim Eigenwert eins. Doch nur die waagerechte Gerade bleibt liegen. Jede andere Richtung wird schräg geschoben. Bei der Einheitsmatrix mit demselben Polynom bleibt dagegen jede Richtung.
+
+Die algebraische Vielfachheit zählt also, wie oft ein Eigenwert im Polynom steht. Die geometrische zählt, wie viele unabhängige Richtungen wirklich bleiben. Sie kann kleiner sein, aber nie größer.

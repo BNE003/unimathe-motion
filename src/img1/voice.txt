@@ -1,0 +1,13 @@
+Eine Menge ist eine Sammlung von Dingen, ihren Elementen. Hier ist die Menge A mit den Elementen eins, zwei und drei. An einer Menge interessiert uns nur eine einzige Frage: Gehört ein Ding dazu oder nicht?
+
+Die Zwei gehört dazu. Man schreibt: zwei ist Element von A. Die Fünf gehört nicht dazu.
+
+Daraus folgt schon viel. Die Reihenfolge, in der wir die Elemente aufschreiben, ändert an der Antwort nichts. Und wenn wir eine Zahl doppelt aufschreiben, auch nicht. Die Eins gehört dazu, egal wie oft sie auf dem Papier steht. Diese Menge hat also drei Elemente, nicht fünf.
+
+Oft beschreibt man eine Menge durch eine Eigenschaft. Stell dir ein Sieb vor. Die natürlichen Zahlen laufen hindurch, und nur die geraden Zahlen unter zehn bleiben übrig: zwei, vier, sechs und acht. Man kann auch sagen, wie die Elemente entstehen: Aus jeder natürlichen Zahl N wird N Quadrat.
+
+Und wenn nichts durch das Sieb kommt? Keine reelle Zahl hat das Quadrat minus eins. Übrig bleibt die leere Menge, die Menge ohne jedes Element.
+
+Vorsicht bei dieser Menge hier. Sie enthält die leere Menge als Element. Gehört etwas dazu? Ja, genau ein Ding. Sie hat also ein Element und ist nicht leer.
+
+Zwei Mengen sind gleich, wenn sie auf die eine Frage immer dieselbe Antwort geben. Mehr steckt nicht dahinter.

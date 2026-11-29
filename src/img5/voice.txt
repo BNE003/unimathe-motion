@@ -1,0 +1,11 @@
+Eine Relation sagt, welche Elemente zueinander in Beziehung stehen. Wie eine Abbildung lässt sie sich als Punktmenge im Gitter zeichnen, nur darf eine Spalte jetzt beliebig viele Punkte haben. Die Gleichheit auf den ganzen Zahlen ist die Diagonale. Kleiner gleich ist alles auf und über der Diagonalen.
+
+Jetzt nehmen wir diese Relation: A steht in Beziehung zu B, wenn A minus B durch drei teilbar ist. Im Gitter entstehen Streifen, parallel zur Diagonalen, im Abstand drei.
+
+Drei Eigenschaften machen diese Relation besonders. Reflexiv: Die ganze Diagonale gehört dazu, jede Zahl steht zu sich selbst in Beziehung. Symmetrisch: Das Bild ist spiegelsymmetrisch zur Diagonalen. Bei kleiner gleich ist das nicht so. Transitiv: Wer von A nach B und von B nach C springen darf, darf auch direkt von A nach C. Alle drei zusammen ergeben eine Äquivalenzrelation.
+
+Lies jetzt eine Spalte ab. Die Spalte über der Null enthält alle Vielfachen von drei. Die Spalte über der Drei enthält genau dieselben Zahlen. Es gibt nur drei verschiedene Spalten, und jede Zahl liegt in genau einer davon. Das sind die drei Äquivalenzklassen. Sie zerlegen die ganzen Zahlen, ohne Lücke und ohne Überlappung.
+
+Wie wichtig dabei die Transitivität ist, zeigt ein Gegenbeispiel. Nennen wir zwei Zahlen benachbart, wenn sie sich höchstens um eins unterscheiden. Die Null ist mit der Eins benachbart, die Eins mit der Zwei, aber die Null nicht mit der Zwei. Die Gruppen überlappen sich, und eine saubere Zerlegung gibt es nicht.
+
+Zum Schluss wickeln wir die Zahlengerade auf einen Kreis mit dem Umfang drei. Jede Klasse fällt auf einen einzigen Punkt. Aus unendlich vielen Zahlen werden drei neue Objekte, mit denen man sogar rechnen kann.

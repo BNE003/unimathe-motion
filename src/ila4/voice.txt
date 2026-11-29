@@ -1,0 +1,13 @@
+Hier ist die Abbildung mit der Matrix zwei, eins, eins, zwei. Im gewohnten Gitter sieht sie unübersichtlich aus: Das Quadrat wird schief, und E eins und E zwei kippen zur Seite.
+
+Schauen wir durch eine andere Brille, das Gitter aus B eins gleich eins, eins und B zwei gleich eins, minus eins. Jetzt passiert etwas Erstaunliches. Linien in Richtung B eins bleiben auf sich selbst und werden nur dreimal so lang. Linien in Richtung B zwei bleiben genau, wie sie sind.
+
+In diesen Koordinaten ist dieselbe Abbildung eine reine Streckung: Die erste Koordinate wird verdreifacht, die zweite bleibt. Ihre Matrix ist drei, null, null, eins.
+
+Wie rechnet man zwischen den Brillen um? Die Matrix T mit den Spalten B eins und B zwei übersetzt B-Koordinaten in gewöhnliche Koordinaten. Dann wirkt A. Danach übersetzt T hoch minus eins zurück. Zusammen ist das T hoch minus eins mal A mal T.
+
+Ein Beispiel. Der Punkt mit den B-Koordinaten zwei, eins liegt bei drei, eins. A schickt ihn nach sieben, fünf. In B-Koordinaten ist das sechs, eins: Die erste Koordinate wurde verdreifacht, die zweite blieb.
+
+Die Abbildung hat sich nicht geändert, nur ihre Beschreibung. Matrizen, die so zusammenhängen, heißen ähnlich. Und Richtungen, die nur gestreckt werden, heißen Eigenvektoren. Um sie geht es in einer eigenen Lektion.
+
+Eine gut gewählte Basis kann eine Abbildung also ganz einfach machen.

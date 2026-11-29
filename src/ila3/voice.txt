@@ -1,0 +1,13 @@
+Diese Abbildung schickt Punkte aus dem Raum in die Ebene: X, Y, Z wird zu X plus zwei Y und Y minus Z. Drei Zahlen gehen hinein, zwei kommen heraus. Die Ebene zeigen wir als Boden unter dem Raum.
+
+Bilden wir alle Punkte gleichzeitig ab. Die Punktwolke sinkt auf den Boden und ordnet sich dort neu. Dabei fällt etwas auf: Ganze Geraden schrumpfen auf einen einzigen Punkt.
+
+Besonders die Gerade durch minus zwei, eins, eins. Jeder ihrer Punkte landet im Nullpunkt. Rechne nach: Minus zwei plus zwei ist null, und eins minus eins ist null. Diese Gerade ist der Kern, also alles, was verschwindet.
+
+Jede Parallele zum Kern landet ebenfalls in einem einzigen Punkt, nur nicht in der Null. Zwei Punkte haben genau dann dasselbe Bild, wenn ihre Differenz im Kern liegt.
+
+Und was kommt an? Die Bilder der drei Einheitsvektoren sind eins, null, dann zwei, eins und null, minus eins. Schon das erste und das letzte zeigen in verschiedene Richtungen. Sie spannen den ganzen Boden auf. Das Bild ist die ganze Ebene.
+
+Zählen wir Richtungen. Der Raum hat drei. Eine verschwindet im Kern, zwei kommen im Bild an. Eins plus zwei ist drei. Das ist der Dimensionssatz, und er gilt für jede lineare Abbildung.
+
+Darum kann eine lineare Abbildung vom Raum in die Ebene nie injektiv sein: Mindestens eine Richtung muss verschwinden. Injektiv ist eine lineare Abbildung genau dann, wenn nur der Nullvektor verschwindet.

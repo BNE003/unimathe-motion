@@ -1,0 +1,14 @@
+Hier ist unser Gleichungssystem: zwei X eins plus X zwei gleich fünf, und X eins plus drei X zwei gleich sieben. Jede Gleichung hat zwei Unbekannte, und alle Punkte, die sie erfüllen, liegen auf einer Geraden. Die erste Gleichung ergibt diese Gerade, die zweite diese hier. Eine Lösung muss auf beiden Geraden liegen. Sie ist ihr Schnittpunkt.
+
+Probieren wir einen Punkt aus: X gleich eins, eins. Die erste Zeile liefert zwei plus eins, also drei statt fünf. Die zweite Zeile liefert eins plus drei, also vier statt sieben. A mal X ist hier der Vektor drei, vier. Herauskommen soll aber B, also fünf, sieben.
+
+Jetzt sortieren wir dieselbe Rechnung nach Spalten. X eins steht immer vor der ersten Spalte, zwei, eins. X zwei steht immer vor der zweiten Spalte, eins, drei. A mal X ist also X eins mal die erste Spalte plus X zwei mal die zweite. Das ist eine Linearkombination, und die können wir als Pfeile zeichnen. Für X gleich eins, eins hängen wir jede Spalte einmal an. Die Spitze liegt bei drei, vier. Das ist derselbe Vektor wie eben, nur gebaut statt ausgerechnet.
+
+Gesucht sind also die Gewichte, mit denen die Pfeile genau bei fünf, sieben ankommen. Zweimal die erste Spalte und einmal die zweite ergibt fünf, fünf. Der erste Eintrag stimmt schon, und links liegt der Punkt zwei, eins genau auf der ersten Geraden. Wir verändern die Gewichte weiter, bis die Spitze fünf, sieben trifft. Das passiert bei eins Komma sechs und eins Komma acht.
+
+Und links? Der Punkt eins Komma sechs, eins Komma acht ist genau der Schnittpunkt der beiden Geraden. Dieselben zwei Zahlen lösen beide Bilder. Im Zeilenbild sind sie die Koordinaten des Punktes, der beide Gleichungen erfüllt. Im Spaltenbild sagen sie, wie viel man von jeder Spalte nimmt.
+
+Das Spaltenbild beantwortet sofort eine wichtige Frage: Wann hat A mal X gleich B überhaupt eine Lösung? Genau dann, wenn man B aus den Spalten bauen kann, wenn B also im Spann der Spalten liegt. Unsere beiden Spalten zeigen in verschiedene Richtungen. Ihr Spann ist die ganze Ebene, also ist jedes B erreichbar. Zeigen beide Spalten in dieselbe Richtung, kommt man nur auf einer Geraden an. Diesen Fall sehen wir uns in Kapitel sieben an.
+
+Eine Matrixgleichung kann man also auf zwei Arten lesen. Zeilenweise ist sie ein System von Gleichungen, und die Lösung ist ein Schnittpunkt. Spaltenweise ist sie eine Bauanleitung: Die Einträge von X sagen, wie viel man von jeder Spalte nimmt.
+

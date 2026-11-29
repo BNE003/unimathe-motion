@@ -1,0 +1,11 @@
+Eine Abbildung von A nach B ordnet jedem Element von A genau ein Element von B zu. Im Pfeildiagramm heißt das: Von jedem Element links geht genau ein Pfeil aus.
+
+Fehlt bei einem Element der Pfeil, ist das keine Abbildung. Gehen von einem Element zwei Pfeile aus, auch nicht. Rechts dagegen ist alles erlaubt. Die Zwei wird zweimal getroffen, die Eins und die Drei gar nicht.
+
+Jetzt drehen wir B nach oben. A liegt waagerecht, B senkrecht, und dazwischen entsteht das Gitter aller Paare, das kartesische Produkt. Jeder Pfeil wird zu einem Punkt. Der Pfeil von eins nach zwei wird zum Punkt eins, zwei. Die Regel der Abbildung lautet jetzt: In jeder Spalte liegt genau ein Punkt.
+
+Das funktioniert auch mit unendlich vielen Spalten. Die Punkte von X Quadrat bilden die Normalparabel, und jede senkrechte Linie trifft sie genau einmal. Bei eins durch X bleibt die Spalte über der Null leer. Eine Abbildung wird daraus erst, wenn man die Null aus der Definitionsmenge nimmt. Und bei der liegenden Parabel liegen über der Vier zwei Punkte, plus zwei und minus zwei. Erst die obere Hälfte allein ist eine Abbildung: die Wurzelfunktion.
+
+Das Gitter zeigt auch Bild und Urbild. Für das Bild wählt man Spalten und schaut, in welchen Zeilen ihre Punkte liegen. Für das Urbild geht man umgekehrt vor: Man wählt Zeilen und sammelt die Spalten ein. Das Urbild der Vier unter X Quadrat besteht aus minus zwei und zwei. Das Urbild von minus eins ist leer. Ein Urbild gibt es also immer, auch wenn sich die Abbildung nicht umkehren lässt.
+
+Die Spalten sagen also, ob überhaupt eine Abbildung vorliegt. Was die Zeilen verraten, siehst du im nächsten Video.

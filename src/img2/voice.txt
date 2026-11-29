@@ -1,0 +1,11 @@
+Eine Menge A ist Teilmenge von B, wenn jedes Element von A auch in B liegt. Wir prüfen das Element für Element. Bei zwei, vier geht alles gut. Bei zwei, sechs scheitert die Sechs, und ein einziges solches Element genügt.
+
+Und die leere Menge? Sie hat kein Element, das scheitern könnte. Deshalb ist sie Teilmenge jeder Menge.
+
+Wie viele Teilmengen hat die Menge eins, zwei, drei? Stell dir für jedes Element einen Schalter vor: rein oder raus. Jede Stellung der drei Schalter ergibt genau eine Teilmenge. Alle aus, das ist die leere Menge. Eins und drei an, das ist die Menge eins, drei.
+
+Jetzt machen wir aus jedem Schalter eine Richtung im Raum. Eins nach rechts, zwei nach hinten, drei nach oben. Jede Teilmenge wird zur Ecke eines Würfels. Es gibt zwei mal zwei mal zwei, also acht Ecken. Bei N Elementen sind es zwei hoch N Teilmengen.
+
+Jede Kante des Würfels fügt genau ein Element hinzu. Drehen wir den Würfel, bis die leere Menge unten und die ganze Menge oben steht. Dann ordnen sich die Ecken nach ihrer Größe: eine leere, drei mit einem Element, drei mit zweien, eine mit allen dreien.
+
+Führt ein Weg nur nach oben von einer Ecke zur anderen, ist die untere eine Teilmenge der oberen. Die Menge aller Teilmengen heißt Potenzmenge. Und manche ihrer Elemente lassen sich gar nicht vergleichen: Die Menge eins und die Menge zwei liegen auf derselben Höhe, keine ist in der anderen enthalten.

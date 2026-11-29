@@ -1,0 +1,16 @@
+Ein Gleichungssystem mit drei Unbekannten: X plus Y plus Z gleich sechs, zwei X plus Y minus Z gleich eins, und X minus Y plus zwei Z gleich fünf. Jede dieser Gleichungen beschreibt eine Ebene im Raum. Eine Lösung muss auf allen drei Ebenen zugleich liegen. Hier treffen sie sich in einem einzigen Punkt.
+
+Das Gauß-Verfahren ersetzt eine Gleichung durch eine Kombination von Gleichungen. Zuerst ziehen wir von der zweiten Zeile zweimal die erste ab. Was passiert dabei mit der zweiten Ebene? Sie dreht sich, und zwar um die Gerade, in der sie die erste Ebene schneidet. Jeder Punkt dieser Geraden erfüllt beide alten Gleichungen, also auch die neue. Die neue Gleichung enthält kein X mehr. Ihre Ebene verläuft deshalb parallel zur X-Achse.
+
+Jetzt die dritte Zeile minus die erste. Auch die dritte Ebene dreht sich um ihre Schnittgerade mit der ersten und steht danach parallel zur X-Achse. Der gemeinsame Punkt hat sich nicht bewegt. Jede Drehung lief um eine Gerade durch genau diesen Punkt.
+
+Im zweiten Schritt ziehen wir von der dritten Zeile zweimal die neue zweite ab. Die dritte Ebene dreht sich noch einmal, bis sie waagerecht liegt. Ihre Gleichung lautet jetzt sieben Z gleich einundzwanzig.
+
+Ab hier liest man die Lösung von unten nach oben ab. Die waagerechte Ebene legt die Höhe fest: Z gleich drei. In dieser Höhe schneidet die zweite Ebene eine Gerade aus, und auf ihr ist Y gleich zwei. Die erste Ebene trifft diese Gerade in genau einem Punkt, bei X gleich eins. Die Lösung ist eins, zwei, drei.
+
+Die Gleichungen haben sich verändert und die Ebenen auch. Gleich geblieben ist der gemeinsame Punkt. Und weil man jeden Schritt rückgängig machen kann, kommt auch keine neue Lösung hinzu.
+
+Nicht immer treffen sich drei Ebenen in einem Punkt. Ist die dritte Gleichung die Summe der ersten beiden, enthält die dritte Ebene schon die Schnittgerade der ersten beiden. Gauß macht aus ihr die Zeile null gleich null. Diese Ebene fällt weg, und jeder Punkt der Geraden ist eine Lösung. Ist die rechte Seite dagegen um eins größer, verläuft die dritte Ebene parallel zu dieser Geraden. Die drei Ebenen bilden ein Prisma ohne gemeinsamen Punkt, und Gauß liefert null gleich eins. Es gibt keine Lösung.
+
+Eine Zeile plus ein Vielfaches einer anderen dreht also eine Ebene um eine Gerade, auf der alle Lösungen bleiben. Vertauschen und Multiplizieren ändern die Ebenen gar nicht. Die Lösungsmenge bleibt immer gleich. Nur ihre Beschreibung wird einfacher.
+

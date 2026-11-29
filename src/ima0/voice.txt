@@ -1,0 +1,9 @@
+Eine Matrix sieht aus wie eine Tabelle: vier Zahlen, zwei, eins, eins, drei. Aber diese Zahlen können etwas, das keine Tabelle kann. Sie bewegen die ganze Ebene.
+
+Die erste Spalte sagt, wohin der Pfeil E eins wandert. Die zweite Spalte sagt, wohin E zwei wandert. Und das ganze Gitter folgt den beiden Pfeilen, mit allem, was darauf liegt.
+
+Andere Zahlen, andere Bewegung: Diese Matrix dreht, diese spiegelt, und diese drückt alles auf eine Gerade.
+
+In dieser Lektion siehst du, warum man mit Matrizen genau so rechnet. Warum ein Gleichungssystem zwei Bilder hat. Warum das Produkt zweier Matrizen zwei Bewegungen nacheinander ist. Was das Gauß-Verfahren mit Ebenen im Raum macht. Und wann man eine Bewegung rückwärts abspielen kann.
+
+Fangen wir mit der Tabelle an.

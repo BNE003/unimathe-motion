@@ -1,0 +1,11 @@
+Hier ist die Matrix A mit den Zeilen zwei, eins und eins, zwei. Wir lassen einen Pfeil V einmal im Kreis laufen und zeichnen bei jeder Stellung dazu, wohin A ihn schickt.
+
+Meistens zeigt das Bild A V in eine andere Richtung als V. Mal läuft es voraus, mal hinterher. Und die Spitzen aller Bilder zeichnen eine Ellipse.
+
+Aber an manchen Stellen holt das Bild den Pfeil genau ein. In Richtung eins, eins zeigt A V genau dorthin, wo auch V hinzeigt, und ist dreimal so lang. In Richtung minus eins, eins bleibt der Pfeil sogar ganz unverändert, der Faktor ist eins. Auf der Gegenseite passiert dasselbe, denn minus V liegt auf derselben Geraden wie V.
+
+Für solche Pfeile gilt A mal V gleich Lambda mal V. V heißt Eigenvektor, die Zahl Lambda Eigenwert. Auf der Geraden durch V wirkt die Matrix wie eine gewöhnliche Multiplikation mit einer Zahl, hier mit drei und mit eins. Und genau diese beiden Geraden sind die Achsen der Ellipse.
+
+Nicht jede Matrix hat solche Richtungen. Eine Drehung um neunzig Grad schickt jeden Pfeil im rechten Winkel weiter. Das Bild holt den Pfeil nie ein, und es gibt keinen reellen Eigenvektor.
+
+Eigenvektoren sind also die Richtungen, die eine Matrix nicht verdreht. Und Eigenwerte sagen, wie stark sie dort streckt.

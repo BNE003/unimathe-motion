@@ -1,0 +1,13 @@
+Angenommen, wir wissen von einer linearen Abbildung nur zwei Dinge. Der Pfeil B eins mit den Einträgen eins, eins landet bei zwei, null. Und der Pfeil B zwei mit den Einträgen eins, minus eins landet bei null, zwei. Wohin geht dann ein beliebiger anderer Punkt?
+
+Nehmen wir V gleich drei, eins. Aus B eins und B zwei können wir ihn bauen: zweimal B eins plus einmal B zwei. Im schrägen Gitter aus B eins und B zwei sind das zwei Schritte in die eine Richtung und einer in die andere.
+
+Weil die Abbildung linear ist, bleiben diese Schritte erhalten. Aus zweimal B eins wird zweimal das Bild von B eins, aus einmal B zwei wird einmal das Bild von B zwei. V landet also bei zweimal zwei, null plus null, zwei, das ist vier, zwei.
+
+Und so geht es mit jedem Punkt. Das ganze schräge Gitter wandert mit: Seine Linien landen auf den Linien eines neuen Gitters, und jeder Punkt behält seine Gitterkoordinaten. Zwei Pfeile legen die ganze Abbildung fest.
+
+Daraus bekommen wir auch die Matrix. Wir brauchen nur die Bilder von E eins und E zwei. E eins ist ein halbes B eins plus ein halbes B zwei und landet deshalb bei eins, eins. E zwei ist ein halbes B eins minus ein halbes B zwei und landet bei eins, minus eins. Das sind die Spalten der Matrix.
+
+Die Bilder einer Basis darf man übrigens frei wählen. Zu jeder Wahl gibt es genau eine lineare Abbildung, denn jeder Punkt hat genau eine Bauanleitung aus der Basis.
+
+Eine lineare Abbildung merkt sich also nur, wohin ihre Basis geht. Alles andere folgt aus der Linearität.

@@ -31,6 +31,8 @@ import {VideoIMA0} from './ima0/Video';
 import {TOTAL as TOTAL_IMA0} from './ima0/timeline';
 import {VideoILA1} from './ila1/Video';
 import {TOTAL as TOTAL_ILA1} from './ila1/timeline';
+import {VideoILA2} from './ila2/Video';
+import {TOTAL as TOTAL_ILA2} from './ila2/timeline';
 
 const base = {component: Video, durationInFrames: Math.round(TOTAL * FPS), fps: FPS, width: W, height: H};
 
@@ -54,6 +56,7 @@ export const Root: React.FC = () => (
     <Composition id="InApp-MA-V3" component={VideoIMA3} durationInFrames={Math.round(TOTAL_IMA3 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-MA-V0" component={VideoIMA0} durationInFrames={Math.round(TOTAL_IMA0 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-LA-V1" component={VideoILA1} durationInFrames={Math.round(TOTAL_ILA1 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
+    <Composition id="InApp-LA-V2" component={VideoILA2} durationInFrames={Math.round(TOTAL_ILA2 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-Styleguide" component={Styleguide} durationInFrames={60} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="Eigenvektoren" {...base} defaultProps={{music: true, voice: true} as VideoProps} />
     <Composition id="Eigenvektoren-ohneMusik" {...base} defaultProps={{music: false, voice: true} as VideoProps} />

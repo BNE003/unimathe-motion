@@ -1,0 +1,11 @@
+Mit Quantoren spricht man über viele Dinge zugleich: für alle, und es gibt. Lies sie als Spiel. Bei für alle wählt dein Gegner, bei es gibt wählst du. Gewählt wird in der Reihenfolge, in der die Quantoren dastehen.
+
+Hier sind vier Schlösser und vier Schlüssel. Ein Punkt im Gitter heißt: Dieser Schlüssel passt in dieses Schloss. Zu jedem Schloss gibt es einen passenden Schlüssel. Der Gegner zeigt auf ein Schloss, und du suchst in seiner Spalte einen Punkt. Das gelingt immer, denn jede Spalte hat einen Punkt.
+
+Jetzt tauschen wir die Reihenfolge. Es gibt einen Schlüssel, der in alle Schlösser passt. Jetzt musst du zuerst wählen, und zwar eine ganze Zeile. Danach sucht der Gegner ein Schloss, in das dein Schlüssel nicht passt. Hier ist keine Zeile voll, also verlierst du. Dieselben Zeichen, eine andere Reihenfolge, und schon ist es ein anderer Satz.
+
+Erst ein Generalschlüssel macht die zweite Aussage wahr, also eine volle Zeile. Mit ihr hat automatisch auch jede Spalte einen Punkt. Aus es gibt, für alle, folgt also für alle, es gibt. Umgekehrt nicht.
+
+Dasselbe über den reellen Zahlen. Y größer X ist alles über der Diagonalen. Jede senkrechte Linie trifft dieses Gebiet: Zu jedem X gibt es ein größeres Y. Aber keine waagerechte Linie liegt ganz darin, denn kein Y ist größer als alle X.
+
+Und die Verneinung? Sie tauscht die Rollen. Nicht jede Spalte hat einen Punkt heißt: Es gibt eine leere Spalte. Aus für alle wird es gibt, aus es gibt wird für alle, und innen wird verneint.

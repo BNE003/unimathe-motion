@@ -1,0 +1,14 @@
+Zurück zu unserem ersten Gleichungssystem. Die Matrix A hat die Spalten zwei, eins und eins, drei. Als Abbildung verformt sie die Ebene: E eins landet auf der ersten Spalte, E zwei auf der zweiten, und das ganze Gitter folgt.
+
+Die Gleichung A mal X gleich B fragt jetzt: Welcher Punkt landet bei fünf, sieben? Im verformten Gitter kann man es ablesen. Fünf, sieben liegt eins Komma sechs Schritte entlang der ersten Spalte und eins Komma acht Schritte entlang der zweiten. Es sind dieselben Zahlen wie beim Schnittpunkt aus Kapitel drei.
+
+Um X zu finden, spielen wir die Verformung rückwärts ab. Das Gitter zieht sich zurück, und der Punkt fünf, sieben wandert mit, bis er bei eins Komma sechs, eins Komma acht ankommt. Auch diese Rückwärts-Abbildung ist eine Matrix: die Inverse von A. Mit der Formel für Zwei-mal-zwei-Matrizen ist sie ein Fünftel mal drei, minus eins, minus eins, zwei. Also ist X gleich A hoch minus eins mal B.
+
+Das klappt nicht bei jeder Matrix. Die Matrix Q hat die Spalten eins, zwei und zwei, vier. Die zweite Spalte ist das Doppelte der ersten. Q quetscht deshalb die ganze Ebene auf eine Gerade.
+
+Liegt B neben dieser Geraden, zum Beispiel wieder bei fünf, sieben, dann landet dort kein einziger Punkt. Die Gleichung Q mal X gleich B hat keine Lösung. Liegt B auf der Geraden, etwa bei zwei, vier, landen dort viele Punkte auf einmal: zwei, null, ebenso null, eins, und jeder Punkt auf der Geraden durch die beiden. Es gibt unendlich viele Lösungen.
+
+Rückwärts abspielen kann man das nicht. Vom Punkt zwei, vier aus weiß niemand, ob man von zwei, null kam oder von null, eins. Q hat keine Inverse. Der Grund ist derselbe wie beim Lösen: Die Spalten von Q sind linear abhängig, ihr Spann ist nur eine Gerade, und der Rang ist eins.
+
+Bei A dagegen sind die Spalten unabhängig, und nichts wird zusammengequetscht. Invertierbar heißt: Die Abbildung verliert keine Information. Dann landet bei jedem B genau ein Punkt, und A mal X gleich B hat für jedes B genau eine Lösung.
+

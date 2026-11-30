@@ -1,0 +1,13 @@
+Elf hoch drei ist eintausenddreihunderteinunddreißig. Schreib die Stellenwerte darunter: einmal tausend, dreimal hundert, dreimal zehn, einmal eins. Jetzt ersetze die Zehn durch X. Heraus kommt X hoch drei plus drei X Quadrat plus drei X plus eins, und das ist genau X plus eins hoch drei. Eine Zahl im Zehnersystem ist ein Polynom, in das man zehn eingesetzt hat.
+
+Auch das Multiplizieren läuft gleich. Zwölf mal dreizehn im Rechteck: hundert, dreißig, zwanzig und sechs, zusammen hundertsechsundfünfzig. Mit X statt zehn ergibt X plus zwei mal X plus drei genau X Quadrat plus fünf X plus sechs. Dieselben Ziffern. Bei siebzehn mal achtzehn entsteht X Quadrat plus fünfzehn X plus sechsundfünfzig. Erst beim Einsetzen der Zehn muss man übertragen. Polynome rechnen wie Zahlen, nur ohne Übertrag. Statt der Stellenzahl zählt der Grad, und beim Multiplizieren addieren sich die Grade.
+
+Es gibt auch eine Division mit Rest. Eintausenddreihunderteinunddreißig durch elf ergibt hunderteinundzwanzig, Schritt für Schritt. Die Polynomdivision durch X plus eins macht genau dieselben Schritte und ergibt X Quadrat plus zwei X plus eins. Bei Zahlen ist der Rest kleiner als der Teiler, bei Polynomen hat er einen kleineren Grad.
+
+Teilt man durch X minus A, bleibt als Rest nur eine Zahl. Und zwar eine bekannte. Dieses Polynom geteilt durch X minus vier lässt den Rest sechs. Setzt man vier ein, kommt ebenfalls sechs heraus. Beim Einsetzen von vier wird X minus vier zu null, der ganze erste Teil verschwindet, und übrig bleibt nur der Rest. Der Rest ist der Wert.
+
+An einer Nullstelle ist der Rest also null, und X minus A teilt das Polynom. Unser Polynom hat die Nullstellen eins, zwei und drei. Jede spaltet einen Faktor ab, und der Grad sinkt jedes Mal um eins. Deshalb hat ein Polynom vom Grad N höchstens N Nullstellen.
+
+Das gilt allerdings nur ohne Nullteiler. Auf der Uhr mit sechs Stunden hat X Quadrat minus X vier Nullstellen: null, eins, drei und vier. Dort kann ein Produkt null sein, obwohl kein Faktor null ist.
+
+Polynome rechnen wie Zahlen ohne Übertrag. Jede Nullstelle spaltet einen Linearfaktor ab.

@@ -1,0 +1,13 @@
+Jeder Körper enthält eine Null und eine Eins. Beginne bei null und addiere immer wieder eins. In den rationalen Zahlen geht das endlos weiter: eins, zwei, drei, und man kommt nie zurück. Weil man in einem Körper teilen kann, kommen zu diesen Zahlen auch alle Brüche hinzu. Jeder solche Körper enthält eine Kopie der rationalen Zahlen.
+
+Auf der Uhr mit fünf Stunden ist der Weg kurz: eins, zwei, drei, vier, null. Nach fünf Schritten steht man wieder am Start. Die Zahl dieser Schritte heißt Charakteristik des Körpers. Kommt man nie zurück, sagt man Charakteristik null. In der Sprache der Lektion Gruppen ist die Charakteristik die Ordnung der Eins.
+
+Kann die Charakteristik sechs sein? Dann ergäben sechs Einsen null. Lege die sechs Einsen als Rechteck, zwei Reihen mit je drei. Das ist eins plus eins, mal eins plus eins plus eins. Keiner der beiden Faktoren ist null, denn der Weg war vorher noch nicht zurück. Ihr Produkt aber ist null. Das wären Nullteiler, und in einem Körper gibt es keine. Die Charakteristik ist deshalb null oder eine Primzahl.
+
+In Charakteristik P geschieht etwas Seltsames. Schau auf das Pascalsche Dreieck. Die Zeile, die mit eins, fünf beginnt, lautet eins, fünf, zehn, zehn, fünf, eins. Jede Zahl im Inneren ist durch fünf teilbar, denn oben im Bruch steht die Fünf, unten nicht. In Charakteristik fünf sind diese Zahlen alle null. Rechnet man A plus B hoch fünf aus, bleibt nur A hoch fünf plus B hoch fünf übrig. Der beliebte Schülerfehler wird hier zum Satz. Das klappt nur bei Primzahlen. In der Zeile mit der Vier steht eine Sechs, und die ist nicht durch vier teilbar.
+
+Hoch P nimmt also die Addition mit, die Multiplikation sowieso, und die Eins bleibt eins. Mit dem Wort aus der Lektion Ringe: Hoch P ist ein Ringhomomorphismus.
+
+Auf der Uhr mit P Stunden ist jede Zahl eine Summe von Einsen. Hoch P lässt jede Eins eine Eins bleiben, also auch die Summe. Jede Zahl ist dort ihre eigene P-te Potenz. Zwei hoch fünf ist zweiunddreißig, und das ist auf der Uhr mit fünf Stunden wieder zwei. Teilt man durch A, steht der Satz von Fermat da, auf einem ganz neuen Weg.
+
+Die Charakteristik zählt, wie viele Einsen null ergeben. Sie ist null oder eine Primzahl.

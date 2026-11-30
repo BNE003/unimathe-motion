@@ -1,0 +1,13 @@
+Drei Welten. Ein Dreieck, das man drehen kann. Eine Uhr mit zwölf Stunden. Und die ganzen Zahlen auf einer Geraden. Überall kann man zwei Dinge zu einem dritten verknüpfen. Zweimal um hundertzwanzig Grad gedreht ergibt eine Drehung um zweihundertvierzig Grad. Neun Uhr und fünf Stunden weiter ergibt zwei Uhr. Drei plus vier ergibt sieben. Und das Ergebnis bleibt in seiner Welt: wieder eine Drehung, wieder eine Uhrzeit, wieder eine ganze Zahl.
+
+Überall gibt es auch ein Nichtstun: die Drehung um null Grad, null Stunden, plus null. Wichtig ist, dass es ein und dasselbe Element ist, das bei jedem anderen nichts verändert. Wie im Quantorenspiel aus der Logik: Erst wird das neutrale Element gewählt, und dann muss es gegen jedes Element bestehen.
+
+Und alles lässt sich rückgängig machen. Hundertzwanzig Grad nimmt man mit zweihundertvierzig Grad zurück, fünf Stunden mit sieben, plus drei mit minus drei. Hier ist die Reihenfolge umgekehrt. Erst kommt das Element, dann darf man sein Inverses passend dazu wählen. Jedes hat sein eigenes.
+
+Die vierte Regel sieht man kaum, so selbstverständlich ist sie. Bei drei Schritten ist es egal, welche zwei man zuerst zusammenfasst. Neun plus fünf, dann plus sieben, ergibt auf der Uhr neun. Fünf plus sieben zuerst, dann zu neun dazu, ergibt ebenfalls neun. Klammern sind egal. Das heißt Assoziativität. Bei Bewegungen gilt sie immer, denn beide Klammerungen bedeuten dasselbe: erst die erste Bewegung, dann die zweite, dann die dritte.
+
+Selbstverständlich ist sie trotzdem nicht. Fünf minus drei, und davon eins abgezogen, ergibt eins. Drei minus eins zuerst, und das von fünf abgezogen, ergibt drei. Und bei der Multiplikation ganzer Zahlen ist eins neutral, aber die Zwei lässt sich nicht rückgängig machen, denn ein halb ist keine ganze Zahl.
+
+Damit haben wir die Definition. Eine Gruppe ist eine Menge mit einer Verknüpfung, bei der Klammern egal sind, ein neutrales Element existiert und jedes Element ein Inverses hat. Dass A verknüpft mit B dasselbe ist wie B verknüpft mit A, wird nicht verlangt. Sobald man das Dreieck auch wenden darf, stimmt das nicht mehr.
+
+Verknüpfen, nichts tun, rückgängig machen, und Klammern egal.

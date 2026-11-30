@@ -1,0 +1,13 @@
+Wickeln wir die Zahlengerade zu einer Wendel über der Uhr auf. Jede Windung hat zwölf Zahlen, und jede Zahl steht genau über ihrem Rest beim Teilen durch zwölf. Von oben gesehen liegen die Windungen übereinander. Vierzehn und sechsundzwanzig fallen auf die Zwei, minus drei fällt auf die Neun.
+
+Diese Abbildung rechnet mit. Neun plus fünf ist vierzehn, und vierzehn fällt auf die Zwei. Bildet man zuerst ab, fallen neun und fünf auf neun und fünf, und auf der Uhr ist neun plus fünf wieder zwei. Erst rechnen und dann abbilden ergibt dasselbe wie erst abbilden und dann rechnen. So eine Abbildung heißt Homomorphismus.
+
+Was geht dabei verloren? Schauen wir, was auf der Null landet: null, zwölf, vierundzwanzig, minus zwölf, alle Vielfachen von zwölf. Diese Säule ist der Kern. Die Säule über der Zwei ist eine verschobene Kopie davon: zwei, vierzehn, sechsundzwanzig, minus zehn. Die Nebenklassen aus dem letzten Video kommen hier wieder.
+
+Zwei Zahlen fallen genau dann auf denselben Punkt, wenn ihre Differenz im Kern liegt. Vierzehn minus zwei ist zwölf. Darum ist ein Homomorphismus genau dann injektiv, wenn nur das neutrale Element auf das neutrale Element fällt. Man muss nur ein einziges Element prüfen, wie bei linearen Abbildungen.
+
+Ein zweites Beispiel kommt vom Dreieck. Jede Symmetrie bekommt ein Vorzeichen: plus eins, wenn die Vorderseite oben bleibt, minus eins, wenn die Rückseite oben liegt. Die Seitenregel ist dann einfach die Multiplikation der Vorzeichen. Minus mal minus ist plus, denn zweimal wenden bringt die Vorderseite zurück. Der Kern sind die drei Drehungen.
+
+Ist ein Homomorphismus sogar bijektiv, heißt er Isomorphismus. Dann sind die beiden Gruppen bis auf die Namen gleich. Die Tafel der Uhr mit nur zwei Stunden, null und eins, hat genau dasselbe Muster wie die Tafel von plus eins und minus eins mit der Multiplikation.
+
+Ein Homomorphismus nimmt die Verknüpfung mit. Sein Kern zeigt, was verloren geht.

@@ -1,0 +1,15 @@
+Wir stehen auf der Uhr bei null und gehen immer gleich große Schritte. Mit Schrittweite vier geht es nach vier, nach acht, und wieder auf null. Nach drei Schritten sind wir zurück, und unterwegs ist ein Dreieck entstanden. Die Zahl der Schritte bis zurück zum neutralen Element heißt Ordnung. Die Vier hat auf dieser Uhr die Ordnung drei.
+
+Schrittweite sechs: sechs, null. Ordnung zwei. Schrittweite drei ergibt ein Quadrat mit Ordnung vier, Schrittweite zwei ein Sechseck mit Ordnung sechs.
+
+Und Schrittweite fünf? Fünf, zehn, drei, acht, eins, und so weiter. Erst nach zwölf Schritten sind wir wieder bei null, und auf dem Weg war jede Stunde genau einmal dran. Ein Stern, der die ganze Uhr erreicht. Die Fünf erzeugt die ganze Gruppe.
+
+Wie weit eine Schrittweite kommt, verrät ihr größter gemeinsamer Teiler mit zwölf. Die Acht hat mit zwölf den Teiler vier gemeinsam und läuft dasselbe Dreieck ab wie die Vier, nur rückwärts. Die Neun hat den Teiler drei und läuft das Quadrat ab. Man erreicht genau die Vielfachen dieses Teilers. Die Ordnung ist also zwölf geteilt durch den größten gemeinsamen Teiler.
+
+Die ganze Uhr erreicht man deshalb genau mit den Schrittweiten, die mit zwölf teilerfremd sind: eins, fünf, sieben und elf. Eine Gruppe, die von einem einzigen Element erzeugt wird, heißt zyklisch.
+
+Jeder dieser Wege ist selbst eine kleine Gruppe. Zwei Punkte des Dreiecks addiert ergeben wieder einen Punkt des Dreiecks, und der Rückweg bleibt auch darauf. Solche Teilmengen heißen Untergruppen. Ihre Größen hier sind eins, zwei, drei, vier, sechs und zwölf. Lauter Teiler von zwölf. Ein Zufall ist das nicht, wie das nächste Video zeigt.
+
+Beim Dreieck aus dem letzten Video gibt es keinen solchen Stern. Die Drehungen haben die Ordnung drei, die Wendungen die Ordnung zwei. Kein Element erreicht alle sechs Symmetrien, die Gruppe ist nicht zyklisch.
+
+Die Ordnung eines Elements ist die Länge seines Wegs zurück zum Anfang.

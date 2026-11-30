@@ -1,0 +1,11 @@
+Im Induktionsschritt nehmen wir an, dass A von N gilt, und zeigen A von N plus eins. Viele finden das verdächtig. Setzen wir da nicht voraus, was wir beweisen wollen? Nein, und der Unterschied steckt in einem kleinen Wort.
+
+Nehmen wir die Gaußsche Summenformel: Eins plus zwei bis N ist N mal N plus eins, halbe. Der Schritt behauptet: Wenn die Formel für N stimmt, dann auch für N plus eins. Setzen wir drei ein. Wenn eins plus zwei plus drei gleich sechs ist, dann ist eins bis vier gleich zehn. Setzen wir vier ein, entsteht der nächste Pfeil. Ein Beweis, in dem N ein Platzhalter bleibt, liefert alle Pfeile der Kette auf einmal. Die Voraussetzung gilt also für ein N, ein beliebiges, aber festes. Nicht für alle. Sie ist das Wenn des Versprechens.
+
+Bevor man rechnet, schreibt man das Ziel hin, die Induktionsbehauptung. Dazu ersetzt man jedes N durch N plus eins, und zwar in Klammern. Aus N mal N plus eins, halbe, wird N plus eins mal N plus zwei, halbe. Ohne Klammern geht es schnell schief. Aus N Quadrat wird N plus eins in Klammern zum Quadrat, nicht N plus eins Quadrat.
+
+Jetzt der Schritt. Die Summe bis N plus eins ist die alte Treppe bis N und eine neue Spalte der Höhe N plus eins. In der alten Treppe steckt der alte Fall, und genau dort setzen wir die Voraussetzung ein. Aus der Summe wird N mal N plus eins, halbe. Dazu kommt N plus eins. Klammert man N plus eins aus, steht da N plus eins mal N plus zwei, halbe. Das ist das Ziel.
+
+Damit hat jedes Wort seinen Platz in der Kette. Der Induktionsanfang ist die erste Karte. Die Voraussetzung ist der Fuß eines Pfeils, die Behauptung seine Spitze, und der Induktionsschritt beweist den Pfeil.
+
+Bewiesen wird der Pfeil, nicht die Karte.

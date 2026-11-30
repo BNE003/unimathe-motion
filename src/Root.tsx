@@ -117,6 +117,8 @@ import {VideoIRI4} from './iri4/Video';
 import {TOTAL as TOTAL_IRI4} from './iri4/timeline';
 import {VideoIRI5} from './iri5/Video';
 import {TOTAL as TOTAL_IRI5} from './iri5/timeline';
+import {VideoIRI0} from './iri0/Video';
+import {TOTAL as TOTAL_IRI0} from './iri0/timeline';
 
 const base = {component: Video, durationInFrames: Math.round(TOTAL * FPS), fps: FPS, width: W, height: H};
 
@@ -183,6 +185,7 @@ export const Root: React.FC = () => (
     <Composition id="InApp-RI-V3" component={VideoIRI3} durationInFrames={Math.round(TOTAL_IRI3 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-RI-V4" component={VideoIRI4} durationInFrames={Math.round(TOTAL_IRI4 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-RI-V5" component={VideoIRI5} durationInFrames={Math.round(TOTAL_IRI5 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
+    <Composition id="InApp-RI-V0" component={VideoIRI0} durationInFrames={Math.round(TOTAL_IRI0 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-Styleguide" component={Styleguide} durationInFrames={60} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="Eigenvektoren" {...base} defaultProps={{music: true, voice: true} as VideoProps} />
     <Composition id="Eigenvektoren-ohneMusik" {...base} defaultProps={{music: false, voice: true} as VideoProps} />

@@ -1,0 +1,7 @@
+Zu den ganzen Zahlen gehören zwei Rechenarten. Plus verschiebt die Zahlengerade. Mal streckt sie, und mal minus eins spiegelt sie sogar. Beide hängen über eine einzige Regel zusammen, das Distributivgesetz.
+
+Eine Menge mit Plus und Mal, die so zusammenarbeiten, heißt Ring. Ringe gibt es überall: auf der Uhr, bei Polynomen, bei Matrizen. Und nicht überall gelten die gewohnten Regeln. Auf der Uhr mit sechs Stunden ist zwei mal drei gleich null.
+
+In dieser Lektion siehst du, warum minus mal minus plus ist. Warum man auf manchen Uhren nicht kürzen darf. Welche Zahlen sich umkehren lassen. Warum Polynome rechnen wie Zahlen. Und wie man eine große Rechnung im Kleinen kontrolliert.
+
+Fangen wir an.

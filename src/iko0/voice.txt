@@ -1,0 +1,7 @@
+Plus, minus und mal funktionieren in jedem Ring. Mit dem Teilen ist es schwieriger. In den ganzen Zahlen hat zwei mal X gleich eins keine Lösung. Erst die Brüche nehmen das Strecken zurück.
+
+Ein Ring, in dem man durch alles außer null teilen kann, heißt Körper. Die rationalen, die reellen und die komplexen Zahlen sind Körper. Aber auch die Uhr mit sieben Stunden: Dort findet jede Stunde außer der Null einen Partner, mit dem sie eins ergibt.
+
+In dieser Lektion siehst du, warum jeder Tippfehler in einer ISBN auffällt. Warum A hoch sechs auf der Uhr mit sieben Stunden immer eins ist. Wohin die Eins läuft, wenn man sie immer wieder addiert. Wie man eine fehlende Zahl einfach dazuerfindet. Und warum es einen Körper mit vier Elementen gibt, aber keinen mit sechs.
+
+Fangen wir an.

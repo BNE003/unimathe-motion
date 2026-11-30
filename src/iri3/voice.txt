@@ -1,0 +1,13 @@
+Mal fünf spiegelt die Uhr mit sechs Stunden. Diese Bewegung lässt sich rückgängig machen, man spiegelt einfach noch einmal. Fünf mal fünf ist fünfundzwanzig, und das ist auf dieser Uhr eins. Mal zwei dagegen lässt sich nicht zurücknehmen. Bei der Zwei kommen zwei Pfeile an, von der Eins und von der Vier. Wohin sollte der Rückweg führen? Und die Eins wird nie getroffen.
+
+Ein Element A, bei dem sich mal A rückgängig machen lässt, heißt Einheit. Dafür genügt es, die Eins zu treffen. Ist A mal B gleich eins, dann nimmt mal B das mal A wieder zurück.
+
+Auf einer Uhr hängen Falten und Treffen eng zusammen. Sechs Stunden schicken sechs Pfeile auf sechs Plätze. Fällt kein Pfeil auf einen anderen, ist jeder Platz getroffen, auch die Eins. Deshalb ist auf einer Uhr jedes Element entweder null, eine Einheit oder ein Nullteiler. Auf der Zahlengeraden geht diese Rechnung nicht auf. Mal zwei lässt dort nichts aufeinanderfallen und trifft trotzdem keine ungerade Zahl. Die Zwei ist in den ganzen Zahlen weder Einheit noch Nullteiler.
+
+Welche Zahlen sind auf der Uhr mit zwölf Stunden Einheiten? Mal A trifft genau die Stunden, die der Weg mit Schrittweite A erreicht. Das sind die Vielfachen des größten gemeinsamen Teilers von A und zwölf. Die Eins ist nur dabei, wenn dieser Teiler eins ist. Die Einheiten sind also eins, fünf, sieben und elf, die vier Sterne aus der Lektion Gruppen. Was dort die ganze Uhr erzeugt hat, lässt sich hier umkehren.
+
+Das Inverse liegt auf dem Stern. Mit Schrittweite sieben steht man nach sieben Schritten auf der Eins. Sieben mal sieben ist neunundvierzig, also vier volle Runden und eins. Bei großen Uhren läuft man den Stern nicht ab, sondern rechnet mit dem euklidischen Algorithmus.
+
+Die Einheiten bilden eine Gruppe. Zwei umkehrbare Bewegungen hintereinander lassen sich wieder umkehren, rückwärts, wie Socken und Schuhe. Auf der Uhr mit sieben Stunden ist jede Zahl außer der Null eine Einheit. Dort kann man durch alles teilen außer durch null. So ein Ring heißt Körper, er ist das Thema der nächsten Lektion.
+
+Bei einer Einheit lässt sich das Multiplizieren rückgängig machen. Auf einer Uhr genau dann, wenn die Zahl und die Stundenzahl teilerfremd sind.

@@ -1,0 +1,13 @@
+Die Gleichung X Quadrat gleich zwei hat in den rationalen Zahlen keine Lösung. Das hast du in der Lektion Logik bewiesen. Was tun? Man erfindet eine Lösung dazu. Nenne sie Wurzel zwei und verlange nur eines: Wurzel zwei mal Wurzel zwei ist zwei.
+
+Mit der neuen Zahl entstehen Ausdrücke A plus B Wurzel zwei, mit rationalen A und B. Man kann sie als Punkte in einer Ebene zeichnen, mit einer Achse für die Eins und einer für die Wurzel zwei. Addiert wird in jeder Richtung einzeln. Beim Multiplizieren rechnet man wie gewohnt und ersetzt Wurzel zwei mal Wurzel zwei durch zwei. Das Quadrat von eins plus Wurzel zwei ist drei plus zwei Wurzel zwei. Mal Wurzel zwei ist eine Bewegung der Ebene: Aus der Eins wird Wurzel zwei, aus Wurzel zwei wird zwei.
+
+Spannend wird das Teilen. Was ist eins geteilt durch eins plus Wurzel zwei? Multipliziere mit eins minus Wurzel zwei. Das ergibt eins minus zwei, also minus eins. Die Wurzel ist verschwunden. Also ist eins geteilt durch eins plus Wurzel zwei gleich Wurzel zwei minus eins. Zur Probe: Zwei Komma vier eins vier mal null Komma vier eins vier ist ungefähr eins.
+
+Allgemein ergibt A plus B Wurzel zwei mal A minus B Wurzel zwei die rationale Zahl A Quadrat minus zwei B Quadrat. Könnte sie null sein? Nur, wenn A durch B zum Quadrat zwei wäre. Aber genau das geht in den rationalen Zahlen nicht. Weil die Gleichung keine Lösung hatte, kann man jetzt durch alles außer null teilen. Die neuen Zahlen bilden einen Körper.
+
+Dasselbe Rezept macht aus den reellen Zahlen die komplexen. X Quadrat gleich minus eins hat keine reelle Lösung, also erfindet man I mit I Quadrat gleich minus eins. Darum geht es in der nächsten Lektion.
+
+Aber Vorsicht. Auf der Uhr mit fünf Stunden ist zwei mal zwei gleich vier, und vier ist dort minus eins. Die Gleichung X Quadrat gleich minus eins hat also schon eine Lösung. Erfindet man trotzdem ein I dazu, dann ergibt I minus zwei mal I plus zwei genau I Quadrat minus vier, also minus fünf, also null. Zwei Faktoren ungleich null mit dem Produkt null. Das ist kein Körper. Auf der Uhr mit drei Stunden dagegen ist minus eins kein Quadrat, und dort klappt das Rezept.
+
+Hat eine Gleichung keine Lösung, erfindet man eine dazu. Das ergibt einen Körper, gerade weil es vorher keine Lösung gab.

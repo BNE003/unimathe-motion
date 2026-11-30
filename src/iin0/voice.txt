@@ -1,0 +1,7 @@
+Eins ist eins. Eins plus drei ist vier. Eins plus drei plus fünf ist neun. Immer kommt eine Quadratzahl heraus. Aber gilt das für jede Zahl? Unendlich viele Fälle kann niemand nachrechnen.
+
+Die vollständige Induktion beweist sie trotzdem alle, mit nur zwei Bausteinen: einem Anfang und einem Schritt, der jeden Fall mit dem nächsten verbindet.
+
+In dieser Lektion siehst du, warum diese Kette wirklich hält. Warum die Voraussetzung im Schritt kein Zirkelschluss ist. Wie man in jedem neuen Fall den alten wiederfindet. Wie man Ungleichungen Schritt für Schritt abschätzt. Und wo die Kette reißen kann, sodass plötzlich alle Pferde dieselbe Farbe haben.
+
+Fangen wir an.

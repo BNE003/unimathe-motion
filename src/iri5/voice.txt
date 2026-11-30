@@ -1,0 +1,13 @@
+Stimmt das? Zwölfhundertvierunddreißig mal fünftausendsechshundertachtundsiebzig gleich sieben Millionen sechstausendsechshundertzweiundfünfzig. Nachrechnen dauert. Schneller geht es, wenn man im Kleinen nachrechnet, auf einer Uhr mit neun Stunden.
+
+Der Rest beim Teilen durch neun nimmt Addition und Multiplikation mit, und die Eins bleibt eins. So eine Abbildung zwischen Ringen heißt Ringhomomorphismus. Zwölfhundertvierunddreißig lässt den Rest eins, fünftausendsechshundertachtundsiebzig den Rest acht. Eins mal acht ist acht. Und das angebliche Ergebnis lässt ebenfalls den Rest acht. Beide Wege führen zur Acht, die Rechnung besteht die Probe.
+
+Aber wie findet man den Rest so schnell? Aus dem letzten Video wissen wir: Eine Zahl ist ihr Ziffernpolynom, in das man zehn eingesetzt hat. Auf der Uhr mit neun Stunden ist zehn dasselbe wie eins. Jede Zehnerpotenz wird zur Eins, und übrig bleibt die Summe der Ziffern. Der Rest einer Zahl ist der Rest ihrer Quersumme.
+
+Hätte man sieben Millionen sechstausendsechshundertzweiundvierzig herausbekommen, wäre die Quersumme fünfundzwanzig und der Rest sieben. Sieben ist nicht acht. Diese Rechnung ist sicher falsch, denn ein Homomorphismus macht aus einer richtigen Rechnung nie eine falsche. Vorsicht in der anderen Richtung: Vertauscht man zwei Ziffern, bleibt die Quersumme gleich. Der Zahlendreher besteht die Neunerprobe, obwohl er falsch ist.
+
+Hier hilft die Uhr mit elf Stunden. Dort ist zehn dasselbe wie minus eins. Aus der Quersumme wird die alternierende Quersumme, von rechts abwechselnd plus und minus. Die richtige Rechnung besteht auch diese Probe. Der Zahlendreher fällt durch.
+
+Daher kommen die Teilbarkeitsregeln aus der Schule. Eine Zahl ist durch neun oder durch drei teilbar, wenn ihre Quersumme es ist, und durch elf, wenn ihre alternierende Quersumme es ist. Jede dieser Regeln setzt in das Ziffernpolynom ein: eins für neun und drei, minus eins für elf.
+
+Ein Ringhomomorphismus rechnet im Kleinen mit. Was im Kleinen falsch ist, ist auch im Großen falsch.

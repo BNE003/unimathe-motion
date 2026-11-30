@@ -1,0 +1,13 @@
+Auf der Uhr mit sechs Stunden kann man nicht nur addieren, sondern auch multiplizieren. Was macht mal zwei? Jede Stunde springt auf ihr Doppeltes. Die Eins auf die Zwei, die Zwei auf die Vier, die Drei auf die Sechs, und die Sechs ist hier die Null. Die Vier springt auf die Zwei, die Fünf auf die Vier. Auf der Zahlengeraden war mal zwei ein Strecken. Auf der Uhr bedeutet Strecken: Das Band wird doppelt so lang und wickelt sich zweimal herum. Dabei fallen immer zwei Stunden aufeinander.
+
+Mal drei wickelt dreimal herum, übrig bleiben nur die Null und die Drei. Und mal fünf? Hier fällt nichts aufeinander. Mal fünf spiegelt die Uhr, denn fünf ist auf dieser Uhr dasselbe wie minus eins.
+
+Schauen wir, was bei mal zwei auf der Null landet: die Null und die Drei. Zwei mal drei ist null, obwohl keiner der beiden Faktoren null ist. Solche Elemente heißen Nullteiler. Mit dem Wort aus der Lektion Gruppen: Mal zwei hat einen Kern, der größer ist als nur die Null.
+
+Das hat Folgen. Zwei mal eins ist zwei, und zwei mal vier ist auch zwei. Kürzen würde behaupten, dass eins gleich vier ist. Kürzen darf man nur, wenn mal A nichts aufeinanderfallen lässt, und das ist genau dann so, wenn der Kern nur aus der Null besteht. Hier liegt die Differenz von vier und eins, also drei, im Kern.
+
+Woher kommen die Nullteiler? Drei Schritte der Länge zwei führen einmal ganz herum, denn sechs ist zwei mal drei. Das gilt auf jeder Uhr. Kehrt der Weg einer Zahl schon vor der vollen Runde zur Null zurück, ist die Zahl ein Nullteiler, und die Zahl der Schritte ist ihr Partner.
+
+Auf der Uhr mit sieben Stunden passiert das nie, denn sieben ist eine Primzahl. Jede Multiplikation bringt alle Stunden auf verschiedene Plätze, und man darf kürzen. Ein Ring ohne Nullteiler heißt Integritätsring. Die ganzen Zahlen sind einer, die Polynome auch.
+
+Ein Nullteiler faltet die Uhr. Wo nichts gefaltet wird, darf man kürzen.

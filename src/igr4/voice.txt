@@ -1,0 +1,13 @@
+Kann diese Uhr eine Untergruppe mit fünf Elementen haben? Kann das Dreieck eine mit vier Symmetrien haben? Die Antwort ist zweimal nein, und das Bild dahinter ist einfach.
+
+Nimm die Untergruppe null, vier, acht, das Dreieck auf der Uhr. Verschiebe es um eins. Daraus wird eins, fünf, neun, ein gedrehtes Dreieck. Um zwei verschoben ergibt es zwei, sechs, zehn, um drei ergibt es drei, sieben, elf. Vier Kopien, jede mit drei Punkten, ohne Überschneidung, und zusammen ist jede Stunde genau einmal dabei. Zwölf ist vier mal drei.
+
+Das ist kein Glück. Zwei Dinge gelten immer. Erstens hat jede Kopie genauso viele Elemente wie die Untergruppe selbst, denn Verschieben lässt sich rückgängig machen, und dabei fallen keine zwei Punkte zusammen. Zweitens sind zwei Kopien entweder gleich oder ganz getrennt. Verschiebt man um fünf, landet man wieder bei eins, fünf, neun, also auf einer Kopie, die es schon gibt. Teilen sich zwei Kopien einen einzigen Punkt, sind sie dieselbe.
+
+Also zerlegen die Kopien die ganze Gruppe in gleich große Stücke. Die Größe der Gruppe ist die Zahl der Stücke mal die Größe der Untergruppe. Deshalb teilt die Größe jeder Untergruppe die Größe der Gruppe. Das ist der Satz von Lagrange. Die verschobenen Kopien heißen Nebenklassen.
+
+Beim Dreieck geht es genauso. Die Drehungen bilden eine Untergruppe mit drei Elementen. Ihre einzige weitere Kopie sind die drei Wendungen, also Vorderseite und Rückseite. Sechs ist zwei mal drei. Die Untergruppe aus dem Nichtstun und einer Wendung hat zwei Elemente und drei Kopien. Sechs ist drei mal zwei. Eine Untergruppe mit vier Elementen kann es nicht geben, denn vier teilt sechs nicht.
+
+Daraus folgt auch: Die Ordnung jedes Elements teilt die Größe der Gruppe, denn sein Weg zurück zum Anfang ist eine Untergruppe. Und ist die Größe einer Gruppe eine Primzahl, dann erzeugt jedes Element außer dem neutralen die ganze Gruppe. Sie ist zyklisch.
+
+Untergruppen zerlegen die Gruppe in gleich große Kopien. Darum teilt ihre Größe immer die Größe der Gruppe.

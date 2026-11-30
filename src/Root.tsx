@@ -101,6 +101,8 @@ import {VideoIGR2} from './igr2/Video';
 import {TOTAL as TOTAL_IGR2} from './igr2/timeline';
 import {VideoIGR3} from './igr3/Video';
 import {TOTAL as TOTAL_IGR3} from './igr3/timeline';
+import {VideoIGR4} from './igr4/Video';
+import {TOTAL as TOTAL_IGR4} from './igr4/timeline';
 
 const base = {component: Video, durationInFrames: Math.round(TOTAL * FPS), fps: FPS, width: W, height: H};
 
@@ -159,6 +161,7 @@ export const Root: React.FC = () => (
     <Composition id="InApp-GR-V1" component={VideoIGR1} durationInFrames={Math.round(TOTAL_IGR1 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-GR-V2" component={VideoIGR2} durationInFrames={Math.round(TOTAL_IGR2 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-GR-V3" component={VideoIGR3} durationInFrames={Math.round(TOTAL_IGR3 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
+    <Composition id="InApp-GR-V4" component={VideoIGR4} durationInFrames={Math.round(TOTAL_IGR4 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-Styleguide" component={Styleguide} durationInFrames={60} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="Eigenvektoren" {...base} defaultProps={{music: true, voice: true} as VideoProps} />
     <Composition id="Eigenvektoren-ohneMusik" {...base} defaultProps={{music: false, voice: true} as VideoProps} />

@@ -1,0 +1,13 @@
+Auf der Zahlengeraden haben Plus und Mal ganz verschiedene Gesichter. Plus drei verschiebt alles um drei nach rechts. Mal zwei dagegen streckt. Jede Zahl wandert doppelt so weit weg von der Null. Die Eins landet auf der Zwei, die Drei auf der Sechs, und die Null bleibt, wo sie ist.
+
+Was verbindet die beiden? Lege die Pfeile zwei und drei hintereinander. Sie enden bei fünf. Jetzt strecke alles mit dem Faktor zwei. Aus den Pfeilen werden vier und sechs, sie liegen immer noch hintereinander und enden bei zehn, also bei zwei mal fünf. Erst addieren und dann strecken ergibt dasselbe wie erst strecken und dann addieren. Genau das sagt das Distributivgesetz. Mit den Worten aus der Lektion Gruppen: Mal A ist ein Homomorphismus der Addition.
+
+Und daraus folgt einiges. Erstens bleibt die Null, wo sie ist. Null plus null ist null. Nach dem Strecken heißt das: Der Pfeil A mal null, an sich selbst gehängt, ist so lang wie vorher. Das schafft nur ein Pfeil der Länge null. Zweitens heben sich ein Pfeil und sein Gegenpfeil auch nach dem Strecken auf. A mal minus B ist das Negative von A mal B.
+
+Jetzt mal minus eins. Diese Bewegung muss die Addition mitnehmen und die Eins auf die minus eins schicken. Weil jede ganze Zahl eine Summe von Einsen ist, müssen alle anderen Zahlen folgen: Die Zwei geht auf minus zwei, die Drei auf minus drei. Das ist das Spiegeln an der Null. Und die minus eins landet auf der Eins. Minus mal minus ist plus, weil zweimal spiegeln nichts verändert. Mal minus zwei heißt spiegeln und strecken. Minus drei wird auf drei gespiegelt und auf sechs gestreckt.
+
+Was wäre, wenn minus mal minus minus wäre? Dann fielen eins und minus eins beide auf minus eins. Eins plus minus eins ist null, und null mal minus eins ist null. Rechnet man aber einzeln, kommt minus eins plus minus eins heraus, also minus zwei. Das Distributivgesetz wäre kaputt.
+
+Nichts davon hängt an den Zahlen. Benutzt haben wir nur das Distributivgesetz und die Regeln der Addition. Deshalb gelten null mal A gleich null und minus mal minus gleich plus in jedem Ring: für Polynome, für Matrizen und auf jeder Uhr.
+
+Das Distributivgesetz macht jede Multiplikation zu einer Abbildung, die die Addition mitnimmt. Daraus folgt minus mal minus ist plus.

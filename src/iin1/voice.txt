@@ -1,0 +1,11 @@
+Eins. Eins plus drei, vier. Plus fünf, neun. Plus sieben, sechzehn. Plus neun, fünfundzwanzig. Die Summe der ersten ungeraden Zahlen ist immer eine Quadratzahl. Jedenfalls bei diesen fünf. Doch Beispiele sind kein Beweis. Erinnere dich an Euler: vierzig Treffer, und dann doch keine Primzahl.
+
+Schreiben wir die Aussagen als Kette. A von eins, A von zwei, A von drei, und so weiter ohne Ende. Zwischen je zwei Nachbarn steht ein Pfeil: Wenn A von N stimmt, dann auch A von N plus eins. Die Induktion verlangt zwei Dinge. Den Anfang: A von eins ist wahr. Und den Schritt: Jeder Pfeil gilt. Dann macht die erste wahre Karte die zweite wahr, die zweite die dritte, und so weiter, ohne dass eine übrig bleibt.
+
+Ein Pfeil ist ein Versprechen, wie in der letzten Lektion. Er sagt nicht, dass A von N wahr ist. Er sagt nur: Falls ja, dann auch der Nachfolger. Deshalb braucht man den Anfang. Nimm die Aussage N gleich N plus eins. Jeder Pfeil gilt, denn addiert man auf beiden Seiten eins, wird daraus N plus eins gleich N plus zwei. Aber keine einzige Karte ist wahr. Falsch impliziert falsch ist ein wahres Versprechen, und trotzdem bewegt sich nichts.
+
+Ebenso braucht man jeden Pfeil. Bei Euler halten alle Pfeile bis zur Neununddreißig. Aber der Pfeil von neununddreißig zu vierzig ist gebrochen. Ein einziger fehlender Pfeil, und die Kette reißt.
+
+Warum fallen mit Anfang und Schritt wirklich alle? Angenommen, eine Karte wäre falsch. Dann gibt es eine kleinste falsche Karte, nennen wir sie A von M. Die erste ist es nicht, das sichert der Anfang. Also hat sie einen Vorgänger, und der ist wahr, denn M war die kleinste falsche. Der Pfeil vom Vorgänger zu A von M wäre dann gebrochen: wahr impliziert falsch. Aber jeder Pfeil gilt. Ein Widerspruch. Es gibt keine falsche Karte.
+
+Anfang und jeder Pfeil, dann gilt die Aussage für alle N.

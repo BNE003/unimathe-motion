@@ -1,0 +1,13 @@
+Die Uhr mit vier Stunden ist kein Körper. Mal zwei faltet sie, denn zwei mal zwei ist null. Gibt es trotzdem einen Körper mit genau vier Elementen?
+
+Wir bauen ihn mit dem Rezept aus dem letzten Video. Ausgangspunkt ist der kleinste Körper, null und eins, die Bits. Gesucht ist eine Gleichung ohne Lösung. X Quadrat plus X plus eins ergibt bei null eins, und bei eins ebenfalls eins, denn eins plus eins ist hier null. Also erfinden wir eine Lösung dazu und nennen sie Alpha. Alpha Quadrat ist Alpha plus eins.
+
+Die neuen Zahlen sind A plus B Alpha, wobei A und B Bits sind. Das sind genau vier: null, eins, Alpha und Alpha plus eins. Addiert wird bitweise, Alpha plus Alpha ist null. Und das Multiplizieren? Mal Alpha macht aus der Eins Alpha. Aus Alpha wird Alpha Quadrat, also Alpha plus eins. Und aus Alpha plus eins wird Alpha Quadrat plus Alpha, und das ist eins. Die drei Elemente außer null drehen sich im Kreis wie die Ecken eines Dreiecks. Nichts fällt aufeinander, jedes Element hat ein Inverses. Das ist der Körper mit vier Elementen.
+
+Mit der Uhr mit vier Stunden hat er nur die Größe gemeinsam. Dort ist eins plus eins gleich zwei, und erst vier Einsen ergeben null. Eine Charakteristik vier kann ein Körper nicht haben.
+
+Wie viele Elemente kann ein endlicher Körper haben? Seine Charakteristik ist eine Primzahl P, und er enthält die Uhr mit P Stunden. Nimm ein Element Alpha dazu, das nicht auf dieser Uhr liegt. Dann sind die Ausdrücke X plus Y Alpha alle verschieden, das sind P mal P Stück. Wie bei Koordinaten geht das weiter, und am Ende hat der Körper P hoch N Elemente.
+
+Und sechs? Die Charakteristik müsste zwei oder drei sein, denn die Ordnung der Eins teilt sechs. Bei drei gäbe es neun verschiedene Ausdrücke X plus Y Alpha, mehr als sechs. Bei zwei gäbe es vier, und sie bilden eine Untergruppe der Addition. Vier teilt aber nicht sechs, das verbietet Lagrange. Einen Körper mit sechs Elementen gibt es nicht, ebenso wenig mit zehn oder zwölf. Mit zweihundertsechsundfünfzig Elementen dagegen schon, und in ihm rechnet die Verschlüsselung, die deine Daten im Internet schützt.
+
+Ein endlicher Körper hat P hoch N Elemente. Den mit vier Elementen baut man aus zwei Bits und einer erfundenen Lösung.

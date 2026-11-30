@@ -1,0 +1,7 @@
+Ein berühmter Beweis: Alle Pferde haben dieselbe Farbe. Genauer: In jeder Gruppe aus N Pferden haben alle dieselbe Farbe. Der Anfang: Ein einzelnes Pferd hat natürlich nur eine Farbe. Der Schritt: Nimm N plus eins Pferde, hier fünf. Ohne das letzte bleiben vier, und die haben nach Voraussetzung dieselbe Farbe. Ohne das erste bleiben auch vier, ebenfalls einfarbig. Die Pferde in der Mitte gehören zu beiden Gruppen, also haben alle fünf dieselbe Farbe.
+
+Anfang und Schritt, also stimmt der Satz? Natürlich nicht. Prüfen wir den Schritt beim kleinsten N, von einem Pferd zu zweien. Ohne das zweite bleibt nur das erste, ohne das erste nur das zweite. Jede Gruppe ist einfarbig, aber ihre Schnittmenge ist leer. Es gibt kein Pferd in der Mitte, das die Farben verbindet. Der Pfeil von eins zu zwei ist gebrochen, und es ist ausgerechnet der erste. Die Kette reißt direkt hinter der ersten Karte.
+
+Manchmal hilft der direkte Vorgänger nicht weiter. Jede Zahl ab zwei ist ein Produkt von Primzahlen. Zwölf ist drei mal vier. Dass elf ein Produkt von Primzahlen ist, nützt dafür gar nichts. Aber die Drei und die Vier stehen weiter vorn in der Kette, und beide sind schon zerlegt: Drei ist prim, vier ist zwei mal zwei. Also ist zwölf gleich drei mal zwei mal zwei. Bei der starken Induktion darf der Schritt auf alle früheren Karten zurückgreifen, nicht nur auf die letzte. Eine Primzahl braucht gar keine Hilfe.
+
+Drei Fragen an jeden Induktionsbeweis. Stimmt der Anfang? Gilt der Schritt für jedes N, auch für das kleinste? Und wird die Voraussetzung wirklich benutzt?

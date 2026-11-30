@@ -1,0 +1,7 @@
+Ein Dreieck dreht sich um hundertzwanzig Grad. Ein Uhrzeiger springt fünf Stunden weiter. Zu einer Zahl kommt drei dazu. Drei ganz verschiedene Dinge, und doch verhalten sie sich gleich. Man kann sie hintereinander ausführen, es gibt ein Nichtstun, und alles lässt sich rückgängig machen.
+
+Diese gemeinsame Struktur heißt Gruppe. Was man einmal für Gruppen beweist, gilt in allen Beispielen auf einmal.
+
+In dieser Lektion siehst du, welche Regeln eine Gruppe ausmachen. Warum beim Dreieck die Reihenfolge zählt. Wie weit man auf der Uhr mit festen Schritten kommt. Warum die Größe einer Untergruppe immer die Größe der Gruppe teilt. Und welche Abbildungen die Struktur mitnehmen.
+
+Fangen wir an.

@@ -1,0 +1,15 @@
+Auf der Rückseite vieler älterer Bücher steht eine ISBN mit zehn Stellen, zum Beispiel diese hier. Merkwürdig ist das X am Ende. Es ist eine Prüfziffer, und sie schützt vor Tippfehlern. Wie, zeigt ein Blick auf die Uhr mit elf Stunden.
+
+Man multipliziert die erste Ziffer mit eins, die zweite mit zwei und so weiter bis zur neunten mit neun. Die Summe ist hier zweihundertdreißig. Auf der Uhr mit elf Stunden landet sie auf der Zehn. Die Prüfziffer ist genau dieser Rest.
+
+Jetzt ein Tippfehler. Statt der Acht an zweiter Stelle steht eine Drei. Die Ziffer ist um fünf kleiner, mit dem Gewicht zwei sinkt die Summe um zehn. Auf der Uhr mit elf Stunden landet sie jetzt auf der Null statt auf der Zehn. Die Prüfziffer passt nicht, der Fehler fällt auf.
+
+Auf einer Uhr mit zehn Stunden ginge das schief. Zehn ist dort dasselbe wie null, und die Summe landet vor und nach dem Fehler auf derselben Stunde. Der Grund ist ein alter Bekannter. Mal zwei faltet die Uhr mit zehn Stunden, die Drei und die Acht fallen beide auf die Sechs. Zwei ist dort ein Nullteiler.
+
+Auf der Uhr mit elf Stunden faltet nichts. Elf ist eine Primzahl, und jede Zahl außer der Null lässt sich umkehren. So ein Ring heißt Körper. In einem Körper ist ein Produkt nur dann null, wenn ein Faktor null ist. Gewicht mal Fehler ist also nie null, und jeder einzelne Tippfehler fällt auf.
+
+Dieselbe Eigenschaft hilft auch umgekehrt. Angenommen, die vierte Ziffer ist verschmiert. Die übrigen Ziffern ergeben zweihundertzwei, auf der Uhr die Vier. Also muss vier mal X plus vier auf der Zehn landen, und vier mal X auf der Sechs. Mal vier lässt sich zurücknehmen, denn vier mal drei ist zwölf, und das ist eins. Also ist X gleich drei mal sechs, achtzehn, und das ist sieben. Die verschmierte Ziffer war eine Sieben, und keine andere passt.
+
+Das sind zwei Seiten derselben Sache. Mal A lässt nichts aufeinanderfallen, deshalb fällt jeder Fehler auf. Und mal A trifft jedes Element, deshalb hat jede Gleichung A mal X gleich B genau eine Lösung. Den Preis sieht man am X. Die Uhr mit elf Stunden hat elf Reste, aber es gibt nur zehn Ziffern. Der Rest zehn wird als X geschrieben.
+
+In einem Körper lässt sich jede Multiplikation außer mal null umkehren. Darum fällt jeder Tippfehler auf, und jede Gleichung A mal X gleich B hat genau eine Lösung.

@@ -1,0 +1,15 @@
+Hier ist das Dreieck als dünne Platte im Raum. Vorne ist sie blau, hinten violett, und an den Ecken stehen eins, zwei, drei. Eine Symmetrie bewegt die Platte so, dass sie wieder genau in ihren Umriss passt.
+
+Die Drehung R dreht um hundertzwanzig Grad gegen den Uhrzeigersinn. Die Ecke oben wandert nach links unten, die von links nach rechts, die von rechts nach oben. Nach drei Drehungen ist alles wie vorher.
+
+Und die Spiegelung S? In der Ebene tauscht sie links und rechts. Im Raum ist sie etwas ganz Handfestes: Man wendet die Platte um die senkrechte Achse. Die obere Ecke bleibt, die beiden unteren tauschen, und jetzt liegt die Rückseite oben. Damit können wir alle Symmetrien zählen. Die Ecke eins hat drei mögliche Plätze, und die Platte kann vorne oder hinten oben liegen. Drei mal zwei, also sechs Symmetrien: drei Drehungen und drei Wendungen.
+
+Jetzt die Reihenfolge. S nach R heißt: erst drehen, dann wenden. Gelesen wird von rechts nach links, wie bei Abbildungen. Oben steht danach die Drei. Erst wenden, dann drehen ergibt oben die Zwei. Zwei verschiedene Lagen. In dieser Gruppe ist die Reihenfolge nicht egal.
+
+Warum? Nach dem Wenden sieht man die Platte von hinten. Und von hinten läuft jede Drehung andersherum, wie der Zeiger einer Uhr, die man durch eine Glasrückseite betrachtet. Deshalb ist erst wenden und dann drehen dasselbe wie erst andersherum drehen und dann wenden.
+
+Für die Seiten gilt eine einfache Regel. Zwei Drehungen lassen die Vorderseite oben. Zweimal wenden auch. Nur ein einzelnes Wenden bringt die Rückseite nach oben. Deshalb bilden die Wendungen allein keine Gruppe.
+
+Wie macht man R nach S rückgängig, also erst wenden, dann drehen? Morgens zieht man erst die Socken an und dann die Schuhe. Abends zieht man zuerst die Schuhe aus. Hier genauso. Zuerst wird die Drehung zurückgenommen, denn sie kam zuletzt, und dann das Wenden. Wer zuerst zurückwendet und dann zurückdreht, hat die Platte zwar richtig herum, aber verdreht. Das Inverse von A nach B ist B invers nach A invers.
+
+Bei Bewegungen zählt die Reihenfolge, und rückgängig macht man rückwärts.

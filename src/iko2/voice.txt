@@ -1,0 +1,13 @@
+Auf der Uhr mit sieben Stunden liegen sechs Karten, eins bis sechs, alle außer der Null. Multipliziere jede mit drei. Aus eins wird drei, aus zwei wird sechs, aus drei wird neun, also zwei. Am Ende liegen dieselben sechs Karten da, nur in anderer Reihenfolge. Das kennst du aus dem letzten Video. In einem Körper lässt mal drei nichts aufeinanderfallen und trifft jede Stunde. Mal drei mischt nur.
+
+Daraus folgt etwas Überraschendes. Multipliziere alle sechs Karten miteinander. Das Produkt ist siebenhundertzwanzig, auf der Uhr die Sechs. Die gemischten Karten sind dieselben, ihr Produkt ist also auch sechs. Aber jede gemischte Karte trägt einen Faktor drei. Zusammen sind das sechs Faktoren drei, also drei hoch sechs mal das alte Produkt. Drei hoch sechs mal sechs ist sechs. Im Körper darf man durch sechs teilen, und es bleibt: Drei hoch sechs ist eins. Tatsächlich ist drei hoch sechs gleich siebenhundertneunundzwanzig, das sind hundertvier Runden und eins.
+
+Das klappt mit jeder Zahl außer null, auf jeder Uhr, deren Stundenzahl P eine Primzahl ist. A hoch P minus eins ist eins. Das ist der kleine Satz von Fermat.
+
+Er liefert sofort das Inverse. A mal A hoch P minus zwei ist A hoch P minus eins, also eins. Das Inverse von drei ist drei hoch fünf. Das sind zweihundertdreiundvierzig, auf der Uhr die Fünf. Und wirklich: Drei mal fünf ist fünfzehn, also eins.
+
+Man kann die Potenzen auch ablaufen. Mal drei, immer wieder: drei, zwei, sechs, vier, fünf, eins. Nach sechs Schritten ist man zurück bei der Eins, und die Station davor ist das Inverse. Mal zwei ist schneller zurück: zwei, vier, eins. Mal sechs braucht nur zwei Schritte. Die Weglängen sechs, drei und zwei teilen alle die Sechs, wie beim Satz von Lagrange in der Lektion Gruppen.
+
+Fermat taugt auch als Test. Ist fünfzehn eine Primzahl? Auf der Uhr mit fünfzehn Stunden ist zwei hoch vierzehn gleich vier und nicht eins. Also ist fünfzehn keine Primzahl, ohne dass man einen Teiler kennt. Computer prüfen so Zahlen mit Hunderten von Stellen.
+
+Mal A mischt die Zahlen nur. Darum ist A hoch P minus eins gleich eins.

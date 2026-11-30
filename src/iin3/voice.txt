@@ -1,0 +1,9 @@
+Jeder Induktionsschritt beginnt mit derselben Frage: Wo steckt der alte Fall im neuen? Findest du ihn, setzt du dort die Voraussetzung ein. Übrig bleibt ein Rest, um den du dich kümmern musst.
+
+Erstes Beispiel, die ungeraden Zahlen. Im Quadrat aus fünf mal fünf Punkten steckt das alte aus vier mal vier. Nach Voraussetzung sind das N Quadrat Punkte. Der Rest ist ein Winkel: N Punkte rechts, N Punkte oben und einer in der Ecke, zusammen zwei N plus eins. Und N Quadrat plus zwei N plus eins ist N plus eins zum Quadrat, die binomische Formel.
+
+Die Summe der Quadratzahlen ist eine Treppenpyramide. Oben ein Würfel, darunter vier, dann neun, dann sechzehn, zusammen dreißig. Die Formel N mal N plus eins mal zwei N plus eins, durch sechs, sagt für vier: vier mal fünf mal neun, durch sechs, auch dreißig. Für die nächste Pyramide heben wir die alte an und schieben eine neue Schicht darunter, fünf mal fünf. Die alte Pyramide ist der alte Fall, die neue Schicht der Rest. In der Rechnung klammern wir N plus eins aus, denn das Ziel enthält diesen Faktor auch. Übrig bleibt zwei N Quadrat plus sieben N plus sechs. Statt das mühsam zu zerlegen, multiplizieren wir das Ziel aus: N plus zwei mal zwei N plus drei ist genau dasselbe.
+
+Bei Teilbarkeit ist der alte Fall oft versteckt. Behauptung: Sieben hoch N minus eins ist durch sechs teilbar. Sieben zum Quadrat sind sieben Reihen zu je sieben Punkten. Jede Reihe ohne ihren letzten Punkt ist sieben minus eins, der alte Fall, also durch sechs teilbar. Übrig ist die letzte Spalte mit sieben Punkten. Einen nehmen wir weg, denn wir wollen sieben Quadrat minus eins. Es bleiben sechs, noch eine Sechsergruppe. Allgemein ist sieben hoch N plus eins minus eins gleich sieben mal den alten Fall, plus sechs.
+
+Drei Beispiele, ein Rezept: alten Fall finden, Voraussetzung einsetzen, den Rest erledigen.

@@ -1,0 +1,9 @@
+Unter der Lupe ist eine differenzierbare Funktion fast eine Gerade. Daraus macht man Werkzeuge. Das erste: Näherungen. Wurzel aus vier Komma eins? Die Tangente an die Wurzelfunktion bei vier hat die Steigung ein Viertel. Geht man null Komma eins nach rechts, steigt sie um null Komma null zwei fünf. Die Näherung zwei Komma null zwei fünf liegt nur fünfzehn Hunderttausendstel neben dem wahren Wert.
+
+Das zweite: Nullstellen. Das Newton-Verfahren legt an die Kurve eine Tangente und springt zu deren Nullstelle. Von dort die nächste Tangente, und so weiter. Für x Quadrat minus zwei mit Start bei zwei entsteht eins Komma fünf, dann eins Komma vier eins sechs sieben, dann eins Komma vier eins vier zwei eins sechs. Das ist genau das Heron-Verfahren aus der Folgen-Lektion. Die Zahl der richtigen Stellen verdoppelt sich ungefähr mit jedem Schritt. Aber Vorsicht: Ist die Tangente fast waagerecht, schießt der nächste Punkt weit hinaus.
+
+Das dritte: Grenzwerte. Zähler und Nenner seien an einer Stelle beide null. Unter der Lupe sind beide fast Geraden durch denselben Punkt auf der Achse. Ihr Quotient ist dann ungefähr das Verhältnis ihrer Steigungen. Das ist die Regel von L'Hospital: Man ersetzt Zähler und Nenner durch ihre Ableitungen. Sinus x durch x wird Kosinus x durch eins, also eins.
+
+Die Regel gilt aber nur, wenn wirklich null durch null dasteht. Bei x plus eins durch x plus zwei an der Stelle null kommt ein halb heraus. Wer trotzdem ableitet, erhält eins durch eins, also eins. Falsch, denn unter der Lupe gehen diese Geraden gar nicht durch null.
+
+Näherung, Nullstelle, Grenzwert: Alle drei Werkzeuge ersetzen die Kurve durch ihre Tangente.

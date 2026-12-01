@@ -1,0 +1,9 @@
+Ein Aufzug fährt hoch und wieder runter. Seine Geschwindigkeit ist eine Sinuskurve: erst positiv, dann negativ. Die Streifen unter der Achse haben negative Höhe, und das Integral zählt sie negativ. Von null bis pi ergibt sich zwei, von pi bis zwei pi minus zwei. Über die ganze Fahrt null. Das ist keine falsche Antwort, sondern die Verschiebung: Der Aufzug steht wieder unten. Gefahren ist er vier, das Integral über den Betrag.
+
+Wer eine Fläche zum Anmalen sucht, muss deshalb zuerst die Nullstellen bestimmen, stückweise integrieren und die Beträge addieren. Das Integral selbst ist eine Fläche mit Vorzeichen.
+
+Jetzt eine andere Frage: Wie hoch ist der Sinus im Mittel? Stell dir die Fläche unter einem Bogen als Wasser in einem Aquarium vor. Lass es sich setzen. Der Berg in der Mitte füllt die Ränder auf, und es bleibt ein Rechteck mit derselben Fläche. Seine Höhe ist der Mittelwert: zwei durch pi, ungefähr null Komma sechs vier. Weil der Sinus stetig ist, erreicht er diese Höhe irgendwo, wie der Tacho in der Differentialrechnung.
+
+Dasselbe Bild liefert Abschätzungen. E hoch minus x Quadrat liegt zwischen null und eins immer zwischen E hoch minus eins und eins. Also liegt das Integral zwischen null Komma drei sieben und eins. Ausrechnen kann man es nicht mit einer Formel, es ist ungefähr null Komma sieben vier sieben.
+
+Das Integral zählt jeden Streifen mit seinem Vorzeichen. Geteilt durch die Breite ergibt es den Mittelwert.

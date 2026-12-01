@@ -198,6 +198,8 @@ const baseIV = {component: VideoIV, durationInFrames: Math.round(TOTAL_IV * DS.F
 
 import {VideoIIR1} from './iir1/Video';
 import {TOTAL as TOTAL_IIR1} from './iir1/timeline';
+import {VideoIIR2} from './iir2/Video';
+import {TOTAL as TOTAL_IIR2} from './iir2/timeline';
 export const Root: React.FC = () => (
   <>
     <Composition id="InApp-Eigenvektoren" {...baseIV} defaultProps={{music: true} as IVProps} />
@@ -292,6 +294,7 @@ export const Root: React.FC = () => (
     <Composition id="InApp-DR-V0" component={VideoIDR0} durationInFrames={Math.round(TOTAL_IDR0 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-Styleguide" component={Styleguide} durationInFrames={60} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-IR-V1" component={VideoIIR1} durationInFrames={Math.round(TOTAL_IIR1 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
+    <Composition id="InApp-IR-V2" component={VideoIIR2} durationInFrames={Math.round(TOTAL_IIR2 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="Eigenvektoren" {...base} defaultProps={{music: true, voice: true} as VideoProps} />
     <Composition id="Eigenvektoren-ohneMusik" {...base} defaultProps={{music: false, voice: true} as VideoProps} />
     <Composition id="Vektorraeume" {...baseVR} defaultProps={{music: true, voice: true} as VRProps} />

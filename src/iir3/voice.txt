@@ -1,0 +1,9 @@
+Schieb die rechte Grenze einer Fläche langsam nach rechts und schau zu, wie die Fläche wächst. Die Flächenfunktion A von x misst die Fläche unter f von einem festen Start bis x. Wie schnell wächst sie? Rückt die Grenze um ein kleines Stück h weiter, kommt ein schmaler Streifen dazu. Er ist fast ein Rechteck mit der Breite h und der Höhe f von x. Der Zuwachs geteilt durch h ist also fast f von x, und für h gegen null genau f von x. Die Ableitung der Flächenfunktion ist die Funktion selbst. Das ist der Hauptsatz der Differential- und Integralrechnung.
+
+Lies ihn am Kosinus ab, mit Start bei null. Solange der Kosinus positiv ist, wächst die Fläche, am Anfang am schnellsten. Bei pi halbe ist er null, und die Fläche ist maximal, genau eins. Danach kommen negative Streifen hinzu, und die Fläche schrumpft bis null bei pi. Diese Flächenfunktion ist der Sinus. Kein Zufall, denn die Ableitung des Sinus ist der Kosinus.
+
+Daraus wird eine Rechenregel. Jede Funktion F mit F Strich gleich f heißt Stammfunktion. Zwei Stammfunktionen unterscheiden sich nur um eine Konstante, das plus C aus dem Mittelwertsatz. In der Differenz F von b minus F von a hebt sich diese Konstante weg. Also ist das Integral von a bis b gleich F von b minus F von a. Für x Quadrat von null bis zwei: x hoch drei durch drei, acht Drittel minus null. Genau der Wert, dem sich die Streifensummen genähert haben, jetzt in einer Zeile.
+
+Eine Stammfunktion gibt es zu jeder stetigen Funktion, nämlich die Flächenfunktion. Hinschreiben kann man sie nicht immer. Bei E hoch minus x Quadrat geht es nachweislich nicht.
+
+Die Fläche wächst genau so schnell, wie die Funktion hoch ist. Deshalb heißt Integrieren: rückwärts ableiten.

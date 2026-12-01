@@ -1,0 +1,11 @@
+Ein Integral addiert Streifen, aber die Streifen müssen keine Rechtecke unter einem Graphen sein. Das Muster ist immer dasselbe: Zerlege in kleine Stücke, nähere jedes durch Rate mal kleines Stück an, summiere auf und lass die Stücke schmaler werden.
+
+Eine Kugel mit Radius r: Schneide sie in dünne Scheiben. Die Scheibe an der Stelle x ist fast ein Zylinder mit dem Radius Wurzel aus r Quadrat minus x Quadrat, ihr Volumen ist pi mal r Quadrat minus x Quadrat mal d x. Alle Scheiben zusammen ergeben vier Drittel pi r hoch drei, die Formel aus der Schule, hergeleitet in einer Zeile.
+
+Die Fläche zwischen zwei Kurven: Jeder Streifen reicht von der unteren Kurve zur oberen, seine Höhe ist oben minus unten. Zwischen x und x Quadrat ergibt das ein Sechstel, egal wo die Achse liegt.
+
+Eine Feder: Die Kraft wächst mit der Dehnung, F gleich D mal x. Auf jedem kleinen Stück ist die Arbeit Kraft mal Weg. Zusammen ein halb D s Quadrat. Bei hundert Newton pro Meter und zehn Zentimetern sind das null Komma fünf Joule.
+
+Und der Stein aus der Grenzwert-Lektion. Seine Geschwindigkeit ist zehn t. Der Ort ist der Anfangsort plus das Integral der Geschwindigkeit: fünf t Quadrat, nach zwei Sekunden zwanzig Meter. Bestand gleich Anfangsbestand plus Integral der Änderungsrate. Das ist der Hauptsatz im Alltag, für Wasserstände, Kontostände und Bevölkerungen.
+
+Fläche, Volumen, Arbeit, Strecke: zerlegen, annähern, aufsummieren, Grenzwert. Das ist das Integral.

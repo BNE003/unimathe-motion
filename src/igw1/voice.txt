@@ -1,0 +1,9 @@
+Nimm die Funktion x Quadrat minus eins, geteilt durch x minus eins. Bei x gleich eins steht null durch null da, dort ist die Funktion nicht definiert. Setz Zahlen in der Nähe ein: Null Komma neun ergibt eins Komma neun, null Komma neun neun ergibt eins Komma neun neun. Von rechts ergibt eins Komma null eins den Wert zwei Komma null eins. Von beiden Seiten steuern die Werte auf zwei zu. Der Graph ist die Gerade x plus eins, mit einem Loch bei eins.
+
+Jetzt stopfen wir das Loch, einmal mit dem Wert zwei und einmal mit dem Wert fünf. Drei Funktionen, die sich nur an einer einzigen Stelle unterscheiden. Ihr Grenzwert bei eins ist bei allen dreien zwei. Denn der Grenzwert schaut nicht auf die Stelle selbst, nur auf ihre Nähe. Was genau bei eins passiert, hält er sich zu.
+
+Was heißt in der Nähe? Die erste Definition benutzt Folgen. Lauf auf irgendeinem Weg zur Eins: von links, von rechts oder hin und her springend, aber nie auf die Eins selbst. Wenn die Funktionswerte dann jedes Mal gegen zwei streben, ist zwei der Grenzwert. Entscheidend ist das Wort jedes.
+
+Warum, zeigt diese Funktion: Sinus von Pi durch x. Ein Taschenrechner liefert bei null Komma eins den Wert null, bei null Komma null eins null, bei null Komma null null eins wieder null. Der Grenzwert bei null scheint null zu sein. Aber nimm die Stellen zwei Fünftel, zwei Neuntel, zwei Dreizehntel. Auch sie laufen gegen null, und dort ist der Funktionswert jedes Mal eins. Der Graph schwingt immer schneller zwischen minus eins und eins. Zwei Wege zur Null, zwei verschiedene Ziele: Also gibt es keinen Grenzwert. Ein paar Werte beweisen nichts. Zwei Folgen mit verschiedenen Zielen widerlegen alles.
+
+Der Grenzwert bei a beschreibt, was in der Nähe von a passiert, auf jedem Weg dorthin. Was genau bei a passiert, spielt keine Rolle.

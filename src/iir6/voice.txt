@@ -1,0 +1,11 @@
+Die Fläche unter eins durch x Quadrat, ab eins, reicht bis ins Unendliche. Kann sie trotzdem endlich sein? Integriere bis zu einer Grenze b: Es ergibt sich eins minus eins durch b. Bei b gleich zehn null Komma neun, bei hundert null Komma neun neun. Der Grenzwert ist eins. Unendlich lang, aber Fläche eins, wie die geometrische Reihe.
+
+Eins durch x sieht fast genauso aus. Die Fläche bis b ist aber der Logarithmus von b, bei hundert ungefähr vier Komma sechs, bei einer Million dreizehn Komma acht, und sie wächst ohne Grenze. Ein kleiner Unterschied im Abfallen entscheidet.
+
+Die Reihen aus der Folgen-Lektion sind Treppen unter diesen Kurven. Rechtecke mit der Breite eins und den Höhen eins durch k liegen über der Kurve eins durch x, deshalb divergiert die harmonische Reihe mit dem Integral. Die Treppe eins durch k Quadrat ab k gleich zwei liegt unter der Kurve eins durch x Quadrat und bleibt deshalb unter eins. Integral und Reihe konvergieren gemeinsam oder gar nicht.
+
+An der Null dreht sich die Regel um. Eins durch Wurzel x wächst dort über alle Grenzen, die Fläche zwischen null und eins ist trotzdem zwei. Bei eins durch x Quadrat ist sie unendlich.
+
+Und eine Falle: Integriert man eins durch x Quadrat von minus eins bis eins mit der Stammfunktion minus eins durch x, kommt minus zwei heraus. Eine negative Fläche für eine positive Funktion! Bei null liegt ein Pol, und dort gilt der Hauptsatz nicht. Beide Hälften sind unendlich, das Integral divergiert.
+
+Ein uneigentliches Integral ist ein Grenzwert. Erst bis b integrieren, dann b laufen lassen, nie unendlich einsetzen.

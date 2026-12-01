@@ -1,0 +1,11 @@
+Eine Funktion heißt stetig an einer Stelle a, wenn der Grenzwert dort gleich dem Funktionswert ist. Darin stecken drei Prüfungen. Gibt es den Funktionswert? Beim Loch nicht. Gibt es den Grenzwert? Beim Sprung nicht. Stimmen beide überein? Beim versetzten Punkt nicht. Nur wenn alle drei bestehen, passen Nähe und Stelle zusammen.
+
+Oft hört man: Stetig heißt, man kann den Graphen ohne Absetzen zeichnen. Eins durch x kann man nicht in einem Zug zeichnen, und trotzdem ist eins durch x stetig. An jeder Stelle ihres Definitionsbereichs bestehen alle drei Prüfungen. Die Null gehört gar nicht dazu. Stetigkeit prüft man Stelle für Stelle, nicht am ganzen Bild.
+
+Warum ist Stetigkeit so wichtig? Ein Rätsel. Ein Wanderer steigt am Montag von sechs bis achtzehn Uhr auf einen Berg, mit Pausen und in beliebigem Tempo. Am Dienstag steigt er auf demselben Weg ab, wieder von sechs bis achtzehn Uhr. Gibt es einen Ort, an dem er an beiden Tagen zur selben Uhrzeit war? Zeichne beide Tage in ein Bild. Die Montagskurve steigt vom Tal zum Gipfel, die Dienstagskurve fällt vom Gipfel ins Tal. Zwei Kurven ohne Sprung, die die Plätze tauschen, müssen sich kreuzen. Genau das sagt der Zwischenwertsatz: Ist eine Funktion stetig auf einem Intervall und wechselt sie das Vorzeichen, dann hat sie dazwischen eine Nullstelle. Hier ist die Funktion die Differenz der beiden Kurven.
+
+Beide Voraussetzungen sind nötig. Mit einem Sprung kann eine Funktion die Null überspringen. Und auf den rationalen Zahlen ist x Quadrat minus zwei bei eins negativ und bei zwei positiv, hat aber keine Nullstelle. Die Kurve fällt durch die Lücke bei Wurzel zwei. Erst die Vollständigkeit der reellen Zahlen schließt sie.
+
+Der Satz sagt nur, dass es eine Nullstelle gibt. Wo, findet das Halbieren. x hoch drei plus x minus eins ist bei null negativ und bei eins positiv. In der Mitte, bei null Komma fünf, ist der Wert negativ, also liegt die Nullstelle rechts davon. Bei null Komma sieben fünf ist er positiv, also links davon. Jeder Schritt halbiert das Intervall. Nach zehn Schritten ist die Nullstelle auf ein Tausendstel genau eingekreist: null Komma sechs acht zwei.
+
+Eine stetige Funktion auf einem Intervall lässt keinen Wert aus. Dafür darf sie keine Sprünge haben, und die Zahlen keine Lücken.

@@ -1,0 +1,7 @@
+Zwei Läufer starten nebeneinander. Der erste läuft immer die Hälfte des Rests: einen halben Meter, einen viertel, einen achtel. Er macht unendlich viele Schritte und kommt genau bei einem Meter an. Der zweite läuft einen halben Meter, dann ein Drittel, ein Viertel. Auch seine Schritte werden immer kürzer. Trotzdem ist er nach drei Schritten über der Ziellinie, nach zweiundachtzig über vier Meter weit, und er hört nie auf.
+
+Beide Schrittfolgen gehen gegen null. Warum kommt nur der eine an? Das klärt ein genauer Begriff: der Grenzwert.
+
+Du siehst, was Konvergenz bedeutet und was nicht. Wer gewinnt, wenn Unendlichkeiten gegeneinander antreten. Warum eine Folge ankommen muss, auch wenn niemand weiß, wo. Wie man unendlich viele Zahlen addiert, wie man Reihen vergleicht, und warum man sie nicht einfach umordnen darf.
+
+Fangen wir an.

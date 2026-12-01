@@ -1,0 +1,13 @@
+Was soll es heißen, unendlich viele Zahlen zu addieren? Man addiert sie nacheinander und schaut, was mit den Zwischenergebnissen passiert. Ein halb, plus ein Viertel ergibt drei Viertel, plus ein Achtel ergibt sieben Achtel. Diese Zwischenergebnisse heißen Partialsummen, und sie bilden eine neue Folge. Der Abstand zu eins halbiert sich jedes Mal. Die Partialsummen konvergieren gegen eins, und genau das ist gemeint, wenn man schreibt: ein halb plus ein Viertel plus ein Achtel und so weiter ist eins.
+
+Für die geometrische Reihe gibt es einen kurzen Weg. Nenne ihre Summe S. S ist eins plus Q plus Q Quadrat und so weiter. Nimm die Eins weg. Der Rest ist Q mal dieselbe Reihe, also Q mal S. Aus S gleich eins plus Q mal S folgt: S ist eins durch eins minus Q. Für Q gleich ein halb kommt zwei heraus.
+
+Mach dasselbe mit Q gleich zwei, und du erhältst: Eins plus zwei plus vier plus acht und so weiter ist minus eins. Das ist Unsinn, die Partialsummen wachsen über alle Grenzen. Der kurze Weg setzt voraus, dass es S gibt. Das ist derselbe Fehler wie bei der Fixpunktgleichung: Man rechnet mit einem Grenzwert, bevor man weiß, dass er existiert. Für Q zwischen minus eins und eins ist alles in Ordnung, das zeigt die Summenformel aus der Lektion Induktion.
+
+Auch null Komma neun Periode ist eine Reihe: neun Zehntel plus neun Hundertstel plus neun Tausendstel. Nach n Neunen fehlt bis zur Eins genau ein Zehntel hoch n. Dieser Abstand wird kleiner als jedes Epsilon. Also ist der Grenzwert eins, und null Komma neun Periode ist nur eine andere Schreibweise für die Eins.
+
+Reicht es also, dass die Summanden gegen null gehen? Stapel Bauklötze der Länge eins über eine Tischkante. Der oberste darf um ein halb überstehen, der darunter um ein Viertel, der dritte um ein Sechstel. Der ganze Überhang ist die Hälfte von eins plus ein halb plus ein Drittel und so weiter. Schon bei vier Klötzen ragt der oberste ganz über die Tischkante hinaus. Mit einunddreißig Klötzen sind es zwei Längen, mit zweihundertsiebenundzwanzig drei. Mit genug Klötzen kommst du beliebig weit.
+
+Warum? Fasse die Summanden in Gruppen zusammen. Ein Drittel plus ein Viertel ist mehr als ein halb, ein Fünftel bis ein Achtel auch, und so geht es immer weiter. Unendlich viele Gruppen, jede mindestens ein halb. Die harmonische Reihe divergiert, obwohl ihre Summanden gegen null gehen.
+
+Eine unendliche Summe ist der Grenzwert ihrer Partialsummen. Dass die Summanden gegen null gehen, ist nötig, aber nicht genug.

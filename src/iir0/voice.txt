@@ -1,0 +1,7 @@
+Ein Tacho zeigt nur, wie schnell du gerade fährst. Wie weit bist du insgesamt gekommen? Zerlege die Fahrt in kurze Abschnitte. In jedem ist die Geschwindigkeit fast konstant, die Strecke also Geschwindigkeit mal Dauer: ein schmaler Streifen unter dem Graphen. Vier Streifen, acht, sechzehn, vierundsechzig. Die Summe kommt einer Zahl immer näher. Diese Zahl ist das Integral, die Fläche unter dem Graphen.
+
+Fast alles in der Integralrechnung folgt aus diesem einen Bild.
+
+Du siehst, wie aus Streifensummen eine Zahl wird. Warum Flächen unter der Achse negativ zählen. Warum Integrieren das Ableiten umkehrt. Wie man die Streifen umbaut und zerlegt. Wie eine unendlich lange Fläche endlich bleibt. Und wie aus Streifen Volumen und Arbeit werden.
+
+Fangen wir an.

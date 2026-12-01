@@ -1,0 +1,11 @@
+Aus der Lektion Logik kennst du das Spiel: Der Gegner legt einen Schlauch der Breite Epsilon um den Grenzwert, und du nennst ein N, ab dem alle Glieder im Schlauch liegen. Gewinnst du gegen jedes Epsilon, konvergiert die Folge. Aber was bedeutet das eigentlich? Zwei Vorstellungen klingen ähnlich und sind beide falsch.
+
+Die erste: Die Folge kommt ihrem Grenzwert immer näher. Eins durch n kommt der Null immer näher, aber auch der minus eins. Der Abstand zu minus eins ist zwei, dann eineinhalb, dann eins Komma drei drei. Er schrumpft mit jedem Schritt, aber er fällt nie unter eins. In einen Schlauch der Breite einhalb um minus eins kommt kein einziges Glied. Immer näher ist nicht dasselbe wie beliebig nah.
+
+Die zweite: Eine Folge erreicht ihren Grenzwert nie. Schau dir diese Folge an: null, eins, null, ein halb, null, ein Drittel. Sie springt immer wieder weg und landet immer wieder genau auf der Null. Trotzdem liegt sie irgendwann in jedem Schlauch um null. Sie konvergiert, obwohl sie weder immer näher kommt noch die Null meidet.
+
+Was zählt, ist nur das Ende. Ersetze die ersten tausend Glieder von eins durch n durch beliebige Zahlen. Am Grenzwert ändert das nichts, denn das Spiel beginnt erst bei N, und N darfst du so groß wählen, wie du willst. Konvergenz ist eine Eigenschaft des Endstücks. Daraus folgt auch: Jede konvergente Folge ist beschränkt. Ab einem N liegt alles im Schlauch, davor gibt es nur endlich viele Glieder, und unter endlich vielen Zahlen gibt es immer eine größte.
+
+Wie findet man N? Nimm die Folge zwei n plus eins durch n plus drei. Sie strebt gegen zwei. Ihr Abstand zu zwei ist genau fünf durch n plus drei. Das ist wieder eine Folge, und sie muss unter Epsilon fallen. Statt diese Ungleichung genau zu lösen, darfst du großzügig abschätzen. Fünf durch n plus drei ist kleiner als fünf durch n, und fünf durch n ist kleiner als Epsilon, sobald n größer ist als fünf durch Epsilon. Für Epsilon gleich null Komma eins ergibt das N gleich einundfünfzig. Das kleinste mögliche N wäre achtundvierzig. Aber im Spiel musst du nicht das kleinste N nennen, nur eines, das funktioniert.
+
+Eine Folge konvergiert, wenn sie irgendwann für immer beliebig nah am Grenzwert liegt. Nicht immer näher, und erreichen darf sie ihn auch.

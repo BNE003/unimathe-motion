@@ -1,0 +1,13 @@
+Eins durch k Quadrat und eins durch k: Bei beiden Reihen gehen die Summanden gegen null. Die harmonische Reihe divergiert, das hat das letzte Video gezeigt. Warum sollte die Reihe der Kehrwerte der Quadrate anders sein? Ihren Wert hat Euler gefunden, aber er ist schwer auszurechnen. Zum Glück muss man ihn nicht kennen, um Konvergenz zu zeigen. Man vergleicht.
+
+Ab k gleich zwei ist eins durch k Quadrat kleiner als eins durch k mal k minus eins. Und dieser Bruch zerfällt in eins durch k minus eins, minus eins durch k. Addiert man diese größeren Summanden, hebt sich fast alles weg wie bei einem Teleskop: ein halb minus ein halb, ein Drittel minus ein Drittel. Übrig bleibt weniger als eins. Die Partialsummen von eins durch k Quadrat liegen also immer unter zwei. Sie wachsen und stoßen an eine Decke, also konvergieren sie. Euler hat gezeigt: Der Grenzwert ist Pi Quadrat durch sechs, etwa eins Komma sechs vier fünf.
+
+Das ist das Majorantenkriterium: Liegt eine Reihe unter einer konvergenten Reihe, konvergiert sie auch. Umgekehrt: Liegt sie über einer divergenten, divergiert sie. Eins durch Wurzel k ist größer als eins durch k, also divergiert auch diese Reihe.
+
+Die beste Vergleichsreihe ist die geometrische. Nimm k durch zwei hoch k. Wie stark schrumpft jeder Summand gegenüber dem vorigen? Der Quotient ist k plus eins durch zwei k: erst eins, dann drei Viertel, dann zwei Drittel, und er strebt gegen ein halb. Ab dem dritten Summanden schrumpft jeder mindestens um den Faktor zwei Drittel. Die Reihe liegt also unter einer geometrischen Reihe und konvergiert. Das ist das Quotientenkriterium: Strebt der Quotient gegen eine Zahl kleiner eins, vergleicht man mit einer geometrischen Reihe.
+
+Bei eins durch k und eins durch k Quadrat strebt der Quotient aber gegen eins, bei beiden. Die eine Reihe divergiert, die andere konvergiert. Bei Quotient eins ist das Kriterium blind.
+
+Ganz anders bei zwei hoch k durch k Fakultät. Der Quotient ist zwei durch k plus eins und strebt gegen null, denn Fakultäten wachsen schneller als jede Potenz. Die Partialsummen sind eins, drei, fünf, sechs Komma drei drei, sieben, und dann liegen sie schnell ganz nah an sieben Komma drei acht neun. Das ist E Quadrat, derselbe Grenzwert wie bei eins plus zwei durch n, hoch n. Zwei völlig verschiedene Wege führen zur selben Zahl. Warum, zeigt das Ende dieser Lektion.
+
+Wer den Wert einer Reihe nicht kennt, vergleicht sie mit einer bekannten. Das Quotientenkriterium vergleicht mit der geometrischen Reihe.

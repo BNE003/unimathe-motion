@@ -1,0 +1,9 @@
+Warum ist die Ableitung eines Produkts nicht das Produkt der Ableitungen? Probe: x mal x ist x Quadrat, mit der Ableitung zwei x. Das Produkt der Ableitungen wäre eins mal eins, also eins. Falsch.
+
+Stell dir u mal v als Fläche eines Rechtecks vor. Wachsen beide Seiten ein kleines Stück, kommen drei Teile dazu: ein Streifen der Länge v mit der Breite Delta u, ein Streifen der Länge u mit der Breite Delta v und ein winziges Eckstück. Teilt man durch Delta x und lässt Delta x gegen null gehen, bleiben die beiden Streifen übrig: u Strich mal v plus u mal v Strich. Das Eckstück ist klein mal klein und verschwindet. Und genau dieses Eckstück wäre u Strich mal v Strich, der einzige Teil, der nicht zählt.
+
+Jetzt Verkettungen. Unter der Lupe streckt die innere Funktion g kleine Stücke um den Faktor g Strich. Danach streckt f, und zwar dort, wo g hingekommen ist, um f Strich von g von x. Zwei Streckungen hintereinander multiplizieren sich. Das ist die Kettenregel: äußere Ableitung an der inneren Stelle mal innere Ableitung.
+
+Beispiel: Sinus von zwei x. Die innere Funktion zwei x verdoppelt jedes kleine Stück, der Sinus schwingt deshalb doppelt so schnell. Die Ableitung ist zwei mal Kosinus von zwei x, nicht nur Kosinus von zwei x. Und E hoch x Quadrat? Die äußere Funktion bleibt beim Ableiten gleich, die innere liefert den Faktor zwei x. Bei x gleich eins ist die Steigung also zwei mal E, ungefähr fünf Komma vier, nicht E.
+
+Beim Produkt zählen beide Streifen, bei der Verkettung multiplizieren sich die Streckungen.

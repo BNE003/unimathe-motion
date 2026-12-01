@@ -1,0 +1,7 @@
+Zoom in eine Kurve, immer weiter. Die Parabel x Quadrat, um den Punkt eins, eins. Bei zehnfacher Vergrößerung ist sie fast gerade, bei hundertfacher kann man sie von einer Geraden nicht mehr unterscheiden. Diese Gerade hat die Steigung zwei. Sie sagt, wie schnell sich die Funktion genau an dieser Stelle ändert. Das ist die Ableitung. Nicht jede Kurve wird so gerade: Der Betrag behält bei null seinen Knick, so weit man auch hineinzoomt.
+
+Fast alles in der Differentialrechnung folgt aus diesem einen Bild.
+
+Du siehst, was eine Tangente wirklich ist. Warum Produkte und Verkettungen eigene Regeln brauchen. Wie man den Graphen der Ableitung liest. Warum ein Tacho irgendwann den Durchschnitt anzeigen muss. Wie man mit Tangenten rechnet. Und was man bekommt, wenn eine Gerade nicht mehr reicht.
+
+Fangen wir an.

@@ -1,0 +1,9 @@
+Ein Taschenrechner im Bogenmaß zeigt: Sinus von null Komma eins, geteilt durch null Komma eins, ist null Komma neun neun acht drei. Bei null Komma null eins sind es null Komma neun neun neun neun acht. Es sieht nach eins aus. Warum?
+
+Am Einheitskreis ist x die Länge des Bogens. Drei Flächen liegen ineinander: das Dreieck unter dem Bogen mit der Fläche Sinus x halbe, der Kreissektor mit der Fläche x halbe und das große Dreieck an der Tangente mit der Fläche Tangens x halbe. Teilt man durch Sinus x halbe und nimmt die Kehrwerte, entsteht: Kosinus x ist höchstens Sinus x durch x, und das ist höchstens eins. Wenn x gegen null geht, strebt Kosinus x gegen eins. Sinus x durch x ist eingeklemmt und strebt ebenfalls gegen eins. Das gilt nur, weil x eine Bogenlänge ist. Misst du den Winkel in Grad, kommt Pi durch hundertachtzig heraus, ungefähr null Komma null eins sieben. Deshalb rechnet die Analysis im Bogenmaß.
+
+Was bedeutet das Ergebnis? Vergrößere den Graphen des Sinus um null. Je weiter du hineinzoomst, desto gerader wird er, bis er von der Geraden y gleich x nicht mehr zu unterscheiden ist. Für kleine x ist Sinus x ungefähr x. Der Kosinus sieht in der Lupe zuerst aus wie die Waagerechte bei eins. Genauer schmiegt er sich an die Parabel eins minus x Quadrat halbe. Daraus folgt: Eins minus Kosinus x, geteilt durch x Quadrat, strebt gegen ein halb.
+
+Und ganz weit draußen? x hoch zehn gegen E hoch x. Bei x gleich zehn liegt x hoch zehn bei zehn Milliarden, E hoch x erst bei zweiundzwanzigtausend. Trotzdem überholt E hoch x bei etwa fünfunddreißig Komma acht und lässt die Potenz danach immer weiter hinter sich. x hoch zehn durch E hoch x strebt gegen null. Genauso verliert der Logarithmus gegen jede Potenz von x. Wer früh führt, gewinnt nicht. Es zählt nur das Ende.
+
+Nahe null vergleicht man mit Geraden und Parabeln, im Unendlichen mit der Hierarchie: Logarithmus, Potenz, Exponentialfunktion.

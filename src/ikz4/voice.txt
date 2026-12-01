@@ -1,0 +1,13 @@
+Einen Punkt der Ebene kann man auf zwei Arten beschreiben. Durch seine Koordinaten A und B. Oder durch Länge und Winkel: wie weit er von der Null entfernt ist und um wie viel Grad man von der positiven reellen Achse aus drehen muss, um ihn zu treffen. Eins plus I hat die Länge Wurzel zwei und den Winkel fünfundvierzig Grad. Das ist die Polarform.
+
+Beim Winkel lauert eine Falle. Minus eins minus I hat denselben Quotienten B durch A wie eins plus I. Der Arkustangens liefert für beide fünfundvierzig Grad. Eine Skizze zeigt sofort: Minus eins minus I liegt links unten, bei zweihundertfünfundzwanzig Grad.
+
+Was macht mal Z mit der ganzen Ebene? Im zweiten Video war jedes Produkt eine Mischung aus einem Pfeil und seiner Vierteldrehung. Mal Z schickt die Eins auf Z und das I auf I mal Z, also auf Z, um neunzig Grad gedreht. Das Einheitsquadrat wird zu einem Quadrat mit der Seite Betrag von Z, gedreht um den Winkel von Z. Weil man ausmultiplizieren darf, folgt jedes Gitterquadrat diesem Beispiel. Mal Z dreht die ganze Ebene um den Winkel von Z und streckt sie um den Betrag von Z.
+
+Daraus folgt die wichtigste Regel dieser Lektion. Beim Multiplizieren werden die Längen multipliziert und die Winkel addiert. Eins plus I hat die Länge Wurzel zwei und den Winkel fünfundvierzig Grad. Eins plus Wurzel drei I hat die Länge zwei und den Winkel sechzig Grad. Das Produkt hat die Länge zwei Wurzel zwei und den Winkel hundertfünf Grad. Ausmultipliziert landet man am selben Punkt.
+
+Nebenbei fallen die Additionstheoreme aus der Schule heraus. Multipliziere zwei Pfeile der Länge eins mit den Winkeln Alpha und Beta. Der Realteil des Produkts ist der Kosinus von Alpha plus Beta, der Imaginärteil der Sinus. Man muss nur ausmultiplizieren und vergleichen.
+
+Winkel addieren sich beim Multiplizieren wie Exponenten. Darum schreibt man den Pfeil der Länge eins mit dem Winkel Phi als E hoch I Phi. Woher das E kommt, zeigt ein Bild. Die Zahl E hoch X ist der Grenzwert von eins plus X durch N, hoch N, wie beim Zinseszins. Setze für X die Zahl I Pi ein. Jeder Faktor ist dann eins plus ein kleines Stück I. Er dreht ein wenig und streckt fast gar nicht. N solche Schritte drehen zusammen fast genau um Pi, eine halbe Drehung, und die Streckung verschwindet. Der Weg endet bei minus eins. E hoch I Pi ist minus eins, wie am Anfang mal minus eins.
+
+Multiplizieren heißt drehen und strecken. Die Längen werden multipliziert, die Winkel addiert.

@@ -1,0 +1,11 @@
+Für Produkte gibt es keine einfache Regel. Das Integral von x mal x zwischen null und eins ist ein Drittel. Das Produkt der beiden Integrale von x ist aber ein Viertel. Wie beim Ableiten braucht man eine eigene Regel, und sie kommt aus demselben Bild: dem Rechteck.
+
+Zeichne die Kurve Logarithmus von x zwischen eins und E. Das Rechteck bis zur Ecke E, eins hat die Fläche E. Die Kurve teilt es in zwei Teile: die gesuchte Fläche unter der Kurve und die Fläche links davon. Die linke ist leicht. Von der y-Achse aus gesehen ist die Kurve die E-Funktion, und ihre Fläche zwischen null und eins ist E minus eins. Für die gesuchte Fläche bleibt E minus E minus eins, also genau eins.
+
+Das ist partielle Integration: Das Integral von u mal v Strich ist u mal v minus das Integral von u Strich mal v. Rechteck minus die andere Fläche. Mit u gleich Logarithmus und v gleich x ergibt sich x Logarithmus x minus x plus C.
+
+Die Kunst ist die Wahl. Beim Integral von x mal E hoch x leitet man x ab. Es wird zu eins und verschwindet, und es bleibt x minus eins mal E hoch x. Andersherum entsteht x Quadrat halbe mal E hoch x, und das neue Integral ist schwerer als das alte. Die Regel: u soll beim Ableiten einfacher werden, v Strich muss sich integrieren lassen.
+
+Manchmal kommt das Ausgangsintegral zurück, bei E hoch x mal Sinus x nach zwei Schritten. Das ist kein Kreis, sondern eine Gleichung, die man nach dem Integral auflöst.
+
+Partielle Integration ist die Produktregel rückwärts: Rechteck minus die andere Fläche.

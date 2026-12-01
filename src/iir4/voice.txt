@@ -1,0 +1,9 @@
+Die Kettenregel sagt: Die Ableitung von Sinus von x Quadrat ist Kosinus von x Quadrat mal zwei x. Rückwärts gelesen: Das Integral von zwei x mal Kosinus von x Quadrat ist Sinus von x Quadrat plus C. Wer die innere Funktion und ihre Ableitung nebeneinander erkennt, kann substituieren. Aber was passiert dabei mit der Fläche?
+
+Nimm das Integral von zwei x mal E hoch x Quadrat zwischen null und eins und setze u gleich x Quadrat. Ein Streifen bei x mit der Breite d x landet auf der u-Achse bei x Quadrat. Seine Breite wird dabei um den Faktor zwei x gedehnt, genau die Ableitung der inneren Funktion: d u gleich zwei x d x. Seine Höhe wird E hoch u. Links steckt der Faktor zwei x in der Höhe, rechts in der Breite. Jeder Streifen behält seine Fläche, also bleibt auch die Summe gleich: das Integral von E hoch u zwischen null und eins, E minus eins.
+
+d u gleich zwei x d x ist also keine Schreibweise, sondern die Dehnung der Streifen. Fehlt der Faktor x, gibt es nichts, was die Dehnung ausgleicht. E hoch x Quadrat allein lässt sich so nicht integrieren. Ein konstanter Faktor dagegen ist kein Problem, man zieht ihn vor das Integral.
+
+Die Grenzen wandern mit. Beim Integral von zwei x mal x Quadrat plus eins hoch drei zwischen null und zwei läuft u von eins bis fünf. Das Integral von u hoch drei zwischen eins und fünf ist hundertsechsundfünfzig. Wer die alten Grenzen null und zwei in die neue Stammfunktion einsetzt, erhält vier. Falsch, denn diese Grenzen gehören zur alten Achse.
+
+Substitution ist die Kettenregel rückwärts. Die innere Ableitung misst, wie stark die Streifen gedehnt werden.

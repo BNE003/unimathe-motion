@@ -1,0 +1,7 @@
+Ein Stein fällt. Nach t Sekunden ist er fünf t Quadrat Meter tief gefallen. Wie schnell ist er genau nach einer Sekunde? Geschwindigkeit ist Weg durch Zeit. In der Sekunde danach fällt er fünfzehn Meter. Im nächsten Zehntel fällt er eins Komma null fünf Meter, das sind zehn Komma fünf Meter pro Sekunde. Im nächsten Hundertstel sind es zehn Komma null fünf. Aber genau in einem Zeitpunkt vergeht keine Zeit, und der Stein legt keinen Weg zurück: null durch null.
+
+Trotzdem steuern die Werte klar auf zehn zu. Diese Zahl, die man nie einsetzen kann und trotzdem sicher kennt, ist ein Grenzwert.
+
+Du siehst, warum nur die Nähe einer Stelle zählt, und wie man nah genau macht. Was links, rechts und im Unendlichen passiert. Wie man null durch null auflöst. Warum der Sinus bei kleinen Winkeln fast eine Gerade ist. Und warum eine stetige Funktion eine Nullstelle haben muss, auch wenn niemand sie ausrechnen kann.
+
+Fangen wir an.

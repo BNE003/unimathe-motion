@@ -1,0 +1,9 @@
+In der Schule heißt es oft: Eine Tangente berührt den Graphen in genau einem Punkt. Das ist weder nötig noch genug. Die Tangente an x hoch drei im Punkt eins, eins schneidet den Graphen ein zweites Mal, bei minus zwei. Und die senkrechte Gerade durch den Scheitel der Normalparabel trifft sie nur ein einziges Mal, ist aber keine Tangente.
+
+Was ist eine Tangente dann? Nimm x Quadrat und den Punkt bei eins. Eine Sekante durch einen zweiten Punkt bei eins plus h hat die Steigung zwei plus h. Für h gleich eins ist das drei, für h gleich null Komma eins zwei Komma eins. Lässt man h gegen null gehen, dreht sich die Sekante in eine Grenzlage mit der Steigung zwei. Diese Grenzlage ist die Tangente, und ihre Steigung ist die Ableitung.
+
+Es gibt ein zweites Bild dafür. Vergrößere den Graphen um den Punkt. Bei zehnfacher Vergrößerung ist die Parabel schon fast gerade, bei hundertfacher sieht man nur noch eine Gerade mit der Steigung zwei. Differenzierbar heißt: Unter der Lupe wird der Graph zu einer Geraden.
+
+Beim Betrag von x klappt das nicht. Egal wie weit du bei null hineinzoomst, der Knick bleibt ein Knick. Von rechts ist die Steigung eins, von links minus eins, und die Sekanten haben keine gemeinsame Grenzlage. Der Betrag ist bei null stetig, aber nicht differenzierbar. Umgekehrt ist jede differenzierbare Funktion stetig: Was unter der Lupe zu einer Geraden wird, kann nicht springen.
+
+Eine Tangente ist die Grenzlage der Sekanten, die Gerade, die unter der Lupe übrig bleibt. Ob sie den Graphen woanders schneidet, spielt keine Rolle.

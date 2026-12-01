@@ -1,0 +1,9 @@
+Du fährst hundertzwanzig Kilometer in genau einer Stunde. Mal fährst du hundert, mal hundertfünfzig, an der Ampel null. Zeigt dein Tacho irgendwann genau hundertzwanzig an? Zeichne die gefahrene Strecke über der Zeit. Die Sekante vom Start zum Ziel hat die Steigung hundertzwanzig Kilometer pro Stunde, die Durchschnittsgeschwindigkeit. Verschiebe diese Gerade parallel, bis sie den Graphen gerade noch berührt. Dort ist die Tangente parallel zur Sekante, und der Tacho zeigt genau hundertzwanzig. Das ist der Mittelwertsatz: Ist f auf dem Intervall differenzierbar, gibt es dazwischen eine Stelle, an der die Ableitung gleich der mittleren Steigung ist.
+
+Auf ihm beruht die Abschnittskontrolle. Gemessen werden nur die Zeiten an Anfang und Ende. Wer zehn Kilometer in vier Minuten schafft, hat im Schnitt hundertfünfzig. Also war er irgendwann genau hundertfünfzig schnell.
+
+Der Satz braucht einen Graphen ohne Knick. Beim Betrag von x zwischen minus eins und zwei ist die mittlere Steigung ein Drittel, aber die Steigung ist überall nur eins oder minus eins.
+
+Die wichtigste Folgerung klingt harmlos: Ist die Ableitung auf einem Intervall überall null, ist die Funktion konstant. Denn zwischen zwei beliebigen Stellen wäre die mittlere Steigung eine Ableitung, also null. Daraus folgt: Zwei Funktionen mit derselben Ableitung unterscheiden sich nur um eine Konstante. Das ist das plus C der Integralrechnung.
+
+Die mittlere Steigung wird irgendwo angenommen. Damit schließt der Mittelwertsatz von der Ableitung auf die Funktion.

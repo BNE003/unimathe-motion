@@ -1,0 +1,9 @@
+Die Tangente stimmt mit der Funktion in zwei Dingen überein: im Wert und in der Steigung. Was, wenn man mehr verlangt? Ein Polynom zweiten Grades kann zusätzlich die Krümmung treffen, eines dritten Grades auch deren Änderung. Das sind Taylor-Polynome.
+
+Für den Sinus bei null sind die Ableitungen null, eins, null, minus eins, und dann wiederholen sie sich. Daraus wird: x, dann x minus x hoch drei durch sechs, dann plus x hoch fünf durch hundertzwanzig. Schau auf die Graphen: Die Gerade folgt dem Sinus nur kurz. Das Polynom dritten Grades trägt bis etwa eins, das fünften Grades bis etwa zwei. Jeder neue Summand verlängert die Strecke, auf der Polynom und Sinus kaum zu unterscheiden sind.
+
+Wie gut ist die Näherung? Bei x gleich eins ist Sinus von eins null Komma acht vier eins fünf. Die Gerade liefert eins, das Polynom dritten Grades null Komma acht drei drei, das fünften Grades null Komma acht vier eins sieben. Jede Stufe macht den Fehler mehr als zehnmal kleiner. So ähnlich rechnen Taschenrechner.
+
+Bei E hoch x sind alle Ableitungen an der Stelle null gleich eins. Das Taylor-Polynom ist eins plus x plus x Quadrat halbe plus x hoch drei Sechstel und so weiter, die Exponentialreihe aus der Folgen-Lektion. Mit unendlich vielen Summanden ist es keine Näherung mehr, sondern die Funktion selbst.
+
+Die Tangente kopiert Wert und Steigung. Taylor-Polynome kopieren immer mehr Ableitungen, und je mehr sie kopieren, desto weiter tragen sie.

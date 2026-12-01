@@ -1,0 +1,11 @@
+Multiplizieren heißt drehen und strecken. Was passiert, wenn man immer wieder mit derselben Zahl multipliziert? Nimm eins plus I, Länge Wurzel zwei, Winkel fünfundvierzig Grad. Jede Multiplikation dreht um weitere fünfundvierzig Grad und streckt um Wurzel zwei. Der Punkt läuft auf einer Spirale nach außen: zwei I, minus zwei plus zwei I, minus vier, und so weiter. Nach acht Schritten hat er sich einmal ganz gedreht und ist sechzehnmal so lang. Eins plus I hoch acht ist sechzehn. Ohne Polarform hätte man siebenmal ausmultiplizieren müssen. Allgemein wird beim Potenzieren die Länge potenziert und der Winkel vervielfacht. Das ist die Formel von de Moivre.
+
+Jetzt rückwärts. Welche Zahlen ergeben hoch drei die Eins? Die Länge muss eins sein, der Punkt liegt also auf dem Einheitskreis. Und dreimal der Winkel muss eine ganze Zahl von Umdrehungen sein. Null Grad geht, das ist die Eins selbst. Aber auch hundertzwanzig Grad, denn dreimal hundertzwanzig sind dreihundertsechzig. Und zweihundertvierzig Grad, das sind dreimal genommen zwei volle Umdrehungen. Drei Lösungen, die Ecken eines gleichseitigen Dreiecks.
+
+So geht es für jedes N. Die Lösungen von Z hoch N gleich eins heißen N-te Einheitswurzeln. Es sind genau N Stück, die Ecken eines regelmäßigen N-Ecks. Für N gleich vier ist es das Quadrat aus eins, I, minus eins und minus I.
+
+Auch jede andere Zahl außer null hat N solche Wurzeln. Z hoch drei gleich acht I: Die Länge muss zwei sein, denn zwei hoch drei ist acht. Der Winkel von acht I ist neunzig Grad, ein Drittel davon dreißig. Von dort geht es in Schritten von hundertzwanzig Grad weiter. Eine der drei Lösungen ist minus zwei I. Tatsächlich ist minus zwei I hoch drei gleich minus acht mal I hoch drei, also acht I.
+
+Damit lässt sich Bombellis Rechnung zu Ende bringen. Die Zahl zwei plus elf I hat drei Kubikwurzeln: zwei plus I und zwei weitere, jeweils um hundertzwanzig Grad gedreht. Ebenso ihr Spiegelbild. Addiert man jede Wurzel zu ihrem Spiegelbild, heben sich die Imaginärteile auf. Heraus kommen vier, minus zwei plus Wurzel drei und minus zwei minus Wurzel drei. Das sind genau die drei Schnittpunkte vom Anfang.
+
+Potenzieren heißt den Winkel vervielfachen. Darum hat Z hoch N gleich W genau N Lösungen, die Ecken eines regelmäßigen N-Ecks.

@@ -1,0 +1,15 @@
+Die Kurve X hoch drei und die Gerade fünfzehn X plus vier schneiden sich dreimal. Eine Lösung der Gleichung X hoch drei gleich fünfzehn X plus vier sieht man sofort: Vier hoch drei ist vierundsechzig, und fünfzehn mal vier plus vier auch.
+
+Im sechzehnten Jahrhundert fand man eine Formel für solche Gleichungen, die Formel von Cardano. Bei X hoch drei gleich sechs X plus neun liefert sie zwei plus eins, also drei, und das stimmt. Bei unserer Gleichung aber steht in der Formel die Wurzel aus minus hunderteinundzwanzig. Eine reelle Zahl, deren Quadrat negativ ist, gibt es nicht. Ausgerechnet bei einer Gleichung mit drei reellen Lösungen versagt die Formel.
+
+Rafael Bombelli rechnete trotzdem weiter. Er schrieb die Wurzel aus minus hunderteinundzwanzig als elf mal die Wurzel aus minus eins. Diese Wurzel nennen wir heute I, mit der einzigen Regel: I Quadrat ist minus eins. Sonst rechnet man wie gewohnt.
+
+Die Formel verlangt die Kubikwurzel aus zwei plus elf I. Bombelli probierte zwei plus I. Zum Quadrat ergibt das vier plus vier I plus I Quadrat, also drei plus vier I. Noch einmal mal zwei plus I: sechs plus drei I plus acht I plus vier I Quadrat, also zwei plus elf I. Es passt. Genauso ist zwei minus I hoch drei gleich zwei minus elf I.
+
+Die Formel addiert die beiden Kubikwurzeln. Zwei plus I plus zwei minus I: Die I heben sich auf, und es bleibt vier. Genau die Lösung, die man sofort gesehen hat. Der Weg führte durch das Unmögliche, aber er kam bei einer ganz gewöhnlichen Zahl an.
+
+So entstehen die komplexen Zahlen: A plus B I, mit reellen Zahlen A und B. A heißt Realteil, B heißt Imaginärteil. Vorsicht: Der Imaginärteil ist die reelle Zahl B, ohne das I. Addiert wird Teil für Teil. Multipliziert wird durch Ausmultiplizieren, und jedes I Quadrat wird zu minus eins.
+
+Und die beiden anderen Schnittpunkte? Auch sie stecken in Bombellis Formel. Wie, siehst du im fünften Video.
+
+Mit I rechnet man wie gewohnt und ersetzt I Quadrat durch minus eins. Der Umweg über das Unmögliche führt zu ganz reellen Lösungen.

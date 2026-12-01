@@ -1,0 +1,9 @@
+Betrag von x durch x springt bei null. Einen Grenzwert gibt es dort nicht. Trotzdem kann man genau sagen, was passiert, wenn man nur von einer Seite kommt. Von rechts sind alle Werte eins, von links alle minus eins. Das sind zwei einseitige Grenzwerte. Der gewöhnliche Grenzwert existiert genau dann, wenn beide existieren und gleich sind.
+
+Bei eins durch x ist es noch extremer. Kommt x von rechts, wachsen die Werte über jede Schranke: zehn bei null Komma eins, tausend bei null Komma null null eins. Man schreibt: Der Grenzwert von rechts ist plus unendlich. Das ist keine Zahl, sondern eine Abkürzung. Zu jeder Höhe, die der Gegner nennt, gibt es einen Streifen rechts von null, auf dem der Graph darüber liegt. Von links fallen die Werte unter jede Schranke. Bei eins durch x Quadrat zeigen dagegen beide Seiten nach oben, denn ein Quadrat ist nie negativ. Welches Vorzeichen herauskommt, verrät eine Zahl knapp neben der Stelle.
+
+Jetzt läuft x nach rechts ins Unendliche. Nimm x Quadrat plus x, geteilt durch x Quadrat plus eins. Teilt man oben und unten durch x Quadrat, bleibt eins übrig. Der Graph nähert sich der Geraden y gleich eins. Das ist das Schlauchspiel aus der Folgen-Lektion, nur dass x jetzt jede reelle Zahl sein darf: Zu jedem Epsilon gibt es eine Schranke, ab der der Graph im Schlauch bleibt.
+
+Oft hört man: Ein Graph berührt seine Asymptote nie. Rechne nach: Bei x gleich eins ist der Funktionswert genau eins. Der Graph schneidet die Asymptote, steigt darüber und nähert sich ihr dann von oben. Sinus x durch x geht gegen null und schneidet die x-Achse sogar unendlich oft. Eine Asymptote beschreibt das Ende, kein Verbot.
+
+Von links und von rechts kann Verschiedenes passieren, deshalb schaut man getrennt hin. Unendlich als Grenzwert heißt: über jede Schranke. Und eine Asymptote sagt nur, wohin der Graph am Ende geht.

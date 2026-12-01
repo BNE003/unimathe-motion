@@ -1,0 +1,13 @@
+Die Parabel X Quadrat plus zwei X plus fünf schwebt über der X-Achse. Sie hat keine reelle Nullstelle. Die Lösungsformel liefert minus eins plus oder minus die Wurzel aus minus vier. In den komplexen Zahlen ist das kein Hindernis: Die Wurzel aus minus vier ist zwei I. Die Nullstellen sind minus eins plus zwei I und minus eins minus zwei I.
+
+Die beiden liegen spiegelbildlich zur reellen Achse. Das ist kein Zufall. Hat ein Polynom reelle Koeffizienten, ändert das Spiegeln nichts an ihnen. Ist Z eine Nullstelle, dann auch Z quer.
+
+Jetzt die große Frage: Hat jedes Polynom eine komplexe Nullstelle? Carl Friedrich Gauß hat das bewiesen, und die Idee zeigt ein Bild. Nimm das Polynom Z hoch drei plus Z Quadrat plus drei Z minus fünf. Lass Z auf einem Kreis um die Null laufen und zeichne, wohin das Polynom den Punkt schickt. Bei einem winzigen Kreis bleibt das Bild in der Nähe von minus fünf, dem Wert bei null. Es umrundet die Null nicht. Bei einem großen Kreis überwiegt Z hoch drei. Das Bild läuft dreimal um die Null herum, denn hoch drei verdreifacht den Winkel.
+
+Lässt man den Kreis langsam wachsen, verformt sich das Bild ohne Sprung. Aus keiner Umrundung werden drei. Dazwischen muss die Kurve über die Null gleiten. In diesem Moment trifft ein Punkt des Kreises genau auf null. Dort liegt eine Nullstelle, hier bei Z gleich eins.
+
+Ist eine Nullstelle gefunden, spaltet man sie mit Polynomdivision ab, wie in der Lektion Ringe. Übrig bleibt Z Quadrat plus zwei Z plus fünf, das Polynom vom Anfang, mit seinen beiden Nullstellen. So zerfällt jedes Polynom vom Grad N in N Linearfaktoren. Das ist der Fundamentalsatz der Algebra.
+
+Erinnerst du dich an die Drehung um neunzig Grad aus der Lektion Eigenwerte? Sie hatte keinen reellen Eigenvektor, denn für den Eigenwert müsste Lambda Quadrat gleich minus eins sein. In den komplexen Zahlen hat sie die Eigenwerte I und minus I. Der Eigenwert I ist die Vierteldrehung selbst.
+
+In den komplexen Zahlen hat jedes Polynom eine Nullstelle. Darum zerfällt es vollständig in Linearfaktoren.

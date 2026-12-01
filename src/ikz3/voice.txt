@@ -1,0 +1,13 @@
+Spiegle die Zahl eins plus zwei I an der waagerechten Achse. Es entsteht eins minus zwei I, die konjugierte Zahl, geschrieben mit einem Strich darüber. Der Realteil bleibt, der Imaginärteil wechselt das Vorzeichen.
+
+Zahl und Spiegelbild ergänzen sich. Ihre Summe ist zwei, die Imaginärteile heben sich auf. Und ihr Produkt? Eins plus zwei I mal eins minus zwei I ist eins minus vier I Quadrat, also fünf. Auch das Produkt ist reell. Allgemein ergibt A plus B I mal A minus B I genau A Quadrat plus B Quadrat. Das ist Pythagoras: das Quadrat des Abstands von der Null. Dieser Abstand heißt Betrag. Bei drei plus vier I ist er fünf.
+
+Ein häufiger Fehler ist, den Betrag zum Quadrat mit Z Quadrat zu verwechseln. Z Quadrat ist hier minus drei plus vier I. Es hat ebenfalls die Länge fünf, zeigt aber in eine ganz andere Richtung. Z mal Z quer landet dagegen immer auf der positiven reellen Achse.
+
+Mit dem Betrag misst man auch Abstände. Der Betrag von Z minus W ist der Abstand der Punkte Z und W. Alle Punkte mit dem Abstand zwei von der Eins bilden einen Kreis.
+
+Jetzt das Teilen. Im letzten Video war zwei plus drei I mal eins minus I gleich fünf plus I. Was ist also fünf plus I geteilt durch eins minus I? Das Rezept kennst du aus der Lektion Körper: Man erweitert mit dem Spiegelbild des Nenners, hier eins plus I. Unten steht dann eins minus I mal eins plus I, also zwei, eine reelle Zahl. Oben steht fünf plus I mal eins plus I, also vier plus sechs I. Geteilt durch zwei ergibt das zwei plus drei I. Genau die Zahl, mit der wir angefangen haben.
+
+Geometrisch nimmt der Bruch die Multiplikation zurück. Mal eins minus I hatte den Pfeil gedreht und gestreckt. Mal eins plus I dreht ihn zurück, streckt ihn aber noch einmal. Das Teilen durch zwei nimmt beide Streckungen zurück. Allgemein ist eins durch Z gleich Z quer durch den Betrag von Z zum Quadrat. Das gibt es für jedes Z außer null.
+
+Mit dem Spiegelbild wird jede komplexe Zahl reell: Z mal Z quer ist der Betrag zum Quadrat. Darum kann man durch alles außer null teilen.

@@ -135,6 +135,8 @@ import {VideoIKZ1} from './ikz1/Video';
 import {TOTAL as TOTAL_IKZ1} from './ikz1/timeline';
 import {VideoIKZ2} from './ikz2/Video';
 import {TOTAL as TOTAL_IKZ2} from './ikz2/timeline';
+import {VideoIKZ3} from './ikz3/Video';
+import {TOTAL as TOTAL_IKZ3} from './ikz3/timeline';
 
 const base = {component: Video, durationInFrames: Math.round(TOTAL * FPS), fps: FPS, width: W, height: H};
 
@@ -210,6 +212,7 @@ export const Root: React.FC = () => (
     <Composition id="InApp-KO-V0" component={VideoIKO0} durationInFrames={Math.round(TOTAL_IKO0 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-KZ-V1" component={VideoIKZ1} durationInFrames={Math.round(TOTAL_IKZ1 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-KZ-V2" component={VideoIKZ2} durationInFrames={Math.round(TOTAL_IKZ2 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
+    <Composition id="InApp-KZ-V3" component={VideoIKZ3} durationInFrames={Math.round(TOTAL_IKZ3 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-Styleguide" component={Styleguide} durationInFrames={60} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="Eigenvektoren" {...base} defaultProps={{music: true, voice: true} as VideoProps} />
     <Composition id="Eigenvektoren-ohneMusik" {...base} defaultProps={{music: false, voice: true} as VideoProps} />

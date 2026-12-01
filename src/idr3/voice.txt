@@ -1,0 +1,9 @@
+Fahr mit einem Steigungsmesser den Graphen von x hoch drei minus drei x entlang und lies an jeder Stelle die Steigung ab. Links ist sie stark positiv, bei minus eins null, dazwischen negativ, bei eins wieder null, danach positiv. Trägt man diese Steigungen über x ab, entsteht der Graph der Ableitung, die Parabel drei x Quadrat minus drei. Wo die Ableitung positiv ist, steigt die Funktion, wo sie negativ ist, fällt sie.
+
+An den Nullstellen der Ableitung liegt eine waagerechte Tangente. Bei minus eins wechselt die Ableitung von plus nach minus: ein Hochpunkt. Bei eins von minus nach plus: ein Tiefpunkt. Aber eine waagerechte Tangente allein reicht nicht. x hoch drei hat bei null die Steigung null und steigt trotzdem weiter. Die Ableitung drei x Quadrat berührt die Null nur und bleibt positiv. Ohne Vorzeichenwechsel kein Extremum.
+
+Die zweite Ableitung misst, wie sich die Steigung ändert. Stell dir vor, du fährst den Graphen mit dem Fahrrad von links nach rechts ab. Wo die zweite Ableitung negativ ist, lenkst du nach rechts, der Graph ist ein Dach. Wo sie positiv ist, lenkst du nach links, der Graph ist eine Schale. Bei x hoch drei minus drei x ist die zweite Ableitung sechs x. Links von null fährst du eine Rechtskurve, rechts davon eine Linkskurve. Im Ursprung fährst du kurz geradeaus: ein Wendepunkt.
+
+Auch hier reicht null allein nicht. x hoch vier hat bei null die zweite Ableitung null, ist aber überall eine Linkskurve, ohne Wendepunkt.
+
+Die erste Ableitung sagt, ob der Graph steigt oder fällt, die zweite, wie er sich biegt. Entscheidend ist immer der Vorzeichenwechsel.

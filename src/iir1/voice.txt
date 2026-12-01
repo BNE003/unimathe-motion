@@ -1,0 +1,9 @@
+Ein Auto fährt zehn Sekunden lang mit zwanzig Metern pro Sekunde. Das sind zweihundert Meter, die Fläche eines Rechtecks unter dem Graphen der Geschwindigkeit. Wächst die Geschwindigkeit gleichmäßig von null auf zwanzig, ist es ein Dreieck: hundert Meter. Aber was, wenn der Graph gekrümmt ist?
+
+Zerlege die Zeit in kurze Stücke. In jedem Stück ändert sich die Geschwindigkeit kaum, also ist die Strecke fast Geschwindigkeit mal Dauer, ein schmales Rechteck. Probiere es an x Quadrat zwischen null und zwei. Mit vier Streifen, gemessen am linken Rand, liegen alle Rechtecke unter der Kurve. Ihre Summe ist eins Komma sieben fünf. Mit acht Streifen zwei Komma eins neun, mit sechzehn zwei Komma vier zwei. Misst man am rechten Rand, ragen die Rechtecke über die Kurve: drei Komma sieben fünf bei vier Streifen, drei Komma eins neun bei acht.
+
+Die wahre Fläche liegt dazwischen. Wie groß ist die Lücke? Schiebt man alle überstehenden Kästchen zur Seite, stapeln sie sich zu einer einzigen Säule. Sie ist so breit wie ein Streifen und vier hoch, von f von null bis f von zwei. Halbiert man die Breite, halbiert sich die Lücke. Untersumme und Obersumme werden eingeklemmt und treffen sich bei acht Drittel, ungefähr zwei Komma sechs sieben.
+
+Dieser Grenzwert ist das Integral. Das Zeichen ist ein langgezogenes S für Summe, und d x erinnert an die Breite der Streifen, die gegen null geht.
+
+Das Integral ist kein neues Ding, sondern der Grenzwert von Streifensummen.

@@ -1,0 +1,13 @@
+Mal zwei streckt die Zahlengerade, mal minus eins dreht sie einmal halb herum. Und mal I? Zweimal mal I ist mal I Quadrat, also mal minus eins, eine halbe Drehung. Mal I ist darum eine Vierteldrehung. Die Eins landet nicht links oder rechts, sondern senkrecht über der Null. Dort liegt I.
+
+So wird aus der Zahlengeraden eine Ebene. Die Zahl A plus B I ist der Punkt mit den Koordinaten A und B. Waagerecht liegen die reellen Zahlen, senkrecht die Vielfachen von I. Diese Ebene heißt Gaußsche Zahlenebene.
+
+Addieren heißt verschieben. Zwei plus I plus eins plus zwei I ist drei plus drei I. Man hängt den zweiten Pfeil an die Spitze des ersten, wie bei Vektoren.
+
+Mal I dreht dagegen die ganze Ebene um die Null. Aus zwei plus I wird zwei I plus I Quadrat, also minus eins plus zwei I. Der Punkt zwei, eins landet auf minus eins, zwei. Jeder Punkt wandert eine Vierteldrehung weiter, gegen den Uhrzeigersinn.
+
+Dreht man immer weiter, entsteht ein Quadrat: eins, I, minus eins, minus I, und nach vier Schritten wieder eins. Die Potenzen von I laufen auf einer Uhr mit vier Stunden. Für I hoch zweitausendsechsundzwanzig zählt nur der Rest beim Teilen durch vier. Der Rest ist zwei, also ist das Ergebnis minus eins. Und eins durch I ist der Schritt zurück, also minus I.
+
+Was macht ein allgemeines Produkt? Nimm zwei plus drei I mal eins minus I. Ausmultipliziert ist das einmal der Pfeil zwei plus drei I, minus I mal denselben Pfeil. Das Zweite ist seine Vierteldrehung, umgekehrt. Zusammen ergibt das fünf plus I. Jedes Produkt mischt einen Pfeil mit seiner Vierteldrehung. Heraus kommt der alte Pfeil, gedreht und gestreckt. Wie genau, zeigt das vierte Video.
+
+Mal I ist eine Vierteldrehung. Darum ist I Quadrat gleich minus eins: Zwei Vierteldrehungen sind eine halbe.

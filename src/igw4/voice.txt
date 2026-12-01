@@ -1,0 +1,9 @@
+Setzt man in x Quadrat minus vier, geteilt durch x minus zwei, die Zwei ein, steht null durch null da. Viele schließen daraus: kein Grenzwert. Oder sie schreiben: null durch null ist eins. Beides ist falsch. Schau dir drei einfache Brüche bei null an: x durch x, x Quadrat durch x und x durch x Quadrat. Alle drei sind vom Typ null durch null. Der erste strebt gegen eins, der zweite gegen null, der dritte von rechts gegen unendlich. Es kommt darauf an, wer schneller verschwindet, Zähler oder Nenner. Null durch null ist kein Ergebnis, sondern ein Auftrag.
+
+Erstes Werkzeug: kürzen. Zähler und Nenner werden bei zwei null. Aus der Lektion Ringe weißt du: Dann enthalten beide den Faktor x minus zwei. x Quadrat minus vier ist x minus zwei mal x plus zwei. Nach dem Kürzen bleibt x plus zwei, und das strebt gegen vier. Kürzen ist erlaubt, weil der Grenzwert die Stelle zwei gar nicht anschaut. Überall sonst ist x minus zwei durch x minus zwei einfach eins.
+
+Zweites Werkzeug: erweitern. Wurzel aus eins plus x, minus eins, geteilt durch x. Hier lässt sich nichts ausklammern. Erweitere mit der Summe, Wurzel aus eins plus x plus eins. Nach der dritten binomischen Formel steht im Zähler nur noch x, und das kürzt sich. Übrig bleibt eins durch Wurzel aus eins plus x plus eins, und das strebt gegen ein halb. Der Zähler verschwindet also halb so schnell wie x.
+
+Drittes Werkzeug: einklemmen. x mal Sinus von eins durch x. Sinus von eins durch x hat bei null keinen Grenzwert, er schwingt immer schneller. Aber er bleibt zwischen minus eins und eins. Mal x liegt der Graph deshalb zwischen minus Betrag von x und Betrag von x. Dieser Trichter zieht sich bei null auf einen Punkt zusammen, und die Schwingung muss mit. Der Grenzwert ist null. Den Produktsatz darf man hier nicht benutzen, weil einer der Faktoren keinen Grenzwert hat.
+
+Null durch null heißt: Finde heraus, wer schneller verschwindet. Kürzen, erweitern oder einklemmen, und erst dann einsetzen.

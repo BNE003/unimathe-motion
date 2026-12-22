@@ -1,0 +1,33 @@
+Für diese Mathe-eins-Klausuraufgabe müsstest du normalerweise dreimal partiell integrieren. Mit diesem Trick reicht eine einzige Tabelle.
+
+Das Ganze nennt sich D-I-Methode. D steht für Differenzieren und I für Integrieren.
+
+Das Polynom schreiben wir nach links und die Exponentialfunktion nach rechts.
+
+Auf der linken Seite leiten wir jetzt einfach so lange ab, bis wir bei null angekommen sind.
+
+Aus X hoch drei wird drei X Quadrat, dann sechs X, dann sechs und schließlich null.
+
+Auf der rechten Seite machen wir genau das Gegenteil. Wir integrieren immer wieder.
+
+Die Stammfunktion von E hoch zwei X ist ein Halb E hoch zwei X.
+
+Und weil wir bei jeder weiteren Integration wieder durch zwei teilen, entstehen ein Viertel, ein Achtel und schließlich ein Sechzehntel.
+
+Jetzt starten wir links mit einem Plus und wechseln in jeder Zeile das Vorzeichen.
+
+Und jetzt kommt der eigentliche Trick. Wir multiplizieren einfach diagonal nach rechts unten und übernehmen das jeweilige Vorzeichen.
+
+Also X hoch drei mal ein Halb E hoch zwei X.
+
+Minus drei X Quadrat mal ein Viertel E hoch zwei X.
+
+Plus sechs X mal ein Achtel E hoch zwei X.
+
+Und minus sechs mal ein Sechzehntel E hoch zwei X.
+
+Jetzt nur noch kürzen, E hoch zwei X ausklammern und die Integrationskonstante ergänzen.
+
+Und schon haben wir dreimal partiell integriert, ohne einmal die lange Formel hinschreiben zu müssen.
+
+UniMathe im App- und Play Store – für deine nächste Matheklausur.

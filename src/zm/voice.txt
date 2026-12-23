@@ -1,0 +1,29 @@
+Für diese Mathe-zwei-Klausuraufgabe würdest du normalerweise ein ganzes Gleichungssystem lösen. Dabei reicht es, wenn du einfach einen Teil des Bruchs zuhältst.
+
+Als Erstes zerlegen wir den Nenner in seine Linearfaktoren.
+
+Dafür suchen wir zwei Zahlen, die miteinander multipliziert zwei und addiert drei ergeben. Das sind eins und zwei.
+
+Jetzt zerlegen wir den Bruch in zwei einfachere Brüche mit den unbekannten Koeffizienten A und B.
+
+Und genau diese beiden Zahlen bestimmen wir jetzt mit der sogenannten Zuhaltemethode.
+
+Um A zu bestimmen, halten wir im ursprünglichen Bruch einfach den Faktor X plus eins zu.
+
+Jetzt setzen wir genau den Wert ein, bei dem dieser Faktor null wird. Also minus eins.
+
+Damit erhalten wir minus drei plus fünf, geteilt durch minus eins plus zwei. Und das ergibt zwei.
+
+Für B machen wir genau das Gleiche. Diesmal halten wir X plus zwei zu.
+
+Die zugehörige Nullstelle ist minus zwei.
+
+Wir setzen ein und erhalten minus eins geteilt durch minus eins. Also eins.
+
+Aber warum funktioniert das überhaupt? Multiplizieren wir die Gleichung mit dem gemeinsamen Nenner, sehen wir sofort, dass beim Einsetzen der Nullstelle jeweils ein ganzer Term wegfällt.
+
+Jetzt müssen wir nur noch die beiden einfachen Brüche integrieren. Und dafür brauchen wir jeweils nur den natürlichen Logarithmus.
+
+Integrationskonstante ergänzen und fertig.
+
+UniMathe im App- und Play Store – für deine nächste Matheklausur.

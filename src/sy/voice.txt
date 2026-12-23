@@ -1,0 +1,31 @@
+Du sitzt in deiner Mathe-Klausur und hast noch dreißig Sekunden für dieses Integral. Welche Antwort kreuzt du an?
+
+Das Integral sieht ziemlich unangenehm aus. Aber du brauchst dafür keine einzige Stammfunktion.
+
+Schauen wir uns stattdessen einmal an, wie diese Funktion aussieht.
+
+Diese blaue Fläche ist genau das Integral, das wir berechnen wollen.
+
+Und jetzt machen wir etwas Interessantes. Wir ersetzen jedes X durch eins minus X.
+
+Geometrisch bedeutet das, dass wir die Funktion an der Mitte des Intervalls spiegeln.
+
+Durch die Spiegelung verändert sich der Flächeninhalt natürlich nicht.
+
+Aber schau mal, was passiert, wenn wir die beiden Funktionswerte an jeder Stelle addieren.
+
+Egal, welchen Wert wir für X einsetzen, zusammen ergeben sie immer genau eins.
+
+Und auch rechnerisch lässt sich das ganz einfach zeigen.
+
+Wenn wir beide Brüche addieren, erhalten wir im Zähler exakt dasselbe wie im Nenner.
+
+Und damit ist der gesamte Ausdruck gleich eins.
+
+Wir haben also zweimal dieselbe Fläche. Und zusammen ergeben sie ein Quadrat mit dem Flächeninhalt eins.
+
+Eine einzelne Fläche muss deshalb genau ein Halb groß sein.
+
+Und das Verrückte ist, selbst wenn wir aus der Fünf eine Hundert machen, bleibt das Ergebnis genau dasselbe.
+
+UniMathe im App- und Play Store – für deine nächste Matheklausur.

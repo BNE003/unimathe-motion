@@ -1,0 +1,35 @@
+Für diese Mathe-eins-Klausuraufgabe müsstest du normalerweise ein Polynom dritten Grades lösen. Aber wenn du genau hinschaust, kannst du den ersten Eigenwert direkt ablesen.
+
+Schau dir einmal die einzelnen Zeilen dieser Matrix an.
+
+Vier plus eins plus eins ergibt sechs.
+
+Eins plus drei plus zwei ergibt ebenfalls sechs.
+
+Und auch die letzte Zeile ergibt sechs.
+
+Und jetzt kommt der Trick. Wenn alle Zeilensummen einer Matrix gleich sind, dann ist genau diese Summe ein Eigenwert.
+
+Warum? Multiplizieren wir die Matrix mit einem Vektor aus lauter Einsen, erhalten wir genau denselben Vektor, nur mit sechs multipliziert. Und das ist genau die Definition eines Eigenvektors zum Eigenwert sechs.
+
+Aber wie finden wir jetzt die beiden anderen Eigenwerte? Dafür nutzen wir zwei weitere Eigenschaften.
+
+Die Summe aller Eigenwerte entspricht der Spur der Matrix. Also der Summe ihrer Hauptdiagonale.
+
+Vier plus drei plus drei ergibt zehn. Da wir einen Eigenwert bereits kennen, müssen die beiden anderen zusammen vier ergeben.
+
+Die zweite Eigenschaft ist, dass das Produkt aller Eigenwerte der Determinante entspricht.
+
+Und die berechnen wir mit der Regel von Sarrus.
+
+Wir multiplizieren die drei absteigenden Diagonalen und addieren die Ergebnisse. Anschließend ziehen wir die Produkte der drei aufsteigenden Diagonalen ab.
+
+Damit erhalten wir achtzehn.
+
+Und jetzt bist du dran. Welche beiden Zahlen ergeben addiert vier und multipliziert drei?
+
+Genau. Eins und drei.
+
+Und damit haben wir alle drei Eigenwerte bestimmt, ohne das charakteristische Polynom aufstellen zu müssen.
+
+UniMathe im App- und Play Store – für deine nächste Matheklausur.

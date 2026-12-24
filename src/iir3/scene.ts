@@ -32,7 +32,7 @@ const phaseGrow = (ctx: Ctx, t: number) => {
   label(ctx, [gp(G1, X, 0)[0] - 16, gp(G1, 0, f1(X) / 2)[1]], 'f(x)', {size: 28, color: YEL, alpha: aR, weight: 800, mono: true, align: 'right'});
   bound(ctx, G1, X, 0, f1(X), {alpha: a * prog(t, T.schieb, 0.6), name: 'x'});
   meter(ctx, [1100, 270], 'A(x)', fmt(A1(X), 2), {alpha: a * prog(t, T.flfn, 0.6), w: 230, size: 36});
-  meter(ctx, [1420, 270], 'Zuwachs / h', fmt((A1(X + h) - A1(X)) / h, 2), {alpha: aR * prog(t, T.zuw, 0.6), color: LAV, w: 260, size: 36});
+  meter(ctx, [1420, 270], 'increase / h', fmt((A1(X + h) - A1(X)) / h, 2), {alpha: aR * prog(t, T.zuw, 0.6), color: LAV, w: 260, size: 36});
   meter(ctx, [1720, 270], 'f(x)', fmt(f1(X), 2), {alpha: aR * prog(t, T.zuw, 0.6), color: SKY, w: 230, size: 36, glow: bump(t, T.abl, 1.2)});
 };
 
@@ -55,10 +55,10 @@ const phaseCos = (ctx: Ctx, t: number) => {
   const aT = a * prog(t, T.kein, 0.6);
   const d = 0.45;
   linePx(ctx, gp(GB, X - d, Math.sin(X) - d * Math.cos(X)), gp(GB, X + d, Math.sin(X) + d * Math.cos(X)), {color: LAV, alpha: aT, width: 4});
-  label(ctx, [1360, 590], 'Steigung unten = Höhe oben', {size: 28, color: LAV, alpha: aT, weight: 800});
+  label(ctx, [1360, 590], 'slope below = height above', {size: 28, color: LAV, alpha: aT, weight: 800});
   const aM = a * prog(t, T.pihalb, 0.6);
   linePx(ctx, gp(GT, P / 2, 1.15), gp(GB, P / 2, 0), {color: MIST, alpha: aM * 0.6, width: 2, dash: [8, 8]});
-  label(ctx, gp(GB, P / 2, 1.18), 'Maximum 1', {size: 26, color: YEL, alpha: aM, weight: 800});
+  label(ctx, gp(GB, P / 2, 1.18), 'maximum 1', {size: 26, color: YEL, alpha: aM, weight: 800});
   label(ctx, gp(GB, 2.75, 0.95), 'A(x) = sin x', {size: 30, color: YEL, alpha: a * prog(t, T.diese, 0.6), weight: 800, mono: true});
 };
 
@@ -76,8 +76,8 @@ const phaseC = (ctx: Ctx, t: number) => {
     linePx(ctx, gp(G3, 0, F(0, c)), gp(G3, 2 - 0.12 * i, F(0, c)), {color: MIST, alpha: aD * 0.6, width: 2, dash: [6, 6]});
     span(ctx, gp(G3, 2 - 0.12 * i, F(0, c)), gp(G3, 2 - 0.12 * i, F(2, c)), {alpha: aD, color: YEL});
   });
-  label(ctx, gp(G3, 1.45, 3.9), 'immer 8/3', {size: 30, color: YEL, alpha: a * prog(t, T.diff + 1.8, 0.6), weight: 800});
-  label(ctx, [1300, 960], 'F(2) − F(0): Die Konstante hebt sich weg.', {size: 28, color: YEL, alpha: a * prog(t, T.also, 0.6), weight: 800});
+  label(ctx, gp(G3, 1.45, 3.9), 'always 8/3', {size: 30, color: YEL, alpha: a * prog(t, T.diff + 1.8, 0.6), weight: 800});
+  label(ctx, [1300, 960], 'F(2) − F(0): the constant cancels.', {size: 28, color: YEL, alpha: a * prog(t, T.also, 0.6), weight: 800});
 };
 
 /* ---------- Akt 4: e^(−x²) ---------- */
@@ -90,8 +90,8 @@ const phaseGauss = (ctx: Ctx, t: number) => {
   fgraph(ctx, G4, gauss, -2.5, 2.5, {alpha: a, draw: prog(t, T.eine, 1.2)});
   fgraph(ctx, G4, AG, -2.5, 2.5, {alpha: a * prog(t, T.eine + 1.4, 0.6), color: YEL, width: 4.5, draw: prog(t, T.eine + 1.4, 2.0), N: 160});
   label(ctx, gp(G4, -1.3, 0.55), 'e^(−x²)', {size: 28, color: SKY, alpha: a, weight: 800, mono: true});
-  label(ctx, gp(G4, 1.75, 1.08), 'Flächenfunktion', {size: 28, color: YEL, alpha: a * prog(t, T.eine + 2.4, 0.6), weight: 800});
-  label(ctx, [1380, 960], 'Stammfunktion: ja.  Formel: nein.', {size: 30, color: KOR, alpha: a * prog(t, T.bei, 0.6), weight: 800});
+  label(ctx, gp(G4, 1.75, 1.08), 'area function', {size: 28, color: YEL, alpha: a * prog(t, T.eine + 2.4, 0.6), weight: 800});
+  label(ctx, [1380, 960], 'antiderivative: yes.  formula: no.', {size: 30, color: KOR, alpha: a * prog(t, T.bei, 0.6), weight: 800});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

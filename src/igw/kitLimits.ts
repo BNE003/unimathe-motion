@@ -41,7 +41,7 @@ export const axes = (
     const q = gp(G, xAt, yr[1]);
     label(ctx, [q[0] + 26, q[1] + 6], yName, {size: size + 4, color: CHALK, alpha, italic: true, weight: 600, align: 'left'});
   }
-  const txt = (v: number) => (v < 0 ? '−' : '') + String(Math.abs(v)).replace('.', ',');
+  const txt = (v: number) => (v < 0 ? '−' : '') + String(Math.abs(v));
   xt.forEach((t) => {
     const {v, s} = typeof t === 'number' ? {v: t, s: txt(t)} : t;
     const q = gp(G, v, y0);

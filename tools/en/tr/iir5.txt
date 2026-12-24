@@ -1,0 +1,40 @@
+For products, there is no simple rule. The integral of x times x between zero and one is one third. But the product of the two integrals of x is one quarter. As with differentiating, you need a rule of its own, and it comes from the same picture: the rectangle.
+
+Draw the curve logarithm of x between one and E. The rectangle up to the corner E, one has area E. The curve divides it into two parts: the area under the curve, which we want, and the area to the left of it. The left one is easy. Seen from the y axis, the curve is the exponential function, and its area between zero and one is E minus one. For the area we want, E minus E minus one is left, so exactly one.
+
+This is integration by parts: the integral of u times v prime is u times v minus the integral of u prime times v. Rectangle minus the other area. With u equal to the logarithm and v equal to x, you get x logarithm x minus x plus C.
+
+The art lies in the choice. For the integral of x times E to the x, you differentiate x. It becomes one and disappears, and x minus one times E to the x is left. The other way round, you get x squared over two times E to the x, and the new integral is harder than the old one. The rule: u should become simpler when differentiated, v prime has to be something you can integrate.
+
+Sometimes the original integral comes back, for E to the x times sine x after two steps. That is not a circle, but an equation that you solve for the integral.
+
+Integration by parts is the product rule backwards: rectangle minus the other area.
+===
+the rectangle. | minus x plus C. | you can integrate. | For products, there | The integral of x times x | But the product of the | As with differentiating | Draw the curve | The rectangle up | The curve divides | The left one is | Seen from the y axis | For the area we | This is integration | Rectangle minus the other | With u equal | The art lies | For the integral of x times E | It becomes one | The other way round | The rule: u | Sometimes the original | That is not a circle | Integration by parts is the
+===
+V0=No product rule
+V1=The rectangle
+V2=Integration by parts
+V3=The choice
+V4=A circle?
+V5=You need a rule of its own, from the same picture:
+V6=the rectangle.
+V7=The rectangle e × 1, divided by the curve ln x.
+V8=Rectangle minus the other area.
+V9=For ∫ x eˣ dx: what do you differentiate?
+V10=u becomes
+V11=simpler
+V12=when differentiated, v′ can be integrated.
+V13=x becomes 1 and disappears.
+V14=The new integral is harder than the old one.
+V15=If the integral comes back,
+V16=that is an equation.
+V17=Integration by parts is the product rule backwards:
+V19=Integral calculus · Chapter 5
+V20=The rectangle backwards
+V22=in one picture.
+V23=By parts
+s1=rectangle: area e
+s2=[x · ln x] from 1 to e = e
+s6=u should become simpler when differentiated.
+s7=not a circle, but an equation

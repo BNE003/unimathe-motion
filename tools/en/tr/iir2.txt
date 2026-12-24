@@ -1,0 +1,42 @@
+A lift goes up and back down again. Its velocity is a sine curve: first positive, then negative. The strips below the axis have negative height, and the integral counts them as negative. From zero to pi, you get two, from pi to two pi minus two. Over the whole ride zero. That is not a wrong answer, but the displacement: the lift is back at the bottom. It has travelled four, the integral of the absolute value.
+
+If you are looking for an area to colour in, you therefore first have to find the zeros, integrate piece by piece and add the absolute values. The integral itself is a signed area.
+
+Now a different question: how high is the sine on average? Imagine the area under one arch as water in an aquarium. Let it settle. The hill in the middle fills up the edges, and what remains is a rectangle with the same area. Its height is the mean value: two over pi, approximately zero point six four. Because the sine is continuous, it reaches this height somewhere, like the speedometer in differential calculus.
+
+The same picture gives estimates. E to the minus x squared always lies between E to the minus one and one for x between zero and one. So the integral lies between zero point three seven and one. You can't calculate it with a formula, it is approximately zero point seven four seven.
+
+The integral counts every strip with its sign. Divided by the width, it gives the mean value.
+===
+of the absolute value. | in differential calculus. | seven four seven. | A lift goes up | Its velocity is | The strips below | From zero to pi | from pi to | Over the whole | That is not a | It has travelled | If you are looking | The integral itself | Now a different | Imagine the area | Let it settle | The hill in | Its height is | Because the sine | The same picture gives | E to the minus x | So the integral | You can't calculate | The integral counts every
+===
+V0=A lift
+V1=Area to colour in
+V2=The mean value
+V3=Estimating
+V4=First up, then down.
+V5=That is
+V6=the displacement.
+V7=\int_0^{2\pi} |\sin t|\,dt = \cM{4} \;\;\text{(travelled)}
+V8=Area to colour in: find zeros, integrate piece by piece, add absolute values.
+V9=The integral is a
+V10=signed area.
+V11=The area settles like water: the hill fills up the edges.
+V12=Continuous: the sine
+V13=reaches this height
+V14=somewhere.
+V15=e^{-1} \le e^{-x^2} \le 1 \quad \text{on } [0, 1]
+V16=No formula, but approximately 0.747.
+V17=The integral counts every strip
+V18=with its sign.
+V19=Divided by the width, it gives the mean value.
+V20=Integral calculus · Chapter 2
+V21=Signed area
+V22=What lies below the axis
+V23=counts as negative.
+V24=Sign
+s0=bottom
+s1=integral
+s2=travelled
+s3=zeros  →  piece by piece  →  absolute values
+s5=area 2

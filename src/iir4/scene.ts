@@ -26,7 +26,7 @@ const phaseChain = (ctx: Ctx, t: number) => {
   fgraph(ctx, G0, g0, 0, 2.1, {alpha: aF, draw: prog(t, T.kette + 3.0, 1.4), N: 300});
   label(ctx, gp(G0, 0.62, 1.55), '2x · cos(x²)', {size: 26, color: SKY, alpha: aF, weight: 800, mono: true});
   point(ctx, gp(G0, X, Math.sin(X * X)), {alpha: a * life(t, T.rueck + 0.4, T.aber, 0.4, 0.4), r: 9});
-  label(ctx, [1380, 960], 'Fläche unter 2x · cos(x²) = sin(x²)', {size: 28, color: YEL, alpha: a * prog(t, T.rueck + 4.0, 0.6), weight: 800});
+  label(ctx, [1380, 960], 'area under 2x · cos(x²) = sin(x²)', {size: 28, color: YEL, alpha: a * prog(t, T.rueck + 4.0, 0.6), weight: 800});
 };
 
 /* ---------- Akt 2 und 3: zwei Achsen ---------- */
@@ -67,17 +67,17 @@ const phaseAxes = (ctx: Ctx, t: number) => {
     const k = prog(t, at, 2.2);
     polyPx(ctx, stripPoly(s, 0), {alpha: aS * 0.55, color: LAV, fill: 0.45, stroke: 0.8, width: 2});
     polyPx(ctx, stripPoly(s, k), {alpha: aS, color: LAV, fill: 0.7, stroke: 1, width: 2.5});
-    const area3 = stripArea(s).toFixed(3).replace('.', ',');
+    const area3 = stripArea(s).toFixed(3);
     const aA = a * dim * prog(t, T.links + 1.0 + 0.4 * i, 0.6);
     label(ctx, [gp(GX, (s[0] + s[1]) / 2, 0)[0], gp(GX, 0, fx(s[1]))[1] - 26], area3, {size: 24, color: YEL, alpha: aA, weight: 800, mono: true});
     label(ctx, [gp(GU, (s[0] ** 2 + s[1] ** 2) / 2, 0)[0] + (i === 0 ? 34 : 0), gp(GU, 0, fu(s[1] ** 2))[1] - 26], area3, {size: 24, color: YEL, alpha: aA, weight: 800, mono: true});
     const aB = a * dim * prog(t, T.breite + 0.8 + 0.8 * i, 0.6);
-    label(ctx, [gp(GU, (s[0] ** 2 + s[1] ** 2) / 2, 0)[0], gp(GU, 0, 0)[1] + 62], i === 0 ? '× 0,5' : '× 1,7', {size: 26, color: LAV, alpha: aB, weight: 800, mono: true});
+    label(ctx, [gp(GU, (s[0] ** 2 + s[1] ** 2) / 2, 0)[0], gp(GU, 0, 0)[1] + 62], i === 0 ? '× 0.5' : '× 1.7', {size: 26, color: LAV, alpha: aB, weight: 800, mono: true});
   });
   const aE = a * dim * prog(t, T.das + 2.0, 0.6);
   label(ctx, gp(GX, 0.42, 2.0), 'e − 1', {size: 32, color: YEL, alpha: aE, weight: 800, mono: true});
   label(ctx, gp(GU, 0.36, 0.5), 'e − 1', {size: 32, color: YEL, alpha: aE, weight: 800, mono: true});
-  label(ctx, [1195, 300], 'gleiche Fläche', {size: 30, color: YEL, alpha: a * dim * prog(t, T.jeder, 0.6), weight: 800});
+  label(ctx, [1195, 300], 'same area', {size: 30, color: YEL, alpha: a * dim * prog(t, T.jeder, 0.6), weight: 800});
 };
 
 /* ---------- Akt 4: die Grenzen wandern ---------- */
@@ -109,8 +109,8 @@ const phaseBounds = (ctx: Ctx, t: number) => {
     point(ctx, px(UL, v * v + 1), {alpha: aA, r: 9, glow: bump(t, T.lauft + 1.0 + 0.5 * i, 0.8)});
   });
   label(ctx, [1195, (XL.y + UL.y) / 2], 'u = x² + 1', {size: 30, color: YEL, alpha: aU, weight: 800, mono: true});
-  label(ctx, [1380, 870], '∫ u³ du von 1 bis 5 = 156', {size: 34, color: MINT, alpha: a * prog(t, T.hund, 0.6), weight: 800, mono: true});
-  strike(ctx, [1380, 950], '[u⁴/4] von 0 bis 2 = 4', {alpha: a * prog(t, T.wer2, 0.6), size: 30, draw: prog(t, T.falsch, 0.8)});
+  label(ctx, [1380, 870], '∫ u³ du from 1 to 5 = 156', {size: 34, color: MINT, alpha: a * prog(t, T.hund, 0.6), weight: 800, mono: true});
+  strike(ctx, [1380, 950], '[u⁴/4] from 0 to 2 = 4', {alpha: a * prog(t, T.wer2, 0.6), size: 30, draw: prog(t, T.falsch, 0.8)});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

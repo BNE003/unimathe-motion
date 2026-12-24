@@ -1,9 +1,9 @@
-Ein Auto fährt zehn Sekunden lang mit zwanzig Metern pro Sekunde. Das sind zweihundert Meter, die Fläche eines Rechtecks unter dem Graphen der Geschwindigkeit. Wächst die Geschwindigkeit gleichmäßig von null auf zwanzig, ist es ein Dreieck: hundert Meter. Aber was, wenn der Graph gekrümmt ist?
+A car drives at twenty metres per second for ten seconds. That is two hundred metres, the area of a rectangle under the graph of the velocity. If the velocity grows steadily from zero to twenty, it is a triangle: a hundred metres. But what if the graph is curved?
 
-Zerlege die Zeit in kurze Stücke. In jedem Stück ändert sich die Geschwindigkeit kaum, also ist die Strecke fast Geschwindigkeit mal Dauer, ein schmales Rechteck. Probiere es an x Quadrat zwischen null und zwei. Mit vier Streifen, gemessen am linken Rand, liegen alle Rechtecke unter der Kurve. Ihre Summe ist eins Komma sieben fünf. Mit acht Streifen zwei Komma eins neun, mit sechzehn zwei Komma vier zwei. Misst man am rechten Rand, ragen die Rechtecke über die Kurve: drei Komma sieben fünf bei vier Streifen, drei Komma eins neun bei acht.
+Split the time into short pieces. In each piece, the velocity hardly changes, so the distance is almost velocity times duration, a narrow rectangle. Try it with x squared between zero and two. With four strips, measured at the left edge, all the rectangles lie under the curve. Their sum is one point seven five. With eight strips two point one nine, with sixteen two point four two. If you measure at the right edge, the rectangles stick out above the curve: three point seven five with four strips, three point one nine with eight.
 
-Die wahre Fläche liegt dazwischen. Wie groß ist die Lücke? Schiebt man alle überstehenden Kästchen zur Seite, stapeln sie sich zu einer einzigen Säule. Sie ist so breit wie ein Streifen und vier hoch, von f von null bis f von zwei. Halbiert man die Breite, halbiert sich die Lücke. Untersumme und Obersumme werden eingeklemmt und treffen sich bei acht Drittel, ungefähr zwei Komma sechs sieben.
+The true area lies in between. How big is the gap? If you push all the protruding boxes to the side, they stack up into a single column. It is as wide as one strip and four high, from f of zero to f of two. If you halve the width, the gap halves. The lower sum and the upper sum squeeze it in and meet at eight thirds, approximately two point six seven.
 
-Dieser Grenzwert ist das Integral. Das Zeichen ist ein langgezogenes S für Summe, und d x erinnert an die Breite der Streifen, die gegen null geht.
+This limit is the integral. The symbol is an elongated S for sum, and d x is a reminder of the width of the strips, which goes to zero.
 
-Das Integral ist kein neues Ding, sondern der Grenzwert von Streifensummen.
+The integral is not a new thing, but the limit of sums of strips.

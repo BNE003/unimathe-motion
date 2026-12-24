@@ -36,7 +36,7 @@ export const DEG = Math.PI / 180;
 // Beschriftung wie „−1 + 2i“, „3 − 2i“, „2i“, „−i“
 const num = (x: number) => {
   const r = Math.round(x * 1000) / 1000;
-  const s = String(Math.abs(r)).replace('.', ',');
+  const s = String(Math.abs(r));
   return {neg: r < 0, s};
 };
 export const fmtC = (z: C) => {
@@ -100,9 +100,9 @@ export const zaxes = (ctx: Ctx, P: ZP, B: Box, o: {alpha: number; ticks?: boolea
   arrowPx(ctx, zp(P, [0, B.y0 - 0.3]), zp(P, [0, B.y1 + 0.5]), {color: LAV, alpha: alpha * 0.85, width: 3, head: 16});
   if (names) {
     const r = zp(P, [B.x1 + 0.5, 0]);
-    label(ctx, [r[0] - 6, r[1] + 34], 'reell', {size: 22, color: SKY, alpha, weight: 700, align: 'right'});
+    label(ctx, [r[0] - 6, r[1] + 34], 'real', {size: 22, color: SKY, alpha, weight: 700, align: 'right'});
     const u = zp(P, [0, B.y1 + 0.5]);
-    label(ctx, [u[0] + 16, u[1] + 6], 'imaginär', {size: 22, color: LAV, alpha, weight: 700, align: 'left'});
+    label(ctx, [u[0] + 16, u[1] + 6], 'imaginary', {size: 22, color: LAV, alpha, weight: 700, align: 'left'});
   }
   if (!ticks) return;
   for (let x = Math.ceil(B.x0); x <= B.x1; x += tickEvery) {

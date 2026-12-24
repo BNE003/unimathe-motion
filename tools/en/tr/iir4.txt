@@ -1,0 +1,34 @@
+The chain rule says: the derivative of sine of x squared is cosine of x squared times two x. Read backwards: the integral of two x times cosine of x squared is sine of x squared plus C. If you spot the inner function and its derivative side by side, you can substitute. But what happens to the area?
+
+Take the integral of two x times E to the x squared between zero and one, and set u equal to x squared. A strip at x with width d x lands on the u axis at x squared. Its width is stretched by the factor two x, exactly the derivative of the inner function: d u equals two x d x. Its height becomes E to the u. On the left, the factor two x is in the height, on the right in the width. Every strip keeps its area, so the sum stays the same as well: the integral of E to the u between zero and one, E minus one.
+
+So d u equals two x d x is not just notation, but the stretching of the strips. If the factor x is missing, there is nothing to balance the stretching. E to the x squared alone can't be integrated this way. A constant factor, however, is no problem, you pull it in front of the integral.
+
+The limits move along. For the integral of two x times x squared plus one, cubed, between zero and two, u runs from one to five. The integral of u cubed between one and five is a hundred and fifty-six. If you put the old limits zero and two into the new antiderivative, you get four. Wrong, because these limits belong to the old axis.
+
+Substitution is the chain rule backwards. The inner derivative measures how much the strips are stretched.
+===
+to the area? | in front of the integral. | to the old axis. | The chain rule says | Read backwards | If you spot the inner | But what happens | Take the integral | and set u | A strip at | Its width is | d u equals two | Its height becomes | On the left, the | Every strip keeps | the integral of E to the u | is not just | If the factor | E to the x squared alone | A constant factor | The limits move | For the integral of | u runs from | is a hundred and fifty | If you put the old | Wrong, because | Substitution is the
+===
+V0=Chain rule backwards
+V1=The stretched axis
+V2=What balances the stretching
+V3=The limits move along
+V4=Inner function and
+V5=its derivative
+V6=side by side: substitute.
+V7=On the left, 2x is in the height, on the right in the width.
+V8=du = 2x dx is
+V9=the stretching of the strips.
+V10=\cK{\int e^{x^2}\,dx}\colon \text{ no } x \text{ to balance it}
+V11=\cK{\Big[\tfrac{u^4}{4}\Big]_0^2 = 4} \quad \text{old limits: wrong}
+V12=Substitution is the chain rule backwards.
+V13=The inner derivative measures the stretching.
+V14=Integral calculus · Chapter 4
+V16=Substitution as
+V17=rebuilding the strips.
+V18=Substitution
+s2=area under 2x · cos(x²) = sin(x²)
+s5=same area
+s6=∫ u³ du from 1 to 5 = 156
+s7=[u⁴/4] from 0 to 2 = 4

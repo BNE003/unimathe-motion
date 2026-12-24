@@ -31,7 +31,7 @@ const car = (ctx: Ctx, s: number, alpha: number) => {
   ctx.stroke();
   ctx.globalAlpha = 1;
   linePx(ctx, [SHAFT, y - 30], [SHAFT, y + 30], {color: SKY, alpha: alpha * 0.6, width: 2});
-  label(ctx, [SHAFT, 925], 'unten', {size: 20, color: MIST, alpha, weight: 700});
+  label(ctx, [SHAFT, 925], 'bottom', {size: 20, color: MIST, alpha, weight: 700});
 };
 const phaseLift = (ctx: Ctx, t: number) => {
   const a = prog(t, T.reveal, 0.8) * (1 - prog(t, T.mittel - 0.3, 0.6));
@@ -58,11 +58,11 @@ const phaseLift = (ctx: Ctx, t: number) => {
   label(ctx, gp(G, 1.5 * P, -0.42), '−2', {size: 34, color: LAV, alpha: a * prog(t, T.vonpi + 1.2, 0.5) * (1 - flip), weight: 800, mono: true});
   label(ctx, gp(G, 1.5 * P, 0.42), '+2', {size: 34, color: MINT, alpha: a * flip, weight: 800, mono: true});
   const I = live ? 1 - Math.cos(tau) : 0;
-  meter(ctx, [1250, 250], 'Integral', fmt(Math.abs(I) < 0.005 ? 0 : I, 2), {alpha: a * prog(t, T.von, 0.5), w: 240, size: 36, glow: bump(t, T.ganze, 1.0)});
-  meter(ctx, [1560, 250], 'gefahren', '4', {alpha: a * prog(t, T.gefahren + 0.8, 0.5), color: MINT, w: 240, size: 36});
+  meter(ctx, [1250, 250], 'integral', fmt(Math.abs(I) < 0.005 ? 0 : I, 2), {alpha: a * prog(t, T.von, 0.5), w: 240, size: 36, glow: bump(t, T.ganze, 1.0)});
+  meter(ctx, [1560, 250], 'travelled', '4', {alpha: a * prog(t, T.gefahren + 0.8, 0.5), color: MINT, w: 240, size: 36});
   const aW = a * prog(t, T.wer, 0.6);
   [0, P, 2 * P].forEach((x, i) => point(ctx, gp(G, x, 0), {alpha: aW * prog(t, T.wer + 1.0 + 0.3 * i, 0.4), r: 10, color: YEL, glow: bump(t, T.wer + 1.0 + 0.3 * i, 0.8)}));
-  chip(ctx, [1440, 950], 'Nullstellen  →  stückweise  →  Beträge', YEL, {alpha: aW * prog(t, T.wer + 2.0, 0.5), size: 26});
+  chip(ctx, [1440, 950], 'zeros  →  piece by piece  →  absolute values', YEL, {alpha: aW * prog(t, T.wer + 2.0, 0.5), size: 26});
 };
 
 /* ---------- Akt 2: das Aquarium ---------- */
@@ -83,8 +83,8 @@ const phaseTank = (ctx: Ctx, t: number) => {
   fgraph(ctx, G2, Math.sin, 0, P, {alpha: a, draw: prog(t, T.mittel, 1.2)});
   const aM = a * prog(t, T.hoehe, 0.6);
   linePx(ctx, gp(G2, -0.1, MEAN), gp(G2, P + 0.15, MEAN), {color: YEL, alpha: aM, width: 3, dash: [12, 9]});
-  label(ctx, gp(G2, P - 0.08, MEAN + 0.09), '2/π ≈ 0,64', {size: 30, color: YEL, alpha: aM, weight: 800, mono: true, align: 'right'});
-  label(ctx, gp(G2, P / 2, 0.3), 'Fläche 2', {size: 30, color: MINT, alpha: a * prog(t, T.berg + 2.0, 0.6), weight: 800});
+  label(ctx, gp(G2, P - 0.08, MEAN + 0.09), '2/π ≈ 0.64', {size: 30, color: YEL, alpha: aM, weight: 800, mono: true, align: 'right'});
+  label(ctx, gp(G2, P / 2, 0.3), 'area 2', {size: 30, color: MINT, alpha: a * prog(t, T.berg + 2.0, 0.6), weight: 800});
   const aS = a * prog(t, T.stetig, 0.6);
   [XM, P - XM].forEach((x) => point(ctx, gp(G2, x, MEAN), {alpha: aS, r: 11, glow: bump(t, T.stetig + 0.6, 1.2)}));
 };
@@ -101,8 +101,8 @@ const phaseEst = (ctx: Ctx, t: number) => {
   area(ctx, G3, gauss, 0, 1, {alpha: a * prog(t, T.also, 0.8), fill: 0.38});
   fgraph(ctx, G3, gauss, 0, 1.25, {alpha: a, draw: prog(t, T.liegt - 0.4, 1.2)});
   label(ctx, gp(G3, 1.17, 0.95), 'e^(−x²)', {size: 28, color: SKY, alpha: a * prog(t, T.liegt, 0.6), weight: 800, mono: true});
-  label(ctx, [gp(G3, 1, 0)[0] + 20, gp(G3, 0, Math.exp(-1))[1]], '0,37', {size: 28, color: LAV, alpha: aL * prog(t, T.liegt + 3.0, 0.6), weight: 800, mono: true, align: 'left'});
-  meter(ctx, [1380, 270], 'Integral', '≈ 0,747', {alpha: a * prog(t, T.ausr, 0.6), w: 260, size: 36});
+  label(ctx, [gp(G3, 1, 0)[0] + 20, gp(G3, 0, Math.exp(-1))[1]], '0.37', {size: 28, color: LAV, alpha: aL * prog(t, T.liegt + 3.0, 0.6), weight: 800, mono: true, align: 'left'});
+  meter(ctx, [1380, 270], 'integral', '≈ 0.747', {alpha: a * prog(t, T.ausr, 0.6), w: 260, size: 36});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

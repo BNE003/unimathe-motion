@@ -9,7 +9,7 @@ import {D, S} from './math';
 import {T} from './timeline';
 
 export const C1: XY = [1380, 600];
-const STEPS = ['Zerlegen', 'Annähern', 'Aufsummieren', 'Grenzwert'];
+const STEPS = ['split', 'approximate', 'add up', 'limit'];
 
 const bar = (ctx: Ctx, t: number) => {
   const a = prog(t, T.muster, 0.6);
@@ -33,7 +33,7 @@ const phasePattern = (ctx: Ctx, t: number) => {
   const fill = prog(t, T.naehere, 0.6);
   strips(ctx, G0, sqr, 0, 2, n, {alpha: a * prog(t, T.zerlege, 0.5), mode: 'm', fill: 0.05 + 0.3 * fill, stroke: 0.9});
   fgraph(ctx, G0, sqr, 0, 2.1, {alpha: a, draw: prog(t, T.ein, 1.2)});
-  meter(ctx, [1380, 300], `Summe · n = ${n}`, fmt(mid(n), 3), {alpha: a * prog(t, T.summ, 0.5), w: 280, size: 34});
+  meter(ctx, [1380, 300], `sum · n = ${n}`, fmt(mid(n), 3), {alpha: a * prog(t, T.summ, 0.5), w: 280, size: 34});
 };
 // Mittelpunktsumme von x² auf [0, 2]
 const mid = (n: number) => {
@@ -96,7 +96,7 @@ const phaseBall = (ctx: Ctx, t: number) => {
   linePx(ctx, [KC[0] + xs, KC[1]], [KC[0] + xs, KC[1] - rho], {color: YEL, alpha: aD * prog(t, T.scheibe + 3.0, 0.5), width: 3});
   label(ctx, [KC[0] + xs - 16, KC[1] - rho / 2], '√(r² − x²)', {size: 24, color: YEL, alpha: aD * prog(t, T.scheibe + 3.0, 0.5), weight: 800, mono: true, align: 'right'});
   label(ctx, [KC[0] + xs + w / 2, KC[1] + rho + 30], 'dx', {size: 24, color: LAV, alpha: aD, weight: 800, mono: true});
-  meter(ctx, [1360, 230], 'alle Scheiben', '4/3 · π r³', {alpha: a * prog(t, T.alle, 0.6), w: 300, size: 36, glow: bump(t, T.alle + 0.4, 1.2)});
+  meter(ctx, [1360, 230], 'all the discs', '4/3 · π r³', {alpha: a * prog(t, T.alle, 0.6), w: 300, size: 36, glow: bump(t, T.alle + 0.4, 1.2)});
 };
 
 /* ---------- Akt 2: Fläche zwischen zwei Kurven ---------- */
@@ -125,9 +125,9 @@ const phaseBetween = (ctx: Ctx, t: number) => {
   }
   fgraph(ctx, G2, up, 0, 1.1, {alpha: a, N: 4, draw: prog(t, T.zwischen, 1.0)});
   fgraph(ctx, G2, lo, 0, 1.1, {alpha: a, color: MINT, draw: prog(t, T.zwischen + 0.4, 1.0)});
-  label(ctx, gp(G2, 0.33, up(0.33) + 0.1), 'oben: x', {size: 26, color: SKY, alpha: a, weight: 800, mono: true, align: 'right'});
-  label(ctx, gp(G2, 0.72, lo(0.72) - 0.1), 'unten: x²', {size: 26, color: MINT, alpha: a, weight: 800, mono: true, align: 'left'});
-  meter(ctx, [1100, 270], 'Fläche', '1/6', {alpha: a * prog(t, T.sechstel, 0.6), w: 220, size: 38});
+  label(ctx, gp(G2, 0.33, up(0.33) + 0.1), 'top: x', {size: 26, color: SKY, alpha: a, weight: 800, mono: true, align: 'right'});
+  label(ctx, gp(G2, 0.72, lo(0.72) - 0.1), 'bottom: x²', {size: 26, color: MINT, alpha: a, weight: 800, mono: true, align: 'left'});
+  meter(ctx, [1100, 270], 'area', '1/6', {alpha: a * prog(t, T.sechstel, 0.6), w: 220, size: 38});
 };
 
 /* ---------- Akt 3: die Feder ---------- */
@@ -163,12 +163,12 @@ const phaseSpring = (ctx: Ctx, t: number) => {
   arrowPx(ctx, [xe + 60, 385], [xe + 70 + 900 * s, 385], {color: KOR, alpha: a * (s > 0.005 ? 1 : 0), width: 4, head: 14});
   label(ctx, [xe + 30, 310], `F = ${fmt(D * s, 1)} N`, {size: 24, color: KOR, alpha: a * (s > 0.005 ? 1 : 0), weight: 800, mono: true});
   linePx(ctx, [L0, 470], [L0, 900], {color: MIST, alpha: a * 0.4, width: 2, dash: [6, 6]});
-  axes(ctx, G3, [0, 0.118], [0, 11.5], {alpha: a, xt: [{v: 0.1, s: '0,1 m'}], yt: [{v: 10, s: '10 N'}], size: 20, yName: 'F'});
+  axes(ctx, G3, [0, 0.118], [0, 11.5], {alpha: a, xt: [{v: 0.1, s: '0.1 m'}], yt: [{v: 10, s: '10 N'}], size: 20, yName: 'F'});
   area(ctx, G3, (x) => D * x, 0, s, {alpha: a * prog(t, T.zus, 0.6), fill: 0.4});
   strips(ctx, G3, (x) => D * x, 0, S, 8, {alpha: a * life(t, T.stueck, T.zus + 0.6, 0.5, 0.6), mode: 'm'});
   fgraph(ctx, G3, (x) => D * x, 0, s + 0.0001, {alpha: a, N: 4});
   point(ctx, gp(G3, s, D * s), {alpha: a, r: 8});
-  meter(ctx, [1310, 520], 'Arbeit', '0,5 J', {alpha: a * prog(t, T.newton, 0.6), w: 220, size: 38, glow: bump(t, T.newton + 2.0, 1.2)});
+  meter(ctx, [1310, 520], 'work', '0.5 J', {alpha: a * prog(t, T.newton, 0.6), w: 220, size: 38, glow: bump(t, T.newton + 2.0, 1.2)});
 };
 
 /* ---------- Akt 4: der Stein ---------- */
@@ -191,7 +191,7 @@ const phaseStone = (ctx: Ctx, t: number) => {
   });
   point(ctx, [X0 + 10, y(5 * tau * tau)], {alpha: a, r: 16, color: CHALK});
   meter(ctx, [1220, 250], 's = 5t²', `${fmt(5 * tau * tau, 1)} m`, {alpha: a * prog(t, T.ort, 0.6), w: 240, size: 36});
-  label(ctx, [1300, 960], 'Bestand = Anfangsbestand + ∫ Änderungsrate', {size: 30, color: YEL, alpha: a * prog(t, T.bestand, 0.6), weight: 800});
+  label(ctx, [1300, 960], 'amount = initial amount + ∫ rate of change', {size: 30, color: YEL, alpha: a * prog(t, T.bestand, 0.6), weight: 800});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

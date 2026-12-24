@@ -1,11 +1,11 @@
-Für Produkte gibt es keine einfache Regel. Das Integral von x mal x zwischen null und eins ist ein Drittel. Das Produkt der beiden Integrale von x ist aber ein Viertel. Wie beim Ableiten braucht man eine eigene Regel, und sie kommt aus demselben Bild: dem Rechteck.
+For products, there is no simple rule. The integral of x times x between zero and one is one third. But the product of the two integrals of x is one quarter. As with differentiating, you need a rule of its own, and it comes from the same picture: the rectangle.
 
-Zeichne die Kurve Logarithmus von x zwischen eins und E. Das Rechteck bis zur Ecke E, eins hat die Fläche E. Die Kurve teilt es in zwei Teile: die gesuchte Fläche unter der Kurve und die Fläche links davon. Die linke ist leicht. Von der y-Achse aus gesehen ist die Kurve die E-Funktion, und ihre Fläche zwischen null und eins ist E minus eins. Für die gesuchte Fläche bleibt E minus E minus eins, also genau eins.
+Draw the curve logarithm of x between one and E. The rectangle up to the corner E, one has area E. The curve divides it into two parts: the area under the curve, which we want, and the area to the left of it. The left one is easy. Seen from the y axis, the curve is the exponential function, and its area between zero and one is E minus one. For the area we want, E minus E minus one is left, so exactly one.
 
-Das ist partielle Integration: Das Integral von u mal v Strich ist u mal v minus das Integral von u Strich mal v. Rechteck minus die andere Fläche. Mit u gleich Logarithmus und v gleich x ergibt sich x Logarithmus x minus x plus C.
+This is integration by parts: the integral of u times v prime is u times v minus the integral of u prime times v. Rectangle minus the other area. With u equal to the logarithm and v equal to x, you get x logarithm x minus x plus C.
 
-Die Kunst ist die Wahl. Beim Integral von x mal E hoch x leitet man x ab. Es wird zu eins und verschwindet, und es bleibt x minus eins mal E hoch x. Andersherum entsteht x Quadrat halbe mal E hoch x, und das neue Integral ist schwerer als das alte. Die Regel: u soll beim Ableiten einfacher werden, v Strich muss sich integrieren lassen.
+The art lies in the choice. For the integral of x times E to the x, you differentiate x. It becomes one and disappears, and x minus one times E to the x is left. The other way round, you get x squared over two times E to the x, and the new integral is harder than the old one. The rule: u should become simpler when differentiated, v prime has to be something you can integrate.
 
-Manchmal kommt das Ausgangsintegral zurück, bei E hoch x mal Sinus x nach zwei Schritten. Das ist kein Kreis, sondern eine Gleichung, die man nach dem Integral auflöst.
+Sometimes the original integral comes back, for E to the x times sine x after two steps. That is not a circle, but an equation that you solve for the integral.
 
-Partielle Integration ist die Produktregel rückwärts: Rechteck minus die andere Fläche.
+Integration by parts is the product rule backwards: rectangle minus the other area.

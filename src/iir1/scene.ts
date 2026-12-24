@@ -84,17 +84,17 @@ const phaseStrips = (ctx: Ctx, t: number) => {
   label(ctx, [gp(G2, XC + dx, 0)[0] + 46, gp(G2, 0, 2)[1]], '4', {size: 32, color: KOR, alpha: aS, weight: 800, mono: true, align: 'left'});
   label(ctx, [gp(G2, XC + dx / 2, 0)[0], gp(G2, 0, 0)[1] + 34], 'Δx', {size: 26, color: KOR, alpha: aS, weight: 800, mono: true});
   const aLu = a * prog(t, T.halb - 0.2, 0.6) * (1 - prog(t, T.grenz, 0.6));
-  const GAP: Record<number, string> = {8: '4 · 0,25 = 1', 16: '4 · 0,125 = 0,5', 32: '4 · 0,0625 = 0,25', 64: '4 · 0,03125 = 0,125'};
-  label(ctx, [1330, 965], `Lücke = ${GAP[nNow]}`, {size: 32, color: KOR, alpha: aLu, weight: 800, mono: true});
+  const GAP: Record<number, string> = {8: '4 · 0.25 = 1', 16: '4 · 0.125 = 0.5', 32: '4 · 0.0625 = 0.25', 64: '4 · 0.03125 = 0.125'};
+  label(ctx, [1330, 965], `gap = ${GAP[nNow]}`, {size: 32, color: KOR, alpha: aLu, weight: 800, mono: true});
 
   // Zähler
   const nLow = t < T.acht ? 4 : t < T.sechz ? 8 : t < T.rechts ? 16 : t < T.r8 ? 4 : nNow;
   const aU = a * prog(t, T.summe, 0.5) * (1 - prog(t, T.grenz, 0.6));
-  meter(ctx, [1000, 290], `Untersumme · n = ${nLow}`, fmt(low(nLow), 2), {alpha: aU, color: MINT, w: 260, size: 34, glow: bump(t, T.acht, 0.8) + bump(t, T.sechz, 0.8)});
+  meter(ctx, [1000, 290], `lower sum · n = ${nLow}`, fmt(low(nLow), 2), {alpha: aU, color: MINT, w: 260, size: 34, glow: bump(t, T.acht, 0.8) + bump(t, T.sechz, 0.8)});
   const aO = a * prog(t, T.rechts + 0.6, 0.5) * (1 - prog(t, T.grenz, 0.6));
-  meter(ctx, [1660, 290], `Obersumme · n = ${nLow}`, fmt(up(nLow), 2), {alpha: aO, color: KOR, w: 260, size: 34, glow: bump(t, T.r8, 0.8)});
+  meter(ctx, [1660, 290], `upper sum · n = ${nLow}`, fmt(up(nLow), 2), {alpha: aO, color: KOR, w: 260, size: 34, glow: bump(t, T.r8, 0.8)});
   const aI = a * prog(t, T.acht3, 0.6);
-  meter(ctx, [1330, 290], 'Grenzwert', '8/3 ≈ 2,67', {alpha: aI, color: YEL, w: 260, size: 34, glow: bump(t, T.acht3 + 0.3, 1.0)});
+  meter(ctx, [1330, 290], 'limit', '8/3 ≈ 2.67', {alpha: aI, color: YEL, w: 260, size: 34, glow: bump(t, T.acht3 + 0.3, 1.0)});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

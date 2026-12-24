@@ -1,0 +1,48 @@
+An integral adds up strips, but the strips don't have to be rectangles under a graph. The pattern is always the same: split into small pieces, approximate each one by rate times small piece, add up, and let the pieces become narrower.
+
+A ball with radius r: cut it into thin discs. The disc at the point x is almost a cylinder with radius square root of r squared minus x squared, its volume is pi times r squared minus x squared times d x. All the discs together give four thirds pi r cubed, the formula from school, derived in one line.
+
+The area between two curves: every strip reaches from the lower curve to the upper one, its height is top minus bottom. Between x and x squared, this gives one sixth, no matter where the axis lies.
+
+A spring: the force grows with the extension, F equals D times x. On every small piece, the work is force times distance. Altogether one half D s squared. For a hundred newtons per metre and ten centimetres, that is zero point five joules.
+
+And the stone from the lesson on limits. Its velocity is ten t. The position is the initial position plus the integral of the velocity: five t squared, after two seconds twenty metres. Amount equals initial amount plus integral of the rate of change. This is the fundamental theorem in everyday life, for water levels, bank balances and populations.
+
+Area, volume, work, distance: split, approximate, add up, limit. That is the integral.
+===
+become narrower. | in one line. | joules. | populations. | An integral adds | The pattern is | split into small | approximate each | add up, and | and let the | A ball with | cut it into | The disc at | its volume is | All the discs together | The area between | every strip reaches | Between x and | no matter where the | A spring | On every small | Altogether one half | For a hundred newtons | And the stone | Its velocity is | The position is | Amount equals initial amount | This is the fundamental | Area, volume, work
+===
+V0=The pattern
+V1=A ball made of discs
+V2=Area between curves
+V3=Work on a spring
+V4=The stone
+V5=The strips don’t have to be rectangles under a graph.
+V6=\text{small quantity} \approx \text{rate} \cdot \text{small piece}
+V7=The school formula,
+V8=in one line.
+V9=Height of every strip:
+V10=top minus bottom,
+V11=no matter where the axis lies.
+V12=\tfrac12 \cdot 100 \cdot 0.1^2 = \cY{0.5\ \text{J}}
+V13=After 2 seconds: 20 metres.
+V14=Amount = initial amount +
+V15=integral of the rate of change.
+V16=Area, volume, work, distance:
+V17=split, approximate, add up, limit.
+V18=Integral calculus · Chapter 7
+V19=Split, approximate, add up
+V20=One pattern for
+V21=all the applications.
+V22=Applying
+s0=split
+s1=approximate
+s2=add up
+s3=limit
+s4=sum · n = ${n}
+s6=all the discs
+s7=top: x
+s8=bottom: x²
+s9=area
+s11=work
+s13=amount = initial amount + ∫ rate of change

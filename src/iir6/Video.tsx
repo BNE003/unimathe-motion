@@ -30,38 +30,38 @@ export const VideoIIR6: React.FC = () => {
       <Stage grid={false} light={[1380, 560]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>Unendlich lang</Kicker>
-      <Kicker x={X} y={110} p={s2}>Fast gleich, ganz anders</Kicker>
-      <Kicker x={X} y={110} p={s3}>Treppen</Kicker>
-      <Kicker x={X} y={110} p={s4}>An der Null</Kicker>
-      <Kicker x={X} y={110} p={s5}>Eine Falle</Kicker>
+      <Kicker x={X} y={110} p={s1}>Infinitely long</Kicker>
+      <Kicker x={X} y={110} p={s2}>Almost the same, quite different</Kicker>
+      <Kicker x={X} y={110} p={s3}>Staircases</Kicker>
+      <Kicker x={X} y={110} p={s4}>At zero</Kicker>
+      <Kicker x={X} y={110} p={s5}>A trap</Kicker>
 
       <Tex tex={String.raw`\int_1^b \frac{dx}{x^2} = 1 - \frac{1}{b}`} x={X} y={240} size={42} opacity={s1 * prog(t, T.integ, 0.6)} />
       <Lead x={X} y={370} size={34} width={600} p={s1 * prog(t, T.zehn, 0.6)} color={TEXT.secondary}>
-        b = 10: 0,9.   b = 100: 0,99.
+        b = 10: 0.9. b = 100: 0.99.
       </Lead>
       <Tex tex={String.raw`\int_1^\infty \frac{dx}{x^2} = \lim_{b \to \infty} \Big(1 - \frac{1}{b}\Big) = \cY{1}`} x={X} y={470} size={38} opacity={s1 * prog(t, T.grenz, 0.6)} />
       <Lead x={X} y={610} size={34} width={600} p={s1 * prog(t, T.unend, 0.6)}>
-        Unendlich lang, aber <Marker p={prog(t, T.unend + 1.0, 0.6)}>Fläche 1.</Marker>
+        Infinitely long, but <Marker p={prog(t, T.unend + 1.0, 0.6)}>area 1.</Marker>
       </Lead>
 
       <Tex tex={String.raw`\int_1^b \frac{dx}{x} = \ln b`} x={X} y={240} size={42} opacity={s2 * prog(t, T.log, 0.6)} />
       <Lead x={X} y={370} size={34} width={600} p={s2 * prog(t, T.h2, 0.6)} color={TEXT.secondary}>
-        b = 100: 4,6.   b = 1 000 000: 13,8.
+        b = 100: 4.6. b = 1,000,000: 13.8.
       </Lead>
       <Tex tex={String.raw`\int_1^\infty \frac{dx}{x} = \cK{\infty}`} x={X} y={470} size={42} opacity={s2 * prog(t, T.klein - 1.6, 0.6)} />
       <Lead x={X} y={610} size={34} width={600} p={s2 * prog(t, T.klein, 0.6)}>
-        Ein kleiner Unterschied <Marker p={prog(t, T.klein + 1.2, 0.6)}>im Abfallen</Marker> entscheidet.
+        A small difference <Marker p={prog(t, T.klein + 1.2, 0.6)}>in how fast they fall</Marker> decides.
       </Lead>
 
       <Lead x={X} y={240} size={34} width={600} p={s3 * prog(t, T.rechteck, 0.6)}>
-        Die harmonische Reihe liegt über ∫ 1/x und divergiert mit ihm.
+        The harmonic series lies above ∫ 1/x and diverges along with it.
       </Lead>
       <Lead x={X} y={400} size={34} width={600} p={s3 * prog(t, T.treppe2, 0.6)}>
-        Σ 1/k² ab k = 2 liegt unter ∫ 1/x² und bleibt unter 1.
+        Σ 1/k² from k = 2 on lies below ∫ 1/x² and stays below 1.
       </Lead>
       <Lead x={X} y={560} size={36} width={600} p={s3 * prog(t, T.gemein, 0.6)}>
-        Integral und Reihe <Marker p={prog(t, T.gemein + 1.4, 0.6)}>konvergieren gemeinsam</Marker> oder gar nicht.
+        Integral and series <Marker p={prog(t, T.gemein + 1.4, 0.6)}>converge together</Marker> or not at all.
       </Lead>
 
       <Tex tex={String.raw`\int_0^1 \frac{dx}{\sqrt{x}} = \lim_{a \to 0} \big(2 - 2\sqrt{a}\big) = \cY{2}`} x={X} y={250} size={38} opacity={s4 * prog(t, T.trotz, 0.6)} />
@@ -70,17 +70,17 @@ export const VideoIIR6: React.FC = () => {
 
       <Tex tex={String.raw`\Big[-\frac{1}{x}\Big]_{-1}^{1} = -1 - 1 = \cK{-2}\;?`} x={X} y={250} size={40} opacity={s5 * prog(t, T.falle + 1.6, 0.6) * f5} />
       <Lead x={X} y={380} size={34} width={600} p={s5 * prog(t, T.neg, 0.6) * f5}>
-        Eine negative Fläche für eine positive Funktion!
+        A negative area for a positive function!
       </Lead>
       <Lead x={X} y={500} size={34} width={600} p={s5 * prog(t, T.pol, 0.6) * f5}>
-        Pol bei 0: Der Hauptsatz gilt dort nicht. <Marker p={prog(t, T.beide + 0.8, 0.6)}>Das Integral divergiert.</Marker>
+        Pole at 0: the fundamental theorem doesn’t hold there. <Marker p={prog(t, T.beide + 0.8, 0.6)}>The integral diverges.</Marker>
       </Lead>
       <Takeaway x={X} y={340} width={620} size={34} p={clamp((t - T.schluss) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Ein uneigentliches Integral ist ein Grenzwert. <Marker p={prog(t, T.schluss + 2.4, 0.7)}>Erst bis b integrieren, dann b laufen lassen.</Marker>
+        An improper integral is a limit. <Marker p={prog(t, T.schluss + 2.4, 0.7)}>First integrate up to b, then let b run.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C1} step={60} kicker="Integralrechnung · Kapitel 6" title="Unendlich lang, endlich groß" size={100} lead={<>Uneigentliche Integrale <Marker p={prog(t, T.mark, 0.7)}>als Grenzwerte.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C1} step={60} title="Uneigentlich" />
+      <TitleLayer t={t} T={T} origin={C1} step={60} kicker="Integral calculus · Chapter 6" title="Infinitely long, finitely large" size={100} lead={<>Improper integrals <Marker p={prog(t, T.mark, 0.7)}>as limits.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C1} step={60} title="Improper" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.hundert - 0.5} src="sfx/whoosh.wav" vol={0.06} />

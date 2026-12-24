@@ -46,7 +46,7 @@ const phaseTwo = (ctx: Ctx, t: number) => {
   label(ctx, [1330, 700], '1/x', {size: 30, color: SKY, alpha: aB, weight: 800, mono: true});
   const mio = prog(t, T.mio, 0.4) > 0.5;
   const inf = prog(t, T.klein - 1.6, 0.4) > 0.5;
-  meter(ctx, [1640, 730], inf ? 'b → ∞' : mio ? 'b = 1 000 000' : `b = ${Math.round(bB)}`, inf ? '∞' : mio ? '13,8' : fmt(Math.log(bB), 1), {alpha: aB * prog(t, T.log, 0.5) * (1 - stairs), color: inf ? KOR : YEL, w: 280, size: 36, glow: bump(t, T.mio, 1.0)});
+  meter(ctx, [1640, 730], inf ? 'b → ∞' : mio ? 'b = 1 000 000' : `b = ${Math.round(bB)}`, inf ? '∞' : mio ? '13.8' : fmt(Math.log(bB), 1), {alpha: aB * prog(t, T.log, 0.5) * (1 - stairs), color: inf ? KOR : YEL, w: 280, size: 36, glow: bump(t, T.mio, 1.0)});
   // Treppen
   const aS = a * stairs;
   for (let k = 1; k <= 11; k++) {
@@ -54,7 +54,7 @@ const phaseTwo = (ctx: Ctx, t: number) => {
     if (k >= 2) rectW(ctx, GA, k - 1, k, 0, 1 / (k * k), {alpha: aS * prog(t, T.treppe2 + 0.25 * k, 0.4), color: LAV, fill: 0.28, stroke: 0.9, width: 2});
   }
   label(ctx, [1440, 610], 'Σ 1/k  ≥  ∫ 1/x dx = ∞', {size: 30, color: KOR, alpha: aS * prog(t, T.rechteck + 3.6, 0.6), weight: 800, mono: true});
-  label(ctx, [1440, 220], 'Σ 1/k² (ab k = 2)  ≤  ∫ 1/x² dx = 1', {size: 30, color: MINT, alpha: aS * prog(t, T.treppe2 + 3.4, 0.6), weight: 800, mono: true});
+  label(ctx, [1440, 220], 'Σ 1/k² (from k = 2)  ≤  ∫ 1/x² dx = 1', {size: 30, color: MINT, alpha: aS * prog(t, T.treppe2 + 3.4, 0.6), weight: 800, mono: true});
 };
 
 /* ---------- Akt 4: an der Null ---------- */
@@ -74,7 +74,7 @@ const phaseZero = (ctx: Ctx, t: number) => {
   });
   label(ctx, gp(G4, 0.32, 2.4), '1/√x', {size: 30, color: SKY, alpha: a * prog(t, T.wurzel, 0.6), weight: 800, mono: true});
   label(ctx, gp(G4, 0.6, 3.6), '1/x²', {size: 30, color: KOR, alpha: a * prog(t, T.bei2, 0.6), weight: 800, mono: true});
-  meter(ctx, [1260, 240], `a = ${aR < 0.00011 ? '0,0001' : fmt(aR, aR < 0.01 ? 4 : 2)}`, fmt(2 - 2 * Math.sqrt(aR), 2), {alpha: a * prog(t, T.wurzel + 0.6, 0.5), color: YEL, w: 260, size: 34});
+  meter(ctx, [1260, 240], `a = ${aR < 0.00011 ? '0.0001' : fmt(aR, aR < 0.01 ? 4 : 2)}`, fmt(2 - 2 * Math.sqrt(aR), 2), {alpha: a * prog(t, T.wurzel + 0.6, 0.5), color: YEL, w: 260, size: 34});
   meter(ctx, [1600, 240], `a = ${fmt(aK, 2)}`, prog(t, T.bei2 + 2.4, 0.3) > 0.5 ? '∞' : fmt(1 / aK - 1, 0), {alpha: a * prog(t, T.bei2, 0.5), color: KOR, w: 260, size: 34});
 };
 
@@ -92,8 +92,8 @@ const phaseTrap = (ctx: Ctx, t: number) => {
   });
   const aP = a * prog(t, T.pol, 0.5);
   linePx(ctx, gp(G5, 0, 0), gp(G5, 0, 9.2), {color: KOR, alpha: aP * (0.6 + 0.4 * bump(t, T.pol + 0.3, 1.4)), width: 4, dash: [10, 8]});
-  label(ctx, gp(G5, 0.18, 8.6), 'Pol', {size: 28, color: KOR, alpha: aP, weight: 800, align: 'left'});
-  strike(ctx, [1380, 230], '[−1/x] von −1 bis 1 = −2', {alpha: a * prog(t, T.falle + 3.0, 0.6), size: 32, draw: prog(t, T.pol + 0.6, 0.8)});
+  label(ctx, gp(G5, 0.18, 8.6), 'pole', {size: 28, color: KOR, alpha: aP, weight: 800, align: 'left'});
+  strike(ctx, [1380, 230], '[−1/x] from −1 to 1 = −2', {alpha: a * prog(t, T.falle + 3.0, 0.6), size: 32, draw: prog(t, T.pol + 0.6, 0.8)});
   const aI = a * prog(t, T.beide, 0.6);
   label(ctx, gp(G5, -0.55, 4.5), '∞', {size: 64, color: YEL, alpha: aI, weight: 800});
   label(ctx, gp(G5, 0.55, 4.5), '∞', {size: 64, color: YEL, alpha: aI, weight: 800});

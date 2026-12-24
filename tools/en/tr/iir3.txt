@@ -1,0 +1,40 @@
+Push the right boundary of an area slowly to the right and watch the area grow. The area function A of x measures the area under f from a fixed start up to x. How fast does it grow? If the boundary moves on by a small piece h, a narrow strip is added. It is almost a rectangle with width h and height f of x. So the increase divided by h is almost f of x, and for h going to zero exactly f of x. The derivative of the area function is the function itself. This is the fundamental theorem of calculus.
+
+Read it off the cosine, starting at zero. As long as the cosine is positive, the area grows, fastest at the beginning. At pi over two it is zero, and the area is at its maximum, exactly one. After that, negative strips are added, and the area shrinks to zero at pi. This area function is the sine. No coincidence, because the derivative of the sine is the cosine.
+
+This becomes a rule for calculating. Every function F with F prime equal to f is called an antiderivative. Two antiderivatives differ only by a constant, the plus C from the mean value theorem. In the difference F of b minus F of a, this constant cancels. So the integral from a to b equals F of b minus F of a. For x squared from zero to two: x cubed over three, eight thirds minus zero. Exactly the value that the sums of strips were approaching, now in one line.
+
+Every continuous function has an antiderivative, namely the area function. You can't always write it down. For E to the minus x squared, it is provably impossible.
+
+The area grows exactly as fast as the function is high. That's why integrating means differentiating backwards.
+===
+fundamental theorem of calculus. | is the cosine. | in one line. | provably impossible. | Push the right | The area function A | How fast does it | If the boundary moves | It is almost | So the increase divided | The derivative of the | This is the fundamental | Read it off | As long as the | At pi over two | After that, negative | This area function is | No coincidence | This becomes a | Every function F | Two antiderivatives differ | In the difference | So the integral from | For x squared | Exactly the value | Every continuous function has | You can't always | For E to | The area grows exactly
+===
+V0=The growing area
+V1=For the cosine
+V2=The rule for calculating
+V3=Without a formula
+V4=A′ = f.
+V5=This is the fundamental theorem.
+V6=cos &gt; 0: the area grows.
+V7=At π/2, cos = 0: the area is at its maximum, exactly 1.
+V8=Then negative strips: it shrinks to 0.
+V9=F' = f \;\Rightarrow\; F \text{ is an antiderivative}
+V10=Two antiderivatives differ only by + C.
+V11=The value of the sums of strips, in one line.
+V12=Every continuous function has an antiderivative:
+V13=the area function.
+V14=\cK{\int e^{-x^2}\,dx} \;\;\text{has no formula}
+V15=The area grows as fast as the function is high.
+V16=Integrating means differentiating backwards.
+V17=Integral calculus · Chapter 3
+V19=Why integrating
+V20=reverses differentiating.
+V21=Fundamental theorem
+s0=increase / h
+s2=slope below = height above
+s3=maximum 1
+s5=always 8/3
+s6=F(2) − F(0): the constant cancels.
+s7=area function
+s8=antiderivative: yes.  formula: no.

@@ -67,9 +67,9 @@ const drawMain = (ctx: Ctx, t: number) => {
   fgraph(ctx, G, sqr, tau, 2.1, {alpha: a * prog(t, T.zerlege, 0.6)});
   point(ctx, gp(G, tau, sqr(tau)), {alpha: a * (1 - prog(t, T.zerlege, 0.5)), r: 9});
   gauge(ctx, sqr(tau), a * (1 - prog(t, T.vier, 0.6)));
-  label(ctx, [GC[0], GC[1] - 160], 'Tacho', {size: 26, color: SKY, alpha: a * (1 - prog(t, T.vier, 0.6)), weight: 800});
+  label(ctx, [GC[0], GC[1] - 160], 'speedometer', {size: 26, color: SKY, alpha: a * (1 - prog(t, T.vier, 0.6)), weight: 800});
   const done = t >= T.diese;
-  meter(ctx, [1300, 330], done ? 'Integral' : `Summe · n = ${n}`, done ? '8/3 ≈ 2,67' : fmt(riemann(sqr, 0, 2, n, 'l'), 2), {
+  meter(ctx, [1300, 330], done ? 'integral' : `sum · n = ${n}`, done ? '8/3 ≈ 2.67' : fmt(riemann(sqr, 0, 2, n, 'l'), 2), {
     alpha: a * prog(t, T.vier, 0.5),
     w: 280,
     size: 36,
@@ -79,13 +79,13 @@ const drawMain = (ctx: Ctx, t: number) => {
 
 const BOX: [number, number, number, number] = [800, 120, 1910, 1010];
 const PREVIEWS = [
-  {at: () => T.du, end: () => T.p2, src: () => T1.schieb - 0.6, speed: 1.2, draw: draw1, title: 'Vom Tacho zur Strecke'},
-  {at: () => T.p2, end: () => T.p3, src: () => T2.von, speed: 1.8, draw: draw2, title: 'Fläche mit Vorzeichen'},
-  {at: () => T.p3, end: () => T.p4, src: () => T3.solange, speed: 3.0, draw: draw3, title: 'Die wachsende Fläche'},
-  {at: () => T.p4, end: () => T.p5, src: () => T4.streifen + 1.0, speed: 2.0, draw: draw4, title: 'Die gedehnte Achse'},
-  {at: () => T.p5, end: () => T.p6, src: () => T5.teilt + 0.6, speed: 2.4, draw: draw5, title: 'Das Rechteck rückwärts'},
-  {at: () => T.p6, end: () => T.p7, src: () => T6.integ + 1.0, speed: 3.0, draw: draw6, title: 'Unendlich lang, endlich groß'},
-  {at: () => T.p7, end: () => T.an + 0.6, src: () => T7.schneide, speed: 1.6, draw: draw7, title: 'Zerlegen, annähern, aufsummieren'},
+  {at: () => T.du, end: () => T.p2, src: () => T1.schieb - 0.6, speed: 1.2, draw: draw1, title: 'From speedometer to distance'},
+  {at: () => T.p2, end: () => T.p3, src: () => T2.von, speed: 1.8, draw: draw2, title: 'Signed area'},
+  {at: () => T.p3, end: () => T.p4, src: () => T3.solange, speed: 3.0, draw: draw3, title: 'The growing area'},
+  {at: () => T.p4, end: () => T.p5, src: () => T4.streifen + 1.0, speed: 2.0, draw: draw4, title: 'The stretched axis'},
+  {at: () => T.p5, end: () => T.p6, src: () => T5.teilt + 0.6, speed: 2.4, draw: draw5, title: 'The rectangle backwards'},
+  {at: () => T.p6, end: () => T.p7, src: () => T6.integ + 1.0, speed: 3.0, draw: draw6, title: 'Infinitely long, finitely large'},
+  {at: () => T.p7, end: () => T.an + 0.6, src: () => T7.schneide, speed: 1.6, draw: draw7, title: 'Split, approximate, add up'},
 ];
 
 export const VideoIIR0: React.FC = () => {
@@ -116,21 +116,21 @@ export const VideoIIR0: React.FC = () => {
           );
         })}
 
-      <Kicker x={X} y={110} p={s1}>Strecke aus dem Tacho</Kicker>
-      <Kicker x={X} y={110} p={s2}>Der rote Faden</Kicker>
-      <Kicker x={X} y={110} p={s4}>In dieser Lektion</Kicker>
+      <Kicker x={X} y={110} p={s1}>Distance from the speedometer</Kicker>
+      <Kicker x={X} y={110} p={s2}>The common thread</Kicker>
+      <Kicker x={X} y={110} p={s4}>In this lesson</Kicker>
 
       <Lead x={X} y={230} size={36} width={600} p={s1 * prog(t, T.tacho, 0.6)}>
-        Der Tacho zeigt nur, wie schnell. <Marker p={prog(t, T.wie, 0.6)}>Wie weit?</Marker>
+        The speedometer only shows how fast. <Marker p={prog(t, T.wie, 0.6)}>How far?</Marker>
       </Lead>
       <Lead x={X} y={380} size={34} width={600} p={s1 * prog(t, T.jedem, 0.6)} color={TEXT.secondary}>
-        Jeder kurze Abschnitt: Geschwindigkeit mal Dauer, ein schmaler Streifen.
+        Every short section: velocity times duration, a narrow strip.
       </Lead>
       <Lead x={X} y={540} size={38} width={600} p={s1 * prog(t, T.diese, 0.6)}>
-        Die Zahl, der die Summen zustreben: <Marker p={prog(t, T.diese + 0.8, 0.6)}>das Integral.</Marker>
+        The number the sums tend to: <Marker p={prog(t, T.diese + 0.8, 0.6)}>the integral.</Marker>
       </Lead>
       <Lead x={X} y={300} size={40} width={620} p={s2 * prog(t, T.fast, 0.6)}>
-        Streifen für Streifen: Fast alles in der Integralrechnung folgt <Marker p={prog(t, T.fast + 1.8, 0.6)}>aus diesem Bild.</Marker>
+        Strip by strip: almost everything in integral calculus follows <Marker p={prog(t, T.fast + 1.8, 0.6)}>from this picture.</Marker>
       </Lead>
 
       {PREVIEWS.map((p, i) => {
@@ -144,11 +144,11 @@ export const VideoIIR0: React.FC = () => {
         );
       })}
       <Lab x={FX} y={FY - 26} a={s4 * prog(t, T.du - 0.2, 0.5)} align={0} size={24}>
-        Videos dieser Lektion
+        Videos in this lesson
       </Lab>
 
-      <TitleLayer t={t} T={T} origin={[1340, 560]} step={60} kicker="Integralrechnung · Einstieg" title="Streifen für Streifen" size={116} lead={<>Wie viel sich <Marker p={prog(t, T.mark, 0.7)}>insgesamt ansammelt.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[1340, 560]} step={60} kicker="Integralrechnung" title="Los geht’s" />
+      <TitleLayer t={t} T={T} origin={[1340, 560]} step={60} kicker="Integral calculus · Introduction" title="Strip by strip" size={116} lead={<>How much <Marker p={prog(t, T.mark, 0.7)}>accumulates altogether.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[1340, 560]} step={60} kicker="Integral calculus" title="Let’s go" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.vier} src="sfx/tick.wav" vol={0.08} />

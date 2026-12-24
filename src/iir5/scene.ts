@@ -49,8 +49,8 @@ const phaseRect = (ctx: Ctx, t: number) => {
   axes(ctx, G, [0, E + 0.35], [0, 1.3], {alpha: a, xt: [1, {v: E, s: 'e'}], yt: [1], size: 22, yName: 'y'});
   const aR = a * prog(t, T.rechteck, 0.6);
   rectW(ctx, G, 0, E, 0, 1, {alpha: aR, color: CHALK, fill: 0.04, stroke: 0.9, width: 3});
-  label(ctx, gp(G, E / 2, 1.13), 'Rechteck: Fläche e', {size: 28, color: CHALK, alpha: aR * (1 - prog(t, T.das, 0.5)), weight: 800});
-  label(ctx, gp(G, E / 2, 1.13), '[x · ln x] von 1 bis e = e', {size: 28, color: CHALK, alpha: a * prog(t, T.das + 0.6, 0.5), weight: 800, mono: true});
+  label(ctx, gp(G, E / 2, 1.13), 'rectangle: area e', {size: 28, color: CHALK, alpha: aR * (1 - prog(t, T.das, 0.5)), weight: 800});
+  label(ctx, gp(G, E / 2, 1.13), '[x · ln x] from 1 to e = e', {size: 28, color: CHALK, alpha: a * prog(t, T.das + 0.6, 0.5), weight: 800, mono: true});
   const aM = a * prog(t, T.teilt + 1.0, 0.6);
   area(ctx, G, Math.log, 1, E, {alpha: aM, fill: 0.45});
   const aL = a * prog(t, T.teilt + 2.6, 0.6);
@@ -79,7 +79,7 @@ const point2 = (ctx: Ctx, p: XY, alpha: number) => {
   ctx.arc(p[0], p[1], 8, 0, Math.PI * 2);
   ctx.fill();
   ctx.globalAlpha = 1;
-  label(ctx, [p[0] - 16, p[1] - 22], '(e | 1)', {size: 22, color: YEL, alpha, weight: 800, mono: true, align: 'right'});
+  label(ctx, [p[0] - 16, p[1] - 22], '(e, 1)', {size: 22, color: YEL, alpha, weight: 800, mono: true, align: 'right'});
 };
 
 /* ---------- Akt 4 und 5: die Wahl, die Gleichung ---------- */
@@ -106,7 +106,7 @@ const phaseChoice = (ctx: Ctx, t: number) => {
     const aB = a * prog(t, T.anders, 0.6);
     card(ctx, CARD_B, KOR, aB);
     cross(ctx, [CARD_B[2] - 55, CARD_B[3] - 50], 26, KOR, aB * prog(t, T.anders + 3.2, 0.5));
-    label(ctx, [1345, 870], 'u soll beim Ableiten einfacher werden.', {size: 30, color: YEL, alpha: a * prog(t, T.regel, 0.6), weight: 800});
+    label(ctx, [1345, 870], 'u should become simpler when differentiated.', {size: 30, color: YEL, alpha: a * prog(t, T.regel, 0.6), weight: 800});
   }
   const b = prog(t, T.manch, 0.6) * (1 - prog(t, T.schluss - 0.2, 0.6) * 0.6);
   if (b > 0.005) {
@@ -120,7 +120,7 @@ const phaseChoice = (ctx: Ctx, t: number) => {
     ctx.arc(c[0], c[1], 46, -Math.PI * 0.9, Math.PI * 0.6);
     ctx.stroke();
     ctx.globalAlpha = 1;
-    chip(ctx, [1345, 880], 'kein Kreis, sondern eine Gleichung', YEL, {alpha: b * prog(t, T.kreis, 0.6), size: 28});
+    chip(ctx, [1345, 880], 'not a circle, but an equation', YEL, {alpha: b * prog(t, T.kreis, 0.6), size: 28});
   }
 };
 

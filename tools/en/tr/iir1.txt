@@ -1,0 +1,42 @@
+A car drives at twenty metres per second for ten seconds. That is two hundred metres, the area of a rectangle under the graph of the velocity. If the velocity grows steadily from zero to twenty, it is a triangle: a hundred metres. But what if the graph is curved?
+
+Split the time into short pieces. In each piece, the velocity hardly changes, so the distance is almost velocity times duration, a narrow rectangle. Try it with x squared between zero and two. With four strips, measured at the left edge, all the rectangles lie under the curve. Their sum is one point seven five. With eight strips two point one nine, with sixteen two point four two. If you measure at the right edge, the rectangles stick out above the curve: three point seven five with four strips, three point one nine with eight.
+
+The true area lies in between. How big is the gap? If you push all the protruding boxes to the side, they stack up into a single column. It is as wide as one strip and four high, from f of zero to f of two. If you halve the width, the gap halves. The lower sum and the upper sum squeeze it in and meet at eight thirds, approximately two point six seven.
+
+This limit is the integral. The symbol is an elongated S for sum, and d x is a reminder of the width of the strips, which goes to zero.
+
+The integral is not a new thing, but the limit of sums of strips.
+===
+the graph is curved? | with eight. | which goes to zero. | A car drives at | That is two hundred | If the velocity grows | But what if | Split the time | In each piece | Try it with | With four strips | Their sum is | With eight strips | with sixteen | If you measure at | three point seven | three point one | The true area | How big is | If you push all | It is as | If you halve the | The lower sum and | meet at | This limit is | The symbol is | and d x | The integral is not a
+===
+V0=Distance from the speedometer
+V1=Strips
+V2=Squeezed in
+V3=The integral
+V4=Constant 20 m/s: a rectangle, 200 m.
+V5=Steadily faster: a triangle, 100 m.
+V6=Curved:
+V7=no school formula.
+V8=In every short piece, the velocity is almost constant.
+V9=\text{strip} = \cS{f(x_k)} \cdot \cM{\Delta x}
+V10=Left edge, under the curve: 1.75 · 2.19 · 2.42
+V11=Right edge, above the curve: 3.75 · 3.19
+V12=The gap stacks up into
+V13=a column.
+V14=\cK{\text{gap}} = (f(2) - f(0)) \cdot \Delta x = 4\,\Delta x
+V15=Half the width, half the gap.
+V16=\text{lower sum} \le \cY{\tfrac83} \le \text{upper sum}
+V17=∫ is an elongated S
+V18=for sum.
+V19=dx is a reminder of the width of the strips, which goes to 0.
+V20=The integral is not a new thing, but
+V21=the limit of sums of strips.
+V22=Integral calculus · Chapter 1
+V23=From speedometer to distance
+V24=Area as
+V25=a limit of sums.
+s4=gap = ${GAP[nNow]}
+s5=lower sum · n = ${nLow}
+s6=upper sum · n = ${nLow}
+s7=limit

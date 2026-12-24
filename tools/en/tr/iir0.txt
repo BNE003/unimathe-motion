@@ -1,0 +1,37 @@
+A speedometer only shows how fast you are going right now. How far have you come altogether? Split the journey into short sections. In each one, the velocity is almost constant, so the distance is velocity times duration: a narrow strip under the graph. Four strips, eight, sixteen, sixty-four. The sum gets closer and closer to one number. This number is the integral, the area under the graph.
+
+Almost everything in integral calculus follows from this one picture.
+
+You'll see how sums of strips turn into a number. Why areas below the axis count as negative. Why integrating reverses differentiating. How to rebuild the strips and split them up. How an infinitely long area stays finite. And how strips turn into volume and work.
+
+Let's begin.
+===
+from this one picture. | A speedometer only | How far have | Split the journey | In each one | Four strips | eight, sixteen | sixteen, sixty | sixty-four | The sum gets | This number is | Almost everything in | You'll see how | Why areas below | Why integrating reverses | How to rebuild | and split them | How an infinitely | And how strips | Let's begin
+===
+V0=speedometer
+V1=integral
+V2=sum · n = ${n}
+V4=From speedometer to distance
+V5=Signed area
+V6=The growing area
+V7=The stretched axis
+V8=The rectangle backwards
+V9=Infinitely long, finitely large
+V10=Split, approximate, add up
+V11=Distance from the speedometer
+V12=The common thread
+V13=In this lesson
+V14=The speedometer only shows how fast.
+V15=How far?
+V16=Every short section: velocity times duration, a narrow strip.
+V17=The number the sums tend to:
+V18=the integral.
+V19=Strip by strip: almost everything in integral calculus follows
+V20=from this picture.
+V21=Videos in this lesson
+V22=Integral calculus · Introduction
+V23=Strip by strip
+V24=How much
+V25=accumulates altogether.
+V26=Integral calculus
+V27=Let’s go

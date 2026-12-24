@@ -1,11 +1,11 @@
-Die Fläche unter eins durch x Quadrat, ab eins, reicht bis ins Unendliche. Kann sie trotzdem endlich sein? Integriere bis zu einer Grenze b: Es ergibt sich eins minus eins durch b. Bei b gleich zehn null Komma neun, bei hundert null Komma neun neun. Der Grenzwert ist eins. Unendlich lang, aber Fläche eins, wie die geometrische Reihe.
+The area under one over x squared, from one on, reaches to infinity. Can it still be finite? Integrate up to a limit b: you get one minus one over b. At b equal to ten, zero point nine, at a hundred, zero point nine nine. The limit is one. Infinitely long, but area one, like the geometric series.
 
-Eins durch x sieht fast genauso aus. Die Fläche bis b ist aber der Logarithmus von b, bei hundert ungefähr vier Komma sechs, bei einer Million dreizehn Komma acht, und sie wächst ohne Grenze. Ein kleiner Unterschied im Abfallen entscheidet.
+One over x looks almost the same. But the area up to b is the logarithm of b, at a hundred approximately four point six, at a million thirteen point eight, and it grows without bound. A small difference in how fast they fall decides.
 
-Die Reihen aus der Folgen-Lektion sind Treppen unter diesen Kurven. Rechtecke mit der Breite eins und den Höhen eins durch k liegen über der Kurve eins durch x, deshalb divergiert die harmonische Reihe mit dem Integral. Die Treppe eins durch k Quadrat ab k gleich zwei liegt unter der Kurve eins durch x Quadrat und bleibt deshalb unter eins. Integral und Reihe konvergieren gemeinsam oder gar nicht.
+The series from the lesson on sequences are staircases on these curves. Rectangles with width one and heights one over k lie above the curve one over x, so the harmonic series diverges along with the integral. The staircase one over k squared from k equal to two on lies below the curve one over x squared and therefore stays below one. Integral and series converge together or not at all.
 
-An der Null dreht sich die Regel um. Eins durch Wurzel x wächst dort über alle Grenzen, die Fläche zwischen null und eins ist trotzdem zwei. Bei eins durch x Quadrat ist sie unendlich.
+At zero, the rule is reversed. One over root x grows beyond all bounds there, but the area between zero and one is still two. For one over x squared, it is infinite.
 
-Und eine Falle: Integriert man eins durch x Quadrat von minus eins bis eins mit der Stammfunktion minus eins durch x, kommt minus zwei heraus. Eine negative Fläche für eine positive Funktion! Bei null liegt ein Pol, und dort gilt der Hauptsatz nicht. Beide Hälften sind unendlich, das Integral divergiert.
+And a trap: if you integrate one over x squared from minus one to one with the antiderivative minus one over x, you get minus two. A negative area for a positive function! There is a pole at zero, and there the fundamental theorem doesn't hold. Both halves are infinite, the integral diverges.
 
-Ein uneigentliches Integral ist ein Grenzwert. Erst bis b integrieren, dann b laufen lassen, nie unendlich einsetzen.
+An improper integral is a limit. First integrate up to b, then let b run, never plug in infinity.

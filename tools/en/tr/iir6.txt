@@ -1,0 +1,44 @@
+The area under one over x squared, from one on, reaches to infinity. Can it still be finite? Integrate up to a limit b: you get one minus one over b. At b equal to ten, zero point nine, at a hundred, zero point nine nine. The limit is one. Infinitely long, but area one, like the geometric series.
+
+One over x looks almost the same. But the area up to b is the logarithm of b, at a hundred approximately four point six, at a million thirteen point eight, and it grows without bound. A small difference in how fast they fall decides.
+
+The series from the lesson on sequences are staircases on these curves. Rectangles with width one and heights one over k lie above the curve one over x, so the harmonic series diverges along with the integral. The staircase one over k squared from k equal to two on lies below the curve one over x squared and therefore stays below one. Integral and series converge together or not at all.
+
+At zero, the rule is reversed. One over root x grows beyond all bounds there, but the area between zero and one is still two. For one over x squared, it is infinite.
+
+And a trap: if you integrate one over x squared from minus one to one with the antiderivative minus one over x, you get minus two. A negative area for a positive function! There is a pole at zero, and there the fundamental theorem doesn't hold. Both halves are infinite, the integral diverges.
+
+An improper integral is a limit. First integrate up to b, then let b run, never plug in infinity.
+===
+without bound. | not at all. | the integral diverges. | The area under one | Can it still | Integrate up to | At b equal to ten | at a hundred, zero | The limit is | Infinitely long, but | One over x looks | But the area up to b | at a hundred approximately | at a million | A small difference | The series from | Rectangles with | The staircase one | Integral and series | At zero, the rule | One over root | the area between zero and one is still | For one over x squared, it | And a trap | A negative area | There is a pole | Both halves are | An improper integral
+===
+V0=Infinitely long
+V1=Almost the same, quite different
+V2=Staircases
+V3=At zero
+V4=A trap
+V5=b = 10: 0.9. b = 100: 0.99.
+V6=Infinitely long, but
+V7=area 1.
+V8=b = 100: 4.6. b = 1,000,000: 13.8.
+V9=A small difference
+V10=in how fast they fall
+V11=decides.
+V12=The harmonic series lies above ∫ 1/x and diverges along with it.
+V13=Σ 1/k² from k = 2 on lies below ∫ 1/x² and stays below 1.
+V14=Integral and series
+V15=converge together
+V16=or not at all.
+V17=A negative area for a positive function!
+V18=Pole at 0: the fundamental theorem doesn’t hold there.
+V19=The integral diverges.
+V20=An improper integral is a limit.
+V21=First integrate up to b, then let b run.
+V22=Integral calculus · Chapter 6
+V23=Infinitely long, finitely large
+V24=Improper integrals
+V25=as limits.
+V26=Improper
+s2=Σ 1/k² (from k = 2)  ≤  ∫ 1/x² dx = 1
+s4=pole
+s5=[−1/x] from −1 to 1 = −2

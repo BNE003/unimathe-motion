@@ -15,7 +15,7 @@ export {gp};
 
 // Zahl mit Komma, d Nachkommastellen
 export const fmt = (x: number, d = 2) => {
-  const s = x.toFixed(d).replace('.', ',');
+  const s = x.toFixed(d);
   return s.startsWith('-') ? '−' + s.slice(1) : s;
 };
 

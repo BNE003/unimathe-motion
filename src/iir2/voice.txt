@@ -1,9 +1,9 @@
-Ein Aufzug fährt hoch und wieder runter. Seine Geschwindigkeit ist eine Sinuskurve: erst positiv, dann negativ. Die Streifen unter der Achse haben negative Höhe, und das Integral zählt sie negativ. Von null bis pi ergibt sich zwei, von pi bis zwei pi minus zwei. Über die ganze Fahrt null. Das ist keine falsche Antwort, sondern die Verschiebung: Der Aufzug steht wieder unten. Gefahren ist er vier, das Integral über den Betrag.
+A lift goes up and back down again. Its velocity is a sine curve: first positive, then negative. The strips below the axis have negative height, and the integral counts them as negative. From zero to pi, you get two, from pi to two pi minus two. Over the whole ride zero. That is not a wrong answer, but the displacement: the lift is back at the bottom. It has travelled four, the integral of the absolute value.
 
-Wer eine Fläche zum Anmalen sucht, muss deshalb zuerst die Nullstellen bestimmen, stückweise integrieren und die Beträge addieren. Das Integral selbst ist eine Fläche mit Vorzeichen.
+If you are looking for an area to colour in, you therefore first have to find the zeros, integrate piece by piece and add the absolute values. The integral itself is a signed area.
 
-Jetzt eine andere Frage: Wie hoch ist der Sinus im Mittel? Stell dir die Fläche unter einem Bogen als Wasser in einem Aquarium vor. Lass es sich setzen. Der Berg in der Mitte füllt die Ränder auf, und es bleibt ein Rechteck mit derselben Fläche. Seine Höhe ist der Mittelwert: zwei durch pi, ungefähr null Komma sechs vier. Weil der Sinus stetig ist, erreicht er diese Höhe irgendwo, wie der Tacho in der Differentialrechnung.
+Now a different question: how high is the sine on average? Imagine the area under one arch as water in an aquarium. Let it settle. The hill in the middle fills up the edges, and what remains is a rectangle with the same area. Its height is the mean value: two over pi, approximately zero point six four. Because the sine is continuous, it reaches this height somewhere, like the speedometer in differential calculus.
 
-Dasselbe Bild liefert Abschätzungen. E hoch minus x Quadrat liegt zwischen null und eins immer zwischen E hoch minus eins und eins. Also liegt das Integral zwischen null Komma drei sieben und eins. Ausrechnen kann man es nicht mit einer Formel, es ist ungefähr null Komma sieben vier sieben.
+The same picture gives estimates. E to the minus x squared always lies between E to the minus one and one for x between zero and one. So the integral lies between zero point three seven and one. You can't calculate it with a formula, it is approximately zero point seven four seven.
 
-Das Integral zählt jeden Streifen mit seinem Vorzeichen. Geteilt durch die Breite ergibt es den Mittelwert.
+The integral counts every strip with its sign. Divided by the width, it gives the mean value.

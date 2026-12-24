@@ -99,10 +99,10 @@ const drawMain = (ctx: Ctx, t: number) => {
 
 // Ausschnitte der vier Videos: Zeit im Intro → Zeit im jeweiligen Video
 const PREVIEWS = [
-  {at: () => T.zwei, end: () => T.produkt, src: () => T1.weiter - 0.6, speed: 1.0, draw: draw1, box: [100, 300, 1840, 1010], title: 'Zwei Bilder einer Gleichung'},
-  {at: () => T.produkt, end: () => T.gauss, src: () => T2.e1D, speed: 1.35, draw: draw2, box: [990, 230, 1840, 1010], title: 'Zwei Abbildungen, eine Matrix'},
-  {at: () => T.gauss, end: () => T.rueck, src: () => T3.dreht - 0.2, speed: 1.1, draw: draw3, box: [900, 150, 1840, 1000], title: 'Was Gauß mit den Ebenen macht'},
-  {at: () => T.rueck, end: () => T.fangen + 0.3, src: () => T4.zieht - 0.2, speed: 1.0, draw: draw4, box: [960, 250, 1840, 1010], title: 'Rückwärts durch die Abbildung'},
+  {at: () => T.zwei, end: () => T.produkt, src: () => T1.weiter - 0.6, speed: 1.0, draw: draw1, box: [100, 300, 1840, 1010], title: 'Two pictures of one equation'},
+  {at: () => T.produkt, end: () => T.gauss, src: () => T2.e1D, speed: 1.35, draw: draw2, box: [990, 230, 1840, 1010], title: 'Two maps, one matrix'},
+  {at: () => T.gauss, end: () => T.rueck, src: () => T3.dreht - 0.2, speed: 1.1, draw: draw3, box: [900, 150, 1840, 1000], title: 'What Gauss does to the planes'},
+  {at: () => T.rueck, end: () => T.fangen + 0.3, src: () => T4.zieht - 0.2, speed: 1.0, draw: draw4, box: [960, 250, 1840, 1010], title: 'Backwards through the map'},
 ];
 
 export const VideoIMA0: React.FC = () => {
@@ -154,27 +154,27 @@ export const VideoIMA0: React.FC = () => {
       })()}
 
       {/* Kapitelzeile */}
-      <Kicker x={X} y={110} p={s1}>Eine Tabelle?</Kicker>
-      <Kicker x={X} y={110} p={s4}>In dieser Lektion</Kicker>
+      <Kicker x={X} y={110} p={s1}>A table?</Kicker>
+      <Kicker x={X} y={110} p={s4}>In this lesson</Kicker>
 
       {/* S1–S3: die Matrix links */}
       {mats.map(([tx, o], i) => (o > 0.005 ? <Tex key={i} tex={tx} x={X + 10} y={400} size={118} opacity={o} /> : null))}
       <Lead x={X} y={610} size={44} width={800} p={life(t, T.zahlen, T.aber, 0.6, 0.4)}>
-        Vier Zahlen in einer Tabelle?
+        Four numbers in a table?
       </Lead>
       <Lead x={X} y={610} size={44} width={800} p={life(t, T.aber, T.sp1, 0.6, 0.4)}>
-        Diese Zahlen <Marker p={prog(t, T.bewegen, 0.7)}>bewegen die Ebene.</Marker>
+        These numbers <Marker p={prog(t, T.bewegen, 0.7)}>move the plane.</Marker>
       </Lead>
       <Lead x={X} y={610} size={40} width={800} p={life(t, T.sp1, T.andere, 0.6, 0.4)}>
-        <span style={{color: MATH.sky.base}}>1. Spalte</span>: wohin e₁ wandert
+        <span style={{color: MATH.sky.base}}>1st column</span>: where e₁ goes
       </Lead>
       <Lead x={X} y={680} size={40} width={800} p={life(t, T.sp2, T.andere, 0.6, 0.4)}>
-        <span style={{color: MATH.coral.base}}>2. Spalte</span>: wohin e₂ wandert
+        <span style={{color: MATH.coral.base}}>2nd column</span>: where e₂ goes
       </Lead>
       {[
-        ['Drehen', T.dreht, T.spiegelt],
-        ['Spiegeln', T.spiegelt, T.drueckt],
-        ['Auf eine Gerade drücken', T.drueckt, T.lektion],
+        ['Rotating', T.dreht, T.spiegelt],
+        ['Reflecting', T.spiegelt, T.drueckt],
+        ['Pressing onto a line', T.drueckt, T.lektion],
       ].map(([txt, a, b], i) => (
         <Lead key={i} x={X} y={610} size={44} width={800} p={life(t, a as number, b as number, 0.3, 0.3)}>
           {txt as string}
@@ -182,7 +182,7 @@ export const VideoIMA0: React.FC = () => {
       ))}
 
       <Lead x={X} y={610} size={42} width={760} p={life(t, T.lektion + 0.3, T.zwei - 0.4, 0.6, 0.4)}>
-        In dieser Lektion: <Marker p={prog(t, T.lektion + 1.0, 0.7)}>das Warum</Marker> hinter jeder Rechenregel.
+        In this lesson: <Marker p={prog(t, T.lektion + 1.0, 0.7)}>the why</Marker> behind every rule.
       </Lead>
       {/* S4: was kommt */}
       {PREVIEWS.map((p, i) => {
@@ -196,7 +196,7 @@ export const VideoIMA0: React.FC = () => {
         );
       })}
       <Lab x={FX} y={FY - 26} a={s4 * prog(t, T.zwei - 0.2, 0.5)} align={0} size={24}>
-        Videos dieser Lektion
+        Videos in this lesson
       </Lab>
 
       <TitleLayer
@@ -204,15 +204,15 @@ export const VideoIMA0: React.FC = () => {
         T={T}
         origin={[W0.ox, W0.oy]}
         step={W0.u}
-        kicker="Matrizen · Einstieg"
-        title="Was eine Matrix kann"
+        kicker="Matrices · Introduction"
+        title="What a matrix can do"
         lead={
           <>
-            Vier Zahlen, die <Marker p={prog(t, T.mark, 0.7)}>die Ebene bewegen.</Marker>
+            Four numbers that <Marker p={prog(t, T.mark, 0.7)}>move the plane.</Marker>
           </>
         }
       />
-      <OutroLayer t={t} at={OUTRO} origin={[W0.ox, W0.oy]} step={W0.u} kicker="Matrizen" title="Los geht’s" />
+      <OutroLayer t={t} at={OUTRO} origin={[W0.ox, W0.oy]} step={W0.u} kicker="Matrices" title="Let’s go" />
 
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />

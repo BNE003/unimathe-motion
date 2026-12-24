@@ -2,13 +2,13 @@
 import AL from './alignment.json';
 import {Alignment, makeVoiceTimeline} from '../ivr2/voiceTimeline';
 
-export const VOICE = 'voice/ima0-take1-clean.wav';
+export const VOICE = 'voice/ima0-en-take1-clean.wav';
 const TL = makeVoiceTimeline(
   AL as Alignment,
   4.2,
   [
-    ['Sie bewegen die ganze Ebene.', 1.2],
-    ['auf eine Gerade.', 1.0],
+    ['They move the whole plane.', 1.2],
+    ['onto a line.', 1.0],
   ],
   'MA-V0',
 );
@@ -23,28 +23,28 @@ export const T = {
   mark: 2.3,
   reveal: 3.1,
   // S1
-  tab: W('Eine Matrix sieht aus'),
-  zahlen: W('vier Zahlen'),
-  aber: W('Aber diese Zahlen'),
-  bewegen: W('Sie bewegen die ganze Ebene'),
+  tab: W('A matrix looks like'),
+  zahlen: W('four numbers'),
+  aber: W('But these numbers'),
+  bewegen: W('They move the whole plane'),
   // S2
-  sp1: W('Die erste Spalte sagt'),
-  sp2: W('Die zweite Spalte sagt'),
-  gitter: W('Und das ganze Gitter folgt'),
-  allem: W('mit allem, was darauf liegt'),
+  sp1: W('The first column tells'),
+  sp2: W('The second column tells'),
+  gitter: W('And the whole grid follows'),
+  allem: W('with everything that lies'),
   // S3
-  andere: W('Andere Zahlen, andere Bewegung'),
-  dreht: W('Diese Matrix dreht'),
-  spiegelt: W('diese spiegelt'),
-  drueckt: W('und diese drückt alles'),
+  andere: W('Other numbers, another'),
+  dreht: W('this matrix rotates'),
+  spiegelt: W('this one reflects'),
+  drueckt: W('and this one presses'),
   // S4
-  lektion: W('In dieser Lektion siehst du'),
-  zwei: W('Warum ein Gleichungssystem zwei Bilder'),
-  produkt: W('Warum das Produkt zweier'),
-  gauss: W('Was das Gauß-Verfahren'),
-  rueck: W('Und wann man eine Bewegung'),
+  lektion: W("In this lesson, you'll"),
+  zwei: W('Why a system of equations'),
+  produkt: W('Why the product of two'),
+  gauss: W('What Gaussian elimination'),
+  rueck: W('And when a movement'),
   // S5
-  fangen: W('Fangen wir mit der Tabelle an'),
+  fangen: W("Let's start with the table"),
   voiceEnd: TL.voiceEnd,
 };
 

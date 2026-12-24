@@ -1,0 +1,38 @@
+A matrix looks like a table: four numbers, two, one, one, three. But these numbers can do something no table can. They move the whole plane.
+
+The first column tells you where the arrow E one goes. The second column tells you where E two goes. And the whole grid follows the two arrows, with everything that lies on it.
+
+Other numbers, another movement: this matrix rotates, this one reflects, and this one presses everything onto a line.
+
+In this lesson, you'll see why we calculate with matrices exactly the way we do. Why a system of equations has two pictures. Why the product of two matrices is two movements, one after the other. What Gaussian elimination does to planes in space. And when a movement can be played backwards.
+
+Let's start with the table.
+===
+They move the whole plane. | onto a line. | A matrix looks like | four numbers | But these numbers | They move the whole plane | The first column tells | The second column tells | And the whole grid follows | with everything that lies | Other numbers, another | this matrix rotates | this one reflects | and this one presses | In this lesson, you'll | Why a system of equations | Why the product of two | What Gaussian elimination | And when a movement | Let's start with the table
+===
+V0=Two pictures of one equation
+V1=Two maps, one matrix
+V2=What Gauss does to the planes
+V3=Backwards through the map
+V4=A table?
+V5=In this lesson
+V6=Four numbers in a table?
+V7=These numbers
+V8=move the plane.
+V9=1st column
+V10=: where e₁ goes
+V11=2nd column
+V12=: where e₂ goes
+V13=Rotating
+V14=Reflecting
+V15=Pressing onto a line
+V16=In this lesson:
+V17=the why
+V18=behind every rule.
+V19=Videos in this lesson
+V20=Matrices · Introduction
+V21=What a matrix can do
+V22=Four numbers that
+V23=move the plane.
+V24=Matrices
+V25=Let’s go

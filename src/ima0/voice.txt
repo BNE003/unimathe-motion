@@ -1,9 +1,9 @@
-Eine Matrix sieht aus wie eine Tabelle: vier Zahlen, zwei, eins, eins, drei. Aber diese Zahlen können etwas, das keine Tabelle kann. Sie bewegen die ganze Ebene.
+A matrix looks like a table: four numbers, two, one, one, three. But these numbers can do something no table can. They move the whole plane.
 
-Die erste Spalte sagt, wohin der Pfeil E eins wandert. Die zweite Spalte sagt, wohin E zwei wandert. Und das ganze Gitter folgt den beiden Pfeilen, mit allem, was darauf liegt.
+The first column tells you where the arrow E one goes. The second column tells you where E two goes. And the whole grid follows the two arrows, with everything that lies on it.
 
-Andere Zahlen, andere Bewegung: Diese Matrix dreht, diese spiegelt, und diese drückt alles auf eine Gerade.
+Other numbers, another movement: this matrix rotates, this one reflects, and this one presses everything onto a line.
 
-In dieser Lektion siehst du, warum man mit Matrizen genau so rechnet. Warum ein Gleichungssystem zwei Bilder hat. Warum das Produkt zweier Matrizen zwei Bewegungen nacheinander ist. Was das Gauß-Verfahren mit Ebenen im Raum macht. Und wann man eine Bewegung rückwärts abspielen kann.
+In this lesson, you'll see why we calculate with matrices exactly the way we do. Why a system of equations has two pictures. Why the product of two matrices is two movements, one after the other. What Gaussian elimination does to planes in space. And when a movement can be played backwards.
 
-Fangen wir mit der Tabelle an.
+Let's start with the table.

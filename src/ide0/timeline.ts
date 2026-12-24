@@ -2,8 +2,8 @@
 import AL from './alignment.json';
 import {Alignment, makeVoiceTimeline} from '../ivr2/voiceTimeline';
 
-export const VOICE = 'voice/ide0-take1-clean.wav';
-const TL = makeVoiceTimeline(AL as Alignment, 4.2, [['es gibt keine Umkehrung.', 1.2]], 'DE-V0');
+export const VOICE = 'voice/ide0-en-take1-clean.wav';
+const TL = makeVoiceTimeline(AL as Alignment, 4.2, [['there is no way back.', 1.2]], 'DE-V0');
 const {W} = TL;
 export const VOICE_READY = TL.ready;
 export const CLIPS = TL.clips;
@@ -13,16 +13,16 @@ export const T = {
   lead: 1.5,
   mark: 2.3,
   reveal: 3.1,
-  zahl: W('Jede quadratische Matrix'),
-  faktor: W('Sie sagt, um welchen Faktor'),
-  vorz: W('Ihr Vorzeichen sagt'),
-  null: W('Und ist sie null'),
-  lektion: W('In dieser Lektion siehst du'),
-  p1: W('warum die Determinante ein Flächenfaktor'),
-  p2: W('Welche drei Regeln'),
-  p3: W('Wie man sie mit Scherungen'),
-  p4: W('Und warum sich Flächenfaktoren'),
-  fangen: W('Fangen wir mit zwei Spalten'),
+  zahl: W('Every square matrix'),
+  faktor: W('It tells you by which'),
+  vorz: W('Its sign tells you'),
+  null: W('And if it is zero'),
+  lektion: W("In this lesson, you'll see"),
+  p1: W('why the determinant is an area factor'),
+  p2: W('Which three rules'),
+  p3: W('How to calculate it'),
+  p4: W('And why area factors'),
+  fangen: W("Let's start with two columns"),
   voiceEnd: TL.voiceEnd,
 };
 export const OUTRO = T.voiceEnd + 0.8;

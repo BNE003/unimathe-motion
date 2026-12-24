@@ -1,5 +1,5 @@
-Jede quadratische Matrix hat eine Zahl, die erstaunlich viel über sie verrät: ihre Determinante. Sie sagt, um welchen Faktor die Abbildung Flächen vergrößert. Ihr Vorzeichen sagt, ob die Ebene dabei umgedreht wird. Und ist sie null, dann quetscht die Matrix alles zusammen, und es gibt keine Umkehrung.
+Every square matrix has a number that tells you surprisingly much about it: its determinant. It tells you by which factor the map enlarges areas. Its sign tells you whether the plane is flipped over in the process. And if it is zero, the matrix squeezes everything together, and there is no way back.
 
-In dieser Lektion siehst du, warum die Determinante ein Flächenfaktor ist. Welche drei Regeln sie festlegen. Wie man sie mit Scherungen ausrechnet. Und warum sich Flächenfaktoren beim Hintereinanderausführen multiplizieren.
+In this lesson, you'll see why the determinant is an area factor. Which three rules determine it. How to calculate it with shears. And why area factors multiply when maps are carried out one after the other.
 
-Fangen wir mit zwei Spalten an.
+Let's start with two columns.

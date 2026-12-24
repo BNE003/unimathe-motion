@@ -99,10 +99,10 @@ const drawMain = (ctx: Ctx, t: number) => {
 };
 
 const PREVIEWS = [
-  {at: () => T.p1, end: () => T.p2, src: () => T1.dreh, speed: 1.4, draw: draw1, box: [920, 200, 1840, 1010], title: 'Der Flächenfaktor'},
-  {at: () => T.p2, end: () => T.p3, src: () => T2.schiebe + 0.6, speed: 1.0, draw: draw2, box: [920, 200, 1840, 1010], title: 'Drei Regeln für eine Fläche'},
-  {at: () => T.p3, end: () => T.p4, src: () => T3.zuerst, speed: 1.6, draw: draw3, box: [900, 150, 1840, 1000], title: 'Ein Spat wird zum Quader'},
-  {at: () => T.p4, end: () => T.fangen + 0.3, src: () => T4.bQ, speed: 1.4, draw: draw4, box: [920, 200, 1840, 1010], title: 'Faktoren multiplizieren sich'},
+  {at: () => T.p1, end: () => T.p2, src: () => T1.dreh, speed: 1.4, draw: draw1, box: [920, 200, 1840, 1010], title: 'The area factor'},
+  {at: () => T.p2, end: () => T.p3, src: () => T2.schiebe + 0.6, speed: 1.0, draw: draw2, box: [920, 200, 1840, 1010], title: 'Three rules for an area'},
+  {at: () => T.p3, end: () => T.p4, src: () => T3.zuerst, speed: 1.6, draw: draw3, box: [900, 150, 1840, 1000], title: 'A parallelepiped becomes a cuboid'},
+  {at: () => T.p4, end: () => T.fangen + 0.3, src: () => T4.bQ, speed: 1.4, draw: draw4, box: [920, 200, 1840, 1010], title: 'Factors multiply'},
 ];
 
 export const VideoIDE0: React.FC = () => {
@@ -129,18 +129,18 @@ export const VideoIDE0: React.FC = () => {
         );
       })}
 
-      <Kicker x={X} y={110} p={s1}>Eine Zahl</Kicker>
-      <Kicker x={X} y={110} p={s4}>In dieser Lektion</Kicker>
+      <Kicker x={X} y={110} p={s1}>One number</Kicker>
+      <Kicker x={X} y={110} p={s4}>In this lesson</Kicker>
       <Lead x={X} y={300} size={44} width={760} p={life(t, T.faktor, T.vorz, 0.6, 0.4)}>
-        Fläche mal <Marker p={prog(t, T.faktor + 1.6, 0.7)}>det A = 5</Marker>
+        Area times <Marker p={prog(t, T.faktor + 1.6, 0.7)}>det A = 5</Marker>
       </Lead>
       <Lead x={X} y={300} size={44} width={760} p={life(t, T.vorz, T.null, 0.6, 0.4)}>
-        Minus: die Ebene wird <Marker p={prog(t, T.vorz + 1.6, 0.7)}>umgedreht.</Marker>
+        Minus: the plane is <Marker p={prog(t, T.vorz + 1.6, 0.7)}>flipped over.</Marker>
       </Lead>
       <Lead x={X} y={300} size={44} width={760} p={life(t, T.null, T.lektion, 0.6, 0.4)}>
-        Null: alles auf einer Geraden, <Marker p={prog(t, T.null + 1.8, 0.7)}>keine Umkehrung.</Marker>
+        Zero: everything on one line, <Marker p={prog(t, T.null + 1.8, 0.7)}>no way back.</Marker>
       </Lead>
-      <Tex tex={String.raw`\det = ${(Math.round(det(MatAt(t)) * 10) / 10).toFixed(1).replace('.', '{,}')}`} x={X} y={470} size={64} opacity={life(t, T.faktor, T.lektion, 0.6, 0.4)} />
+      <Tex tex={String.raw`\det = ${(Math.round(det(MatAt(t)) * 10) / 10).toFixed(1)}`} x={X} y={470} size={64} opacity={life(t, T.faktor, T.lektion, 0.6, 0.4)} />
       {PREVIEWS.map((p, i) => {
         const a = s4 * prog(t, p.at() - 0.2, 0.5);
         const cur = life(t, p.at(), p.end(), 0.3, 0.3);
@@ -152,11 +152,11 @@ export const VideoIDE0: React.FC = () => {
         );
       })}
       <Lab x={FX} y={FY - 26} a={s4 * prog(t, T.p1 - 0.2, 0.5)} align={0} size={24}>
-        Videos dieser Lektion
+        Videos in this lesson
       </Lab>
 
-      <TitleLayer t={t} T={T} origin={[W0.ox, W0.oy]} step={W0.u} kicker="Determinanten · Einstieg" title="Eine Zahl für eine Abbildung" size={116} lead={<>Fläche, Orientierung, <Marker p={prog(t, T.mark, 0.7)}>Umkehrbarkeit.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[W0.ox, W0.oy]} step={W0.u} kicker="Determinanten" title="Los geht’s" />
+      <TitleLayer t={t} T={T} origin={[W0.ox, W0.oy]} step={W0.u} kicker="Determinants · Introduction" title="One number for a map" size={116} lead={<>Area, orientation, <Marker p={prog(t, T.mark, 0.7)}>invertibility.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[W0.ox, W0.oy]} step={W0.u} kicker="Determinants" title="Let’s go" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.faktor + 1.6} src="sfx/accent_small.wav" vol={0.1} />

@@ -1,0 +1,26 @@
+Every square matrix has a number that tells you surprisingly much about it: its determinant. It tells you by which factor the map enlarges areas. Its sign tells you whether the plane is flipped over in the process. And if it is zero, the matrix squeezes everything together, and there is no way back.
+
+In this lesson, you'll see why the determinant is an area factor. Which three rules determine it. How to calculate it with shears. And why area factors multiply when maps are carried out one after the other.
+
+Let's start with two columns.
+===
+there is no way back. | Every square matrix | It tells you by which | Its sign tells you | And if it is zero | In this lesson, you'll see | why the determinant is an area factor | Which three rules | How to calculate it | And why area factors | Let's start with two columns
+===
+V0=The area factor
+V1=Three rules for an area
+V2=A parallelepiped becomes a cuboid
+V3=Factors multiply
+V4=One number
+V5=In this lesson
+V6=Area times
+V8=Minus: the plane is
+V9=flipped over.
+V10=Zero: everything on one line,
+V11=no way back.
+V12=Videos in this lesson
+V13=Determinants · Introduction
+V14=One number for a map
+V15=Area, orientation,
+V16=invertibility.
+V17=Determinants
+V18=Let’s go

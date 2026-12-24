@@ -1,7 +1,7 @@
-Eine Abbildung schickt jeden Punkt der Ebene an einen neuen Ort. Die meisten verbiegen dabei alles: Gerade Linien werden krumm, und der Ursprung rutscht weg.
+A map sends every point of the plane to a new place. Most maps bend everything: straight lines become curved, and the origin slips away.
 
-Lineare Abbildungen sind anders. Gitterlinien bleiben gerade, parallel und gleichmäßig verteilt, und der Ursprung bleibt, wo er ist. Darum genügt es zu wissen, wohin zwei Pfeile gehen. Der Rest folgt von selbst.
+Linear maps are different. Grid lines stay straight, parallel and evenly spaced, and the origin stays where it is. That's why it is enough to know where two arrows go. The rest follows by itself.
 
-In dieser Lektion siehst du, woran man lineare Abbildungen erkennt. Warum zwei Pfeile die ganze Abbildung festlegen. Was bei einer Abbildung verschwindet und was ankommt. Und warum dieselbe Abbildung in einer anderen Basis ganz einfach aussehen kann.
+In this lesson, you'll see how to recognise linear maps. Why two arrows determine the entire map. What disappears under a map, and what arrives. And why the same map can look very simple in a different basis.
 
-Fangen wir mit der Definition an.
+Let's start with the definition.

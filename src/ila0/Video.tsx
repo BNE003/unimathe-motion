@@ -84,10 +84,10 @@ const drawMain = (ctx: Ctx, t: number) => {
 };
 
 const PREVIEWS = [
-  {at: () => T.p1, end: () => T.p2, src: () => T1.nach - 0.4, speed: 1.0, draw: draw1, box: [920, 200, 1840, 1010], title: 'Gerade bleibt gerade'},
-  {at: () => T.p2, end: () => T.p3, src: () => T2.linear, speed: 1.0, draw: draw2, box: [920, 200, 1840, 1010], title: 'Zwei Pfeile genügen'},
-  {at: () => T.p3, end: () => T.p4, src: () => T3.sinkt - 0.3, speed: 1.0, draw: draw3, box: [900, 150, 1840, 1000], title: 'Was verschwindet, was ankommt'},
-  {at: () => T.p4, end: () => T.fangen + 0.3, src: () => T4.erstaunlich, speed: 1.0, draw: draw4, box: [920, 200, 1840, 1010], title: 'Eine Abbildung, zwei Brillen'},
+  {at: () => T.p1, end: () => T.p2, src: () => T1.nach - 0.4, speed: 1.0, draw: draw1, box: [920, 200, 1840, 1010], title: 'Straight stays straight'},
+  {at: () => T.p2, end: () => T.p3, src: () => T2.linear, speed: 1.0, draw: draw2, box: [920, 200, 1840, 1010], title: 'Two arrows are enough'},
+  {at: () => T.p3, end: () => T.p4, src: () => T3.sinkt - 0.3, speed: 1.0, draw: draw3, box: [900, 150, 1840, 1000], title: 'What disappears, what arrives'},
+  {at: () => T.p4, end: () => T.fangen + 0.3, src: () => T4.erstaunlich, speed: 1.0, draw: draw4, box: [920, 200, 1840, 1010], title: 'One map, two pairs of glasses'},
 ];
 
 export const VideoILA0: React.FC = () => {
@@ -114,19 +114,19 @@ export const VideoILA0: React.FC = () => {
         );
       })}
 
-      <Kicker x={X} y={110} p={s1}>Linear oder nicht?</Kicker>
-      <Kicker x={X} y={110} p={s4}>In dieser Lektion</Kicker>
+      <Kicker x={X} y={110} p={s1}>Linear or not?</Kicker>
+      <Kicker x={X} y={110} p={s4}>In this lesson</Kicker>
       <Lead x={X} y={300} size={44} width={760} p={life(t, T.schickt, T.linear, 0.6, 0.4)}>
-        Die meisten Abbildungen <Marker p={prog(t, T.meisten + 0.6, 0.7)}>verbiegen alles.</Marker>
+        Most maps <Marker p={prog(t, T.meisten + 0.6, 0.7)}>bend everything.</Marker>
       </Lead>
       <Lead x={X} y={300} size={44} width={760} p={life(t, T.linear, T.lektion, 0.6, 0.4)}>
-        Lineare Abbildungen: Gitterlinien bleiben <Marker p={prog(t, T.gitter + 0.6, 0.7)}>gerade, parallel, gleichmäßig.</Marker>
+        Linear maps: grid lines stay <Marker p={prog(t, T.gitter + 0.6, 0.7)}>straight, parallel, evenly spaced.</Marker>
       </Lead>
       <Lead x={X} y={500} size={40} width={760} p={life(t, T.zwei, T.lektion, 0.6, 0.4)} color={TEXT.secondary}>
-        Zwei Pfeile genügen, der Rest folgt.
+        Two arrows are enough, the rest follows.
       </Lead>
       <Lead x={X} y={300} size={42} width={760} p={life(t, T.lektion + 0.3, T.p1 - 0.2, 0.6, 0.4)}>
-        In dieser Lektion: vier Ideen in Bildern.
+        In this lesson: four ideas in pictures.
       </Lead>
       {PREVIEWS.map((p, i) => {
         const a = s4 * prog(t, p.at() - 0.2, 0.5);
@@ -139,11 +139,11 @@ export const VideoILA0: React.FC = () => {
         );
       })}
       <Lab x={FX} y={FY - 26} a={s4 * prog(t, T.p1 - 0.2, 0.5)} align={0} size={24}>
-        Videos dieser Lektion
+        Videos in this lesson
       </Lab>
 
-      <TitleLayer t={t} T={T} origin={[W0.ox, W0.oy]} step={W0.u} kicker="Lineare Abbildungen · Einstieg" title="Was linear heißt" lead={<>Abbildungen, die <Marker p={prog(t, T.mark, 0.7)}>das Gitter gerade lassen.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[W0.ox, W0.oy]} step={W0.u} kicker="Lineare Abbildungen" title="Los geht’s" />
+      <TitleLayer t={t} T={T} origin={[W0.ox, W0.oy]} step={W0.u} kicker="Linear Maps · Introduction" title="What linear means" lead={<>Maps that <Marker p={prog(t, T.mark, 0.7)}>keep the grid straight.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[W0.ox, W0.oy]} step={W0.u} kicker="Linear Maps" title="Let’s go" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.gitter + 0.6} src="sfx/accent_small.wav" vol={0.1} />

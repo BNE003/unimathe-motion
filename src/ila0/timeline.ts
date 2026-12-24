@@ -2,8 +2,8 @@
 import AL from './alignment.json';
 import {Alignment, makeVoiceTimeline} from '../ivr2/voiceTimeline';
 
-export const VOICE = 'voice/ila0-take1-clean.wav';
-const TL = makeVoiceTimeline(AL as Alignment, 4.2, [['Der Rest folgt von selbst.', 1.2]], 'LA-V0');
+export const VOICE = 'voice/ila0-en-take1-clean.wav';
+const TL = makeVoiceTimeline(AL as Alignment, 4.2, [['The rest follows by itself.', 1.2]], 'LA-V0');
 const {W} = TL;
 export const VOICE_READY = TL.ready;
 export const CLIPS = TL.clips;
@@ -13,18 +13,18 @@ export const T = {
   lead: 1.5,
   mark: 2.3,
   reveal: 3.1,
-  schickt: W('Eine Abbildung schickt'),
-  meisten: W('Die meisten verbiegen'),
-  linear: W('Lineare Abbildungen sind anders'),
-  gitter: W('Gitterlinien bleiben gerade'),
-  zwei: W('Darum genügt es'),
-  rest: W('Der Rest folgt'),
-  lektion: W('In dieser Lektion siehst du'),
-  p1: W('woran man lineare'),
-  p2: W('Warum zwei Pfeile'),
-  p3: W('Was bei einer Abbildung verschwindet'),
-  p4: W('Und warum dieselbe'),
-  fangen: W('Fangen wir mit der Definition'),
+  schickt: W('A map sends every'),
+  meisten: W('Most maps bend'),
+  linear: W('Linear maps are different'),
+  gitter: W('Grid lines stay straight'),
+  zwei: W("That's why it is enough"),
+  rest: W('The rest follows'),
+  lektion: W("In this lesson, you'll see"),
+  p1: W('how to recognise'),
+  p2: W('Why two arrows'),
+  p3: W('What disappears under'),
+  p4: W('And why the same'),
+  fangen: W("Let's start with the definition"),
   voiceEnd: TL.voiceEnd,
 };
 export const OUTRO = T.voiceEnd + 0.8;

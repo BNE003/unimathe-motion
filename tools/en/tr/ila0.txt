@@ -1,0 +1,29 @@
+A map sends every point of the plane to a new place. Most maps bend everything: straight lines become curved, and the origin slips away.
+
+Linear maps are different. Grid lines stay straight, parallel and evenly spaced, and the origin stays where it is. That's why it is enough to know where two arrows go. The rest follows by itself.
+
+In this lesson, you'll see how to recognise linear maps. Why two arrows determine the entire map. What disappears under a map, and what arrives. And why the same map can look very simple in a different basis.
+
+Let's start with the definition.
+===
+The rest follows by itself. | A map sends every | Most maps bend | Linear maps are different | Grid lines stay straight | That's why it is enough | The rest follows | In this lesson, you'll see | how to recognise | Why two arrows | What disappears under | And why the same | Let's start with the definition
+===
+V0=Straight stays straight
+V1=Two arrows are enough
+V2=What disappears, what arrives
+V3=One map, two pairs of glasses
+V4=Linear or not?
+V5=In this lesson
+V6=Most maps
+V7=bend everything.
+V8=Linear maps: grid lines stay
+V9=straight, parallel, evenly spaced.
+V10=Two arrows are enough, the rest follows.
+V11=In this lesson: four ideas in pictures.
+V12=Videos in this lesson
+V13=Linear Maps · Introduction
+V14=What linear means
+V15=Maps that
+V16=keep the grid straight.
+V17=Linear Maps
+V18=Let’s go

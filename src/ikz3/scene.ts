@@ -37,14 +37,14 @@ const phaseMirror = (ctx: Ctx, t: number) => {
   const aS = aZ * life2(t, T.summe, T.produkt, 0.4, 0.4);
   const k = prog(t, T.summe + 0.4, 1.0);
   zarrow(ctx, P1, add(scl(Z, k), ZB), {alpha: aS, color: MINT, from: scl(Z, k)});
-  zdot(ctx, P1, [2, 0], 'Summe 2', {alpha: aS * prog(t, T.summe + 1.4, 0.4), color: YEL, dy: 40, glow: 0.5});
+  zdot(ctx, P1, [2, 0], 'sum 2', {alpha: aS * prog(t, T.summe + 1.4, 0.4), color: YEL, dy: 40, glow: 0.5});
   // Produkt: z wird um −φ gedreht und um √5 gestreckt
   const aP = aZ * life2(t, T.produkt, T.allg, 0.4, 0.4);
   const p = prog(t, T.produkt + 1.4, 2.4);
   const zp1 = mul(Z, powT(ZB, p, -PHI));
   zarrow(ctx, P1, zp1, {alpha: aP, color: YEL, width: 5});
   zarc(ctx, P1, 90, PHI, carg(zp1), {alpha: aP * prog(t, T.produkt + 1.4, 0.3), color: MINT, text: p > 0.9 ? '−φ' : '', textR: 124});
-  zdot(ctx, P1, [5, 0], 'Produkt 5', {alpha: aP * prog(t, T.fuenf, 0.4), color: YEL, dy: 40, glow: 0.6});
+  zdot(ctx, P1, [5, 0], 'product 5', {alpha: aP * prog(t, T.fuenf, 0.4), color: YEL, dy: 40, glow: 0.6});
   label(ctx, [CX, 180], '(1 + 2i)(1 − 2i) = 1 − 4i² = 5', {size: 32, color: CHALK, alpha: aP * prog(t, T.produkt + 1.0, 0.5), weight: 800, mono: true});
   // Pythagoras
   const aT = a * life2(t, T.allg, T.fehler, 0.4, 0.4);
@@ -75,8 +75,8 @@ const phaseConfuse = (ctx: Ctx, t: number) => {
   zarrow(ctx, P3, [5, 0], {alpha: a * prog(t, T.fehler + 1.2, 0.5), color: MINT, width: 5});
   zdot(ctx, P3, [5, 0], '', {alpha: a * prog(t, T.fehler + 1.2, 0.5), color: MINT});
   label(ctx, [zp(P3, [5, 0])[0], zp(P3, [5, 0])[1] - 40], '|z|² = 5', {size: 28, color: MINT, alpha: a * prog(t, T.fehler + 1.2, 0.5), weight: 800, mono: true});
-  label(ctx, [CX, 180], 'gleiche Länge 5, andere Richtung', {size: 32, color: CHALK, alpha: a * prog(t, T.laenge, 0.5), weight: 800});
-  chip(ctx, [CX, 250], 'Zahl mal Spiegelbild: immer positiv reell', MINT, {alpha: a * prog(t, T.zzq, 0.5), size: 26});
+  label(ctx, [CX, 180], 'same length 5, different direction', {size: 32, color: CHALK, alpha: a * prog(t, T.laenge, 0.5), weight: 800});
+  chip(ctx, [CX, 250], 'number times mirror image: always positive real', MINT, {alpha: a * prog(t, T.zzq, 0.5), size: 26});
 };
 
 /* ---------- Akt 4: Abstände und der Kreis ---------- */
@@ -99,7 +99,7 @@ const phaseDist = (ctx: Ctx, t: number) => {
   zpath(ctx, P4, [[1, 0], q], {alpha: aK, color: MIST, width: 2.5, dash: [6, 6]});
   zdot(ctx, P4, q, '', {alpha: aK, color: YEL, r: 9});
   zdot(ctx, P4, [1, 0], '1', {alpha: aK, color: CHALK, r: 7, dy: 30});
-  label(ctx, [CX, 180], '|z − 1| = 2:  ein Kreis um 1 mit Radius 2', {size: 30, color: YEL, alpha: aK * prog(t, T.kreis + 1.0, 0.5), weight: 800, mono: true});
+  label(ctx, [CX, 180], '|z − 1| = 2:  a circle around 1 with radius 2', {size: 30, color: YEL, alpha: aK * prog(t, T.kreis + 1.0, 0.5), weight: 800, mono: true});
 };
 
 /* ---------- Akt 6: Teilen nimmt die Multiplikation zurück ---------- */
@@ -124,9 +124,9 @@ const phaseUndo = (ctx: Ctx, t: number) => {
   const r0 = 130;
   zarc(ctx, P6, r0, carg([2, 3]), carg([2, 3]) - (Math.PI / 4) * s1, {alpha: a * life2(t, T.malMinus, T.malPlus + 2.4, 0.4, 0.4), color: LAV, text: '−45°', textR: r0 + 36});
   zarc(ctx, P6, r0 + 60, carg([5, 1]), carg([5, 1]) + (Math.PI / 4) * s2, {alpha: a * life2(t, T.malPlus, T.durch2 + 2.0, 0.4, 0.4), color: MINT, text: '+45°', textR: r0 + 96});
-  label(ctx, [CX, 900], 'mal (1 − i): −45°, Länge mal √2', {size: 28, color: LAV, alpha: a * prog(t, T.malMinus, 0.5), weight: 800, mono: true});
-  label(ctx, [CX, 948], 'mal (1 + i): +45°, Länge mal √2', {size: 28, color: MINT, alpha: a * prog(t, T.malPlus, 0.5), weight: 800, mono: true});
-  label(ctx, [CX, 996], 'durch 2: beide Streckungen zurück', {size: 28, color: YEL, alpha: a * prog(t, T.durch2, 0.5), weight: 800, mono: true});
+  label(ctx, [CX, 900], 'times (1 − i): −45°, length times √2', {size: 28, color: LAV, alpha: a * prog(t, T.malMinus, 0.5), weight: 800, mono: true});
+  label(ctx, [CX, 948], 'times (1 + i): +45°, length times √2', {size: 28, color: MINT, alpha: a * prog(t, T.malPlus, 0.5), weight: 800, mono: true});
+  label(ctx, [CX, 996], 'by 2: both stretches taken back', {size: 28, color: YEL, alpha: a * prog(t, T.durch2, 0.5), weight: 800, mono: true});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

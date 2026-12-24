@@ -1,0 +1,56 @@
+The curve X cubed and the line fifteen X plus four intersect three times. One solution of the equation X cubed equals fifteen X plus four is easy to spot: four cubed is sixty-four, and so is fifteen times four plus four.
+
+In the sixteenth century, a formula for such equations was found, Cardano's formula. For X cubed equals six X plus nine, it gives two plus one, so three, and that is correct. For our equation, however, the formula contains the square root of minus one hundred and twenty-one. A real number whose square is negative does not exist. For an equation with three real solutions, of all things, the formula fails.
+
+Rafael Bombelli kept calculating anyway. He wrote the square root of minus one hundred and twenty-one as eleven times the square root of minus one. Today we call this root I, with one single rule: I squared is minus one. Otherwise, you calculate as usual.
+
+The formula asks for the cube root of two plus eleven I. Bombelli tried two plus I. Squared, that gives four plus four I plus I squared, so three plus four I. Once more times two plus I: six plus three I plus eight I plus four I squared, so two plus eleven I. It works. In the same way, two minus I, cubed, equals two minus eleven I.
+
+The formula adds the two cube roots. Two plus I plus two minus I: the I's cancel, and four is left. Exactly the solution that was easy to spot. The path led through the impossible, but it arrived at a perfectly ordinary number.
+
+This is how the complex numbers arise: A plus B I, with real numbers A and B. A is called the real part, B is called the imaginary part. Careful: the imaginary part is the real number B, without the I. Addition is done part by part. Multiplication is done by expanding, and every I squared becomes minus one.
+
+And the two other intersections? They are hidden in Bombelli's formula, too. You'll see how in the fifth video.
+
+With I, you calculate as usual and replace I squared by minus one. The detour through the impossible leads to perfectly real solutions.
+===
+the formula fails. | It works. | at a perfectly ordinary number. | The curve X cubed | One solution of the equation | four cubed is | In the sixteenth century | For X cubed equals six | For our equation | A real number whose | For an equation with three | Rafael Bombelli | He wrote the square | Today we call | Otherwise, you calculate | The formula asks | Bombelli tried | Squared, that gives | so three plus four I | Once more times two | so two plus eleven I | It works. | In the same way | The formula adds | the I's cancel | Exactly the solution | The path led | This is how the complex | A is called the real | Careful: the imaginary | Addition is done part | Multiplication is done by | And the two other | You'll see how | With I, you calculate as usual
+===
+V0=An equation
+V1=Cardano’s formula
+V2=Bombelli’s courage
+V3=The check
+V4=Back to the reals
+V5=Complex numbers
+V6=Outlook
+V7=Three intersections, so three real solutions.
+V8=One is easy to spot:
+V9=x = 4.
+V10=A formula for x³ = px + q, from the 16th century.
+V11=For x³ = 15x + 4 it asks for
+V13=With three real solutions, of all things, it fails.
+V14=Rafael Bombelli, 1572: simply keep calculating.
+V15=The only new rule. Otherwise, calculate as usual.
+V16=Wanted: a number whose cube is 2 + 11i.
+V17=The path leads through the impossible and ends at an
+V18=ordinary number.
+V19=The imaginary part is the real number b, without the i.
+V20=Expand and replace every i² by −1.
+V21=The two other solutions are hidden in the formula, too.
+V22=With i, you calculate as usual and replace i² by −1. The detour leads to
+V23=perfectly real solutions.
+V24=Complex numbers · Chapter 1
+V25=Bombelli’s detour
+V26=Calculating with the
+V27=impossible.
+s0=Cardano’s formula for  x³ = px + q
+s1=x³ = 6x + 9:   D = 20.25 − 8 = 12.25
+s2=square negative?  impossible
+s3=three real solutions – and the formula fails
+s4=otherwise calculate as usual
+s5=try:  2 + i
+s6=real part
+s8=imaginary part
+s10=not 
+s13=times: expand,  i² → −1
+s14=the other two: video 5

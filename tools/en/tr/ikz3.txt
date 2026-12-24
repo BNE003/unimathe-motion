@@ -1,0 +1,50 @@
+Reflect the number one plus two I across the horizontal axis. You get one minus two I, the conjugate, written with a bar on top. The real part stays, the imaginary part changes its sign.
+
+A number and its mirror image complement each other. Their sum is two, the imaginary parts cancel. And their product? One plus two I times one minus two I is one minus four I squared, so five. The product is real, too. In general, A plus B I times A minus B I gives exactly A squared plus B squared. This is Pythagoras: the square of the distance from zero. This distance is called the absolute value. For three plus four I, it is five.
+
+A common mistake is to confuse the absolute value squared with Z squared. Here, Z squared is minus three plus four I. It also has length five, but points in a completely different direction. Z times Z bar, on the other hand, always lands on the positive real axis.
+
+The absolute value also measures distances. The absolute value of Z minus W is the distance between the points Z and W. All the points at distance two from one form a circle.
+
+Now for division. In the last video, two plus three I times one minus I was equal to five plus I. So what is five plus I divided by one minus I? You know the recipe from the lesson on fields: you expand with the mirror image of the denominator, here one plus I. The bottom is then one minus I times one plus I, so two, a real number. The top is five plus I times one plus I, so four plus six I. Divided by two, that gives two plus three I. Exactly the number we started with.
+
+Geometrically, the fraction takes the multiplication back. Times one minus I had rotated and stretched the arrow. Times one plus I rotates it back, but stretches it once more. Dividing by two takes both stretches back. In general, one over Z equals Z bar divided by the absolute value of Z squared. This exists for every Z except zero.
+
+With its mirror image, every complex number becomes real: Z times Z bar is the absolute value squared. That's why you can divide by everything except zero.
+===
+For three plus four I, it is five. | form a circle. | the number we started with. | Reflect the number | You get one minus two I | The real part stays | A number and its mirror | Their sum is two | And their product? | so five | The product is real, too | In general, A plus B I | This is Pythagoras | This distance is called | For three plus four I | A common mistake | Here, Z squared is | It also has length | Z times Z bar, on | The absolute value also | The absolute value of Z minus W | All the points at | Now for division | In the last video | So what is five plus I | You know the recipe | The bottom is then | The top is five | Divided by two, that | Exactly the number we | Geometrically, the fraction | Times one minus I had | Times one plus I rotates | Dividing by two | In general, one over Z | This exists for every Z | With its mirror image, every
+===
+V0=Reflecting
+V1=A mix-up
+V2=Distances
+V3=Dividing
+V4=Dividing means taking back
+V5=The absolute value |z| is the distance from zero.
+V6=Same length,
+V7=different direction.
+V8=|z - w| = \text{distance between } z \text{ and } w
+V9=All the points at distance 2 from 1: a circle.
+V10=Expand with the
+V11=mirror image
+V12=of the denominator.
+V13=The denominator becomes real, as with 1 + √2 in the lesson on fields.
+V14=The result is the
+V15=number from video 2.
+V17=\text{bottom: } (1 - i)(1 + i) = 1 - i^2 = \cS{2}
+V18=\text{top: } 5 + 5i + i + i^2 = 4 + 6i
+V19=The fraction takes the multiplication back.
+V20=With its mirror image, every complex number becomes real: z · z̄ = |z|². That’s why you can divide by
+V21=everything except 0.
+V22=Complex numbers · Chapter 3
+V23=Reflecting and dividing
+V24=Conjugation, absolute value,
+V25=division.
+V26=Conjugate and absolute value
+s0=sum 2
+s1=product 5
+s3=same length 5, different direction
+s4=number times mirror image: always positive real
+s5=|z − 1| = 2:  a circle around 1 with radius 2
+s6=times (1 − i): −45°, length times √2
+s7=times (1 + i): +45°, length times √2
+s8=by 2: both stretches taken back

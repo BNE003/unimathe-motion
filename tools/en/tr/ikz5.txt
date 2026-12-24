@@ -1,0 +1,41 @@
+Multiplying means rotating and stretching. What happens if you keep multiplying by the same number? Take one plus I, length root two, angle forty-five degrees. Every multiplication rotates by another forty-five degrees and stretches by root two. The point runs outwards on a spiral: two I, minus two plus two I, minus four, and so on. After eight steps, it has made one full turn and is sixteen times as long. One plus I to the eight is sixteen. Without the polar form, you would have had to expand seven times. In general, taking a power raises the length to that power and multiplies the angle. This is de Moivre's formula.
+
+Now backwards. Which numbers give one when cubed? The length has to be one, so the point lies on the unit circle. And three times the angle has to be a whole number of turns. Zero degrees works, that is one itself. But so do one hundred and twenty degrees, because three times one hundred and twenty is three hundred and sixty. And two hundred and forty degrees, taken three times, are two full turns. Three solutions, the corners of an equilateral triangle.
+
+It works like this for every N. The solutions of Z to the N equals one are called the N-th roots of unity. There are exactly N of them, the corners of a regular N-gon. For N equal to four, it is the square of one, I, minus one and minus I.
+
+Every other number except zero has N such roots, too. Z cubed equals eight I: the length has to be two, because two cubed is eight. The angle of eight I is ninety degrees, a third of it is thirty. From there, it continues in steps of one hundred and twenty degrees. One of the three solutions is minus two I. Indeed, minus two I, cubed, equals minus eight times I cubed, so eight I.
+
+With this, Bombelli's calculation can be completed. The number two plus eleven I has three cube roots: two plus I and two more, each rotated by one hundred and twenty degrees. The same goes for its mirror image. If you add each root to its mirror image, the imaginary parts cancel. The results are four, minus two plus root three, and minus two minus root three. These are exactly the three intersections from the beginning.
+
+Taking powers means multiplying the angle. That's why Z to the N equals W has exactly N solutions, the corners of a regular N-gon.
+===
+This is de Moivre's formula. | of an equilateral triangle. | so eight I. | Multiplying means rotating | What happens if | Take one plus I | Every multiplication rotates | The point runs outwards | two I, minus two | minus two plus two I | minus four, and so on | and so on | After eight steps | One plus I to the eight | Without the polar | In general, taking | This is de Moivre's | Now backwards | Which numbers give | The length has to be one | And three times the angle | Zero degrees works | But so do one | And two hundred and forty | Three solutions, the corners | It works like this | The solutions of Z to the N | There are exactly N | For N equal to four | Every other number | Z cubed equals eight I | the length has to be two | The angle of eight I | From there, it continues | One of the three | Indeed, minus two I | With this, Bombelli's | The number two plus eleven I has | The same goes for | If you add each | The results are four | These are exactly the three | Taking powers means
+===
+V0=Times 1 + i, again and again
+V1=Backwards
+V2=Roots of unity
+V3=Every number has n roots
+V4=Bombelli completed
+V5=Every step rotates by 45° and stretches by √2.
+V6=De Moivre’s formula: length to the n, angle times n.
+V7=Length 1. Three times the angle gives full turns.
+V8=Three solutions, an
+V9=equilateral triangle.
+V10=Exactly n solutions, the corners of a
+V11=regular n-gon.
+V12=2 + 11i has three cube roots, 120° apart.
+V14=Taking powers means multiplying the angle. That’s why zⁿ = w has exactly n solutions,
+V15=the corners of an n-gon.
+V16=Complex numbers · Chapter 5
+V17=Roots in a circle
+V18=Powers, roots,
+V19=roots of unity.
+V20=Powers and roots
+s3=every step:  +45°,  length times √2
+s4=length  √2⁸ = 16      angle  8 · 45° = 360°
+s5=z${'⁰¹²³⁴⁵⁶'[n]} = 1:  ${n} solutions
+s6=8i: length 8, angle 90°
+s7=radius 2
+s8=root + mirror image = 2 · real part
+s10=the three intersections from video 1

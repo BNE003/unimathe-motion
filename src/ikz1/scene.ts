@@ -51,12 +51,12 @@ const phaseCardano = (ctx: Ctx, t: number) => {
   ctx.save();
   ctx.translate(shake, 0);
   boxPx(ctx, BX[0], BX[1], BX[2], BX[3], t > T.ausger ? KOR : SKY, aBox, 0.05, 22);
-  label(ctx, [CX, 260], 'Formel von Cardano für  x³ = px + q', {size: 30, color: SKY, alpha: aBox, weight: 800});
+  label(ctx, [CX, 260], 'Cardano’s formula for  x³ = px + q', {size: 30, color: SKY, alpha: aBox, weight: 800});
   label(ctx, [CX, 330], 'x = ∛(q/2 + √D) + ∛(q/2 − √D)', {size: 32, color: CHALK, alpha: aBox, weight: 800, mono: true});
   label(ctx, [CX, 385], 'D = (q/2)² − (p/3)³', {size: 28, color: MIST, alpha: aBox, weight: 700, mono: true});
   // Probelauf
   const a6 = aBox * life2(t, T.bei6 - 0.2, T.unsere + 0.4, 0.5, 0.5);
-  label(ctx, [CX, 490], 'x³ = 6x + 9:   D = 20,25 − 8 = 12,25', {size: 28, color: CHALK, alpha: a6, weight: 700, mono: true});
+  label(ctx, [CX, 490], 'x³ = 6x + 9:   D = 20.25 − 8 = 12.25', {size: 28, color: CHALK, alpha: a6, weight: 700, mono: true});
   label(ctx, [CX, 560], 'x = ∛8 + ∛1 = 2 + 1 = 3', {size: 32, color: CHALK, alpha: a6 * prog(t, T.bei6 + 1.6, 0.5), weight: 800, mono: true});
   check(ctx, [CX + 330, 560], 40, YEL, a6 * prog(t, T.bei6 + 2.6, 0.4), prog(t, T.bei6 + 2.6, 0.6));
   label(ctx, [CX, 630], '27 = 18 + 9', {size: 24, color: MIST, alpha: a6 * prog(t, T.bei6 + 2.6, 0.4), weight: 700, mono: true});
@@ -65,15 +65,15 @@ const phaseCardano = (ctx: Ctx, t: number) => {
   label(ctx, [CX, 490], 'x³ = 15x + 4:   D = 4 − 125 = −121', {size: 28, color: CHALK, alpha: a15, weight: 700, mono: true});
   const aR = a15 * prog(t, T.unsere + 1.0, 0.5);
   rich(ctx, [CX, 580], [{s: 'x = ∛(2 + '}, {s: '√−121', color: KOR}, {s: ') + ∛(2 − '}, {s: '√−121', color: KOR}, {s: ')'}], {size: 32, alpha: aR});
-  label(ctx, [CX, 670], 'Quadrat negativ?  unmöglich', {size: 28, color: KOR, alpha: a15 * prog(t, T.keine, 0.5), weight: 800});
-  chip(ctx, [CX, 790], 'drei reelle Lösungen – und die Formel versagt', KOR, {alpha: a15 * prog(t, T.ausger, 0.5), size: 28});
+  label(ctx, [CX, 670], 'square negative?  impossible', {size: 28, color: KOR, alpha: a15 * prog(t, T.keine, 0.5), weight: 800});
+  chip(ctx, [CX, 790], 'three real solutions – and the formula fails', KOR, {alpha: a15 * prog(t, T.ausger, 0.5), size: 28});
   ctx.restore();
   // Bombellis Mut
   const aB = a * prog(t, T.bomb, 0.6);
   label(ctx, [CX, 290], '√−121 = 11 · √−1', {size: 48, color: CHALK, alpha: aB * prog(t, T.elf, 0.5), weight: 800, mono: true});
   label(ctx, [CX, 420], '√−1 = i', {size: 64, color: LAV, alpha: aB * prog(t, T.heute, 0.5), weight: 800, mono: true});
   label(ctx, [CX, 520], 'i² = −1', {size: 64, color: LAV, alpha: aB * prog(t, T.heute + 1.4, 0.5), weight: 800, mono: true});
-  label(ctx, [CX, 630], 'sonst rechnet man wie gewohnt', {size: 32, color: MIST, alpha: aB * prog(t, T.sonst, 0.5), weight: 700});
+  label(ctx, [CX, 630], 'otherwise calculate as usual', {size: 32, color: MIST, alpha: aB * prog(t, T.sonst, 0.5), weight: 700});
   label(ctx, [CX, 770], 'x = ∛(2 + 11i) + ∛(2 − 11i)', {size: 40, color: YEL, alpha: aB * prog(t, T.sonst + 1.2, 0.6), weight: 800, mono: true});
 };
 
@@ -82,7 +82,7 @@ const phaseProbe = (ctx: Ctx, t: number) => {
   const a = prog(t, T.verlangt - 0.3, 0.6) * (1 - prog(t, T.addiert - 0.3, 0.5));
   if (a <= 0.005) return;
   label(ctx, [CX, 210], '∛(2 + 11i) = ?', {size: 40, color: CHALK, alpha: a, weight: 800, mono: true});
-  label(ctx, [CX, 280], 'Versuch:  2 + i', {size: 38, color: YEL, alpha: a * prog(t, T.probiert, 0.5), weight: 800, mono: true});
+  label(ctx, [CX, 280], 'try:  2 + i', {size: 38, color: YEL, alpha: a * prog(t, T.probiert, 0.5), weight: 800, mono: true});
   const r1 = a * prog(t, T.quadrat, 0.5);
   label(ctx, [CX, 390], '(2 + i)² = 4 + 4i + i²', {size: 38, color: CHALK, alpha: r1, weight: 800, mono: true});
   const sw = prog(t, T.also34 - 0.6, 0.6);
@@ -112,16 +112,16 @@ const phaseRules = (ctx: Ctx, t: number) => {
   rich(ctx, [CX, 330], [{s: 'z = '}, {s: 'a', color: SKY}, {s: ' + '}, {s: 'b', color: LAV}, {s: 'i'}], {size: 72, alpha: a});
   const aR = a * prog(t, T.aHeisst, 0.5);
   linePx(ctx, [CX - 22, 380], [CX - 22, 430], {color: SKY, alpha: aR, width: 3});
-  label(ctx, [CX - 60, 460], 'Realteil', {size: 28, color: SKY, alpha: aR, weight: 800});
+  label(ctx, [CX - 60, 460], 'real part', {size: 28, color: SKY, alpha: aR, weight: 800});
   label(ctx, [CX - 60, 500], 'Re z = a', {size: 26, color: SKY, alpha: aR, weight: 700, mono: true});
   const aI = a * prog(t, T.aHeisst + 1.2, 0.5);
   linePx(ctx, [CX + 151, 380], [CX + 151, 430], {color: LAV, alpha: aI, width: 3});
-  label(ctx, [CX + 190, 460], 'Imaginärteil', {size: 28, color: LAV, alpha: aI, weight: 800});
+  label(ctx, [CX + 190, 460], 'imaginary part', {size: 28, color: LAV, alpha: aI, weight: 800});
   label(ctx, [CX + 190, 500], 'Im z = b', {size: 26, color: LAV, alpha: aI, weight: 700, mono: true});
   const aV = a * prog(t, T.vorsicht, 0.5);
-  rich(ctx, [CX + 190, 550], [{s: 'nicht '}, {s: 'Im z = bi', strike: prog(t, T.vorsicht + 1.2, 0.4)}], {size: 26, alpha: aV, color: KOR});
+  rich(ctx, [CX + 190, 550], [{s: 'not '}, {s: 'Im z = bi', strike: prog(t, T.vorsicht + 1.2, 0.4)}], {size: 26, alpha: aV, color: KOR});
   label(ctx, [CX, 660], '(a + bi) + (c + di) = (a + c) + (b + d)i', {size: 32, color: CHALK, alpha: a * prog(t, T.teil, 0.5), weight: 800, mono: true});
-  label(ctx, [CX, 750], 'mal: ausmultiplizieren,  i² → −1', {size: 32, color: CHALK, alpha: a * prog(t, T.multi, 0.5), weight: 800, mono: true});
+  label(ctx, [CX, 750], 'times: expand,  i² → −1', {size: 32, color: CHALK, alpha: a * prog(t, T.multi, 0.5), weight: 800, mono: true});
 };
 
 /* ---------- Akt 6: Ausblick ---------- */
@@ -129,7 +129,7 @@ const phaseOutlook = (ctx: Ctx, t: number) => {
   const a = prog(t, T.undDie - 0.3, 0.6) * (1 - prog(t, T.voiceEnd + 1.6, 0.8));
   if (a <= 0.005) return;
   drawGraph(ctx, t + 100, a, {four: 1, left: 0, pulse: bump(t, T.undDie + 1.0, 1.6) + bump(t, T.fuenft, 1.6)});
-  chip(ctx, [CX, 190], 'die anderen beiden: Video 5', LAV, {alpha: a * prog(t, T.fuenft, 0.5), size: 28});
+  chip(ctx, [CX, 190], 'the other two: video 5', LAV, {alpha: a * prog(t, T.fuenft, 0.5), size: 28});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

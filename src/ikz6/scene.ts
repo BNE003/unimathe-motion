@@ -23,7 +23,7 @@ const phaseParabola = (ctx: Ctx, t: number) => {
   gaxes(ctx, G1, [-4, 2.2], [-1, 12.5], {alpha: aG, xt: [-3, -2, -1, 1], yt: [4, 8]});
   graph(ctx, G1, (x) => x * x + 2 * x + 5, -3.6, 1.6, {alpha: aG, color: SKY, width: 5, draw: prog(t, T.parabel, 1.4)});
   label(ctx, gp(G1, -1, 12), 'y = x² + 2x + 5', {size: 30, color: SKY, alpha: aG * prog(t, T.parabel + 1.0, 0.5), weight: 800, mono: true});
-  chip(ctx, [CX + 100, 900], 'keine reelle Nullstelle', KOR, {alpha: aG * prog(t, T.keine, 0.5), size: 28});
+  chip(ctx, [CX + 100, 900], 'no real root', KOR, {alpha: aG * prog(t, T.keine, 0.5), size: 28});
   label(ctx, [CX, 190], 'x = −1 ± √−4', {size: 36, color: CHALK, alpha: a * prog(t, T.formel, 0.5) * (1 - prog(t, T.komplex + 1.0, 0.4)), weight: 800, mono: true});
   label(ctx, [CX, 190], 'x = −1 ± 2i', {size: 38, color: YEL, alpha: a * prog(t, T.komplex + 1.0, 0.5), weight: 800, mono: true});
   // komplexe Ebene
@@ -36,7 +36,7 @@ const phaseParabola = (ctx: Ctx, t: number) => {
   const aM = aP * prog(t, T.beiden, 0.5);
   mirrorAxis(ctx, P1, -3, 2.3, aM);
   zpath(ctx, P1, [[-1, 2], [-1, -2]], {alpha: aM, color: MINT, width: 2.5, dash: [8, 8]});
-  chip(ctx, [CX, 990], 'reelle Koeffizienten: mit z ist auch das Spiegelbild Nullstelle', MINT, {alpha: aP * prog(t, T.hat, 0.5), size: 26});
+  chip(ctx, [CX, 990], 'real coefficients: if z is a root, so is its mirror image', MINT, {alpha: aP * prog(t, T.hat, 0.5), size: 26});
 };
 
 /* ---------- Akt 3 und 4: der wachsende Kreis ---------- */
@@ -62,8 +62,8 @@ const phaseCircle = (ctx: Ctx, t: number) => {
   const B = {x0: -3.2, x1: 3.2, y0: -3.2, y1: 3.2};
   zgrid(ctx, PL, B, {alpha: a * 0.7});
   zaxes(ctx, PL, B, {alpha: a, names: false, ticks: false});
-  label(ctx, [PL.o[0], 175], 'z läuft auf einem Kreis', {size: 28, color: SKY, alpha: a * prog(t, T.lass, 0.5), weight: 800});
-  label(ctx, [RO[0], 175], 'Bild p(z), gestaucht', {size: 28, color: YEL, alpha: a * prog(t, T.lass, 0.5), weight: 800});
+  label(ctx, [PL.o[0], 175], 'z runs on a circle', {size: 28, color: SKY, alpha: a * prog(t, T.lass, 0.5), weight: 800});
+  label(ctx, [RO[0], 175], 'image p(z), compressed', {size: 28, color: YEL, alpha: a * prog(t, T.lass, 0.5), weight: 800});
   label(ctx, [CX, 1000], 'p(z) = z³ + z² + 3z − 5', {size: 30, color: CHALK, alpha: a * prog(t, T.nimm, 0.5) * (1 - prog(t, T.abspalt, 0.5)), weight: 800, mono: true});
   const aRun = a * prog(t, T.lass, 0.5) * (1 - prog(t, T.abspalt - 0.2, 0.5));
   // rechte Ebene: Achsen und die Null
@@ -90,14 +90,14 @@ const phaseCircle = (ctx: Ctx, t: number) => {
   zdot(ctx, PL, z, '', {alpha: aRun, color: SKY, r: 9});
   dotPx(ctx, comp(polyEval(PC, z)), 9, YEL, aRun);
   const n = winding(img);
-  label(ctx, [RO[0], 900], `Umrundungen der 0:  ${n}`, {size: 30, color: n ? YEL : CHALK, alpha: aRun, weight: 800, mono: true});
-  label(ctx, [PL.o[0], 900], `Radius ${R.toFixed(2).replace('.', ',')}`, {size: 26, color: SKY, alpha: aRun, weight: 800, mono: true});
+  label(ctx, [RO[0], 900], `laps around 0:  ${n}`, {size: 30, color: n ? YEL : CHALK, alpha: aRun, weight: 800, mono: true});
+  label(ctx, [PL.o[0], 900], `radius ${R.toFixed(2)}`, {size: 26, color: SKY, alpha: aRun, weight: 800, mono: true});
   // die Nullstelle bei z = 1
   zdot(ctx, PL, [1, 0], 'p(1) = 0', {alpha: a * prog(t, T.dort, 0.5), color: YEL, r: 12, dx: 30, dy: -34, glow: bump(t, T.dort + 0.4, 1.8), align: 'left'});
   // Abspalten: alle drei Nullstellen
   const aZ = a * prog(t, T.uebrig + 1.6, 0.6);
   ZEROS.slice(1).forEach((w, k) => zdot(ctx, PL, w, k ? '−1 − 2i' : '−1 + 2i', {alpha: aZ, color: YEL, r: 12, dx: 0, dy: k ? 36 : -34, glow: 0.5}));
-  chip(ctx, [RO[0], 600], 'Grad 3: drei Nullstellen', YEL, {alpha: a * prog(t, T.zerfaellt, 0.5), size: 30});
+  chip(ctx, [RO[0], 600], 'degree 3: three roots', YEL, {alpha: a * prog(t, T.zerfaellt, 0.5), size: 30});
 };
 
 /* ---------- Akt 5: die Vierteldrehung hat den Eigenwert i ---------- */
@@ -116,9 +116,9 @@ const phaseEigen = (ctx: Ctx, t: number) => {
   label(ctx, zp(P6, polar(1.16, th + Math.PI / 2)), 'Rv', {size: 30, color: LAV, alpha: a, weight: 800, mono: true});
   const s = 0.14;
   zpath(ctx, P6, [polar(s, th), add2(polar(s, th), polar(s, th + Math.PI / 2)), polar(s, th + Math.PI / 2)], {alpha: a, color: MIST, width: 2.5});
-  label(ctx, [CX, 190], 'Rv steht immer senkrecht auf v', {size: 30, color: CHALK, alpha: a * prog(t, T.hatte, 0.5) * (1 - prog(t, T.inC, 0.4)), weight: 800});
-  label(ctx, [CX, 190], 'Rv = i · v:  Eigenwert i', {size: 36, color: YEL, alpha: a * prog(t, T.inC, 0.5), weight: 800, mono: true});
-  chip(ctx, [CX, 1000], 'der Eigenwert i ist die Vierteldrehung selbst', LAV, {alpha: a * prog(t, T.eigen, 0.5), size: 28});
+  label(ctx, [CX, 190], 'Rv is always perpendicular to v', {size: 30, color: CHALK, alpha: a * prog(t, T.hatte, 0.5) * (1 - prog(t, T.inC, 0.4)), weight: 800});
+  label(ctx, [CX, 190], 'Rv = i · v:  eigenvalue i', {size: 36, color: YEL, alpha: a * prog(t, T.inC, 0.5), weight: 800, mono: true});
+  chip(ctx, [CX, 1000], 'the eigenvalue i is the quarter turn itself', LAV, {alpha: a * prog(t, T.eigen, 0.5), size: 28});
 };
 const add2 = (p: C, q: C): C => [p[0] + q[0], p[1] + q[1]];
 

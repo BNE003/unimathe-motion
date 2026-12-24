@@ -30,41 +30,41 @@ export const VideoIKZ4: React.FC = () => {
       <Stage grid={false} light={[1330, 540]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>Länge und Winkel</Kicker>
-      <Kicker x={X} y={110} p={s2}>Eine Falle</Kicker>
-      <Kicker x={X} y={110} p={s3}>Mal z</Kicker>
-      <Kicker x={X} y={110} p={s4}>Die wichtigste Regel</Kicker>
-      <Kicker x={X} y={110} p={s5}>Ein Geschenk</Kicker>
-      <Kicker x={X} y={110} p={s6}>Woher das e kommt</Kicker>
+      <Kicker x={X} y={110} p={s1}>Length and angle</Kicker>
+      <Kicker x={X} y={110} p={s2}>A trap</Kicker>
+      <Kicker x={X} y={110} p={s3}>Times z</Kicker>
+      <Kicker x={X} y={110} p={s4}>The most important rule</Kicker>
+      <Kicker x={X} y={110} p={s5}>A gift</Kicker>
+      <Kicker x={X} y={110} p={s6}>Where the e comes from</Kicker>
 
       <Lead x={X} y={210} size={34} width={560} p={s1 * prog(t, T.oder, 0.6)}>
-        Statt Koordinaten: <Marker p={prog(t, T.oder + 1.0, 0.6)} color={MATH.sky.base}>Länge</Marker> und <Marker p={prog(t, T.oder + 2.4, 0.6)} color={MATH.lavender.base}>Winkel.</Marker>
+        Instead of coordinates: <Marker p={prog(t, T.oder + 1.0, 0.6)} color={MATH.sky.base}>length</Marker> and <Marker p={prog(t, T.oder + 2.4, 0.6)} color={MATH.lavender.base}>angle.</Marker>
       </Lead>
       <Tex tex={String.raw`z = r\,(\cos\varphi + i \sin\varphi)`} x={X} y={360} size={40} opacity={s1 * prog(t, T.polar, 0.6)} />
       <Lead x={X} y={430} size={30} width={560} p={s1 * prog(t, T.polar + 0.8, 0.6)} color={TEXT.secondary}>
-        Polarform. r = |z| ist die Länge, φ der Winkel.
+        Polar form. r = |z| is the length, φ the angle.
       </Lead>
 
       <Tex tex={String.raw`\arctan\tfrac{1}{1} = \arctan\tfrac{-1}{-1} = 45^\circ`} x={X} y={240} size={38} opacity={s2 * prog(t, T.arcus, 0.6)} />
       <Lead x={X} y={320} size={34} width={560} p={s2 * prog(t, T.skizze, 0.6)}>
-        Der Arkustangens kennt den Quadranten nicht. <Marker p={prog(t, T.skizze + 1.6, 0.6)}>Immer eine Skizze machen.</Marker>
+        The arctangent does not know the quadrant. <Marker p={prog(t, T.skizze + 1.6, 0.6)}>Always make a sketch.</Marker>
       </Lead>
 
       <Lead x={X} y={210} size={34} width={560} p={s3 * prog(t, T.schickt, 0.6)}>
-        Mal z schickt 1 auf z und i auf iz, also auf z um 90° gedreht.
+        Times z sends 1 to z and i to iz, so to z rotated by 90°.
       </Lead>
       <Lead x={X} y={390} size={34} width={560} p={s3 * prog(t, T.dreht, 0.6)}>
-        Mal z <Marker p={prog(t, T.dreht + 1.0, 0.6)} color={MATH.lavender.base}>dreht</Marker> um den Winkel von z und <Marker p={prog(t, T.dreht + 2.4, 0.6)} color={MATH.sky.base}>streckt</Marker> um |z|.
+        Times z <Marker p={prog(t, T.dreht + 1.0, 0.6)} color={MATH.lavender.base}>rotates</Marker> by the angle of z and <Marker p={prog(t, T.dreht + 2.4, 0.6)} color={MATH.sky.base}>stretches</Marker> by |z|.
       </Lead>
 
       <Tex tex={String.raw`|z w| = |z| \cdot |w|`} x={X} y={240} size={42} opacity={s4 * prog(t, T.beim, 0.6)} />
       <Tex tex={String.raw`\arg(z w) = \arg z + \arg w`} x={X} y={330} size={42} opacity={s4 * prog(t, T.beim + 1.4, 0.6)} />
       <Lead x={X} y={410} size={32} width={560} p={s4 * prog(t, T.ausm, 0.6)} color={TEXT.secondary}>
-        Ausmultipliziert landet man am selben Punkt.
+        If you expand it, you land on the same point.
       </Lead>
 
       <Lead x={X} y={210} size={32} width={560} p={s5 * prog(t, T.zwei, 0.6)}>
-        Zwei Pfeile der Länge 1 multiplizieren, Teile vergleichen:
+        Multiply two arrows of length 1, compare the parts:
       </Lead>
       <Tex tex={String.raw`\cos(\alpha + \beta) = \cos\alpha\cos\beta - \sin\alpha\sin\beta`} x={X} y={360} size={30} opacity={s5 * prog(t, T.real, 0.6)} />
       <Tex tex={String.raw`\sin(\alpha + \beta) = \sin\alpha\cos\beta + \cos\alpha\sin\beta`} x={X} y={430} size={30} opacity={s5 * prog(t, T.real + 1.6, 0.6)} />
@@ -73,11 +73,11 @@ export const VideoIKZ4: React.FC = () => {
       <Tex tex={String.raw`e^{x} = \lim_{n\to\infty} \left(1 + \tfrac{x}{n}\right)^{n}`} x={X} y={350} size={36} opacity={s6 * prog(t, T.grenz, 0.6) * (1 - prog(t, T.schluss - 0.4, 0.4))} />
       <Tex tex={String.raw`e^{i\pi} = \cY{-1}`} x={X} y={460} size={48} opacity={s6 * prog(t, T.eiPi, 0.6) * (1 - prog(t, T.schluss - 0.4, 0.4))} />
       <Takeaway x={X} y={360} width={600} size={36} p={clamp((t - T.schluss) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Multiplizieren heißt drehen und strecken. Die Längen werden multipliziert, <Marker p={prog(t, T.schluss + 3.0, 0.7)}>die Winkel addiert.</Marker>
+        Multiplying means rotating and stretching. The lengths are multiplied, <Marker p={prog(t, T.schluss + 3.0, 0.7)}>the angles are added.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C4} step={60} kicker="Komplexe Zahlen · Kapitel 4" title="Drehen und strecken" size={116} lead={<>Die Polarform und <Marker p={prog(t, T.mark, 0.7)}>e hoch iφ.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C4} step={60} title="Polarform" />
+      <TitleLayer t={t} T={T} origin={C4} step={60} kicker="Complex numbers · Chapter 4" title="Rotating and stretching" size={116} lead={<>The polar form and <Marker p={prog(t, T.mark, 0.7)}>e to the iφ.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C4} step={60} title="Polar form" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.skizze + 0.6} src="sfx/accent_small.wav" vol={0.1} />

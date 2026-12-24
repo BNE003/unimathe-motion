@@ -1,15 +1,15 @@
-Die Kurve X hoch drei und die Gerade fünfzehn X plus vier schneiden sich dreimal. Eine Lösung der Gleichung X hoch drei gleich fünfzehn X plus vier sieht man sofort: Vier hoch drei ist vierundsechzig, und fünfzehn mal vier plus vier auch.
+The curve X cubed and the line fifteen X plus four intersect three times. One solution of the equation X cubed equals fifteen X plus four is easy to spot: four cubed is sixty-four, and so is fifteen times four plus four.
 
-Im sechzehnten Jahrhundert fand man eine Formel für solche Gleichungen, die Formel von Cardano. Bei X hoch drei gleich sechs X plus neun liefert sie zwei plus eins, also drei, und das stimmt. Bei unserer Gleichung aber steht in der Formel die Wurzel aus minus hunderteinundzwanzig. Eine reelle Zahl, deren Quadrat negativ ist, gibt es nicht. Ausgerechnet bei einer Gleichung mit drei reellen Lösungen versagt die Formel.
+In the sixteenth century, a formula for such equations was found, Cardano's formula. For X cubed equals six X plus nine, it gives two plus one, so three, and that is correct. For our equation, however, the formula contains the square root of minus one hundred and twenty-one. A real number whose square is negative does not exist. For an equation with three real solutions, of all things, the formula fails.
 
-Rafael Bombelli rechnete trotzdem weiter. Er schrieb die Wurzel aus minus hunderteinundzwanzig als elf mal die Wurzel aus minus eins. Diese Wurzel nennen wir heute I, mit der einzigen Regel: I Quadrat ist minus eins. Sonst rechnet man wie gewohnt.
+Rafael Bombelli kept calculating anyway. He wrote the square root of minus one hundred and twenty-one as eleven times the square root of minus one. Today we call this root I, with one single rule: I squared is minus one. Otherwise, you calculate as usual.
 
-Die Formel verlangt die Kubikwurzel aus zwei plus elf I. Bombelli probierte zwei plus I. Zum Quadrat ergibt das vier plus vier I plus I Quadrat, also drei plus vier I. Noch einmal mal zwei plus I: sechs plus drei I plus acht I plus vier I Quadrat, also zwei plus elf I. Es passt. Genauso ist zwei minus I hoch drei gleich zwei minus elf I.
+The formula asks for the cube root of two plus eleven I. Bombelli tried two plus I. Squared, that gives four plus four I plus I squared, so three plus four I. Once more times two plus I: six plus three I plus eight I plus four I squared, so two plus eleven I. It works. In the same way, two minus I, cubed, equals two minus eleven I.
 
-Die Formel addiert die beiden Kubikwurzeln. Zwei plus I plus zwei minus I: Die I heben sich auf, und es bleibt vier. Genau die Lösung, die man sofort gesehen hat. Der Weg führte durch das Unmögliche, aber er kam bei einer ganz gewöhnlichen Zahl an.
+The formula adds the two cube roots. Two plus I plus two minus I: the I's cancel, and four is left. Exactly the solution that was easy to spot. The path led through the impossible, but it arrived at a perfectly ordinary number.
 
-So entstehen die komplexen Zahlen: A plus B I, mit reellen Zahlen A und B. A heißt Realteil, B heißt Imaginärteil. Vorsicht: Der Imaginärteil ist die reelle Zahl B, ohne das I. Addiert wird Teil für Teil. Multipliziert wird durch Ausmultiplizieren, und jedes I Quadrat wird zu minus eins.
+This is how the complex numbers arise: A plus B I, with real numbers A and B. A is called the real part, B is called the imaginary part. Careful: the imaginary part is the real number B, without the I. Addition is done part by part. Multiplication is done by expanding, and every I squared becomes minus one.
 
-Und die beiden anderen Schnittpunkte? Auch sie stecken in Bombellis Formel. Wie, siehst du im fünften Video.
+And the two other intersections? They are hidden in Bombelli's formula, too. You'll see how in the fifth video.
 
-Mit I rechnet man wie gewohnt und ersetzt I Quadrat durch minus eins. Der Umweg über das Unmögliche führt zu ganz reellen Lösungen.
+With I, you calculate as usual and replace I squared by minus one. The detour through the impossible leads to perfectly real solutions.

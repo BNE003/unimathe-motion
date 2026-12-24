@@ -1,0 +1,47 @@
+The parabola X squared plus two X plus five floats above the X axis. It has no real root. The quadratic formula gives minus one plus or minus the square root of minus four. In the complex numbers, this is no obstacle: the square root of minus four is two I. The roots are minus one plus two I and minus one minus two I.
+
+The two of them are mirror images across the real axis. That is no coincidence. If a polynomial has real coefficients, reflecting doesn't change them. If Z is a root, then so is Z bar.
+
+Now the big question: does every polynomial have a complex root? Carl Friedrich Gauss proved it, and a picture shows the idea. Take the polynomial Z cubed plus Z squared plus three Z minus five. Let Z run on a circle around zero and draw where the polynomial sends the point. For a tiny circle, the image stays near minus five, the value at zero. It does not go around zero. For a large circle, Z cubed dominates. The image goes around zero three times, because cubing triples the angle.
+
+If you let the circle grow slowly, the image deforms without a jump. No laps turn into three. In between, the curve has to slide over zero. At this moment, a point of the circle is sent exactly to zero. That is where a root lies, here at Z equals one.
+
+Once a root is found, you split it off with polynomial division, as in the lesson on rings. What remains is Z squared plus two Z plus five, the polynomial from the beginning, with its two roots. In this way, every polynomial of degree N splits into N linear factors. This is the fundamental theorem of algebra.
+
+Do you remember the rotation by ninety degrees from the lesson on eigenvalues? It had no real eigenvector, because for the eigenvalue, lambda squared would have to equal minus one. In the complex numbers, it has the eigenvalues I and minus I. The eigenvalue I is the quarter turn itself.
+
+In the complex numbers, every polynomial has a root. That's why it splits completely into linear factors.
+===
+then so is Z bar. | here at Z equals one. | the fundamental theorem of algebra. | The parabola X squared | It has no real root | The quadratic formula | In the complex numbers, this | The roots are minus | The two of them | That is no coincidence | If a polynomial has | If Z is a root | Now the big question | Carl Friedrich Gauss | Take the polynomial | Let Z run on | For a tiny circle | It does not go around | For a large circle | The image goes around | If you let the circle | No laps turn | In between, the curve | At this moment | That is where a root | Once a root is found | What remains is | In this way, every | This is the fundamental | Do you remember | It had no real | In the complex numbers, it has | The eigenvalue I is | In the complex numbers, every
+===
+V0=No real root
+V1=Mirror pairs
+V2=Does every polynomial have a root?
+V3=Fundamental theorem of algebra
+V4=Back to the eigenvalues
+V5=√−4 means: a number whose square is −4. That is 2i.
+V6=Real coefficients: roots come in
+V7=mirror pairs.
+V8=Small circle: the image does not go around 0.
+V9=Large circle: z³ dominates, the image goes around 0 three times.
+V10=In between, the curve has to
+V11=slide over 0.
+V12=Degree n: exactly
+V13=n linear factors.
+V14=In the complex numbers, every polynomial has a root. That’s why it splits
+V15=completely into linear factors.
+V16=Complex numbers · Chapter 6
+V17=Every polynomial splits
+V18=The fundamental theorem
+V19=of algebra.
+V20=Polynomials
+s0=no real root
+s1=real coefficients: if z is a root, so is its mirror image
+s2=z runs on a circle
+s3=image p(z), compressed
+s4=laps around 0:  ${n}
+s5=radius ${R.toFixed(2)}
+s6=degree 3: three roots
+s8=Rv is always perpendicular to v
+s9=Rv = i · v:  eigenvalue i
+s10=the eigenvalue i is the quarter turn itself

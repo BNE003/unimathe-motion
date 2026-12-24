@@ -1,13 +1,13 @@
-Die Parabel X Quadrat plus zwei X plus fünf schwebt über der X-Achse. Sie hat keine reelle Nullstelle. Die Lösungsformel liefert minus eins plus oder minus die Wurzel aus minus vier. In den komplexen Zahlen ist das kein Hindernis: Die Wurzel aus minus vier ist zwei I. Die Nullstellen sind minus eins plus zwei I und minus eins minus zwei I.
+The parabola X squared plus two X plus five floats above the X axis. It has no real root. The quadratic formula gives minus one plus or minus the square root of minus four. In the complex numbers, this is no obstacle: the square root of minus four is two I. The roots are minus one plus two I and minus one minus two I.
 
-Die beiden liegen spiegelbildlich zur reellen Achse. Das ist kein Zufall. Hat ein Polynom reelle Koeffizienten, ändert das Spiegeln nichts an ihnen. Ist Z eine Nullstelle, dann auch Z quer.
+The two of them are mirror images across the real axis. That is no coincidence. If a polynomial has real coefficients, reflecting doesn't change them. If Z is a root, then so is Z bar.
 
-Jetzt die große Frage: Hat jedes Polynom eine komplexe Nullstelle? Carl Friedrich Gauß hat das bewiesen, und die Idee zeigt ein Bild. Nimm das Polynom Z hoch drei plus Z Quadrat plus drei Z minus fünf. Lass Z auf einem Kreis um die Null laufen und zeichne, wohin das Polynom den Punkt schickt. Bei einem winzigen Kreis bleibt das Bild in der Nähe von minus fünf, dem Wert bei null. Es umrundet die Null nicht. Bei einem großen Kreis überwiegt Z hoch drei. Das Bild läuft dreimal um die Null herum, denn hoch drei verdreifacht den Winkel.
+Now the big question: does every polynomial have a complex root? Carl Friedrich Gauss proved it, and a picture shows the idea. Take the polynomial Z cubed plus Z squared plus three Z minus five. Let Z run on a circle around zero and draw where the polynomial sends the point. For a tiny circle, the image stays near minus five, the value at zero. It does not go around zero. For a large circle, Z cubed dominates. The image goes around zero three times, because cubing triples the angle.
 
-Lässt man den Kreis langsam wachsen, verformt sich das Bild ohne Sprung. Aus keiner Umrundung werden drei. Dazwischen muss die Kurve über die Null gleiten. In diesem Moment trifft ein Punkt des Kreises genau auf null. Dort liegt eine Nullstelle, hier bei Z gleich eins.
+If you let the circle grow slowly, the image deforms without a jump. No laps turn into three. In between, the curve has to slide over zero. At this moment, a point of the circle is sent exactly to zero. That is where a root lies, here at Z equals one.
 
-Ist eine Nullstelle gefunden, spaltet man sie mit Polynomdivision ab, wie in der Lektion Ringe. Übrig bleibt Z Quadrat plus zwei Z plus fünf, das Polynom vom Anfang, mit seinen beiden Nullstellen. So zerfällt jedes Polynom vom Grad N in N Linearfaktoren. Das ist der Fundamentalsatz der Algebra.
+Once a root is found, you split it off with polynomial division, as in the lesson on rings. What remains is Z squared plus two Z plus five, the polynomial from the beginning, with its two roots. In this way, every polynomial of degree N splits into N linear factors. This is the fundamental theorem of algebra.
 
-Erinnerst du dich an die Drehung um neunzig Grad aus der Lektion Eigenwerte? Sie hatte keinen reellen Eigenvektor, denn für den Eigenwert müsste Lambda Quadrat gleich minus eins sein. In den komplexen Zahlen hat sie die Eigenwerte I und minus I. Der Eigenwert I ist die Vierteldrehung selbst.
+Do you remember the rotation by ninety degrees from the lesson on eigenvalues? It had no real eigenvector, because for the eigenvalue, lambda squared would have to equal minus one. In the complex numbers, it has the eigenvalues I and minus I. The eigenvalue I is the quarter turn itself.
 
-In den komplexen Zahlen hat jedes Polynom eine Nullstelle. Darum zerfällt es vollständig in Linearfaktoren.
+In the complex numbers, every polynomial has a root. That's why it splits completely into linear factors.

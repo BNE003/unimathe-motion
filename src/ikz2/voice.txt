@@ -1,13 +1,13 @@
-Mal zwei streckt die Zahlengerade, mal minus eins dreht sie einmal halb herum. Und mal I? Zweimal mal I ist mal I Quadrat, also mal minus eins, eine halbe Drehung. Mal I ist darum eine Vierteldrehung. Die Eins landet nicht links oder rechts, sondern senkrecht über der Null. Dort liegt I.
+Times two stretches the number line, times minus one gives it a half turn. And times I? Times I twice is times I squared, so times minus one, a half turn. That's why times I is a quarter turn. One doesn't land on the left or on the right, but vertically above zero. That is where I lies.
 
-So wird aus der Zahlengeraden eine Ebene. Die Zahl A plus B I ist der Punkt mit den Koordinaten A und B. Waagerecht liegen die reellen Zahlen, senkrecht die Vielfachen von I. Diese Ebene heißt Gaußsche Zahlenebene.
+So the number line becomes a plane. The number A plus B I is the point with the coordinates A and B. The real numbers lie horizontally, the multiples of I vertically. This plane is called the complex plane.
 
-Addieren heißt verschieben. Zwei plus I plus eins plus zwei I ist drei plus drei I. Man hängt den zweiten Pfeil an die Spitze des ersten, wie bei Vektoren.
+Adding means shifting. Two plus I plus one plus two I is three plus three I. You attach the second arrow to the tip of the first, as with vectors.
 
-Mal I dreht dagegen die ganze Ebene um die Null. Aus zwei plus I wird zwei I plus I Quadrat, also minus eins plus zwei I. Der Punkt zwei, eins landet auf minus eins, zwei. Jeder Punkt wandert eine Vierteldrehung weiter, gegen den Uhrzeigersinn.
+Times I, on the other hand, rotates the whole plane around zero. Two plus I becomes two I plus I squared, so minus one plus two I. The point two, one lands on minus one, two. Every point moves on by a quarter turn, counterclockwise.
 
-Dreht man immer weiter, entsteht ein Quadrat: eins, I, minus eins, minus I, und nach vier Schritten wieder eins. Die Potenzen von I laufen auf einer Uhr mit vier Stunden. Für I hoch zweitausendsechsundzwanzig zählt nur der Rest beim Teilen durch vier. Der Rest ist zwei, also ist das Ergebnis minus eins. Und eins durch I ist der Schritt zurück, also minus I.
+If you keep rotating, you get a square: one, I, minus one, minus I, and after four steps one again. The powers of I run on a clock with four hours. For I to the two thousand and twenty-six, only the remainder on division by four counts. The remainder is two, so the result is minus one. And one over I is the step back, so minus I.
 
-Was macht ein allgemeines Produkt? Nimm zwei plus drei I mal eins minus I. Ausmultipliziert ist das einmal der Pfeil zwei plus drei I, minus I mal denselben Pfeil. Das Zweite ist seine Vierteldrehung, umgekehrt. Zusammen ergibt das fünf plus I. Jedes Produkt mischt einen Pfeil mit seiner Vierteldrehung. Heraus kommt der alte Pfeil, gedreht und gestreckt. Wie genau, zeigt das vierte Video.
+What does a general product do? Take two plus three I times one minus I. Expanded, that is once the arrow two plus three I, minus I times the same arrow. The second one is its quarter turn, reversed. Together, that gives five plus I. Every product mixes an arrow with its quarter turn. The result is the old arrow, rotated and stretched. How exactly, the fourth video shows.
 
-Mal I ist eine Vierteldrehung. Darum ist I Quadrat gleich minus eins: Zwei Vierteldrehungen sind eine halbe.
+Times I is a quarter turn. That's why I squared equals minus one: two quarter turns make a half turn.

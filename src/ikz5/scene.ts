@@ -39,9 +39,9 @@ const phaseSpiral = (ctx: Ctx, t: number) => {
     label(ctx, [zp(P, SPIRAL[k])[0] + off[0], zp(P, SPIRAL[k])[1] + off[1]], nm, {size: 24, color: k === 8 ? YEL : CHALK, alpha: a * s, weight: 800, mono: true, align: off[0] > 0 ? 'left' : off[0] < 0 ? 'right' : 'center'});
   }
   ctx.restore();
-  label(ctx, [CX, 190], 'jeder Schritt:  +45°,  Länge mal √2', {size: 30, color: LAV, alpha: a * life2(t, T.jede, T.hoch8, 0.5, 0.4), weight: 800, mono: true});
+  label(ctx, [CX, 190], 'every step:  +45°,  length times √2', {size: 30, color: LAV, alpha: a * life2(t, T.jede, T.hoch8, 0.5, 0.4), weight: 800, mono: true});
   label(ctx, [CX, 190], '(1 + i)⁸ = 16', {size: 40, color: YEL, alpha: a * prog(t, T.hoch8, 0.5), weight: 800, mono: true});
-  label(ctx, [CX, 940], 'Länge  √2⁸ = 16      Winkel  8 · 45° = 360°', {size: 30, color: CHALK, alpha: a * prog(t, T.ohne, 0.5), weight: 800, mono: true});
+  label(ctx, [CX, 940], 'length  √2⁸ = 16      angle  8 · 45° = 360°', {size: 30, color: CHALK, alpha: a * prog(t, T.ohne, 0.5), weight: 800, mono: true});
 };
 
 /* ---------- Akt 2 und 3: Einheitswurzeln ---------- */
@@ -81,7 +81,7 @@ const phaseUnity = (ctx: Ctx, t: number) => {
     const pts = unity(n);
     zpath(ctx, P2, pts, {alpha: an, color: YEL, width: 4, closed: true, draw: prog(t, at, 1.0)});
     pts.forEach((z) => zdot(ctx, P2, z, '', {alpha: an, color: YEL, r: 9}));
-    label(ctx, [CX, 190], `z${'⁰¹²³⁴⁵⁶'[n]} = 1:  ${n} Lösungen`, {size: 36, color: CHALK, alpha: an, weight: 800, mono: true});
+    label(ctx, [CX, 190], `z${'⁰¹²³⁴⁵⁶'[n]} = 1:  ${n} solutions`, {size: 36, color: CHALK, alpha: an, weight: 800, mono: true});
     if (n === 4) ['1', 'i', '−1', '−i'].forEach((s, k) => label(ctx, zp(P2, polar(1.18, (k * Math.PI) / 2)), s, {size: 30, color: CHALK, alpha: an, weight: 800, mono: true}));
   });
 };
@@ -95,9 +95,9 @@ const phase8i = (ctx: Ctx, t: number) => {
   zgrid(ctx, P4, B, {alpha: a * 0.7});
   zaxes(ctx, P4, B, {alpha: a, names: false, ticks: false});
   zarrow(ctx, P4, [0, 8], {alpha: a * prog(t, T.z38, 0.5), color: CHALK, width: 4});
-  zdot(ctx, P4, [0, 8], '8i: Länge 8, Winkel 90°', {alpha: a * prog(t, T.z38, 0.5), color: CHALK, dx: 26, dy: 0, align: 'left'});
+  zdot(ctx, P4, [0, 8], '8i: length 8, angle 90°', {alpha: a * prog(t, T.z38, 0.5), color: CHALK, dx: 26, dy: 0, align: 'left'});
   zcircle(ctx, P4, 2, {alpha: a * prog(t, T.laenge2, 0.5), color: SKY, width: 3, draw: prog(t, T.laenge2, 1.0)});
-  label(ctx, zp(P4, [2.3, -1.6]), 'Radius 2', {size: 24, color: SKY, alpha: a * prog(t, T.laenge2 + 0.6, 0.5), weight: 800, align: 'left'});
+  label(ctx, zp(P4, [2.3, -1.6]), 'radius 2', {size: 24, color: SKY, alpha: a * prog(t, T.laenge2 + 0.6, 0.5), weight: 800, align: 'left'});
   zarc(ctx, P4, 80, 0, 30 * DEG, {alpha: a * prog(t, T.winkel + 1.2, 0.5), color: LAV, text: '30°', textR: 112, draw: prog(t, T.winkel + 1.2, 0.6)});
   const at = [T.winkel + 1.6, T.schritte + 0.8, T.schritte + 1.8];
   R8I.forEach((z, k) => {
@@ -139,7 +139,7 @@ const phaseBombelli = (ctx: Ctx, t: number) => {
     const x = 2 * u[0];
     zdot(ctx, P5, [x, 0], ['4', '−2 − √3', '−2 + √3'][k], {alpha: a * prog(t, T.heraus + k * 0.9, 0.5), color: YEL, r: 12, glow: bump(t, T.genau + 0.4, 1.8), dx: 0, dy: k === 2 ? -34 : 36});
   });
-  label(ctx, [CX - 140, 190], 'Wurzel + Spiegelbild = 2 · Realteil', {size: 32, color: CHALK, alpha: a * prog(t, T.addiert, 0.5), weight: 800, mono: true});
+  label(ctx, [CX - 140, 190], 'root + mirror image = 2 · real part', {size: 32, color: CHALK, alpha: a * prog(t, T.addiert, 0.5), weight: 800, mono: true});
   // Einschub: Graph aus V1
   const aG = a * prog(t, T.genau - 0.4, 0.6);
   if (aG > 0.005) {
@@ -154,7 +154,7 @@ const phaseBombelli = (ctx: Ctx, t: number) => {
     ROOTS.forEach((x) => dotPx(ctx, gp(G5, x, line(x)), 7, YEL, aG, 0.8));
     label(ctx, [1725, 435], 'Video 1', {size: 22, color: MIST, alpha: aG, weight: 700});
   }
-  chip(ctx, [CX, 1000], 'die drei Schnittpunkte aus Video 1', YEL, {alpha: a * prog(t, T.genau, 0.5), size: 28});
+  chip(ctx, [CX, 1000], 'the three intersections from video 1', YEL, {alpha: a * prog(t, T.genau, 0.5), size: 28});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

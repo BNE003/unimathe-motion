@@ -1,0 +1,53 @@
+You can describe a point of the plane in two ways. By its coordinates A and B. Or by length and angle: how far it is from zero, and by how many degrees you have to turn from the positive real axis to hit it. One plus I has length root two and angle forty-five degrees. This is the polar form.
+
+There is a trap in the angle. Minus one minus I has the same quotient B over A as one plus I. The arctangent gives forty-five degrees for both. A sketch shows at once: minus one minus I lies at the bottom left, at two hundred and twenty-five degrees.
+
+What does times Z do to the whole plane? In the second video, every product was a mixture of an arrow and its quarter turn. Times Z sends one to Z, and I to I times Z, so to Z rotated by ninety degrees. The unit square becomes a square whose side is the absolute value of Z, rotated by the angle of Z. Because you may expand brackets, every square of the grid follows this example. Times Z rotates the whole plane by the angle of Z and stretches it by the absolute value of Z.
+
+From this follows the most important rule of this lesson. In multiplication, the lengths are multiplied and the angles are added. One plus I has length root two and angle forty-five degrees. One plus root three I has length two and angle sixty degrees. The product has length two root two and angle one hundred and five degrees. If you expand it, you land on the same point.
+
+Along the way, the angle addition formulas from school drop out. Multiply two arrows of length one with the angles alpha and beta. The real part of the product is the cosine of alpha plus beta, the imaginary part is the sine. You only have to expand and compare.
+
+In multiplication, angles add up like exponents. That's why the arrow of length one with angle phi is written as E to the I phi. Where the E comes from, a picture shows. The number E to the X is the limit of one plus X over N, to the N, as with compound interest. For X, substitute the number I pi. Every factor is then one plus a small piece of I. It rotates a little and hardly stretches at all. N such steps together rotate by almost exactly pi, a half turn, and the stretching disappears. The path ends at minus one. E to the I pi is minus one, just like times minus one at the start.
+
+Multiplying means rotating and stretching. The lengths are multiplied, the angles are added.
+===
+two hundred and twenty-five degrees. | stretches it by the absolute value of Z. | expand and compare. | You can describe a point | By its coordinates | Or by length and angle | One plus I has length | This is the polar form | There is a trap | Minus one minus I has | The arctangent gives | A sketch shows | What does times Z do | In the second video | Times Z sends one | The unit square becomes | Because you may expand | Times Z rotates the whole | From this follows the most | In multiplication, the lengths | One plus I has length#1 | One plus root three I | The product has length | If you expand it | Along the way | Multiply two arrows | The real part of the product | In multiplication, angles add | That's why the arrow | Where the E comes | The number E to the X is | For X, substitute | Every factor is then | It rotates a little | N such steps | The path ends at | E to the I pi is minus one | Multiplying means rotating and stretching. The
+===
+V0=Length and angle
+V1=A trap
+V2=Times z
+V3=The most important rule
+V4=A gift
+V5=Where the e comes from
+V6=Instead of coordinates:
+V7=length
+V8=and
+V9=angle.
+V10=Polar form. r = |z| is the length, φ the angle.
+V11=The arctangent does not know the quadrant.
+V12=Always make a sketch.
+V13=Times z sends 1 to z and i to iz, so to z rotated by 90°.
+V15=rotates
+V16=by the angle of z and
+V17=stretches
+V18=by |z|.
+V19=If you expand it, you land on the same point.
+V20=Multiply two arrows of length 1, compare the parts:
+V21=Multiplying means rotating and stretching. The lengths are multiplied,
+V22=the angles are added.
+V23=Complex numbers · Chapter 4
+V24=Rotating and stretching
+V25=The polar form and
+V26=e to the iφ.
+V27=Polar form
+s1=b / a = 1 for both
+s2=arctan 1 = 45° for both?
+s3=Sketch! bottom left: 225°
+s6=square: side √2, rotated by 45°
+s7=times z: rotate by the angle, stretch by the length
+s9=lengths times:  √2 · 2 = 2√2      angles plus:  45° + 60° = 105°
+s10=(1 + i)(1 + √3 i) = (1 − √3) + (1 + √3)i ≈ −0.73 + 2.73i
+s11=real part: cos(α + β)
+s12=imaginary part: sin(α + β)
+s13=half turn

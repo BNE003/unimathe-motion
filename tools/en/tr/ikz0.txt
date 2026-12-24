@@ -1,0 +1,36 @@
+Times minus one gives the number line a half turn. Two lands on minus two, minus three on three. Two half turns make a full turn. That's why minus times minus is plus.
+
+Is there a number whose square is minus one? Not on the number line. But everyone knows a rotation that gives a half turn when carried out twice: the quarter turn. It leads out of the line, into a plane. The number that belongs to it is called I.
+
+In this lesson, you'll see how Bombelli calculated with the impossible and arrived at a perfectly ordinary number. Why times I is a quarter turn. How to take a multiplication back. Why multiplying means rotating and stretching. Where the roots of one lie. And why every polynomial has a root.
+
+Let's begin.
+===
+That's why minus times minus is plus. | Times minus one gives | Two lands on | Two half turns | That's why minus times minus | Is there a number | Not on the number line | But everyone knows | the quarter turn | It leads out of the line | The number that belongs | In this lesson, you'll see | Why times I is | How to take a multiplication | Why multiplying means | Where the roots of one | And why every polynomial | Let's begin
+===
+V0=times (−1): half turn
+V1=(−1) · (−1) = 1: full turn
+V2=times i: quarter turn
+V3=Bombelli’s detour
+V4=The quarter turn
+V5=Reflecting and dividing
+V6=Rotating and stretching
+V7=Roots in a circle
+V8=Every polynomial splits
+V9=Minus times minus
+V10=A new number
+V11=In this lesson
+V12=Times −1 is a
+V13=half turn.
+V14=Two half turns make a full turn. That’s why minus times minus is plus.
+V15=A number with square −1?
+V16=Carried out twice, it gives a half turn: the
+V17=quarter turn.
+V18=It leads out of the line into a plane. Its number is called i.
+V19=Videos in this lesson
+V20=Complex numbers · Introduction
+V21=Numbers that rotate
+V22=What the square root of
+V23=minus one is.
+V24=Complex numbers
+V25=Let’s go

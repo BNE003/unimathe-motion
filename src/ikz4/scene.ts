@@ -36,11 +36,11 @@ const phasePolar = (ctx: Ctx, t: number) => {
   const aF = a * prog(t, T.minus, 0.5);
   zarrow(ctx, P1, [-1, -1], {alpha: aF, color: KOR, width: 5});
   zdot(ctx, P1, [-1, -1], '−1 − i', {alpha: aF, color: KOR, dx: -20, dy: 36});
-  label(ctx, [CX, 190], 'b / a = 1 bei beiden', {size: 32, color: CHALK, alpha: aF * (1 - prog(t, T.arcus, 0.4)), weight: 800});
-  label(ctx, [CX, 190], 'arctan 1 = 45° bei beiden?', {size: 32, color: KOR, alpha: aF * prog(t, T.arcus, 0.4), weight: 800, mono: true});
+  label(ctx, [CX, 190], 'b / a = 1 for both', {size: 32, color: CHALK, alpha: aF * (1 - prog(t, T.arcus, 0.4)), weight: 800});
+  label(ctx, [CX, 190], 'arctan 1 = 45° for both?', {size: 32, color: KOR, alpha: aF * prog(t, T.arcus, 0.4), weight: 800, mono: true});
   cross(ctx, [CX + 270, 190], 40, KOR, aF * prog(t, T.skizze, 0.4));
   zarc(ctx, P1, 60, 0, 225 * DEG, {alpha: aF * prog(t, T.skizze + 0.6, 0.4), draw: prog(t, T.skizze + 0.6, 1.4), color: YEL, text: '225°', textR: 92, head: true});
-  chip(ctx, [CX, 1000], 'Skizze! links unten: 225°', YEL, {alpha: aF * prog(t, T.skizze + 2.0, 0.5), size: 28});
+  chip(ctx, [CX, 1000], 'Sketch! bottom left: 225°', YEL, {alpha: aF * prog(t, T.skizze + 2.0, 0.5), size: 28});
 };
 
 /* ---------- Akt 3: mal z dreht und streckt die ganze Ebene ---------- */
@@ -69,8 +69,8 @@ const phaseMap = (ctx: Ctx, t: number) => {
   zdot(ctx, P3, mq([0, 1]), p > 0.98 ? 'iz = −1 + i' : p < 0.02 ? 'i' : '', {alpha: a, color: LAV, dx: -22, dy: -4, align: 'right'});
   zarc(ctx, P3, 70, 0, 45 * DEG * p, {alpha: a * prog(t, T.quadrat, 0.4), text: '45°', textR: 104});
   label(ctx, [CX, 180], '1 ↦ z,   i ↦ iz', {size: 34, color: CHALK, alpha: a * prog(t, T.schickt, 0.5) * (1 - prog(t, T.quadrat, 0.4)), weight: 800, mono: true});
-  label(ctx, [CX, 180], 'Quadrat: Seite √2, gedreht um 45°', {size: 32, color: SKY, alpha: a * prog(t, T.quadrat, 0.4), weight: 800});
-  chip(ctx, [CX, 1000], 'mal z: drehen um den Winkel, strecken um die Länge', YEL, {alpha: a * prog(t, T.dreht, 0.5), size: 28});
+  label(ctx, [CX, 180], 'square: side √2, rotated by 45°', {size: 32, color: SKY, alpha: a * prog(t, T.quadrat, 0.4), weight: 800});
+  chip(ctx, [CX, 1000], 'times z: rotate by the angle, stretch by the length', YEL, {alpha: a * prog(t, T.dreht, 0.5), size: 28});
 };
 
 /* ---------- Akt 4: Längen mal, Winkel plus ---------- */
@@ -94,8 +94,8 @@ const phaseRule = (ctx: Ctx, t: number) => {
   zarc(ctx, P4, 118, 0, 105 * DEG, {alpha: aP * prog(t, T.prod + 1.4, 0.4), color: YEL, text: '105°', textR: 150, draw: prog(t, T.prod + 1.4, 0.8)});
   zarrow(ctx, P4, ZW, {alpha: aP * prog(t, T.prod + 1.0, 0.4), color: YEL, width: 6, draw: prog(t, T.prod + 1.0, 0.8)});
   zdot(ctx, P4, ZW, 'zw: 2√2, 105°', {alpha: aP * prog(t, T.prod + 1.6, 0.4), color: YEL, dx: -10, dy: -36, glow: bump(t, T.ausm + 1.0, 1.6)});
-  label(ctx, [CX, 180], 'Längen mal:  √2 · 2 = 2√2      Winkel plus:  45° + 60° = 105°', {size: 28, color: CHALK, alpha: a * prog(t, T.beim, 0.5), weight: 800, mono: true});
-  label(ctx, [CX, 1000], '(1 + i)(1 + √3 i) = (1 − √3) + (1 + √3)i ≈ −0,73 + 2,73i', {size: 28, color: YEL, alpha: a * prog(t, T.ausm, 0.5), weight: 800, mono: true});
+  label(ctx, [CX, 180], 'lengths times:  √2 · 2 = 2√2      angles plus:  45° + 60° = 105°', {size: 28, color: CHALK, alpha: a * prog(t, T.beim, 0.5), weight: 800, mono: true});
+  label(ctx, [CX, 1000], '(1 + i)(1 + √3 i) = (1 − √3) + (1 + √3)i ≈ −0.73 + 2.73i', {size: 28, color: YEL, alpha: a * prog(t, T.ausm, 0.5), weight: 800, mono: true});
 };
 
 /* ---------- Akt 5: die Additionstheoreme ---------- */
@@ -119,8 +119,8 @@ const phaseTheorem = (ctx: Ctx, t: number) => {
   const aR = a * prog(t, T.real, 0.5);
   zpath(ctx, P5, [[0, 0], [pr[0], 0]], {alpha: aR, color: SKY, width: 7});
   zpath(ctx, P5, [[pr[0], 0], pr], {alpha: aR * prog(t, T.real + 1.6, 0.5), color: LAV, width: 7});
-  label(ctx, [zp(P5, [pr[0] / 2, 0])[0], zp(P5, [0, 0])[1] + 40], 'Realteil: cos(α + β)', {size: 26, color: SKY, alpha: aR, weight: 800});
-  label(ctx, [zp(P5, pr)[0] + 24, zp(P5, pr)[1] - 30], 'Imaginärteil: sin(α + β)', {size: 26, color: LAV, alpha: aR * prog(t, T.real + 1.6, 0.5), weight: 800, align: 'left'});
+  label(ctx, [zp(P5, [pr[0] / 2, 0])[0], zp(P5, [0, 0])[1] + 40], 'real part: cos(α + β)', {size: 26, color: SKY, alpha: aR, weight: 800});
+  label(ctx, [zp(P5, pr)[0] + 24, zp(P5, pr)[1] - 30], 'imaginary part: sin(α + β)', {size: 26, color: LAV, alpha: aR * prog(t, T.real + 1.6, 0.5), weight: 800, align: 'left'});
 };
 
 /* ---------- Akt 6: woher das e kommt ---------- */
@@ -153,7 +153,7 @@ const phaseEuler = (ctx: Ctx, t: number) => {
   label(ctx, [CX, 180], '(1 + iπ/n)^n', {size: 34, color: CHALK, alpha: a * prog(t, T.setze, 0.5), weight: 800, mono: true});
   zdot(ctx, P6, [-1, 0], '−1', {alpha: a * prog(t, T.endet, 0.5), color: YEL, r: 12, glow: bump(t, T.endet + 0.6, 1.8), dx: 0, dy: 36});
   // halbe Drehung als Rückblende
-  zarc(ctx, P6, 205, 0, Math.PI * prog(t, T.eiPi + 1.2, 1.2), {alpha: a * prog(t, T.eiPi + 1.2, 0.4), color: MINT, width: 4, head: true, text: 'halbe Drehung', textR: 250});
+  zarc(ctx, P6, 205, 0, Math.PI * prog(t, T.eiPi + 1.2, 1.2), {alpha: a * prog(t, T.eiPi + 1.2, 0.4), color: MINT, width: 4, head: true, text: 'half turn', textR: 250});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

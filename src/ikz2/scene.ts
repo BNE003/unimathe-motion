@@ -37,8 +37,8 @@ const phaseLine = (ctx: Ctx, t: number) => {
     const sh = s > 0.02 && s < 0.98 ? 0 : 1;
     label(ctx, zp(P1, add(z, off)), name, {size: 24, color: col, alpha: a * sh * (1 - grid * 0.9), weight: 700, mono: true});
   }
-  label(ctx, [CX, 330], 'mal 2: strecken', {size: 32, color: SKY, alpha: a * life2(t, T.mal2 + 0.2, T.minus, 0.4, 0.4), weight: 800});
-  label(ctx, [CX, 330], 'mal (−1): halbe Drehung', {size: 32, color: MINT, alpha: a * life2(t, T.minus + 0.2, T.undI, 0.4, 0.4), weight: 800});
+  label(ctx, [CX, 330], 'times 2: stretch', {size: 32, color: SKY, alpha: a * life2(t, T.mal2 + 0.2, T.minus, 0.4, 0.4), weight: 800});
+  label(ctx, [CX, 330], 'times (−1): half turn', {size: 32, color: MINT, alpha: a * life2(t, T.minus + 0.2, T.undI, 0.4, 0.4), weight: 800});
   // zwei Vierteldrehungen
   const aQ = a * life2(t, T.zweimal, T.vierteld - 0.2, 0.4, 0.5);
   zarc(ctx, P1, 70, 0, Math.min(two, QUARTER), {alpha: aQ, text: '90°', draw: 1, textR: 110});
@@ -46,7 +46,7 @@ const phaseLine = (ctx: Ctx, t: number) => {
   label(ctx, [CX, 330], 'i · i = −1', {size: 40, color: LAV, alpha: aQ, weight: 800, mono: true});
   const aV = a * prog(t, T.vierteld, 0.5) * (1 - grid);
   zarc(ctx, P1, 70, 0, th3, {alpha: aV, text: '90°', textR: 112, head: true});
-  label(ctx, [CX + 300, 250], 'mal i: Vierteldrehung', {size: 32, color: LAV, alpha: aV, weight: 800});
+  label(ctx, [CX + 300, 250], 'times i: quarter turn', {size: 32, color: LAV, alpha: aV, weight: 800});
 };
 
 /* ---------- Akt 2 und 3: die Ebene, Addieren ---------- */
@@ -61,8 +61,8 @@ const phasePlane = (ctx: Ctx, t: number) => {
   zdot(ctx, P2, Z1, '2 + i', {alpha: aP, color: CHALK, dx: 46, dy: -16});
   zdot(ctx, P2, W1, '1 + 2i', {alpha: aP * prog(t, T.punkt + 1.2, 0.5), color: CHALK, dx: 50, dy: -16});
   zpath(ctx, P2, [[2, 0], Z1, [0, 1]], {alpha: aP * prog(t, T.punkt + 1.6, 0.5), color: MIST, width: 2, dash: [6, 8]});
-  label(ctx, [CX, 165], 'a + bi  ↔  Punkt (a, b)', {size: 32, color: CHALK, alpha: aP, weight: 800, mono: true});
-  chip(ctx, [CX, 165], 'Gaußsche Zahlenebene', SKY, {alpha: a * life2(t, T.gauss, T.addieren, 0.5, 0.4), size: 30});
+  label(ctx, [CX, 165], 'a + bi  ↔  point (a, b)', {size: 32, color: CHALK, alpha: aP, weight: 800, mono: true});
+  chip(ctx, [CX, 165], 'complex plane', SKY, {alpha: a * life2(t, T.gauss, T.addieren, 0.5, 0.4), size: 30});
   // Addieren
   const aA = a * prog(t, T.addieren - 0.2, 0.5);
   zarrow(ctx, P2, Z1, {alpha: aA, color: CHALK, draw: prog(t, T.summe, 0.6)});
@@ -101,7 +101,7 @@ const phaseRotate = (ctx: Ctx, t: number) => {
   zdot(ctx, P2, map(Z1), p > 0.98 ? '−1 + 2i' : p < 0.02 ? '2 + i' : '', {alpha: a, color: CHALK, dx: p > 0.5 ? -70 : 50, dy: -14});
   label(ctx, [CX, 165], 'i (2 + i) = 2i + i² = −1 + 2i', {size: 32, color: CHALK, alpha: a * prog(t, T.aus, 0.5), weight: 800, mono: true});
   label(ctx, [CX, 950], '(a, b)  ↦  (−b, a)', {size: 34, color: LAV, alpha: a * prog(t, T.punkt21, 0.5), weight: 800, mono: true});
-  chip(ctx, [CX + 330, 950], 'gegen den Uhrzeigersinn', LAV, {alpha: a * prog(t, T.jeder + 1.2, 0.5), size: 26});
+  chip(ctx, [CX + 330, 950], 'counterclockwise', LAV, {alpha: a * prog(t, T.jeder + 1.2, 0.5), size: 26});
 };
 
 /* ---------- Akt 5: die Potenzen von i ---------- */
@@ -128,11 +128,11 @@ const phasePowers = (ctx: Ctx, t: number) => {
   zpath(ctx, P5, SQ, {alpha: a, color: YEL, width: 3.5, closed: true, draw: Math.min(1, steps / 4) * (1 - 0.0)});
   SQ.forEach((z, k) => zdot(ctx, P5, z, SQN[k], {alpha: a * prog(t, T.dreht + 0.4 + k * 0.8, 0.4), color: CHALK, dx: z[0] * 48 + (z[1] ? 30 : 0), dy: -z[1] * 44 + (z[0] ? -26 : 0), glow: k === 2 ? bump(t, T.rest + 0.9, 1.6) : k === 3 ? bump(t, T.durch + 0.9, 1.6) : 0}));
   zarrow(ctx, P5, polar(1, thF), {alpha: a, color: LAV, width: 5});
-  chip(ctx, [CX, 190], 'Uhr mit vier Stunden:  i⁴ = 1', LAV, {alpha: a * prog(t, T.uhr, 0.5), size: 28});
+  chip(ctx, [CX, 190], 'clock with four hours:  i⁴ = 1', LAV, {alpha: a * prog(t, T.uhr, 0.5), size: 28});
   label(ctx, [CX, 960], '2026 = 4 · 506 + 2', {size: 32, color: CHALK, alpha: a * life2(t, T.hoch + 0.4, T.rest + 0.5, 0.5, 0.4), weight: 800, mono: true});
   label(ctx, [CX, 960], 'i²⁰²⁶ = i² = −1', {size: 32, color: YEL, alpha: a * life2(t, T.rest + 0.6, T.durch, 0.5, 0.4), weight: 800, mono: true});
   zarc(ctx, P5, 120, 0, -QUARTER, {alpha: a * prog(t, T.durch, 0.4), color: MINT, draw: prog(t, T.durch, 0.8), head: true});
-  label(ctx, [CX, 960], '1 / i = −i:  ein Schritt zurück', {size: 32, color: MINT, alpha: a * prog(t, T.durch + 0.6, 0.5), weight: 800, mono: true});
+  label(ctx, [CX, 960], '1 / i = −i:  one step back', {size: 32, color: MINT, alpha: a * prog(t, T.durch + 0.6, 0.5), weight: 800, mono: true});
 };
 
 /* ---------- Akt 6: Pfeil und Vierteldrehung ---------- */
@@ -159,7 +159,7 @@ const phaseProduct = (ctx: Ctx, t: number) => {
   zarrow(ctx, P6, [5, 1], {alpha: a * prog(t, T.zusammen + 1.0, 0.5), color: YEL, draw: prog(t, T.zusammen + 1.0, 0.6)});
   rich(ctx, [CX, 150], [{s: '(2 + 3i)(1 − i) = '}, {s: 'z', color: CHALK}, {s: ' − '}, {s: 'i·z', color: LAV}, {s: ' = 5 + i', color: YEL, a: prog(t, T.zusammen + 1.0, 0.5)}], {size: 32, alpha: a * prog(t, T.ausm, 0.5)});
   zarc(ctx, P6, 250, Math.atan2(3, 2), Math.atan2(1, 5), {alpha: a * prog(t, T.heraus, 0.5), color: MIST, draw: prog(t, T.heraus, 1.0), head: true, width: 3});
-  chip(ctx, [CX + 330, 960], 'gedreht und gestreckt: Video 4', SKY, {alpha: a * prog(t, T.heraus + 0.8, 0.5), size: 26});
+  chip(ctx, [CX + 330, 960], 'rotated and stretched: video 4', SKY, {alpha: a * prog(t, T.heraus + 0.8, 0.5), size: 26});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

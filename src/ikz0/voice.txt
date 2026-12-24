@@ -1,7 +1,7 @@
-Mal minus eins dreht die Zahlengerade einmal halb herum. Die Zwei landet auf minus zwei, die minus drei auf drei. Zweimal halb herum ist ganz herum. Darum ist minus mal minus plus.
+Times minus one gives the number line a half turn. Two lands on minus two, minus three on three. Two half turns make a full turn. That's why minus times minus is plus.
 
-Gibt es eine Zahl, deren Quadrat minus eins ist? Auf der Zahlengeraden nicht. Aber eine Drehung, die zweimal ausgeführt eine halbe ergibt, kennt jeder: die Vierteldrehung. Sie führt aus der Geraden heraus, in eine Ebene. Die Zahl, die zu ihr gehört, heißt I.
+Is there a number whose square is minus one? Not on the number line. But everyone knows a rotation that gives a half turn when carried out twice: the quarter turn. It leads out of the line, into a plane. The number that belongs to it is called I.
 
-In dieser Lektion siehst du, wie Bombelli mit dem Unmöglichen rechnete und bei einer ganz gewöhnlichen Zahl ankam. Warum mal I eine Vierteldrehung ist. Wie man eine Multiplikation zurücknimmt. Warum Multiplizieren Drehen und Strecken bedeutet. Wo die Wurzeln aus eins liegen. Und warum jedes Polynom eine Nullstelle hat.
+In this lesson, you'll see how Bombelli calculated with the impossible and arrived at a perfectly ordinary number. Why times I is a quarter turn. How to take a multiplication back. Why multiplying means rotating and stretching. Where the roots of one lie. And why every polynomial has a root.
 
-Fangen wir an.
+Let's begin.

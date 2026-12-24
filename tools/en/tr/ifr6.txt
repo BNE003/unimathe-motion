@@ -1,0 +1,45 @@
+One minus one half plus one third minus one quarter, and so on. Without the minus signs, this would be the harmonic series, and that diverges. With alternating signs, the partial sums jump back and forth: one, one half, zero point eight three, zero point five eight. Every jump is shorter than the previous one, and each goes in the other direction. This gives intervals that lie inside each other and become narrower and narrower. The series converges, to the natural logarithm of two, about zero point six nine three. This is the Leibniz test.
+
+Now the same summands in a different order: always two positive ones, then a negative one. One plus one third minus one half, plus one fifth plus one seventh minus one quarter. No summand is missing, and none appears twice. Still, the partial sums tend to one point zero four, one and a half times the value from before. For finite sums, the order doesn't matter. Here it does.
+
+It gets even more astonishing. The positive summands alone give an infinite sum, because one plus one third plus one fifth and so on is more than half of the harmonic series. So do the negative ones alone. Choose any target, for example two. Take positive summands until you are above two. That is eight of them. Then negative ones until you are below it, then positive ones again. Because the summands go to zero, the swings around two get smaller and smaller, and the partial sums converge to two. In the same way, you can reach minus one, pi or any other number. This is Riemann's rearrangement theorem.
+
+For one minus one quarter plus one ninth minus one sixteenth, this is different. The positive summands alone have a finite sum, and so do the negative ones. In whatever order you combine them, what remains is the difference of these two sums. Such a series is called absolutely convergent, because even the absolute values have a finite sum. Only then may you rearrange as with finite sums.
+
+For absolutely convergent series, the order doesn't matter. For conditionally convergent ones, it decides the value.
+===
+This is the Leibniz test. | Here it does. | Riemann's rearrangement theorem. | One minus one half plus | Without the minus signs | With alternating signs | Every jump is shorter | This gives intervals | The series converges, to | This is the Leibniz test | Now the same summands | One plus one third minus one half | No summand is missing | Still, the partial sums | For finite sums | Here it does | It gets even more | The positive summands alone give | So do the negative ones alone | Choose any target | Take positive summands | That is eight of them | Then negative ones | Because the summands go | In the same way, you | This is Riemann's | For one minus one quarter | The positive summands alone have | In whatever order | Such a series is called | Only then may you | For absolutely convergent series, the
+===
+V0=Alternating signs
+V1=Rearranging
+V2=Riemann’s theorem
+V3=Absolute convergence
+V4=The jumps get shorter and change direction:
+V5=nested intervals.
+V6=Leibniz: summands decrease monotonically to 0, signs alternate.
+V7=The same summands,
+V8=a different value.
+V9=Positive ones until above the target, negative ones until below, and so on. The swings shrink.
+V10=Every value
+V11=can be reached.
+V12=Both piles finite:
+V13=rearranging allowed.
+V14=For absolutely convergent series, the order doesn’t matter. For conditionally convergent ones
+V15=it decides the value.
+V16=Sequences and series · Chapter 6
+V17=The order counts
+V18=Why you can’t simply
+V19=rearrange infinite sums.
+V20=Leibniz and absolute convergence
+s3=error ≤ next jump
+s4=none missing, none twice
+s6=before: ln 2 ≈ 0.693
+s7=Here it does.
+s8=≥ ½ · harmonic
+s9=terms
+s10=target 2
+s11=8 positive: 2.02
+s13=every value: −1, π, …
+s16=difference
+s18=in every order
+s19=absolutely convergent: order doesn’t matter

@@ -30,7 +30,7 @@ const phaseThree = (ctx: Ctx, t: number) => {
     arrowPx(ctx, [x, 515], [x, 605], {color: YEL, alpha: ar * 0.8, width: 3, head: 12});
     label(ctx, [x, 650], res, {size: 54, color: YEL, alpha: ar, weight: 800, mono: true});
   });
-  chip(ctx, [1330, 820], 'keine Zahl, sondern ein Wettkampf', KOR, {alpha: a * prog(t, T.keine, 0.5), size: 32});
+  chip(ctx, [1330, 820], 'not a number but a competition', KOR, {alpha: a * prog(t, T.keine, 0.5), size: 32});
 };
 
 /* ---------- Akt 2: der stärkste Term gewinnt ---------- */
@@ -53,8 +53,8 @@ const phaseBars = (ctx: Ctx, t: number) => {
   const U = 220; // Breite von n²
   const X0 = 930;
   const aB = a * prog(t, T.imErsten + 0.6, 0.6);
-  label(ctx, [X0, 330], 'Zähler  3n² + 2n', {size: 28, color: SKY, alpha: aB, weight: 800, mono: true, align: 'left'});
-  label(ctx, [X0, 520], 'Nenner  n² − 5', {size: 28, color: SKY, alpha: aB, weight: 800, mono: true, align: 'left'});
+  label(ctx, [X0, 330], 'numerator  3n² + 2n', {size: 28, color: SKY, alpha: aB, weight: 800, mono: true, align: 'left'});
+  label(ctx, [X0, 520], 'denominator  n² − 5', {size: 28, color: SKY, alpha: aB, weight: 800, mono: true, align: 'left'});
   for (let k = 0; k < 3; k++) {
     bar(ctx, X0 + k * U, 400, U - 4, 64, SKY, aB);
     label(ctx, [X0 + k * U + U / 2, 400], 'n²', {size: 28, color: CHALK, alpha: aB, weight: 800, mono: true});
@@ -70,10 +70,10 @@ const phaseBars = (ctx: Ctx, t: number) => {
   // Zähler n und Quotient
   const aN = a * prog(t, T.zehn, 0.5);
   const nr = n < 14 ? 10 : n > 700 ? 1000 : Math.round(n);
-  label(ctx, [1700, 330], `n = ${nr.toLocaleString('de-DE')}`, {size: 34, color: CHALK, alpha: aN, weight: 800, mono: true});
+  label(ctx, [1700, 330], `n = ${nr.toLocaleString('en-GB')}`, {size: 34, color: CHALK, alpha: aN, weight: 800, mono: true});
   label(ctx, [1700, 500], fmt(q1(nr), 3), {size: 52, color: YEL, alpha: aN, weight: 800, mono: true});
-  label(ctx, [1700, 556], 'Quotient', {size: 24, color: MIST, alpha: aN, weight: 700});
-  chip(ctx, [1330, 700], 'der stärkste Term gewinnt', YEL, {alpha: a * prog(t, T.staerkste, 0.5), size: 30});
+  label(ctx, [1700, 556], 'quotient', {size: 24, color: MIST, alpha: aN, weight: 700});
+  chip(ctx, [1330, 700], 'the strongest term wins', YEL, {alpha: a * prog(t, T.staerkste, 0.5), size: 30});
   // Umformung
   const aU = a * prog(t, T.darum + 0.8, 0.6);
   frac(ctx, [1120, 870], '3n² + 2n', 'n² − 5', {alpha: aU, size: 32, color: SKY});
@@ -91,7 +91,7 @@ const phaseStrip = (ctx: Ctx, t: number) => {
   const aI = a * life2(t, T.minus, T.quadrat, 0.5, 0.5);
   label(ctx, [1330, 380], '∞ − ∞', {size: 84, color: KOR, alpha: aI, weight: 800, mono: true});
   label(ctx, [1330, 520], '√(n + 1) → ∞     √n → ∞', {size: 34, color: SKY, alpha: aI * prog(t, T.wurzel, 0.5), weight: 800, mono: true});
-  label(ctx, [1330, 620], 'Differenz?', {size: 40, color: YEL, alpha: aI * prog(t, T.wurzel + 3.2, 0.5), weight: 800});
+  label(ctx, [1330, 620], 'difference?', {size: 40, color: YEL, alpha: aI * prog(t, T.wurzel + 3.2, 0.5), weight: 800});
   const big = prog(t, T.zehnT, 0.8);
   const side = big > 0.5 ? 100 : 10;
   const S = 400;
@@ -105,8 +105,8 @@ const phaseStrip = (ctx: Ctx, t: number) => {
   linePx(ctx, [o[0] + S, o[1] - S], [o[0] + S, o[1]], {color: SKY, alpha: aQ, width: 2.5});
   linePx(ctx, [o[0], o[1]], [o[0] + S, o[1]], {color: SKY, alpha: aQ, width: 2.5});
   linePx(ctx, [o[0], o[1]], [o[0], o[1] - S], {color: SKY, alpha: aQ, width: 2.5});
-  label(ctx, [o[0] + S / 2, o[1] - S / 2 - 20], `Fläche ${side === 10 ? '100' : '10 000'}`, {size: 32, color: CHALK, alpha: aQ, weight: 800});
-  label(ctx, [o[0] + S / 2, o[1] + 34], `Seite ${side}`, {size: 28, color: SKY, alpha: aQ, weight: 800, mono: true});
+  label(ctx, [o[0] + S / 2, o[1] - S / 2 - 20], `area ${side === 10 ? '100' : '10,000'}`, {size: 32, color: CHALK, alpha: aQ, weight: 800});
+  label(ctx, [o[0] + S / 2, o[1] + 34], `side ${side}`, {size: 28, color: SKY, alpha: aQ, weight: 800, mono: true});
   // L-Streifen (sichtbar verbreitert)
   const aS = a * prog(t, T.soll + 0.6, 0.6);
   const w = 6;
@@ -115,8 +115,8 @@ const phaseStrip = (ctx: Ctx, t: number) => {
   ctx.fillRect(o[0], o[1] - S - w, S + w, w);
   ctx.fillRect(o[0] + S, o[1] - S - w, w, S + w);
   ctx.globalAlpha = 1;
-  label(ctx, [o[0] + S + 30, o[1] - S - 30], 'Fläche 1', {size: 28, color: MINT, alpha: aS, weight: 800, align: 'left'});
-  label(ctx, [o[0] + S / 2, o[1] - S - 40], `Länge ≈ ${2 * side}`, {size: 26, color: MINT, alpha: aS * prog(t, T.laenge, 0.5), weight: 800, mono: true});
+  label(ctx, [o[0] + S + 30, o[1] - S - 30], 'area 1', {size: 28, color: MINT, alpha: aS, weight: 800, align: 'left'});
+  label(ctx, [o[0] + S / 2, o[1] - S - 40], `length ≈ ${2 * side}`, {size: 26, color: MINT, alpha: aS * prog(t, T.laenge, 0.5), weight: 800, mono: true});
   // Lupe auf die Ecke
   const aL = a * prog(t, T.laenge + 1.2, 0.6);
   const L: XY = [1620, 430];
@@ -145,9 +145,9 @@ const phaseStrip = (ctx: Ctx, t: number) => {
     ctx.globalAlpha = 1;
   }
   const aW = a * prog(t, T.genau - 0.6, 0.6);
-  label(ctx, [L[0], L[1] + R + 44], side === 10 ? 'Breite ≈ 1/20' : 'Breite ≈ 1/200', {size: 32, color: MINT, alpha: aW, weight: 800, mono: true});
+  label(ctx, [L[0], L[1] + R + 44], side === 10 ? 'width ≈ 1/20' : 'width ≈ 1/200', {size: 32, color: MINT, alpha: aW, weight: 800, mono: true});
   label(ctx, [L[0], L[1] + R + 90], `√${side === 10 ? '101' : '10 001'} − ${side} = ${fmt(strip(side), side === 10 ? 4 : 5)}`, {size: 26, color: MIST, alpha: aW, weight: 700, mono: true});
-  chip(ctx, [1330, 950], 'Differenz → 0', YEL, {alpha: a * prog(t, T.diff, 0.5), size: 30});
+  chip(ctx, [1330, 950], 'difference → 0', YEL, {alpha: a * prog(t, T.diff, 0.5), size: 30});
   void bump;
 };
 
@@ -170,17 +170,17 @@ const phaseOne = (ctx: Ctx, t: number) => {
   label(ctx, [1330, 470], '(1 + 1/n)ⁿ', {size: 64, color: CHALK, alpha: aT, weight: 800, mono: true});
   const kB = prog(t, T.basis, 0.6);
   arrowPx(ctx, [1180, 560], [1180, 720], {color: LAV, alpha: aT * kB, width: 4, head: 16});
-  label(ctx, [1180, 770], 'Basis → 1', {size: 30, color: LAV, alpha: aT * kB, weight: 800});
-  label(ctx, [1180, 815], '1 hoch irgendwas ist 1', {size: 22, color: MIST, alpha: aT * kB, weight: 700});
+  label(ctx, [1180, 770], 'base → 1', {size: 30, color: LAV, alpha: aT * kB, weight: 800});
+  label(ctx, [1180, 815], '1 to the anything is 1', {size: 22, color: MIST, alpha: aT * kB, weight: 700});
   const kE = prog(t, T.expo, 0.6);
   arrowPx(ctx, [1500, 380], [1500, 230], {color: KOR, alpha: aT * kE, width: 4, head: 16});
-  label(ctx, [1500, 190], 'Exponent → ∞', {size: 30, color: KOR, alpha: aT * kE, weight: 800});
-  label(ctx, [1330, 600], 'wer gewinnt?', {size: 30, color: YEL, alpha: aT * prog(t, T.wer, 0.4), weight: 800});
+  label(ctx, [1500, 190], 'exponent → ∞', {size: 30, color: KOR, alpha: aT * kE, weight: 800});
+  label(ctx, [1330, 600], 'who wins?', {size: 30, color: YEL, alpha: aT * prog(t, T.wer, 0.4), weight: 800});
   // Zinseszins
   const aZ = a * prog(t, T.euro + 0.2, 0.6);
   gaxes(ctx, GZ, [0, 1.12], [0, 3.1], {alpha: aZ, xt: [1], yt: [1, 2, 3]});
-  label(ctx, gp(GZ, 0.5, -0.3), 'ein Jahr', {size: 24, color: MIST, alpha: aZ, weight: 700});
-  label(ctx, gp(GZ, 0.03, 3.05), 'Euro', {size: 24, color: MIST, alpha: aZ, weight: 700, align: 'left'});
+  label(ctx, gp(GZ, 0.5, -0.3), 'one year', {size: 24, color: MIST, alpha: aZ, weight: 700});
+  label(ctx, gp(GZ, 0.03, 3.05), 'euros', {size: 24, color: MIST, alpha: aZ, weight: 700, align: 'left'});
   const ats = [T.einmal, T.halb, T.monat, T.taeglich];
   ZN.forEach((n, i) => {
     const k = prog(t, ats[i], 1.0);
@@ -192,7 +192,7 @@ const phaseOne = (ctx: Ctx, t: number) => {
   });
   const aE = aZ * prog(t, T.euler, 0.6);
   hline(ctx, GZ, Math.E, 0, 1.12, {alpha: aE, color: YEL, width: 3});
-  label(ctx, gp(GZ, 0.32, Math.E + 0.16), 'e ≈ 2,718', {size: 32, color: YEL, alpha: aE, weight: 800, mono: true});
+  label(ctx, gp(GZ, 0.32, Math.E + 0.16), 'e ≈ 2.718', {size: 32, color: YEL, alpha: aE, weight: 800, mono: true});
   graph(ctx, GZ, (x) => Math.exp(x), 0, 1, {alpha: aE * 0.5, color: YEL, width: 2});
   void comp;
 };

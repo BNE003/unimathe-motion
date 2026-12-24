@@ -19,7 +19,7 @@ const G1: GF = {o: [960, 960 + 0.4 * 700], ux: 60, uy: 700};
 const phaseLeibniz = (ctx: Ctx, t: number) => {
   const a = prog(t, T.eins - 0.2, 0.6) * (1 - prog(t, T.jetzt - 0.4, 0.5));
   if (a <= 0.005) return;
-  numberLine(ctx, NL1, 0, 1.1, {alpha: a, ticks: [{v: 0, s: '0'}, {v: 0.5, s: '0,5'}, {v: 1, s: '1'}]});
+  numberLine(ctx, NL1, 0, 1.1, {alpha: a, ticks: [{v: 0, s: '0'}, {v: 0.5, s: '0.5'}, {v: 1, s: '1'}]});
   const n = prog(t, T.mit, 6.5) * 12;
   let x = 0;
   for (let k = 0; k < 12; k++) {
@@ -35,14 +35,14 @@ const phaseLeibniz = (ctx: Ctx, t: number) => {
   }
   const aL = a * prog(t, T.die, 0.6);
   linePx(ctx, nlp(NL1, Math.LN2, -100), nlp(NL1, Math.LN2, 190), {color: YEL, alpha: aL, width: 3, dash: [8, 6]});
-  label(ctx, nlp(NL1, Math.LN2, -120), 'ln 2 ≈ 0,693', {size: 30, color: YEL, alpha: aL, weight: 800, mono: true});
+  label(ctx, nlp(NL1, Math.LN2, -120), 'ln 2 ≈ 0.693', {size: 30, color: YEL, alpha: aL, weight: 800, mono: true});
   // Zickzack der Partialsummen
   const aP = a * prog(t, T.mit + 1.0, 0.6);
-  axesN(ctx, G1, 13.6, [0.4, 1.08], {alpha: aP, base: 0.4, nt: [1, 4, 8, 12], yt: [{v: 1, s: '1'}, {v: 0.5, s: '0,5'}]});
+  axesN(ctx, G1, 13.6, [0.4, 1.08], {alpha: aP, base: 0.4, nt: [1, 4, 8, 12], yt: [{v: 1, s: '1'}, {v: 0.5, s: '0.5'}]});
   const pts = ALT.slice(0, 12).map((s, k) => gp(G1, k + 1, s));
   pxPath(ctx, pts, {alpha: aP, color: SKY, width: 3, draw: prog(t, T.mit + 1.0, 6.0)});
   hline(ctx, G1, Math.LN2, 0, 13.4, {alpha: aL, color: YEL});
-  chip(ctx, [1560, 640], 'Fehler ≤ nächster Sprung', MINT, {alpha: a * prog(t, T.die + 2.6, 0.5), size: 24});
+  chip(ctx, [1560, 640], 'error ≤ next jump', MINT, {alpha: a * prog(t, T.die + 2.6, 0.5), size: 24});
 };
 
 /* ---------- Akt 2: Umordnen ---------- */
@@ -68,7 +68,7 @@ const phaseReorder = (ctx: Ctx, t: number) => {
     card(ctx, [lerpN(from[0], to[0], m), lerpN(from[1], to[1], m)], `−${s}`, LAV, {alpha: a * show * prog(t, T.jetzt + 0.2 * i + 0.6, 0.4), w: 84, size: 24});
   });
   label(ctx, [1840, 240], '…', {size: 34, color: CHALK, alpha: a * m, weight: 800});
-  label(ctx, [1330, 330], 'keiner fehlt, keiner doppelt', {size: 26, color: MINT, alpha: a * prog(t, T.fehlt, 0.5), weight: 800});
+  label(ctx, [1330, 330], 'none missing, none twice', {size: 26, color: MINT, alpha: a * prog(t, T.fehlt, 0.5), weight: 800});
   // Partialsummen
   const aP = a * prog(t, T.fehlt + 1.0, 0.6);
   axesN(ctx, G2, 40.5, [0.75, 1.12], {alpha: aP, base: 0.75, nt: [3, 12, 24, 36], yt: [{v: 1, s: '1'}]});
@@ -76,9 +76,9 @@ const phaseReorder = (ctx: Ctx, t: number) => {
   pxPath(ctx, pts, {alpha: aP, color: SKY, width: 3, draw: prog(t, T.fehlt + 1.0, 5.0)});
   const aY = a * prog(t, T.trotz + 1.0, 0.6);
   hline(ctx, G2, 1.5 * Math.LN2, 0, 40.5, {alpha: aY, color: YEL});
-  label(ctx, gp(G2, 33, 1.5 * Math.LN2 + 0.04), '3/2 · ln 2 ≈ 1,040', {size: 28, color: YEL, alpha: aY, weight: 800, mono: true});
-  label(ctx, gp(G2, 33, 0.79), 'vorher: ln 2 ≈ 0,693', {size: 24, color: MIST, alpha: aY, weight: 700, mono: true});
-  chip(ctx, [1330, 400], 'Hier nicht.', KOR, {alpha: a * prog(t, T.hier, 0.4), size: 30});
+  label(ctx, gp(G2, 33, 1.5 * Math.LN2 + 0.04), '3/2 · ln 2 ≈ 1.040', {size: 28, color: YEL, alpha: aY, weight: 800, mono: true});
+  label(ctx, gp(G2, 33, 0.79), 'before: ln 2 ≈ 0.693', {size: 24, color: MIST, alpha: aY, weight: 700, mono: true});
+  chip(ctx, [1330, 400], 'Here it does.', KOR, {alpha: a * prog(t, T.hier, 0.4), size: 30});
 };
 
 /* ---------- Akt 3: Riemann ---------- */
@@ -89,10 +89,10 @@ const phaseRiemann = (ctx: Ctx, t: number) => {
   if (a <= 0.005) return;
   label(ctx, [1180, 210], '1 + ⅓ + ⅕ + … = ∞', {size: 30, color: SKY, alpha: a * prog(t, T.pos, 0.6), weight: 800, mono: true});
   label(ctx, [1600, 210], '½ + ¼ + ⅙ + … = ∞', {size: 30, color: LAV, alpha: a * prog(t, T.neg, 0.6), weight: 800, mono: true});
-  label(ctx, [1180, 255], '≥ ½ · harmonisch', {size: 22, color: MIST, alpha: a * prog(t, T.pos + 2.0, 0.6), weight: 700});
+  label(ctx, [1180, 255], '≥ ½ · harmonic', {size: 22, color: MIST, alpha: a * prog(t, T.pos + 2.0, 0.6), weight: 700});
   const aP = a * prog(t, T.waehle, 0.6);
   withClip(ctx, [900, 280, 1880, 1000], () => {
-    axesN(ctx, G3, 165, [0.9, 2.2], {alpha: aP, base: 0.9, name: 'Summanden', nt: [], yt: [{v: 1, s: '1'}, {v: 2, s: '2'}]});
+    axesN(ctx, G3, 165, [0.9, 2.2], {alpha: aP, base: 0.9, name: 'terms', nt: [], yt: [{v: 1, s: '1'}, {v: 2, s: '2'}]});
     const eps = lerpN(0.25, 0.04, prog(t, T.weil, 4.0));
     tube(ctx, G3, TARGET, eps, 0, 163, {alpha: aP * prog(t, T.weil, 0.6)});
     hline(ctx, G3, TARGET, 0, 163, {alpha: aP, color: YEL, width: 3});
@@ -110,10 +110,10 @@ const phaseRiemann = (ctx: Ctx, t: number) => {
     }
     pxPath(ctx, pts.slice(1), {alpha: aP, color: SKY, width: 2.6});
   });
-  label(ctx, gp(G3, 20, 2.12), 'Ziel 2', {size: 28, color: YEL, alpha: aP, weight: 800});
-  label(ctx, gp(G3, 70, 1.5), '8 positive: 2,02', {size: 26, color: SKY, alpha: a * prog(t, T.acht, 0.5), weight: 800, mono: true});
-  label(ctx, gp(G3, 70, 1.4), '− ½: 1,52', {size: 26, color: LAV, alpha: a * prog(t, T.dann + 0.6, 0.5), weight: 800, mono: true});
-  chip(ctx, [1560, 560], 'jeder Wert: −1, π, …', YEL, {alpha: a * prog(t, T.genauso, 0.5), size: 28});
+  label(ctx, gp(G3, 20, 2.12), 'target 2', {size: 28, color: YEL, alpha: aP, weight: 800});
+  label(ctx, gp(G3, 70, 1.5), '8 positive: 2.02', {size: 26, color: SKY, alpha: a * prog(t, T.acht, 0.5), weight: 800, mono: true});
+  label(ctx, gp(G3, 70, 1.4), '− ½: 1.52', {size: 26, color: LAV, alpha: a * prog(t, T.dann + 0.6, 0.5), weight: 800, mono: true});
+  chip(ctx, [1560, 560], 'every value: −1, π, …', YEL, {alpha: a * prog(t, T.genauso, 0.5), size: 28});
 };
 
 /* ---------- Akt 4: zwei endliche Haufen ---------- */
@@ -144,15 +144,15 @@ const phaseAbs = (ctx: Ctx, t: number) => {
   tower(1150, true, SKY, T.posE);
   tower(1450, false, LAV, T.posE + 1.6);
   const aV = a * prog(t, T.posE + 1.2, 0.5);
-  label(ctx, [1150, base - (U * PI2) / 8 - 34], 'π²/8 ≈ 1,234', {size: 26, color: SKY, alpha: aV, weight: 800, mono: true});
-  label(ctx, [1450, base - (U * PI2) / 24 - 34], 'π²/24 ≈ 0,411', {size: 26, color: LAV, alpha: a * prog(t, T.posE + 2.8, 0.5), weight: 800, mono: true});
+  label(ctx, [1150, base - (U * PI2) / 8 - 34], 'π²/8 ≈ 1.234', {size: 26, color: SKY, alpha: aV, weight: 800, mono: true});
+  label(ctx, [1450, base - (U * PI2) / 24 - 34], 'π²/24 ≈ 0.411', {size: 26, color: LAV, alpha: a * prog(t, T.posE + 2.8, 0.5), weight: 800, mono: true});
   label(ctx, [1150, base + 34], '1 + 1/9 + 1/25 + …', {size: 22, color: SKY, alpha: aV, weight: 700, mono: true});
   label(ctx, [1450, base + 34], '¼ + 1/16 + 1/36 + …', {size: 22, color: LAV, alpha: aV, weight: 700, mono: true});
   const aD = a * prog(t, T.inWel, 0.6);
-  label(ctx, [1720, 520], 'Differenz', {size: 26, color: MIST, alpha: aD, weight: 700});
-  label(ctx, [1720, 570], 'π²/12 ≈ 0,822', {size: 32, color: YEL, alpha: aD, weight: 800, mono: true, });
-  label(ctx, [1720, 615], 'in jeder Reihenfolge', {size: 22, color: MIST, alpha: aD, weight: 700});
-  chip(ctx, [1330, 220], 'absolut konvergent: Reihenfolge egal', YEL, {alpha: a * prog(t, T.abs, 0.5), size: 30});
+  label(ctx, [1720, 520], 'difference', {size: 26, color: MIST, alpha: aD, weight: 700});
+  label(ctx, [1720, 570], 'π²/12 ≈ 0.822', {size: 32, color: YEL, alpha: aD, weight: 800, mono: true, });
+  label(ctx, [1720, 615], 'in every order', {size: 22, color: MIST, alpha: aD, weight: 700});
+  chip(ctx, [1330, 220], 'absolutely convergent: order doesn’t matter', YEL, {alpha: a * prog(t, T.abs, 0.5), size: 30});
   void bump;
 };
 

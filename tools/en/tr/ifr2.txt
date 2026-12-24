@@ -1,0 +1,54 @@
+Three fractions, and in each one the numerator and the denominator grow beyond all bounds. Infinity over infinity, you could say. But the first tends to three, the second to zero, and the third grows beyond all bounds. Infinity over infinity is not a number but a competition. To see who wins it, you have to look more closely.
+
+In the first fraction, the top is three n squared plus two n, and the bottom is n squared minus five. For n equal to ten, that is three hundred plus twenty on top and a hundred minus five below. The twenty and the five still get in the way. For n equal to a thousand, they are tiny splinters next to three million and one million. The strongest term wins. That's why you divide the numerator and the denominator by n squared, so you measure everything in units of n squared. The top becomes three plus two over n, the bottom one minus five over n squared, and now the limit laws apply. The fraction tends to three.
+
+Infinity minus infinity is just as indeterminate. The root of n plus one minus the root of n: both roots grow without bound. What is their difference? A square with area one hundred has side ten. If the area is to grow by one, you put a narrow strip around two sides. It is about twenty long, so only about one twentieth wide. This width is exactly the difference of the roots. For area ten thousand, the strip is only one two-hundredth wide. The difference goes to zero. To calculate it, you expand with the sum of the roots, and what is left is one over the root of n plus one plus the root of n.
+
+The third competition is the most treacherous: one plus one over n, to the n. The base goes to one, and one to the anything is one. The exponent goes to infinity, and that makes everything explode that is greater than one. Who wins? Think of one euro at one hundred percent interest a year. With interest paid once, it becomes two euros. Twice a year at fifty percent each, two euros twenty-five. Monthly two euros sixty-one, daily two euros seventy-one. It never gets any bigger. The sequence tends to Euler's number E, approximately two point seven one eight. Neither side wins completely.
+
+Infinity over infinity, infinity minus infinity and one to the infinity are not numbers but competitions. Who wins only becomes clear once you rewrite them.
+===
+look more closely. | The fraction tends to three. | plus the root of n. | Three fractions | Infinity over infinity, you | But the first tends | the second to zero | and the third grows | Infinity over infinity is not | In the first fraction | For n equal to ten | The twenty and the five | For n equal to a thousand | The strongest term wins | That's why you divide | The top becomes three | The fraction tends to three | Infinity minus infinity is | The root of n plus one minus | A square with area one hundred | If the area is to grow | It is about twenty | This width is exactly | For area ten thousand | The difference goes to zero | To calculate it | The third competition | The base goes to one | The exponent goes to infinity | Who wins? | Think of one euro | With interest paid | Twice a year | Monthly | daily two euros | It never gets any | The sequence tends to Euler's | Neither side wins | Infinity over infinity, infinity minus
+===
+V0=Three competitions
+V1=The strongest term wins
+V2=Infinity minus infinity
+V3=One to the infinity
+V4=In every fraction, numerator and denominator grow beyond all bounds.
+V5=∞/∞ is not a number but a
+V6=competition.
+V7=For large n, 2n and 5 become tiny splinters next to n².
+V8=Dividing by n² means: measuring in
+V9=units of n²
+V10=.
+V11=The difference is the
+V12=width of the strip
+V13=with area 1.
+V14=1 euro, 100% interest a year, split over n payment dates.
+V15=∞/∞, ∞ − ∞ and 1^∞ are not numbers but competitions. Who wins
+V16=only rewriting shows.
+V17=Sequences and series · Chapter 3
+V18=Infinity versus infinity
+V19=Who wins when
+V20=both of them grow?
+V21=Calculating limits
+s0=not a number but a competition
+s1=numerator  3n² + 2n
+s2=denominator  n² − 5
+s3=en-GB
+s4=quotient
+s5=the strongest term wins
+s6=difference?
+s7=area ${side === 10 ? '100' : '10,000'}
+s8=side ${side}
+s9=area 1
+s10=length ≈ ${2 * side}
+s11=width ≈ 1/20
+s12=width ≈ 1/200
+s13=difference → 0
+s14=base → 1
+s15=1 to the anything is 1
+s16=exponent → ∞
+s17=who wins?
+s18=one year
+s19=euros

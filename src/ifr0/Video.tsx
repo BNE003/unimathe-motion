@@ -56,7 +56,7 @@ const drawMain = (ctx: Ctx, t: number) => {
   const p0 = nlp(LA, 1, -70);
   const p1 = nlp(LB, 1, 40);
   linePx(ctx, p0, p1, {color: YEL, alpha: aA, width: 3, dash: [10, 8]});
-  label(ctx, [p0[0], p0[1] - 22], 'Ziellinie', {size: 24, color: YEL, alpha: aA, weight: 800});
+  label(ctx, [p1[0], p1[1] + 24], 'finish line', {size: 24, color: YEL, alpha: aA, weight: 800});
   // Läufer A: halbiert den Rest
   const nA = prog(t, T.erste + 1.2, 4.2) * 9;
   let x = 0;
@@ -75,24 +75,24 @@ const drawMain = (ctx: Ctx, t: number) => {
   const xb = posB(kB);
   dotPx(ctx, nlp(LB, xb), 11, LAV, a * prog(t, T.zweite, 0.5));
   label(ctx, [1850, YB - 110], '½ + ⅓ + ¼ + …', {size: 28, color: LAV, alpha: a * prog(t, T.zweite, 0.5), weight: 800, mono: true, align: 'right'});
-  label(ctx, nlp(LB, xb, 54), `${Math.max(0, Math.round(kB))} Schritte: ${xb.toFixed(2).replace('.', ',')}`, {size: 24, color: LAV, alpha: a * prog(t, T.trotz, 0.5), weight: 800, mono: true});
+  label(ctx, nlp(LB, xb, 54), `${Math.max(0, Math.round(kB))} steps: ${xb.toFixed(2)}`, {size: 24, color: LAV, alpha: a * prog(t, T.trotz, 0.5), weight: 800, mono: true});
   // beide Schrittfolgen gegen 0
   const aP = a * prog(t, T.beide, 0.6);
   const G: GF = {o: [960, 990], ux: 55, uy: 330};
   axesN(ctx, G, 14.6, [0, 0.6], {alpha: aP, nt: [1, 5, 10]});
   dots(ctx, G, Array.from({length: 14}, (_, i) => 2 ** -(i + 1)), {alpha: aP, color: SKY, r: 7, show: prog(t, T.beide, 1.2) * 14});
   dots(ctx, G, Array.from({length: 14}, (_, i) => 1 / (i + 2)), {alpha: aP, color: LAV, r: 7, show: prog(t, T.beide + 0.4, 1.2) * 14});
-  chip(ctx, [1600, 820], 'beide Schritte → 0', MIST, {alpha: aP, size: 26});
-  label(ctx, [1330, 180], 'Grenzwert', {size: 56, color: YEL, alpha: a * prog(t, T.klaert + 1.2, 0.6), weight: 800});
+  chip(ctx, [1600, 820], 'both steps → 0', MIST, {alpha: aP, size: 26});
+  label(ctx, [1330, 180], 'Limit', {size: 56, color: YEL, alpha: a * prog(t, T.klaert + 1.2, 0.6), weight: 800});
 };
 
 const PREVIEWS = [
-  {at: () => T.du, end: () => T.p2, src: () => T1.inEinen - 0.6, speed: 1.0, draw: draw1, box: [880, 150, 1870, 1010], title: 'Irgendwann für immer'},
-  {at: () => T.p2, end: () => T.p3, src: () => T2.genau - 1.2, speed: 1.2, draw: draw2, box: [900, 150, 1880, 1000], title: 'Unendlich gegen unendlich'},
-  {at: () => T.p3, end: () => T.p4, src: () => T3.nimm, speed: 1.8, draw: draw3, box: [880, 180, 1900, 950], title: 'Die Lücke bei Wurzel zwei'},
-  {at: () => T.p4, end: () => T.p5, src: () => T4.ganze, speed: 3.2, draw: draw4, box: [940, 150, 1860, 1010], title: 'Unendlich viele Summanden'},
-  {at: () => T.p5, end: () => T.p6, src: () => T5.unter + 0.4, speed: 1.8, draw: draw5, box: [900, 150, 1880, 1000], title: 'Vergleichen'},
-  {at: () => T.p6, end: () => T.an + 0.6, src: () => T6.nimm, speed: 2.6, draw: draw6, box: [880, 150, 1880, 1000], title: 'Die Reihenfolge zählt'},
+  {at: () => T.du, end: () => T.p2, src: () => T1.inEinen - 0.6, speed: 1.0, draw: draw1, box: [880, 150, 1870, 1010], title: 'Eventually and forever'},
+  {at: () => T.p2, end: () => T.p3, src: () => T2.genau - 1.2, speed: 1.2, draw: draw2, box: [900, 150, 1880, 1000], title: 'Infinity versus infinity'},
+  {at: () => T.p3, end: () => T.p4, src: () => T3.nimm, speed: 1.8, draw: draw3, box: [880, 180, 1900, 950], title: 'The gap at root two'},
+  {at: () => T.p4, end: () => T.p5, src: () => T4.ganze, speed: 3.2, draw: draw4, box: [940, 150, 1860, 1010], title: 'Infinitely many summands'},
+  {at: () => T.p5, end: () => T.p6, src: () => T5.unter + 0.4, speed: 1.8, draw: draw5, box: [900, 150, 1880, 1000], title: 'Comparing'},
+  {at: () => T.p6, end: () => T.an + 0.6, src: () => T6.nimm, speed: 2.6, draw: draw6, box: [880, 150, 1880, 1000], title: 'The order counts'},
 ];
 
 export const VideoIFR0: React.FC = () => {
@@ -123,21 +123,21 @@ export const VideoIFR0: React.FC = () => {
           );
         })}
 
-      <Kicker x={X} y={110} p={s1}>Zwei Läufer</Kicker>
-      <Kicker x={X} y={110} p={s2}>Was heißt ankommen?</Kicker>
-      <Kicker x={X} y={110} p={s4}>In dieser Lektion</Kicker>
+      <Kicker x={X} y={110} p={s1}>Two runners</Kicker>
+      <Kicker x={X} y={110} p={s2}>What does arriving mean?</Kicker>
+      <Kicker x={X} y={110} p={s4}>In this lesson</Kicker>
 
       <Lead x={X} y={230} size={36} width={600} p={s1 * prog(t, T.macht, 0.6)}>
-        Unendlich viele Schritte, und doch <Marker p={prog(t, T.macht + 1.4, 0.6)}>genau bei 1.</Marker>
+        Infinitely many steps, and yet <Marker p={prog(t, T.macht + 1.4, 0.6)}>exactly at 1.</Marker>
       </Lead>
       <Lead x={X} y={400} size={34} width={600} p={s1 * prog(t, T.trotz, 0.6)} color={TEXT.secondary}>
-        Auch immer kürzere Schritte, aber er hört nie auf.
+        Ever shorter steps, too, but he never stops.
       </Lead>
       <Lead x={X} y={230} size={38} width={600} p={s2 * prog(t, T.beide, 0.6)}>
-        Beide Schrittfolgen gehen gegen 0. Warum kommt nur der eine an?
+        Both sequences of steps go to 0. Why does only one of them arrive?
       </Lead>
       <Lead x={X} y={420} size={36} width={600} p={s2 * prog(t, T.klaert, 0.6)}>
-        Das klärt ein genauer Begriff: der <Marker p={prog(t, T.klaert + 1.2, 0.6)}>Grenzwert.</Marker>
+        A precise concept settles this: the <Marker p={prog(t, T.klaert + 1.2, 0.6)}>limit.</Marker>
       </Lead>
 
       {PREVIEWS.map((p, i) => {
@@ -151,11 +151,11 @@ export const VideoIFR0: React.FC = () => {
         );
       })}
       <Lab x={FX} y={FY - 26} a={s4 * prog(t, T.du - 0.2, 0.5)} align={0} size={24}>
-        Videos dieser Lektion
+        Videos in this lesson
       </Lab>
 
-      <TitleLayer t={t} T={T} origin={[1340, 560]} step={60} kicker="Folgen und Reihen · Einstieg" title="Unendlich viele Schritte" size={110} lead={<>Was es heißt, <Marker p={prog(t, T.mark, 0.7)}>anzukommen.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[1340, 560]} step={60} kicker="Folgen und Reihen" title="Los geht’s" />
+      <TitleLayer t={t} T={T} origin={[1340, 560]} step={60} kicker="Sequences and series · Introduction" title="Infinitely many steps" size={110} lead={<>What it means <Marker p={prog(t, T.mark, 0.7)}>to arrive.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[1340, 560]} step={60} kicker="Sequences and series" title="Let’s go" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.macht + 1.6} src="sfx/lock.wav" vol={0.08} />

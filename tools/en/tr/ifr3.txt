@@ -1,0 +1,53 @@
+We are looking for a number whose square is two. For this, Heron of Alexandria imagined a rectangle with area two. A square with this area would have exactly the side length we want. Start with a rectangle that is two long and one wide. It is too long and too narrow. As the new length, take the mean of the two sides, three halves. To keep the area at two, the width becomes two over three halves, so four thirds. Repeat this: seventeen twelfths, then five hundred and seventy-seven over four hundred and eight. The rectangles become squares, and the number of correct decimal places roughly doubles with every step: two, five, eleven.
+
+Does this sequence converge? The new length is the mean of length and width, so it is shorter than the old one. And it always stays above the width, the rectangles stay lying down. The width grows starting from one, so the length stays above one. The sequence decreases and is bounded below. A sequence that only ever decreases and never breaks through a lower bound has to pile up somewhere. It converges, and we know this without knowing the limit.
+
+But be careful: all these numbers are fractions. On the number line, the intervals between width and length are nested inside each other, tighter and tighter. In the end, exactly one point is left, and it is not a fraction, because root two is irrational. If you only know the fractions, you see a hole at this point. The sequence wants to get there and cannot arrive. The real numbers have no holes. This is called completeness, and it is exactly what guarantees that monotonic and bounded gives convergent.
+
+Now the rule itself supplies the limit. If the sequence tends to A, then it does so on both sides of the rule. So A is the mean of A and two over A. It follows that A squared equals two, so A equals root two. In the picture, this is the point where the curve meets the diagonal.
+
+The order is important. Take the rule: the next term is the square of the previous one, starting at two. The same calculation gives A equals A squared, so zero or one. But the sequence runs two, four, sixteen, two hundred and fifty-six. It doesn't converge at all. The fixed-point equation only says where a sequence could go, not whether it arrives there.
+
+First show convergence, then calculate the limit. Monotonic and bounded is enough, because the real numbers have no holes.
+===
+two, five, eleven. | without knowing the limit. | bounded gives convergent. | We are looking for | For this, Heron | A square with this area | Start with a rectangle | It is too long | As the new length | To keep the area | Repeat this | then five hundred | The rectangles become | and the number of correct | Does this sequence converge? | The new length is the mean | And it always stays | The width grows starting | The sequence decreases and | A sequence that only | It converges, and we | But be careful | On the number line, the | In the end, exactly | If you only know | The sequence wants | The real numbers have no holes | This is called completeness | Now the rule itself | If the sequence tends | So A is the mean | It follows that A squared | In the picture, this | The order is important | Take the rule | The same calculation | But the sequence runs | It doesn't converge at all | The fixed-point equation only | First show convergence, then
+===
+V0=Heron’s rectangle
+V1=Monotonic and bounded
+V2=The gap
+V3=The limit
+V4=The trap
+V5=A rectangle with area 2. As a square, it would have side √2.
+V6=\text{new length} = \frac{\cS{\text{length}} + \cL{\text{width}}}{2}
+V7=The correct places roughly double: 2, 5, 11.
+V8=The length decreases and stays above the width. The width grows from 1.
+V9=Decreasing and bounded below ⇒
+V10=convergent,
+V11=without knowing the limit.
+V12=All the terms are fractions. The intervals [width, length] are nested.
+V13=Completeness:
+V14=ℝ has no holes. That’s why: monotonic + bounded ⇒ convergent.
+V15=In the picture: where the curve meets the diagonal.
+V16=The fixed-point equation only names
+V17=candidates.
+V18=First show convergence, then calculate the limit. Monotonic and bounded is enough
+V19=because ℝ has no holes.
+V20=Sequences and series · Chapter 4
+V21=The gap at root two
+V22=Arriving without knowing
+V23=where.
+V24=Monotonicity and completeness
+s3=area 2
+s4=length ${fr(k)}
+s5=width ${frB(k)}
+s6=square: side √2
+s7=√2 = 1.41421356237…
+s8=length
+s9=width
+s10=bounded below
+s11=decreases
+s12=monotonic + bounded ⇒ convergent
+s13=fractions
+s15=completeness: ℝ has no holes
+s16=candidates
+s17=first show convergence, then the fixed point

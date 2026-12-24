@@ -1,0 +1,36 @@
+Two runners start side by side. The first always runs half of what is left: half a metre, a quarter, an eighth. He takes infinitely many steps and arrives at exactly one metre. The second runs half a metre, then a third, a quarter. His steps get shorter and shorter, too. Still, after three steps he is past the finish line, after eighty-two he is more than four metres along, and he never stops.
+
+Both sequences of steps go to zero. Why does only one of them arrive? A precise concept settles this: the limit.
+
+You'll see what convergence means and what it doesn't. Who wins when infinities compete against each other. Why a sequence has to arrive, even if nobody knows where. How to add infinitely many numbers, how to compare series, and why you can't simply rearrange them.
+
+Let's begin.
+===
+and he never stops. | Two runners | The first always | He takes infinitely | The second runs | His steps get | Still, after three | after eighty-two | Both sequences of steps | Why does only one | A precise concept | You'll see what | Who wins when | Why a sequence has | How to add infinitely | how to compare series | and why you can't | Let's begin
+===
+V0=finish line
+V1=${Math.max(0, Math.round(kB))} steps: ${xb.toFixed(2)}
+V2=both steps → 0
+V3=Limit
+V4=Eventually and forever
+V5=Infinity versus infinity
+V6=The gap at root two
+V7=Infinitely many summands
+V8=Comparing
+V9=The order counts
+V10=Two runners
+V11=What does arriving mean?
+V12=In this lesson
+V13=Infinitely many steps, and yet
+V14=exactly at 1.
+V15=Ever shorter steps, too, but he never stops.
+V16=Both sequences of steps go to 0. Why does only one of them arrive?
+V17=A precise concept settles this: the
+V18=limit.
+V19=Videos in this lesson
+V20=Sequences and series · Introduction
+V21=Infinitely many steps
+V22=What it means
+V23=to arrive.
+V24=Sequences and series
+V25=Let’s go

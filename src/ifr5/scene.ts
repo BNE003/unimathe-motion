@@ -23,7 +23,7 @@ const phaseBars = (ctx: Ctx, t: number) => {
   barsN(ctx, G1, K12.map((k) => 1 / (k * k)), {alpha: a, color: SKY, w: 0.32, n0: 1 + d, show: prog(t, T.eins + 0.6, 1.4) * 12});
   label(ctx, gp(G1, 3.2, 0.5), '1/k', {size: 28, color: MIST, alpha: a * prog(t, T.eins, 0.6), weight: 800, mono: true});
   label(ctx, gp(G1, 2.6, 0.2), '1/k²', {size: 28, color: SKY, alpha: a * prog(t, T.eins + 0.6, 0.6), weight: 800, mono: true, align: 'left'});
-  label(ctx, [1400, 230], 'Warum konvergiert die eine?', {size: 34, color: YEL, alpha: a * prog(t, T.warum, 0.6) * (1 - prog(t, T.abK, 0.5)), weight: 800});
+  label(ctx, [1400, 230], 'Why does this one converge?', {size: 34, color: YEL, alpha: a * prog(t, T.warum, 0.6) * (1 - prog(t, T.abK, 0.5)), weight: 800});
   // Rahmen 1/(k(k − 1)) ab k = 2
   const aR = a * prog(t, T.abK + 0.6, 0.8);
   barsN(ctx, G1, K12.slice(1).map((k) => 1 / (k * (k - 1))), {alpha: aR, color: LAV, w: 0.42, n0: 2 + d, outline: true});
@@ -55,13 +55,13 @@ const phaseStairs = (ctx: Ctx, t: number) => {
   if (a <= 0.005) return;
   axesN(ctx, G2, 12.8, [0, 2.2], {alpha: a, name: 'n', nt: [1, 4, 8, 12], yt: [{v: 1, s: '1'}, {v: 2, s: '2'}]});
   stairs(ctx, G2, BASEL, {alpha: a, color: SKY, width: 4, show: prog(t, T.unter, 2.4) * 12});
-  label(ctx, gp(G2, 7, 0.95), 'Partialsummen von 1/k²', {size: 26, color: SKY, alpha: a, weight: 800});
+  label(ctx, gp(G2, 7, 0.95), 'partial sums of 1/k²', {size: 26, color: SKY, alpha: a, weight: 800});
   hline(ctx, G2, 2, 0, 12.8, {alpha: a * prog(t, T.unter + 1.4, 0.6), color: LAV, width: 3.5});
-  label(ctx, gp(G2, 10.5, 2.12), 'Decke 2', {size: 28, color: LAV, alpha: a * prog(t, T.unter + 1.4, 0.6), weight: 800});
-  chip(ctx, [1500, 470], 'wächst + Decke ⇒ konvergent', YEL, {alpha: a * prog(t, T.wachsen, 0.5), size: 28});
+  label(ctx, gp(G2, 10.5, 2.12), 'ceiling 2', {size: 28, color: LAV, alpha: a * prog(t, T.unter + 1.4, 0.6), weight: 800});
+  chip(ctx, [1500, 470], 'grows + ceiling ⇒ convergent', YEL, {alpha: a * prog(t, T.wachsen, 0.5), size: 28});
   const aE = a * prog(t, T.euler, 0.6);
   hline(ctx, G2, (Math.PI * Math.PI) / 6, 0, 12.8, {alpha: aE, color: YEL});
-  label(ctx, gp(G2, 10.2, 1.645 - 0.17), 'π²/6 ≈ 1,645', {size: 28, color: YEL, alpha: aE, weight: 800, mono: true});
+  label(ctx, gp(G2, 10.2, 1.645 - 0.17), 'π²/6 ≈ 1.645', {size: 28, color: YEL, alpha: aE, weight: 800, mono: true});
 };
 
 /* ---------- Akt 3: Majorante und Minorante ---------- */
@@ -75,13 +75,13 @@ const phaseMajor = (ctx: Ctx, t: number) => {
   axesN(ctx, GA, 12.8, [0, 1.1], {alpha: aA, name: 'k'});
   barsN(ctx, GA, ks.map((k) => 1 / (k * k + 1)), {alpha: aA, color: SKY, w: 0.5});
   barsN(ctx, GA, ks.map((k) => 1 / (k * k)), {alpha: aA, color: LAV, w: 0.7, outline: true});
-  label(ctx, [1180, 900], 'unter konvergent', {size: 28, color: LAV, alpha: aA, weight: 800});
-  label(ctx, [1180, 945], '⇒ konvergent', {size: 30, color: YEL, alpha: aA, weight: 800});
+  label(ctx, [1180, 900], 'below convergent', {size: 28, color: LAV, alpha: aA, weight: 800});
+  label(ctx, [1180, 945], '⇒ convergent', {size: 30, color: YEL, alpha: aA, weight: 800});
   const aB = a * prog(t, T.umgek, 0.6);
   axesN(ctx, GB, 12.8, [0, 1.1], {alpha: aB, name: 'k'});
   barsN(ctx, GB, ks.map((k) => 1 / Math.sqrt(k)), {alpha: aB, color: SKY, w: 0.5, show: prog(t, T.wurzel, 1.2) * 12});
   barsN(ctx, GB, ks.map((k) => 1 / k), {alpha: aB, color: LAV, w: 0.7, outline: true});
-  label(ctx, [1650, 900], 'über divergent', {size: 28, color: LAV, alpha: aB, weight: 800});
+  label(ctx, [1650, 900], 'above divergent', {size: 28, color: LAV, alpha: aB, weight: 800});
   label(ctx, [1650, 945], '⇒ divergent', {size: 30, color: KOR, alpha: aB, weight: 800});
   label(ctx, gp(GA, 5, 0.85), 'Σ 1/(k² + 1)', {size: 26, color: SKY, alpha: aA, weight: 800, mono: true});
   label(ctx, gp(GB, 6.5, 0.85), 'Σ 1/√k', {size: 26, color: SKY, alpha: aB * prog(t, T.wurzel, 0.6), weight: 800, mono: true});
@@ -101,10 +101,10 @@ const phaseRatio = (ctx: Ctx, t: number) => {
     const p = gp(G4, i + 1.5, Math.max(KH[i], KH[i + 1]) + 0.06);
     label(ctx, p, `·${s}`, {size: 24, color: MINT, alpha: a * k, weight: 800, mono: true});
   });
-  label(ctx, gp(G4, 9.5, 0.3), 'Quotient → ½', {size: 28, color: MINT, alpha: a * prog(t, T.quot + 5.0, 0.6), weight: 800});
+  label(ctx, gp(G4, 9.5, 0.3), 'quotient → ½', {size: 28, color: MINT, alpha: a * prog(t, T.quot + 5.0, 0.6), weight: 800});
   const aH = a * prog(t, T.abDritten, 0.8);
   graph(ctx, G4, (x) => KH[2] * (2 / 3) ** (x - 3), 3, 12.6, {alpha: aH, color: LAV, width: 3.5, draw: prog(t, T.abDritten, 1.4)});
-  label(ctx, gp(G4, 5.6, 0.25), 'geometrisch, q = ⅔', {size: 26, color: LAV, alpha: aH, weight: 800, align: 'left'});
+  label(ctx, gp(G4, 5.6, 0.25), 'geometric, q = ⅔', {size: 26, color: LAV, alpha: aH, weight: 800, align: 'left'});
   chip(ctx, [1400, 230], 'Σ k/2ᵏ = 2', YEL, {alpha: a * prog(t, T.liegt + 1.4, 0.5), size: 32});
 };
 
@@ -120,9 +120,9 @@ const phaseBlind = (ctx: Ctx, t: number) => {
   dots(ctx, G5, ks.map((k) => (k / (k + 1)) ** 2), {alpha: a, color: SKY, r: 8, show: prog(t, T.beiK + 0.8, 1.6) * 20});
   label(ctx, gp(G5, 2.2, 0.62), '1/k', {size: 28, color: MIST, alpha: a, weight: 800, mono: true});
   label(ctx, gp(G5, 1.6, 0.14), '1/k²', {size: 28, color: SKY, alpha: a, weight: 800, mono: true});
-  label(ctx, gp(G5, 14, 0.62), 'Σ 1/k divergiert', {size: 28, color: KOR, alpha: a * prog(t, T.eineD, 0.5), weight: 800});
-  label(ctx, gp(G5, 14, 0.48), 'Σ 1/k² konvergiert', {size: 28, color: YEL, alpha: a * prog(t, T.eineD + 1.0, 0.5), weight: 800});
-  chip(ctx, [1400, 230], 'Quotient → 1: keine Aussage', KOR, {alpha: a * prog(t, T.blind, 0.5), size: 30});
+  label(ctx, gp(G5, 14, 0.62), 'Σ 1/k diverges', {size: 28, color: KOR, alpha: a * prog(t, T.eineD, 0.5), weight: 800});
+  label(ctx, gp(G5, 14, 0.48), 'Σ 1/k² converges', {size: 28, color: YEL, alpha: a * prog(t, T.eineD + 1.0, 0.5), weight: 800});
+  chip(ctx, [1400, 230], 'quotient → 1: no conclusion', KOR, {alpha: a * prog(t, T.blind, 0.5), size: 30});
 };
 
 /* ---------- Akt 6: Fakultäten, e² ---------- */
@@ -133,16 +133,16 @@ const phaseExp = (ctx: Ctx, t: number) => {
   axesN(ctx, G6, 11.6, [0, 8.4], {alpha: a, name: 'k', nt: [], yt: [{v: 2, s: '2'}, {v: 5, s: '5'}, {v: 7, s: '7'}]});
   barsN(ctx, G6, EXP, {alpha: a, color: MIST, w: 0.5, n0: 0.5, show: prog(t, T.ganz, 1.6) * 11});
   label(ctx, gp(G6, 4.2, 1.6), '2ᵏ / k!', {size: 28, color: MIST, alpha: a, weight: 800, mono: true, align: 'left'});
-  label(ctx, gp(G6, 7.6, 4.6), 'Quotient 2/(k + 1) → 0', {size: 26, color: MINT, alpha: a * prog(t, T.quot2, 0.6), weight: 800});
+  label(ctx, gp(G6, 7.6, 4.6), 'quotient 2/(k + 1) → 0', {size: 26, color: MINT, alpha: a * prog(t, T.quot2, 0.6), weight: 800});
   stairs(ctx, G6, EXPS, {alpha: a * prog(t, T.parts, 0.5), color: SKY, width: 4, n0: 0, show: prog(t, T.parts, 6.0) * 11});
-  ['1', '3', '5', '6,33', '7'].forEach((s, i) => label(ctx, gp(G6, i + 0.5, EXPS[i] + 0.32), s, {size: 22, color: SKY, alpha: a * prog(t, T.parts + 1.0 * i + 0.4, 0.4), weight: 800, mono: true}));
+  ['1', '3', '5', '6.33', '7'].forEach((s, i) => label(ctx, gp(G6, i + 0.5, EXPS[i] + 0.32), s, {size: 22, color: SKY, alpha: a * prog(t, T.parts + 1.0 * i + 0.4, 0.4), weight: 800, mono: true}));
   const aE = a * prog(t, T.eQ, 0.6);
   hline(ctx, G6, Math.E ** 2, 0, 11.4, {alpha: aE, color: YEL, width: 3});
-  label(ctx, gp(G6, 9.4, Math.E ** 2 + 0.42), 'e² ≈ 7,389', {size: 32, color: YEL, alpha: aE, weight: 800, mono: true});
+  label(ctx, gp(G6, 9.4, Math.E ** 2 + 0.42), 'e² ≈ 7.389', {size: 32, color: YEL, alpha: aE, weight: 800, mono: true});
   const aN = a * prog(t, T.eQ + 2.0, 0.6);
   label(ctx, [1580, 640], '(1 + 2/n)ⁿ', {size: 30, color: LAV, alpha: aN, weight: 800, mono: true});
   EN.forEach((v, i) => label(ctx, [1580, 690 + 42 * i], `n = ${[10, 100, 1000][i]}:  ${fmt(v)}`, {size: 26, color: LAV, alpha: aN * prog(t, T.eQ + 2.4 + 0.5 * i, 0.4), weight: 800, mono: true}));
-  chip(ctx, [1400, 200], 'zwei Wege, dieselbe Zahl', YEL, {alpha: a * prog(t, T.zwei, 0.5), size: 30});
+  chip(ctx, [1400, 200], 'two paths, the same number', YEL, {alpha: a * prog(t, T.zwei, 0.5), size: 30});
   void linePx;
 };
 

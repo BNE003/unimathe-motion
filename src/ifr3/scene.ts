@@ -23,10 +23,10 @@ const lenAt = (t: number) => {
 };
 const ROWS = [
   ['2', ''],
-  ['1,', '5'],
-  ['1,41', '666…'],
-  ['1,41421', '5686…'],
-  ['1,41421356237', '47…'],
+  ['1.', '5'],
+  ['1.41', '666…'],
+  ['1.41421', '5686…'],
+  ['1.41421356237', '47…'],
 ];
 const phaseRect = (ctx: Ctx, t: number) => {
   const a = prog(t, T.heron - 0.2, 0.6) * (1 - prog(t, T.konv - 0.4, 0.5));
@@ -44,18 +44,18 @@ const phaseRect = (ctx: Ctx, t: number) => {
   linePx(ctx, [o[0], o[1]], [o[0], o[1] - Bx * U], {color: LAV, alpha: aR, width: 5});
   linePx(ctx, [o[0], o[1] - Bx * U], [o[0] + Lx * U, o[1] - Bx * U], {color: CHALK, alpha: aR * 0.5, width: 2});
   linePx(ctx, [o[0] + Lx * U, o[1]], [o[0] + Lx * U, o[1] - Bx * U], {color: CHALK, alpha: aR * 0.5, width: 2});
-  label(ctx, [o[0] + (Lx * U) / 2, o[1] - (Bx * U) / 2], 'Fläche 2', {size: 32, color: CHALK, alpha: aR, weight: 800});
+  label(ctx, [o[0] + (Lx * U) / 2, o[1] - (Bx * U) / 2], 'area 2', {size: 32, color: CHALK, alpha: aR, weight: 800});
   // Seitenbeschriftung als Bruch, sobald der Schritt fertig ist
   const k = [L[0], L[1], L[2], L[3]].findIndex((v) => Math.abs(v - Lx) < 1e-3);
   const fr = (i: number) => (i < 0 ? '' : i === 0 ? '2' : `${HF[i][0]}/${HF[i][1]}`);
   const frB = (i: number) => (i < 0 ? '' : ['1', '4/3', '24/17', '816/577'][i]);
-  label(ctx, [o[0] + (Lx * U) / 2, o[1] + 36], `Länge ${fr(k)}`, {size: 28, color: SKY, alpha: aR * (k >= 0 ? 1 : 0.0), weight: 800, mono: true});
-  label(ctx, [o[0] - 18, o[1] - (Bx * U) / 2], `Breite ${frB(k)}`, {size: 26, color: LAV, alpha: aR * (k >= 0 ? 1 : 0), weight: 800, mono: true, align: 'right'});
+  label(ctx, [o[0] + (Lx * U) / 2, o[1] + 36], `length ${fr(k)}`, {size: 28, color: SKY, alpha: aR * (k >= 0 ? 1 : 0.0), weight: 800, mono: true});
+  label(ctx, [o[0] - 18, o[1] - (Bx * U) / 2], `width ${frB(k)}`, {size: 26, color: LAV, alpha: aR * (k >= 0 ? 1 : 0), weight: 800, mono: true, align: 'right'});
   // gestricheltes Zielquadrat
   const s = Math.SQRT2 * U;
   linePx(ctx, [o[0], o[1] - s], [o[0] + s, o[1] - s], {color: YEL, alpha: aR * prog(t, T.quadratM, 0.6) * 0.6, width: 2, dash: [8, 8]});
   linePx(ctx, [o[0] + s, o[1]], [o[0] + s, o[1] - s], {color: YEL, alpha: aR * prog(t, T.quadratM, 0.6) * 0.6, width: 2, dash: [8, 8]});
-  label(ctx, [o[0] + s / 2, o[1] - s - 24], 'Quadrat: Seite √2', {size: 24, color: YEL, alpha: aR * prog(t, T.quadratM, 0.6) * 0.8, weight: 700});
+  label(ctx, [o[0] + s / 2, o[1] - s - 24], 'square: side √2', {size: 24, color: YEL, alpha: aR * prog(t, T.quadratM, 0.6) * 0.8, weight: 700});
   // Tabelle der Längen
   const aT = a * prog(t, T.nimm, 0.6);
   const shown = [1, prog(t, T.nimm + 1.2, 0.4), prog(t, T.wieder + 1.0, 0.4), prog(t, T.fuenfh + 1.4, 0.4), prog(t, T.stellen + 1.6, 0.4)];
@@ -65,7 +65,7 @@ const phaseRect = (ctx: Ctx, t: number) => {
     rich(ctx, [1520, y], [{s: good, color: i > 1 && hl > 0.3 ? YEL : CHALK}, {s: rest, color: CHALK, a: 0.75}], {size: 28, alpha: aT * shown[i], align: 'left'});
     label(ctx, [1500, y], `a${'₁₂₃₄₅'[i]}`, {size: 26, color: MIST, alpha: aT * shown[i], weight: 700, mono: true, align: 'right'});
   });
-  label(ctx, [1520, 300 + 5 * 70 + 10], '√2 = 1,41421356237…', {size: 26, color: MIST, alpha: aT * hl, weight: 700, mono: true, align: 'left'});
+  label(ctx, [1520, 300 + 5 * 70 + 10], '√2 = 1.41421356237…', {size: 26, color: MIST, alpha: aT * hl, weight: 700, mono: true, align: 'left'});
   ['0', '2', '5', '11'].forEach((d, i) => label(ctx, [1880, 370 + i * 70], d, {size: 26, color: YEL, alpha: aT * hl * prog(t, T.stellen + 1.6 + 0.3 * i, 0.4), weight: 800, mono: true, align: 'right'}));
 };
 
@@ -77,16 +77,16 @@ const phaseMono = (ctx: Ctx, t: number) => {
   axesN(ctx, GM, 5.6, [0.9, 2.15], {alpha: a, base: 0.9, nt: [1, 2, 3, 4, 5], yt: [{v: 1, s: '1'}, {v: 2, s: '2'}]});
   dots(ctx, GM, L.slice(0, 5), {alpha: a, r: 11, show: prog(t, T.neue, 1.4) * 5});
   dots(ctx, GM, B.slice(0, 5), {alpha: a * prog(t, T.bleibt, 0.6), r: 11, color: LAV, show: prog(t, T.bleibt, 1.4) * 5});
-  label(ctx, gp(GM, 1.25, 2.02), 'Länge', {size: 26, color: SKY, alpha: a * prog(t, T.neue, 0.6), weight: 800, align: 'left'});
-  label(ctx, gp(GM, 1.25, 1.08), 'Breite', {size: 26, color: LAV, alpha: a * prog(t, T.bleibt, 0.6), weight: 800, align: 'left'});
+  label(ctx, gp(GM, 1.25, 2.02), 'length', {size: 26, color: SKY, alpha: a * prog(t, T.neue, 0.6), weight: 800, align: 'left'});
+  label(ctx, gp(GM, 1.25, 1.08), 'width', {size: 26, color: LAV, alpha: a * prog(t, T.bleibt, 0.6), weight: 800, align: 'left'});
   const aU = a * prog(t, T.faellt + 1.2, 0.6);
   hline(ctx, GM, 1, 0, 5.6, {alpha: aU, color: LAV, width: 3});
-  chip(ctx, [1560, 760], 'nach unten beschränkt', LAV, {alpha: aU, size: 26});
-  chip(ctx, [1500, 330], 'fällt', SKY, {alpha: a * prog(t, T.faellt, 0.5), size: 28});
+  chip(ctx, [1560, 760], 'bounded below', LAV, {alpha: aU, size: 26});
+  chip(ctx, [1500, 330], 'decreases', SKY, {alpha: a * prog(t, T.faellt, 0.5), size: 28});
   const aK = a * prog(t, T.sieK, 0.6);
   hline(ctx, GM, Math.SQRT2, 0, 5.6, {alpha: aK, color: YEL});
   label(ctx, gp(GM, 5.35, Math.SQRT2 + 0.07), '?', {size: 40, color: YEL, alpha: aK, weight: 800});
-  chip(ctx, [1330, 960], 'monoton + beschränkt ⇒ konvergent', YEL, {alpha: aK, size: 28});
+  chip(ctx, [1330, 960], 'monotonic + bounded ⇒ convergent', YEL, {alpha: aK, size: 28});
 };
 
 /* ---------- Akt 3: die Lücke ---------- */
@@ -122,7 +122,7 @@ const phaseGap = (ctx: Ctx, t: number) => {
     const al = j === 0 ? 1 : lev - k0;
     for (let p = Math.ceil(x0 * D); p <= Math.floor(x1 * D); p++) dotPx(ctx, nlp(NLv, p / D), 4.2, MIST, aD * al);
   });
-  label(ctx, [1330 - Lw / 2 + 10, 520], 'Brüche', {size: 24, color: MIST, alpha: aD, weight: 700, align: 'left'});
+  label(ctx, [1330 - Lw / 2 + 10, 520], 'fractions', {size: 24, color: MIST, alpha: aD, weight: 700, align: 'left'});
   // Intervalle
   IV.forEach(([lo, hi], i) => {
     const k = prog(t, T.schacht + 1.5 * i, 0.6);
@@ -152,7 +152,7 @@ const phaseGap = (ctx: Ctx, t: number) => {
   ctx.globalAlpha = 1;
   dotPx(ctx, q, 10, YEL, aH * fillY, bump(t, T.reell + 0.4, 1.8));
   label(ctx, [q[0], 420], fillY > 0.5 ? 'in ℝ: √2' : '√2 ∉ ℚ', {size: 34, color: fillY > 0.5 ? YEL : KOR, alpha: aH, weight: 800});
-  chip(ctx, [1330, 880], 'Vollständigkeit: ℝ hat keine Löcher', YEL, {alpha: a * prog(t, T.voll, 0.5), size: 30});
+  chip(ctx, [1330, 880], 'completeness: ℝ has no holes', YEL, {alpha: a * prog(t, T.voll, 0.5), size: 30});
 };
 const viewLevel = (t: number) => [1, 2, 3].reduce((s, k) => s + prog(t, T.schacht + 1.5 * k + 0.4, 1.2), 0);
 
@@ -186,10 +186,10 @@ const phaseTrap = (ctx: Ctx, t: number) => {
     dotPx(ctx, q, 10, LAV, aC, bump(t, T.dieselbe + 1.4, 1.6));
     label(ctx, [q[0] + 30, q[1] - 26], String(v), {size: 28, color: LAV, alpha: aC, weight: 800, mono: true});
   });
-  label(ctx, gp(GS, 0.5, 2.0), 'Kandidaten', {size: 26, color: LAV, alpha: aC, weight: 800});
+  label(ctx, gp(GS, 0.5, 2.0), 'candidates', {size: 26, color: LAV, alpha: aC, weight: 800});
   withClip(ctx, [900, 130, 1890, 1000], () => cobweb(ctx, GS, (x) => x * x, 2, prog(t, T.aberF, 2.4) * 2.4, {alpha: a, color: KOR, yMax: 40}));
   label(ctx, [1180, 230], '2, 4, 16, 256, …', {size: 36, color: KOR, alpha: a * prog(t, T.aberF + 0.4, 0.6), weight: 800, mono: true});
-  chip(ctx, [1440, 990], 'erst Konvergenz zeigen, dann Fixpunkt', YEL, {alpha: a * prog(t, T.fix, 0.5), size: 28});
+  chip(ctx, [1440, 990], 'first show convergence, then the fixed point', YEL, {alpha: a * prog(t, T.fix, 0.5), size: 28});
   void clamp;
 };
 

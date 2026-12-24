@@ -28,16 +28,16 @@ const phaseOne = (ctx: Ctx, t: number) => {
   tube(ctx, G1, 0, eps, 0, 20.6, {alpha: aR});
   vline(ctx, G1, N - 0.5, -0.5, 1.1, {alpha: aR, color: YEL, width: 3});
   label(ctx, gp(G1, N - 0.5, 1.17), `N = ${Math.round(N)}`, {size: 26, color: YEL, alpha: aR, weight: 800, mono: true});
-  label(ctx, [gp(G1, 20.6, 0)[0], gp(G1, 0, eps)[1] - 22], `ε = ${eps > 0.2 ? '0,3' : '0,1'}`, {size: 26, color: MINT, alpha: aR * (Math.abs(eps - 0.2) > 0.08 ? 1 : 0), weight: 800, align: 'right'});
-  roleChip(ctx, [1180, 980], 'gegner', {alpha: aR, active: 1, text: 'Gegner: ε'});
-  roleChip(ctx, [1480, 980], 'du', {alpha: aR, active: 1, text: 'du: N'});
+  label(ctx, [gp(G1, 20.6, 0)[0], gp(G1, 0, eps)[1] - 22], `ε = ${eps > 0.2 ? '0.3' : '0.1'}`, {size: 26, color: MINT, alpha: aR * (Math.abs(eps - 0.2) > 0.08 ? 1 : 0), weight: 800, align: 'right'});
+  roleChip(ctx, [1180, 980], 'gegner', {alpha: aR, active: 1, text: 'opponent: ε'});
+  roleChip(ctx, [1480, 980], 'du', {alpha: aR, active: 1, text: 'you: N'});
   // Punkte
   dots(ctx, G1, vals, {alpha: a, color: (n) => (aR > 0.3 && n >= N - 0.5 ? MINT : SKY)});
   // Grenzwertlinie 0 (gelb), dann −1 (koralle)
   hline(ctx, G1, 0, 0, 20.8, {alpha: a * prog(t, T.einsN, 0.6) * (1 - 0.6 * prog(t, T.aberAuch, 0.6)), color: YEL});
   const aM = a * prog(t, T.aberAuch, 0.6);
   hline(ctx, G1, -1, 0, 20.8, {alpha: aM, color: KOR, width: 3});
-  label(ctx, gp(G1, 17.5, -1.22), 'Grenzwert −1?', {size: 28, color: KOR, alpha: aM, weight: 800});
+  label(ctx, gp(G1, 17.5, -1.22), 'limit −1?', {size: 28, color: KOR, alpha: aM, weight: 800});
   // Abstände zur −1
   const aD = a * prog(t, T.abstand, 0.5);
   vals.forEach((v, i) => {
@@ -46,16 +46,16 @@ const phaseOne = (ctx: Ctx, t: number) => {
     const n = i + 1;
     linePx(ctx, gp(G1, n, v), gp(G1, n, v - (v + 1) * k), {color: MINT, alpha: aD * 0.9, width: 3});
   });
-  label(ctx, gp(G1, 14, 0.62), `Abstand zu −1: ${DIST.map((d) => d.toFixed(2).replace('.', ',').replace(/0+$/, '').replace(/,$/, '')).join('; ')}; …`, {size: 26, color: MINT, alpha: aD * prog(t, T.abstand + 1.0, 0.6), weight: 800});
+  label(ctx, gp(G1, 14, 0.62), `distance to −1: ${DIST.map((d) => d.toFixed(2).replace(/0+$/, '').replace(/\.$/, '')).join(', ')}, …`, {size: 26, color: MINT, alpha: aD * prog(t, T.abstand + 1.0, 0.6), weight: 800});
   // nie unter 1: lavendelfarbene Linie bei 0 (Abstand 1 zur −1)
   const aL = a * prog(t, T.schrumpft + 1.6, 0.6);
   hline(ctx, G1, 0, 0, 20.8, {alpha: aL, color: LAV, width: 3});
-  label(ctx, gp(G1, 17.2, 0.18), 'Abstand 1', {size: 26, color: LAV, alpha: aL, weight: 800});
+  label(ctx, gp(G1, 17.2, 0.18), 'distance 1', {size: 26, color: LAV, alpha: aL, weight: 800});
   // Schlauch ½ um −1: leer
   const aT = a * prog(t, T.inEinen, 0.8);
   tube(ctx, G1, -1, 0.5 * prog(t, T.inEinen, 1.0), 0, 20.6, {alpha: aT, color: MINT});
-  label(ctx, gp(G1, 5, -1.3), 'kein Glied im Schlauch', {size: 26, color: MINT, alpha: aT * prog(t, T.inEinen + 1.4, 0.5), weight: 800});
-  chip(ctx, [1370, 220], 'immer näher ≠ beliebig nah', YEL, {alpha: a * prog(t, T.immerN, 0.5), size: 30});
+  label(ctx, gp(G1, 5, -1.3), 'no term in the tube', {size: 26, color: MINT, alpha: aT * prog(t, T.inEinen + 1.4, 0.5), weight: 800});
+  chip(ctx, [1370, 220], 'closer and closer ≠ arbitrarily close', YEL, {alpha: a * prog(t, T.immerN, 0.5), size: 30});
 };
 
 /* ---------- Akt 2: 0, 1, 0, ½, 0, ⅓, … ---------- */
@@ -77,12 +77,12 @@ const phaseTwo = (ctx: Ctx, t: number) => {
   vline(ctx, G2, N - 0.5, -0.2, 1.05, {alpha: aN, color: YEL});
   label(ctx, gp(G2, N - 0.5, 1.1), `N = ${N}`, {size: 26, color: YEL, alpha: aN, weight: 800, mono: true});
   check(ctx, gp(G2, 29, 0.75), 26, MINT, aN * prog(t, (k2 > 0.5 ? T.trotz + 3.6 : T.trotz + 0.8), 0.5));
-  label(ctx, gp(G2, 25.6, 0.75), `ε = ${k2 > 0.5 ? '0,1' : '0,3'}`, {size: 26, color: MINT, alpha: aN, weight: 800});
+  label(ctx, gp(G2, 25.6, 0.75), `ε = ${k2 > 0.5 ? '0.1' : '0.3'}`, {size: 26, color: MINT, alpha: aN, weight: 800});
   dots(ctx, G2, CV, {alpha: a, show, color: (n, v) => (v === 0 ? YEL : aN > 0.3 && n >= N ? MINT : SKY), glow: (n) => (CV[n - 1] === 0 ? hit : 0), r: 7.5});
   // zwei durchgestrichene Vorstellungen
   const aC = a * prog(t, T.konv, 0.5);
   const st = prog(t, T.konv + 0.9, 0.5);
-  [['kommt immer näher', 1170], ['erreicht ihn nie', 1580]].forEach(([s, x], i) => {
+  [['gets closer and closer', 1170], ['never reaches it', 1580]].forEach(([s, x], i) => {
     chip(ctx, [x as number, 230], s as string, CHALK, {alpha: aC, size: 28});
     const k = prog(t, T.konv + 0.9 + 0.4 * i, 0.5);
     linePx(ctx, [(x as number) - 140, 246], [(x as number) - 140 + 280 * k, 214], {color: KOR, alpha: aC * (k > 0.01 ? 1 : 0), width: 5});
@@ -105,15 +105,15 @@ const phaseTail = (ctx: Ctx, t: number) => {
     vline(ctx, G, N - 0.5, -2, 2.4, {alpha: aN, color: YEL});
     label(ctx, gp(G, N - 0.5, 2.9), 'N', {size: 30, color: YEL, alpha: aN, weight: 800, italic: true});
     dots(ctx, G, vals, {alpha: a, color: (n) => (n <= WILD.length ? (z > 0.3 ? KOR : SKY) : aN > 0.3 ? MINT : SKY)});
-    label(ctx, gp(G, 9, 8.2), 'die ersten tausend Glieder', {size: 26, color: KOR, alpha: a * prog(t, T.ersetze + 1.0, 0.5), weight: 800});
+    label(ctx, gp(G, 9, 8.2), 'the first thousand terms', {size: 26, color: KOR, alpha: a * prog(t, T.ersetze + 1.0, 0.5), weight: 800});
     // Schranke
     const aB = a * prog(t, T.abEinem + 1.2, 0.6);
     hline(ctx, G, K, 0, 40.8, {alpha: aB, color: LAV, width: 3});
     hline(ctx, G, -K, 0, 40.8, {alpha: aB, color: LAV, width: 3});
-    label(ctx, gp(G, 33, K + 0.55), 'Schranke 7,5', {size: 26, color: LAV, alpha: aB, weight: 800});
-    label(ctx, gp(G, 33, -K + 0.55), '−7,5', {size: 26, color: LAV, alpha: aB, weight: 800});
+    label(ctx, gp(G, 33, K + 0.55), 'bound 7.5', {size: 26, color: LAV, alpha: aB, weight: 800});
+    label(ctx, gp(G, 33, -K + 0.55), '−7.5', {size: 26, color: LAV, alpha: aB, weight: 800});
   });
-  chip(ctx, [1560, 470], 'nur das Endstück zählt', YEL, {alpha: a * prog(t, T.eig, 0.5), size: 30});
+  chip(ctx, [1560, 470], 'only the tail counts', YEL, {alpha: a * prog(t, T.eig, 0.5), size: 30});
 };
 
 /* ---------- Akt 4: N finden ---------- */
@@ -132,7 +132,7 @@ const phaseFind = (ctx: Ctx, t: number) => {
   // unten: Abstandsfolge
   const aD = a * prog(t, T.ihr, 0.6);
   withClip(ctx, [880, 540, 1870, 1010], () => {
-    axesN(ctx, GB, 62, [0, 0.55], {alpha: aD, nt: [20, 40, 60], yt: [{v: 0.1, s: 'ε'}, {v: 0.5, s: '0,5'}]});
+    axesN(ctx, GB, 62, [0, 0.55], {alpha: aD, nt: [20, 40, 60], yt: [{v: 0.1, s: 'ε'}, {v: 0.5, s: '0.5'}]});
     const k5 = prog(t, T.fuenf, 1.0);
     graph(ctx, GB, (n) => 5 / n, 8, 62, {alpha: aD * k5, color: LAV, width: 3.5, draw: k5});
     dots(ctx, GB, ns.map(d4), {alpha: aD, r: 5, color: (n) => (n >= NEXACT && prog(t, T.dasIst + 1.4, 0.5) > 0.5 ? MINT : MINT), show: prog(t, T.ihr, 2.0) * 60});
@@ -148,7 +148,7 @@ const phaseFind = (ctx: Ctx, t: number) => {
   const aY = aD * prog(t, T.fuerEps + 0.6, 0.5);
   vline(ctx, GB, NEST, 0, 0.27, {alpha: aY, color: YEL, width: 3.5});
   label(ctx, gp(GB, NEST + 0.6, 0.31), `N = ${NEST}`, {size: 26, color: YEL, alpha: aY, weight: 800, mono: true, align: 'left'});
-  chip(ctx, [1390, 540], 'nicht das kleinste N, eines, das funktioniert', YEL, {alpha: a * prog(t, T.aber, 0.5), size: 24});
+  chip(ctx, [1390, 540], 'not the smallest N, one that works', YEL, {alpha: a * prog(t, T.aber, 0.5), size: 24});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

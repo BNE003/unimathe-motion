@@ -1,0 +1,52 @@
+You know the game from the lesson on logic: the opponent lays a tube of width epsilon around the limit, and you name an N from which on all the terms lie in the tube. If you win against every epsilon, the sequence converges. But what does that actually mean? Two ideas sound similar, and both are wrong.
+
+The first: the sequence gets closer and closer to its limit. One over n gets closer and closer to zero, but also to minus one. The distance to minus one is two, then one and a half, then one point three three. It shrinks with every step, but it never falls below one. Not a single term gets into a tube of width one half around minus one. Closer and closer is not the same as arbitrarily close.
+
+The second: a sequence never reaches its limit. Look at this sequence: zero, one, zero, one half, zero, one third. It keeps jumping away and keeps landing exactly on zero. Still, it eventually lies in every tube around zero. It converges, although it neither gets closer and closer nor avoids zero.
+
+All that counts is the end. Replace the first thousand terms of one over n by any numbers you like. That doesn't change the limit, because the game only begins at N, and you may choose N as large as you want. Convergence is a property of the tail. It also follows that every convergent sequence is bounded. From some N on, everything lies in the tube, before it there are only finitely many terms, and among finitely many numbers there is always a largest one.
+
+How do you find N? Take the sequence two n plus one over n plus three. It tends to two. Its distance to two is exactly five over n plus three. This is a sequence again, and it has to fall below epsilon. Instead of solving this inequality exactly, you may estimate generously. Five over n plus three is less than five over n, and five over n is less than epsilon as soon as n is greater than five over epsilon. For epsilon equal to zero point one, this gives N equal to fifty-one. The smallest possible N would be forty-eight. But in the game you don't have to name the smallest N, only one that works.
+
+A sequence converges if it eventually and forever lies arbitrarily close to its limit. Not closer and closer, and it may also reach it.
+===
+the same as arbitrarily close. | nor avoids zero. | always a largest one. | You know the game | If you win against | But what does that | The first: | One over n gets closer | but also to minus one | The distance to minus one | It shrinks with every | Not a single term | Closer and closer is not | The second: | Look at this sequence | It keeps jumping | Still, it eventually | It converges, although | All that counts is | Replace the first | That doesn't change | Convergence is a property | It also follows | From some N on | How do you find N? | Take the sequence | Its distance to two | This is a sequence again | Instead of solving | Five over n plus three is less | For epsilon equal to zero | The smallest possible | But in the game | A sequence converges if it
+===
+V0=The game from “Logic”
+V1=Mistake 1: closer and closer
+V2=Mistake 2: never reaches it
+V3=Only the end counts
+V4=Finding N
+V5=If you win against
+V6=every ε,
+V7=the sequence converges.
+V8=1/n gets closer and closer to 0, but also to −1.
+V9=Closer and closer is not the same as
+V10=arbitrarily close.
+V11=It jumps away and keeps landing exactly on 0.
+V12=It converges anyway:
+V13=reaching is allowed.
+V14=Finitely many terms don’t change the limit. Convergence is a property of the
+V15=tail.
+V16=That’s why every convergent sequence is bounded: the tail lies in the tube, before it there are only finitely many terms.
+V17=Generous estimates are allowed. The smallest N would be 48.
+V18=Convergence means: eventually and forever
+V20=Not closer and closer, and reaching is allowed.
+V21=Sequences and series · Chapter 2
+V22=Eventually and forever
+V23=What convergence
+V24=really means.
+V25=Convergence
+s3=opponent: ε
+s5=you: N
+s6=limit −1?
+s7=distance to −1: ${DIST.map((d) => d.toFixed(2).replace(/0+$/, '').replace(/\.$/, '')).join(', ')}, …
+s8=distance 1
+s9=no term in the tube
+s10=closer and closer ≠ arbitrarily close
+s13=gets closer and closer
+s14=never reaches it
+s15=the first thousand terms
+s16=bound 7.5
+s18=only the tail counts
+s20=not the smallest N, one that works

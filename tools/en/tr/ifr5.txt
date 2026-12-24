@@ -1,0 +1,55 @@
+One over k squared and one over k: in both series, the summands go to zero. The harmonic series diverges, as the last video showed. Why should the series of the reciprocals of the squares be any different? Euler found its value, but it is hard to calculate. Luckily, you don't have to know it to show convergence. You compare.
+
+From k equal to two on, one over k squared is less than one over k times k minus one. And this fraction splits into one over k minus one, minus one over k. If you add up these larger summands, almost everything cancels like in a telescope: one half minus one half, one third minus one third. What is left is less than one. So the partial sums of one over k squared always lie below two. They grow and run into a ceiling, so they converge. Euler showed that the limit is pi squared over six, about one point six four five.
+
+This is the comparison test: if a series lies below a convergent series, it converges as well. Conversely, if it lies above a divergent one, it diverges. One over root k is greater than one over k, so this series diverges, too.
+
+The best series to compare with is the geometric one. Take k over two to the k. How much does each summand shrink compared with the previous one? The quotient is k plus one over two k: first one, then three quarters, then two thirds, and it tends to one half. From the third summand on, each one shrinks at least by the factor two thirds. So the series lies below a geometric series and converges. This is the ratio test: if the quotient tends to a number less than one, you compare with a geometric series.
+
+For one over k and one over k squared, however, the quotient tends to one, for both of them. One series diverges, the other converges. If the quotient is one, the test is blind.
+
+It is quite different for two to the k over k factorial. The quotient is two over k plus one and tends to zero, because factorials grow faster than any power. The partial sums are one, three, five, six point three three, seven, and then they are quickly very close to seven point three eight nine. This is E squared, the same limit as for one plus two over n, to the n. Two completely different paths lead to the same number. Why, the end of this lesson shows.
+
+If you don't know the value of a series, compare it with one you know. The ratio test compares with the geometric series.
+===
+You compare. | this series diverges, too. | the test is blind. | One over k squared and one over k | The harmonic series diverges | Why should the series | Euler found its value | Luckily, you don't | From k equal to two | And this fraction splits | If you add up these | What is left is less | So the partial sums of | They grow and run | Euler showed that | This is the comparison test | Conversely, if it lies | One over root k is greater | The best series to | Take k over two to the k | How much does each | The quotient is k plus one | From the third summand | So the series lies below | This is the ratio test | For one over k and one over k squared, however | One series diverges | If the quotient is one, the test | It is quite different | The quotient is two over k plus one | The partial sums are one, three | This is E squared | Two completely different | Why, the end of | If you don't know the value of
+===
+V0=Two series
+V1=The telescope ceiling
+V2=Above and below
+V3=The ratio test
+V4=Blind at quotient 1
+V5=Factorials
+V6=You don’t have to know the value.
+V7=You compare.
+V8=Grows and runs into a ceiling ⇒
+V9=convergent.
+V11=Below a convergent series ⇒
+V13=Above a divergent series ⇒ divergent.
+V14=From the third summand on, factor ⅔ at most: a
+V15=geometric majorant.
+V16=Quotient tends to q &lt; 1: compare with a geometric series.
+V17=Quotient → 1:
+V18=no conclusion.
+V19=If you don’t know the value, compare. The ratio test compares
+V20=with the geometric series.
+V21=Sequences and series · Chapter 6
+V22=Comparing
+V23=Convergence without
+V24=knowing the value.
+V25=Convergence tests
+s0=Why does this one converge?
+s1=partial sums of 1/k²
+s2=ceiling 2
+s3=grows + ceiling ⇒ convergent
+s5=below convergent
+s6=⇒ convergent
+s7=above divergent
+s8=⇒ divergent
+s9=quotient → ½
+s10=geometric, q = ⅔
+s11=Σ 1/k diverges
+s12=Σ 1/k² converges
+s13=quotient → 1: no conclusion
+s14=quotient 2/(k + 1) → 0
+s17=two paths, the same number

@@ -51,16 +51,16 @@ const drawMain = (ctx: Ctx, t: number) => {
     chainCard(ctx, sl, `A(${i + 1})`, {alpha: ca * ap, state: st, size: 32, glow: i === 0 ? bump(t, T.anfang + 0.4, 1.4) : 0});
     if (i < CH.length - 1) chainArrow(ctx, sl, CH[i + 1], {alpha: ca * ap, ok: prog(t, T.schritt + 0.4, 0.5), draw: prog(t, T.schritt + 0.2 + i * 0.1, 0.4)});
   });
-  pill(ctx, [1150, 900], 'Anfang', YEL, {alpha: a * prog(t, T.anfang, 0.5), size: 28});
-  pill(ctx, [1400, 900], 'Schritt', SKY, {alpha: a * prog(t, T.schritt, 0.5), size: 28});
+  pill(ctx, [1150, 900], 'Start', YEL, {alpha: a * prog(t, T.anfang, 0.5), size: 28});
+  pill(ctx, [1400, 900], 'Step', SKY, {alpha: a * prog(t, T.schritt, 0.5), size: 28});
 };
 
 const PREVIEWS = [
-  {at: () => T.lektion, end: () => T.p2, src: () => T1.angen, speed: 1.6, draw: draw1, box: [960, 330, 1880, 820], title: 'Die Kette'},
-  {at: () => T.p2, end: () => T.p3, src: () => T2.iv, speed: 1.2, draw: draw2, box: [960, 300, 1880, 900], title: 'Ein Schritt für jedes n'},
-  {at: () => T.p3, end: () => T.p4, src: () => T3.naechste - 0.4, speed: 1.4, draw: draw3, box: [1060, 280, 1760, 980], title: 'Der alte Fall im neuen'},
-  {at: () => T.p4, end: () => T.p5, src: () => T4.sechs, speed: 1.2, draw: draw4, box: [980, 330, 1880, 960], title: 'Wer schneller wächst'},
-  {at: () => T.p5, end: () => T.an + 0.6, src: () => T5.leer - 0.6, speed: 1.4, draw: draw5, box: [1000, 340, 1840, 900], title: 'Wo die Kette reißt'},
+  {at: () => T.lektion, end: () => T.p2, src: () => T1.angen, speed: 1.6, draw: draw1, box: [960, 330, 1880, 820], title: 'The chain'},
+  {at: () => T.p2, end: () => T.p3, src: () => T2.iv, speed: 1.2, draw: draw2, box: [960, 300, 1880, 900], title: 'One step for every n'},
+  {at: () => T.p3, end: () => T.p4, src: () => T3.naechste - 0.4, speed: 1.4, draw: draw3, box: [1060, 280, 1760, 980], title: 'The old case inside the new one'},
+  {at: () => T.p4, end: () => T.p5, src: () => T4.sechs, speed: 1.2, draw: draw4, box: [980, 330, 1880, 960], title: 'Who grows faster'},
+  {at: () => T.p5, end: () => T.an + 0.6, src: () => T5.leer - 0.6, speed: 1.4, draw: draw5, box: [1000, 340, 1840, 900], title: 'Where the chain breaks'},
 ];
 
 export const VideoIIN0: React.FC = () => {
@@ -91,23 +91,23 @@ export const VideoIIN0: React.FC = () => {
           );
         })}
 
-      <Kicker x={X} y={110} p={s1}>Unendlich viele Fälle</Kicker>
-      <Kicker x={X} y={110} p={s2}>Zwei Bausteine</Kicker>
-      <Kicker x={X} y={110} p={s4}>In dieser Lektion</Kicker>
+      <Kicker x={X} y={110} p={s1}>Infinitely many cases</Kicker>
+      <Kicker x={X} y={110} p={s2}>Two building blocks</Kicker>
+      <Kicker x={X} y={110} p={s4}>In this lesson</Kicker>
       <Lead x={X} y={230} size={42} width={680} p={s1 * prog(t, T.eins, 0.6)}>
-        1, 1 + 3, 1 + 3 + 5, … <Marker p={prog(t, T.immer + 0.6, 0.6)}>immer ein Quadrat.</Marker>
+        1, 1 + 3, 1 + 3 + 5, … <Marker p={prog(t, T.immer + 0.6, 0.6)}>always a square.</Marker>
       </Lead>
       <Lead x={X} y={400} size={38} width={680} p={s1 * prog(t, T.aber, 0.6)}>
-        Gilt das für jede Zahl?
+        Is that true for every number?
       </Lead>
       <Lead x={X} y={470} size={36} width={680} p={s1 * prog(t, T.unendlich, 0.6)} color={TEXT.secondary}>
-        Unendlich viele Fälle kann niemand nachrechnen.
+        Nobody can check infinitely many cases.
       </Lead>
       <Lead x={X} y={260} size={42} width={680} p={s2 * prog(t, T.ind, 0.6)}>
-        Die vollständige Induktion beweist <Marker p={prog(t, T.ind + 1.6, 0.6)}>alle auf einmal.</Marker>
+        Mathematical induction proves <Marker p={prog(t, T.ind + 1.6, 0.6)}>all of them at once.</Marker>
       </Lead>
       <Lead x={X} y={440} size={36} width={680} p={s2 * prog(t, T.anfang, 0.6)} color={TEXT.secondary}>
-        Ein Anfang und ein Schritt, der jeden Fall mit dem nächsten verbindet.
+        A start, and a step that connects every case with the next one.
       </Lead>
       {PREVIEWS.map((p, i) => {
         const a = s4 * prog(t, (i === 0 ? T.lektion : p.at()) - 0.2, 0.5);
@@ -120,11 +120,11 @@ export const VideoIIN0: React.FC = () => {
         );
       })}
       <Lab x={FX} y={FY - 26} a={s4 * prog(t, T.lektion - 0.2, 0.5)} align={0} size={24}>
-        Videos dieser Lektion
+        Videos in this lesson
       </Lab>
 
-      <TitleLayer t={t} T={T} origin={[1390, 560]} step={60} kicker="Vollständige Induktion · Einstieg" title="Unendlich viele auf einmal" size={104} lead={<>Ein Anfang, ein Schritt, <Marker p={prog(t, T.mark, 0.7)}>alle Fälle.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[1390, 560]} step={60} kicker="Vollständige Induktion" title="Los geht’s" />
+      <TitleLayer t={t} T={T} origin={[1390, 560]} step={60} kicker="Mathematical Induction · Introduction" title="Infinitely many at once" size={104} lead={<>One start, one step, <Marker p={prog(t, T.mark, 0.7)}>all cases.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[1390, 560]} step={60} kicker="Mathematical induction" title="Let’s go" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.immer} src="sfx/tick.wav" vol={0.08} />

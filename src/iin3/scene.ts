@@ -20,9 +20,9 @@ const recipe = (ctx: Ctx, t: number) => {
     bump(t, T.winkel, 3.0) + bump(t, T.alte + 1.6, 2.6) + bump(t, T.spalte, 4.0) + life(t, T.rezept + 1.6, Infinity, 0.4),
   ];
   const items: [string, string, number][] = [
-    ['alten Fall finden', SKY, 1105],
-    ['IV einsetzen', MINT, 1405],
-    ['Rest erledigen', LAV, 1680],
+    ['find the old case', SKY, 1105],
+    ['use the IH', MINT, 1405],
+    ['deal with the rest', LAV, 1680],
   ];
   items.forEach(([s, c, x], i) => {
     const ap = prog(t, [T.frage + 0.6, T.findest, T.rest][i], 0.5);
@@ -123,9 +123,9 @@ const phasePyramid = (ctx: Ctx, t: number) => {
   for (let i = 0; i < 5; i++) for (let j = 0; j < 5; j++) cubes.push({p: [i - 2.5 - 5 * slide, j - 2.5, 0], col: LAV, a: a * na, glow: bump(t, T.alte + 1.8, 1.6) * 0.8});
   drawCubes(ctx, cam, cubes);
   const n4 = a * life(t, T.dreissig, T.schicht + 1.6, 0.5, 0.4);
-  label(ctx, [1400, 930], '1 + 4 + 9 + 16 = 30 Würfel', {size: 36, color: SKY, alpha: n4, weight: 700});
-  label(ctx, [1400, 930], '30 + 25 = 55 Würfel', {size: 36, color: CHALK, alpha: a * prog(t, T.schicht + 1.8, 0.6), weight: 700});
-  label(ctx, [1650, 420], 'alter Fall', {size: 28, color: SKY, alpha: a * life(t, T.alte, T.teil, 0.5, 0.4), weight: 700});
+  label(ctx, [1400, 930], '1 + 4 + 9 + 16 = 30 cubes', {size: 36, color: SKY, alpha: n4, weight: 700});
+  label(ctx, [1400, 930], '30 + 25 = 55 cubes', {size: 36, color: CHALK, alpha: a * prog(t, T.schicht + 1.8, 0.6), weight: 700});
+  label(ctx, [1650, 420], 'old case', {size: 28, color: SKY, alpha: a * life(t, T.alte, T.teil, 0.5, 0.4), weight: 700});
   label(ctx, [1660, 790], 'Rest: 5 × 5', {size: 28, color: LAV, alpha: a * life(t, T.alte + 1.6, T.teil, 0.5, 0.4), weight: 700});
 };
 

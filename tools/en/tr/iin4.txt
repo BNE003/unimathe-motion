@@ -1,0 +1,44 @@
+With inequalities, the step looks different. Claim: two to the N is greater than N squared. Let's try it. For one it is true, two is greater than one. For two and for four there is a tie, and for three N squared is even ahead, nine against eight. From five on, however, two to the N pulls away: thirty-two against twenty-five, then sixty-four against thirty-six. The statement only holds from five on, so that is where the chain begins.
+
+How do you show that the lead remains? Look at what is added in the step from N to N plus one. On the left, the number doubles, it grows by two to the N. On the right, N squared becomes N plus one, squared, which is a gain of two N plus one, the L-shape from the last video. Whoever is ahead and gains at least as much stays ahead. On the left, two to the N is added, and by the hypothesis that is more than N squared. It remains to show: N squared is at least two N plus one. That is true as soon as N is at least three. The square of three by three dots has nine, the L-shape only seven.
+
+As a chain: two to the N plus one is two times two to the N. By the hypothesis, this is greater than two N squared, and that is at least N squared plus two N plus one, so N plus one, squared. By the way, the step already works from three on. All that is missing there is a true start.
+
+Second example, Bernoulli's inequality: one plus X, to the N, is at least one plus N X, for every X from minus one on. In the picture, the right-hand side is a straight line that touches the curve at zero. In the step, we multiply the hypothesis by one plus X. This is only allowed if one plus X is not negative, otherwise the sign flips. This is exactly where the condition is needed. Multiplying out gives one plus N plus one times X plus N X squared. The last term is never negative, so we may drop it. Without the condition, it goes wrong. For N equal to three and X equal to minus four, the left side is minus twenty-seven, the right side minus eleven.
+
+With inequalities, the step is a chain of estimates, and each one needs its reason.
+===
+that is where the chain begins. | the L-shape only seven. | a true start. | With inequalities, the step looks | Claim: two to | Let's try it | For one it is true | For two and for four | and for three N squared | From five on, however | then sixty-four | The statement only holds | How do you show | Look at what is added | On the left, the number doubles | On the right, N squared | Whoever is ahead | On the left, two to the N | It remains to show | That is true as soon | The square of three | As a chain: | By the hypothesis, this is | and that is at least | By the way, the step | Second example | In the picture, the right | In the step, we multiply | This is only allowed | This is exactly where | Multiplying out gives | The last term | Without the condition | For N equal to three | With inequalities, the step is a chain
+===
+V0=Trying it out
+V1=What is added
+V2=The chain
+V4=With inequalities, the step is an estimate.
+V5=A tie at 2 and 4; at 3, n² is ahead.
+V6=The statement only holds
+V7=from n = 5 on.
+V8=Whoever is ahead and gains at least as much
+V9=stays ahead.
+V10=\text{left: } 2^n \to 2^{n+1},\ \ \text{gain } \cS{2^n}
+V11=\text{right: } n^2 \to (n+1)^2,\ \ \text{gain } \cM{2n + 1}
+V12=\cS{2^n} \overset{\text{IH}}{>} n^2 \overset{?}{\ge} \cM{2n+1}
+V13=n² ≥ 2n + 1 holds for n ≥ 3.
+V14=The step as a chain of estimates:
+V15=IH: 2ⁿ &gt; n², times 2.
+V16=(*): n² ≥ 2n + 1, holds from n = 3 on.
+V17=The step works from 3, but
+V18=the start only at 5.
+V19=2^{n+1} = 2 \cdot 2^n \;\overset{\text{IH}}{>}\; 2n^2
+V20=(1 + x)^n \ge 1 + nx \quad \text{for } x \ge -1
+V21=\overset{\text{IH}}{\ge}\; (1 + nx)\cdot\cY{(1+x)} \quad \text{only if } \cY{1 + x \ge 0}
+V22=A chain of estimates.
+V23=Each one needs its reason.
+V24=Mathematical Induction · Chapter 4
+V25=Who grows faster
+V26=Estimating inequalities
+V27=step by step.
+s0=equal
+s1=Step from 5 to 6
+s2=step works from 3
+s3=first true start
+s5=curve below the line

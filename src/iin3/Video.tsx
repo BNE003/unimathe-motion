@@ -29,29 +29,29 @@ export const VideoIIN3: React.FC = () => {
       <Stage grid={false} light={[1400, 580]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s0}>Ein Rezept</Kicker>
-      <Kicker x={X} y={110} p={s1}>Ungerade Zahlen</Kicker>
-      <Kicker x={X} y={110} p={s2}>Quadratzahlen</Kicker>
-      <Kicker x={X} y={110} p={s3}>Teilbarkeit</Kicker>
+      <Kicker x={X} y={110} p={s0}>A recipe</Kicker>
+      <Kicker x={X} y={110} p={s1}>Odd numbers</Kicker>
+      <Kicker x={X} y={110} p={s2}>Square numbers</Kicker>
+      <Kicker x={X} y={110} p={s3}>Divisibility</Kicker>
 
       <Lead x={X} y={210} size={42} width={760} p={s0 * prog(t, T.frage, 0.6)}>
-        Wo steckt der <Marker p={prog(t, T.frage + 2.0, 0.6)}>alte Fall im neuen?</Marker>
+        Where is the <Marker p={prog(t, T.frage + 2.0, 0.6)}>old case inside the new one?</Marker>
       </Lead>
       <Lead x={X} y={400} size={36} width={760} p={s0 * prog(t, T.findest, 0.6)} color={TEXT.secondary}>
-        Dort die Voraussetzung einsetzen.
+        Use the hypothesis there.
       </Lead>
       <Lead x={X} y={470} size={36} width={760} p={s0 * prog(t, T.rest, 0.6)} color={TEXT.secondary}>
-        Um den Rest extra kümmern.
+        Take care of the rest separately.
       </Lead>
 
       <Tex tex={String.raw`1 + 3 + \dots + (2n+1) = (n+1)^2\ ?`} x={X} y={240} size={42} opacity={s1 * prog(t, T.ungerade, 0.6)} />
       <Lead x={X} y={330} size={36} width={760} p={s1 * prog(t, T.steckt, 0.6)} color={TEXT.secondary}>
-        Im Quadrat 5 × 5 steckt das alte, 4 × 4.
+        The 5 × 5 square contains the old one, 4 × 4.
       </Lead>
-      <Tex tex={String.raw`\cS{1 + 3 + \dots + (2n-1)} \;\overset{\text{IV}}{=}\; \cS{n^2}`} x={X} y={480} size={40} opacity={s1 * prog(t, T.nachV, 0.6)} />
+      <Tex tex={String.raw`\cS{1 + 3 + \dots + (2n-1)} \;\overset{\text{IH}}{=}\; \cS{n^2}`} x={X} y={480} size={40} opacity={s1 * prog(t, T.nachV, 0.6)} />
       <Tex tex={String.raw`\cS{n^2} + \cL{(2n+1)} = (n+1)^2`} x={X} y={590} size={44} opacity={s1 * prog(t, T.binom, 0.6)} />
       <Lead x={X} y={660} size={34} width={760} p={s1 * prog(t, T.binom + 2.0, 0.6)} color={TEXT.secondary}>
-        Die binomische Formel.
+        The binomial formula.
       </Lead>
 
       <Tex tex={String.raw`1^2 + 2^2 + \dots + n^2 = \frac{n(n+1)(2n+1)}{6}`} x={X} y={240} size={40} opacity={s2 * prog(t, T.pyr, 0.6)} />
@@ -59,23 +59,23 @@ export const VideoIIN3: React.FC = () => {
       <Tex tex={String.raw`\cS{\frac{n(n+1)(2n+1)}{6}} + \cL{(n+1)^2}`} x={X} y={370} size={40} opacity={s2 * prog(t, T.rechnung, 0.6)} />
       <Tex tex={String.raw`= \frac{(n+1)\,(2n^2 + 7n + 6)}{6}`} x={X} y={480} size={40} opacity={s2 * prog(t, T.uebrig, 0.6)} />
       <Lead x={X} y={570} size={34} width={760} p={s2 * prog(t, T.statt, 0.6)} color={TEXT.secondary}>
-        Nicht zerlegen, sondern das Ziel ausmultiplizieren:
+        Don’t factor it; multiply out the goal:
       </Lead>
       <Tex tex={String.raw`\cY{(n+2)(2n+3)} = 2n^2 + 7n + 6\;\; \cM{\checkmark}`} x={X} y={690} size={40} opacity={s2 * prog(t, T.statt + 2.4, 0.6)} />
 
-      <Tex tex={String.raw`7^n - 1 \text{ ist durch } 6 \text{ teilbar}`} x={X} y={240} size={42} opacity={s3 * prog(t, T.beh, 0.6)} />
+      <Tex tex={String.raw`7^n - 1 \text{ is divisible by } 6`} x={X} y={240} size={42} opacity={s3 * prog(t, T.beh, 0.6)} />
       <Tex tex={String.raw`7^2 - 1 = 7 \cdot \cS{(7 - 1)} + \cL{6} = 48`} x={X} y={380} size={40} opacity={s3 * prog(t, T.sechs, 0.6)} />
       <Lead x={X} y={450} size={34} width={760} p={s3 * prog(t, T.jede, 0.6)} color={TEXT.secondary}>
-        Sieben Reihen, jede ohne ihren letzten Punkt: siebenmal der alte Fall.
+        Seven rows, each without its last dot: seven times the old case.
       </Lead>
       <Tex tex={String.raw`7^{n+1} - 1 = 7 \cdot \cS{(7^n - 1)} + \cL{6}`} x={X} y={640} size={44} opacity={s3 * prog(t, T.allg, 0.6)} />
 
       <Takeaway x={X} y={360} width={760} size={42} p={clamp((t - T.rezept) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Alten Fall finden. Voraussetzung einsetzen. <Marker p={prog(t, T.rezept + 2.6, 0.7)}>Rest erledigen.</Marker>
+        Find the old case. Use the hypothesis. <Marker p={prog(t, T.rezept + 2.6, 0.7)}>Deal with the rest.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C3} step={60} kicker="Vollständige Induktion · Kapitel 3" title="Der alte Fall im neuen" size={110} lead={<>Ein Rezept für <Marker p={prog(t, T.mark, 0.7)}>jeden Induktionsschritt.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C3} step={60} title="Summen und Teilbarkeit" />
+      <TitleLayer t={t} T={T} origin={C3} step={60} kicker="Mathematical Induction · Chapter 3" title="The old case inside the new one" size={110} lead={<>A recipe for <Marker p={prog(t, T.mark, 0.7)}>every induction step.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C3} step={60} title="Sums and divisibility" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.winkel} src="sfx/tick.wav" vol={0.08} />

@@ -14,11 +14,11 @@ export const C2: XY = [1400, 560];
 const phaseDoubt = (ctx: Ctx, t: number) => {
   const a = prog(t, T.annahme, 0.6) * (1 - prog(t, T.gauss - 0.2, 0.6));
   if (a <= 0.005) return;
-  sentenceCard(ctx, [1410, 420], 'Voraussetzung:  A(n) gilt', {alpha: a, size: 36, glow: bump(t, T.verdacht + 0.4, 1.6)});
-  label(ctx, [1410, 540], 'Das wollten wir doch beweisen?', {size: 34, color: KOR, alpha: a * prog(t, T.setzen, 0.6), weight: 600, italic: true});
+  sentenceCard(ctx, [1410, 420], 'Hypothesis:  A(n) holds', {alpha: a, size: 36, glow: bump(t, T.verdacht + 0.4, 1.6)});
+  label(ctx, [1410, 540], 'Isn’t that what we wanted to prove?', {size: 34, color: KOR, alpha: a * prog(t, T.setzen, 0.6), weight: 600, italic: true});
   const q = a * prog(t, T.nein + 1.0, 0.6);
-  pill(ctx, [1270, 680], 'für alle n', MIST, {alpha: q, active: 0.5, size: 30});
-  pill(ctx, [1550, 680], 'für ein n', MIST, {alpha: q, active: 0.5, size: 30});
+  pill(ctx, [1270, 680], 'for all n', MIST, {alpha: q, active: 0.5, size: 30});
+  pill(ctx, [1550, 680], 'for one n', MIST, {alpha: q, active: 0.5, size: 30});
   label(ctx, [1410, 680], '?', {size: 40, color: MIST, alpha: q, weight: 700});
 };
 
@@ -31,7 +31,7 @@ const phaseStamp = (ctx: Ctx, t: number) => {
   if (a <= 0.005) return;
   // Rahmen um die Schablone (Tex liegt im Video)
   frame(ctx, [975, 210, 1860, 420], SKY, a * prog(t, T.behauptet, 0.6), {width: 2.5, dash: [10, 8], r: 18, fill: 0.05});
-  label(ctx, [1000, 236], 'SCHABLONE', {size: 20, color: SKY, alpha: a, weight: 700, align: 'left'});
+  label(ctx, [1000, 236], 'TEMPLATE', {size: 20, color: SKY, alpha: a, weight: 700, align: 'left'});
   frame(ctx, [975, 470, 1860, 640], YEL, a * prog(t, T.drei, 0.5) * 0.9, {width: 2, r: 18, fill: 0.04});
   KS.forEach((sl, i) => {
     chainCard(ctx, sl, `A(${i + 1})`, {alpha: a * prog(t, T.drei + i * 0.15, 0.5), size: 32});
@@ -45,7 +45,7 @@ const phaseStamp = (ctx: Ctx, t: number) => {
   });
   const l = KS[4];
   for (let k = 0; k < 3; k++) label(ctx, [l.c[0] + l.w / 2 + 22 + k * 12, l.c[1]], '·', {size: 34, color: MIST, alpha: a * prog(t, T.platzh + 2.0, 0.6), weight: 700});
-  label(ctx, [1417, 920], 'ein Beweis, alle Pfeile', {size: 32, color: MINT, alpha: a * prog(t, T.platzh + 2.2, 0.6), weight: 700});
+  label(ctx, [1417, 920], 'one proof, all arrows', {size: 32, color: MINT, alpha: a * prog(t, T.platzh + 2.2, 0.6), weight: 700});
 };
 
 /* ---------- Treppe ---------- */
@@ -74,7 +74,7 @@ const phaseStairs = (ctx: Ctx, t: number) => {
       ctx.globalAlpha = 1;
     }
   }
-  label(ctx, [BX + 2 * CELL, BY + 36], 'alter Fall: 10', {size: 26, color: SKY, alpha: a * old, weight: 700});
+  label(ctx, [BX + 2 * CELL, BY + 36], 'old case: 10', {size: 26, color: SKY, alpha: a * old, weight: 700});
   label(ctx, [BX + 4.5 * CELL, BY - 5 * CELL - 30], '+ 5', {size: 28, color: LAV, alpha: a * neu, weight: 700});
   label(ctx, [BX + 2.5 * CELL, BY - 5 * CELL - 90], 'n = 4  →  n + 1 = 5', {size: 26, color: MIST, alpha: a * prog(t, T.jetzt + 0.6, 0.5), weight: 600});
   // Häkchen-Linie zum Ziel
@@ -94,17 +94,17 @@ const phaseWords = (ctx: Ctx, t: number) => {
   for (let k = 0; k < 3; k++) label(ctx, [lw.c[0] + lw.w / 2 + 22 + k * 12, lw.c[1]], '·', {size: 34, color: MIST, alpha: a, weight: 700});
   const p: XY = [WS[1].c[0] + WS[1].w / 2 + 12, WS[1].c[1]];
   const q: XY = [WS[2].c[0] - WS[2].w / 2 - 12, WS[2].c[1]];
-  pill(ctx, [WS[0].c[0], 420], 'IA', YEL, {alpha: a * prog(t, T.ia, 0.5), size: 30});
-  label(ctx, [WS[0].c[0], 368], 'erste Karte', {size: 22, color: YEL, alpha: a * prog(t, T.ia + 0.3, 0.5), weight: 600});
-  pill(ctx, [p[0], 700], 'IV', SKY, {alpha: a * prog(t, T.iv, 0.5), size: 30});
-  label(ctx, [p[0], 752], 'Fuß', {size: 22, color: SKY, alpha: a * prog(t, T.iv + 0.3, 0.5), weight: 600});
+  pill(ctx, [WS[0].c[0], 420], 'BC', YEL, {alpha: a * prog(t, T.ia, 0.5), size: 30});
+  label(ctx, [WS[0].c[0], 368], 'first card', {size: 22, color: YEL, alpha: a * prog(t, T.ia + 0.3, 0.5), weight: 600});
+  pill(ctx, [p[0], 700], 'IH', SKY, {alpha: a * prog(t, T.iv, 0.5), size: 30});
+  label(ctx, [p[0], 752], 'foot', {size: 22, color: SKY, alpha: a * prog(t, T.iv + 0.3, 0.5), weight: 600});
   linePx(ctx, [p[0], 672], [p[0], 590], {color: SKY, alpha: a * prog(t, T.iv + 0.2, 0.5), width: 2, dash: [5, 5]});
-  pill(ctx, [q[0], 700], 'IB', YEL, {alpha: a * prog(t, T.ib, 0.5), size: 30});
-  label(ctx, [q[0], 752], 'Spitze', {size: 22, color: YEL, alpha: a * prog(t, T.ib + 0.3, 0.5), weight: 600});
+  pill(ctx, [q[0], 700], 'IC', YEL, {alpha: a * prog(t, T.ib, 0.5), size: 30});
+  label(ctx, [q[0], 752], 'tip', {size: 22, color: YEL, alpha: a * prog(t, T.ib + 0.3, 0.5), weight: 600});
   linePx(ctx, [q[0], 672], [q[0], 590], {color: YEL, alpha: a * prog(t, T.ib + 0.2, 0.5), width: 2, dash: [5, 5]});
   pill(ctx, [(p[0] + q[0]) / 2, 420], 'IS', MINT, {alpha: a * prog(t, T.is, 0.5), size: 30});
-  label(ctx, [(p[0] + q[0]) / 2, 368], 'beweist den Pfeil', {size: 22, color: MINT, alpha: a * prog(t, T.is + 0.3, 0.5), weight: 600});
-  label(ctx, [1417, 860], 'bewiesen wird der Pfeil', {size: 34, color: MINT, alpha: a * life(t, T.bewiesen + 0.4, Infinity, 0.6), weight: 700});
+  label(ctx, [(p[0] + q[0]) / 2, 368], 'proves the arrow', {size: 22, color: MINT, alpha: a * prog(t, T.is + 0.3, 0.5), weight: 600});
+  label(ctx, [1417, 860], 'what is proved is the arrow', {size: 34, color: MINT, alpha: a * life(t, T.bewiesen + 0.4, Infinity, 0.6), weight: 700});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

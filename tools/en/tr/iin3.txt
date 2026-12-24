@@ -1,0 +1,40 @@
+Every induction step begins with the same question: where is the old case inside the new one? Once you find it, you use the hypothesis there. What is left over is a rest that you have to take care of.
+
+First example, the odd numbers. The square of five by five dots contains the old one of four by four. By the hypothesis, these are N squared dots. The rest is an L-shape: N dots on the right, N dots on top and one in the corner, together two N plus one. And N squared plus two N plus one is N plus one, squared, the binomial formula.
+
+The sum of the square numbers is a step pyramid. At the top one cube, below it four, then nine, then sixteen, thirty altogether. The formula N times N plus one times two N plus one, over six, says for four: four times five times nine, over six, also thirty. For the next pyramid, we lift the old one and slide a new layer underneath, five by five. The old pyramid is the old case, the new layer is the rest. In the calculation, we factor out N plus one, because the goal contains this factor, too. What remains is two N squared plus seven N plus six. Instead of laboriously factoring this, we multiply out the goal: N plus two times two N plus three is exactly the same.
+
+With divisibility, the old case is often hidden. Claim: seven to the N minus one is divisible by six. Seven squared is seven rows of seven dots each. Every row without its last dot is seven minus one, the old case, so it is divisible by six. What is left is the last column with seven dots. We take one away, because we want seven squared minus one. Six remain, one more group of six. In general, seven to the N plus one, minus one, equals seven times the old case, plus six.
+
+Three examples, one recipe: find the old case, use the hypothesis, deal with the rest.
+===
+the binomial formula. | is exactly the same. | plus six. | Every induction step begins | Once you find it | What is left over is a rest | First example | The square of five by five | By the hypothesis, these are | The rest is an L-shape | And N squared plus two N plus one is | The sum of the square numbers | At the top one cube | below it four | then nine | then sixteen | thirty altogether | The formula N times | also thirty | For the next pyramid | five by five#1 | The old pyramid is | In the calculation, we factor | What remains is two N | Instead of laboriously | is exactly the same | With divisibility | Claim: seven to | Seven squared is | Every row without | What is left is the last column | We take one away | Six remain | In general, seven | Three examples, one recipe
+===
+V0=A recipe
+V1=Odd numbers
+V2=Square numbers
+V3=Divisibility
+V4=Where is the
+V5=old case inside the new one?
+V6=Use the hypothesis there.
+V7=Take care of the rest separately.
+V8=The 5 × 5 square contains the old one, 4 × 4.
+V9=\cS{1 + 3 + \dots + (2n-1)} \;\overset{\text{IH}}{=}\; \cS{n^2}
+V10=The binomial formula.
+V11=Don’t factor it; multiply out the goal:
+V12=7^n - 1 \text{ is divisible by } 6
+V13=Seven rows, each without its last dot: seven times the old case.
+V14=Find the old case. Use the hypothesis.
+V15=Deal with the rest.
+V16=Mathematical Induction · Chapter 3
+V17=The old case inside the new one
+V18=A recipe for
+V19=every induction step.
+V20=Sums and divisibility
+s0=find the old case
+s1=use the IH
+s2=deal with the rest
+s9=1 + 4 + 9 + 16 = 30 cubes
+s10=30 + 25 = 55 cubes
+s11=old case
+s12=Rest: 5 × 5

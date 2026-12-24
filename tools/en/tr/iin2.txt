@@ -1,0 +1,73 @@
+In the induction step, we assume that A of N holds and show A of N plus one. Many people find that suspicious. Aren't we assuming what we want to prove? No, and the difference lies in one small word.
+
+Let's take Gauss's sum formula: one plus two up to N is N times N plus one, over two. The step claims: if the formula is true for N, then it is also true for N plus one. Let's plug in three. If one plus two plus three equals six, then one up to four equals ten. If we plug in four, we get the next arrow. A proof in which N remains a placeholder delivers all the arrows of the chain at once. So the hypothesis holds for one N, arbitrary, but fixed. Not for all of them. It is the if of the promise.
+
+Before you calculate, you write down the goal, the induction claim. To do that, you replace every N by N plus one, in brackets. N times N plus one, over two, becomes N plus one times N plus two, over two. Without brackets, this quickly goes wrong. N squared becomes N plus one in brackets, squared, not N plus one squared.
+
+Now the step. The sum up to N plus one is the old staircase up to N and a new column of height N plus one. The old staircase contains the old case, and that is exactly where we use the hypothesis. The sum becomes N times N plus one, over two. Then N plus one is added. If you factor out N plus one, you get N plus one times N plus two, over two. That is the goal.
+
+So every word has its place in the chain. The base case is the first card. The hypothesis is the foot of an arrow, the claim is its tip, and the induction step proves the arrow.
+
+What is proved is the arrow, not the card.
+===
+in one small word. | the if of the promise. | That is the goal. | In the induction step, we | Many people find that | Aren't we assuming | No, and the difference | Let's take Gauss's sum | The step claims | Let's plug in three | If one plus two plus three | If we plug in four | A proof in which N | So the hypothesis holds | Not for all of them | It is the if | Before you calculate | To do that, you replace | N times N plus one, over two, becomes | Without brackets | N squared becomes | Now the step | The old staircase contains | The sum becomes | Then N plus one is added | If you factor out N plus one | That is the goal | So every word has its place | The base case is | The hypothesis is the foot | the claim is its tip | and the induction step proves | What is proved is the arrow
+===
+V0=The suspicion
+V1=A template
+V2=The goal first
+V3=The step
+V4=Every word in its place
+V5=In the step, we assume A(n) and show A(n + 1).
+V6=Isn’t that circular reasoning?
+V7=No. It depends on
+V8=one small word
+V9=.
+V10=A proof with the placeholder n delivers
+V11=all the arrows.
+V12=\text{Hypothesis: } A(n) \text{ for } \cM{\text{one}} \text{ fixed } n
+V13=\cK{\text{not for all } n}
+V14=It is the “if” of the promise.
+V15=\text{If}\;\; 1 + 2 + \dots + ${B} = \frac{${B}\,(${B}+1)}{2}
+V16=\text{then}\;\; 1 + \dots + (${B}+1) = \frac{(${B}+1)(${B}+2)}{2}
+V17=\text{If}\; 1+2+3 = \cY{6},\;\; \text{then}\; 1+2+3+4 = \cY{10}
+V18=\text{If}\; 1+\dots+4 = \cY{10},\;\; \text{then}\; 1+\dots+5 = \cY{15}
+V19=\text{every number fits into the template}
+V20=First write down the goal: the
+V21=induction claim.
+V22=Replace every n by (n + 1), with brackets.
+V23=\cK{n + 1^2} \;\;\text{would be wrong}
+V24=Sum up to n + 1 =
+V25=staircase up to n
+V26=new column
+V27=The old staircase contains the old case. That is where the hypothesis is used.
+V28=Factor out n + 1 until the goal appears.
+V29=\overset{\text{IH}}{=}\; \cS{\frac{n(n+1)}{2}} + \cL{(n+1)}
+V30=That is the goal.
+V31=Every term belongs to one place in the chain.
+V32=Base case: the first card
+V33=Hypothesis: the foot of an arrow
+V34=Claim: its tip
+V35=Induction step: proves the arrow
+V36=What is proved is
+V37=the arrow, not the card.
+V38=Mathematical Induction · Chapter 2
+V39=One step for every n
+V40=Why the hypothesis
+V41=is not circular.
+V42=The structure
+s0=Hypothesis:  A(n) holds
+s1=Isn’t that what we wanted to prove?
+s2=for all n
+s3=for one n
+s4=TEMPLATE
+s5=one proof, all arrows
+s6=old case: 10
+s7=BC
+s8=first card
+s9=IH
+s10=foot
+s11=IC
+s12=tip
+s13=IS
+s14=proves the arrow
+s15=what is proved is the arrow

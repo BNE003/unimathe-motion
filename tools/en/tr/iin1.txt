@@ -1,0 +1,58 @@
+One. One plus three, four. Plus five, nine. Plus seven, sixteen. Plus nine, twenty-five. The sum of the first odd numbers is always a square number. At least for these five. But examples are not a proof. Remember Euler: forty hits, and then not a prime after all.
+
+Let's write the statements as a chain. A of one, A of two, A of three, and so on without end. Between any two neighbours there is an arrow: if A of N is true, then so is A of N plus one. Induction asks for two things. The start: A of one is true. And the step: every arrow holds. Then the first true card makes the second one true, the second the third, and so on, without a single one being left out.
+
+An arrow is a promise, as in the last lesson. It doesn't say that A of N is true. It only says: if it is, then so is the next one. That's why you need the start. Take the statement N equals N plus one. Every arrow holds, because if you add one on both sides, it becomes N plus one equals N plus two. But not a single card is true. False implies false is a true promise, and still nothing moves.
+
+You need every arrow just as much. With Euler, all the arrows hold up to thirty-nine. But the arrow from thirty-nine to forty is broken. A single missing arrow, and the chain breaks.
+
+Why do all of them really fall, given a start and a step? Suppose one card were false. Then there is a smallest false card, let's call it A of M. It is not the first one, the start makes sure of that. So it has a predecessor, and that one is true, because M was the smallest false one. The arrow from the predecessor to A of M would then be broken: true implies false. But every arrow holds. A contradiction. There is no false card.
+
+A start and every arrow, then the statement holds for all N.
+===
+then not a prime after all. | still nothing moves. | and the chain breaks. | One. One plus three | plus three, four | Plus five | Plus seven | Plus nine | The sum of the first | At least for these | But examples | Remember Euler | Let's write the statements | Between any two neighbours | Induction asks | The start: | And the step: | Then the first true | An arrow is a promise | It doesn't say | It only says | That's why you need the start | Take the statement | Every arrow holds, because | But not a single card | False implies false | You need every arrow | With Euler, all | But the arrow from | A single missing | Why do all of them | Suppose one card | Then there is a smallest | It is not the first one | So it has a predecessor | The arrow from the predecessor | But every arrow holds. | A contradiction | There is no false | A start and every arrow, then
+===
+V0=Examples
+V1=The chain
+V2=Without a start
+V3=Without one arrow
+V4=Why all of them fall
+V5=The first odd numbers add up to
+V6=square numbers.
+V7=Five examples are not a proof.
+V8=Every statement is a card, every step an arrow.
+V9=Start
+V10=\cM{A(1)} \text{ is true}
+V11=Step
+V12=A(n) \Rightarrow A(n+1) \text{ for every } n
+V13=Then
+V14=every card is true.
+V15=An arrow is a promise:
+V16=if this one, then the next.
+V17=Every arrow holds, but no card is true.
+V18=You also need
+V19=every arrow.
+V20=n^2 + n + 41 \text{ is prime}
+V21=True for n = 0 to 39.
+V22=\cK{A(39) \Rightarrow A(40) \text{ is false}}
+V23=Suppose one card were false.
+V24=\cY{A(m)}\colon \text{ the smallest false one}
+V25=m ≠ 1, because A(1) is true.
+V26=A(m − 1) is true, because m was the smallest.
+V27=Then one arrow would be broken:
+V28=contradiction.
+V29=A start and every arrow:
+V30=then all.
+V31=Mathematical Induction · Chapter 1
+V33=Why a start and a step
+V34=cover all cases.
+V35=The idea of induction
+s0=n² + n + 41:  40 hits, then 41 · 41
+s1=if this one …
+s2=… then the next
+s3=no start: nothing falls
+s4=one arrow missing: the chain breaks
+s5=smallest false one
+s6=true
+s7=contradiction
+s8=no false card

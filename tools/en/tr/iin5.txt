@@ -1,0 +1,53 @@
+A famous proof: all horses have the same colour. More precisely: in every group of N horses, all have the same colour. The start: a single horse has only one colour, of course. The step: take N plus one horses, here five. Without the last one, four remain, and by the hypothesis they have the same colour. Without the first one, four remain as well, also of a single colour. The horses in the middle belong to both groups, so all five have the same colour.
+
+A start and a step, so the theorem is true? Of course not. Let's check the step for the smallest N, from one horse to two. Without the second, only the first remains, without the first, only the second. Each group has a single colour, but their intersection is empty. There is no horse in the middle that connects the colours. The arrow from one to two is broken, and it is the very first one. The chain breaks right after the first card.
+
+Sometimes the direct predecessor doesn't help. Every number from two on is a product of primes. Twelve is three times four. That eleven is a product of primes doesn't help with this at all. But three and four are further ahead in the chain, and both are already factored: three is prime, four is two times two. So twelve equals three times two times two. With strong induction, the step may use all the earlier cards, not only the last one. A prime number needs no help at all.
+
+Three questions for every induction proof. Is the start true? Does the step hold for every N, even for the smallest? And is the hypothesis really used?
+===
+all five have the same colour. | right after the first card. | no help at all. | A famous proof | More precisely: in every | The start: a single | The step: take | Without the last one, four | Without the first one, four | The horses in the middle | A start and a step, so | Of course not | Let's check the step | Without the second, only | but their intersection | There is no horse | The arrow from one to two | The chain breaks right | Sometimes the direct | Every number from two | Twelve is three times four | That eleven is a product | But three and four are | three is prime | So twelve equals | With strong induction | A prime number needs | Three questions for every | Is the start true? | Does the step hold for every | And is the hypothesis
+===
+V0=A famous false proof
+V1=The smallest case
+V2=Strong induction
+V3=Check questions
+V4=“All horses have the same colour.”
+V5=A(n)\colon \text{ any } n \text{ horses have the same colour}
+V6=Start: one horse, one colour.
+V7=Step: two groups of n horses that overlap.
+V8=Check the step for the
+V9=smallest n
+V10=: from 1 to 2.
+V11=Each group has a single colour, but the middle is empty.
+V12=\cK{A(1) \Rightarrow A(2) \text{ is false}}
+V13=The step only holds from n = 2 on. The chain breaks right after the first card.
+V14=Sometimes the direct predecessor doesn’t help.
+V15=Every number from 2 on is a product of primes.
+V16=The step may use
+V17=all the earlier cards
+V18=.
+V19=Three questions for every induction proof.
+V20=Check the start. Check every arrow,
+V21=even the first one.
+V22=Mathematical Induction · Chapter 6
+V23=Where the chain breaks
+V24=Finding mistakes and
+V25=arguing more strongly.
+V26=Mistakes and variants
+s0=n = 1: one colour
+s1=without the last
+s2=without the first
+s3=middle: in both groups
+s4=So all five have the same colour?
+s5=Of course not.
+s6=intersection empty
+s7=no horse in the middle
+s8=broken
+s9=from 2 on, the argument works
+s10=doesn’t help
+s11=strong induction: all earlier cards may help
+s12=prime number: needs no help
+s13=Is the start true?
+s14=Does the step hold for every n, even the smallest?
+s15=Is the hypothesis really used?

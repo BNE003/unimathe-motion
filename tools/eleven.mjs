@@ -8,7 +8,8 @@
 //       erzeugt die Aufnahme (kostet Credits), speichert die echte Ausrichtung und eine Fassung ohne Atmen (<out>-clean.wav)
 //
 // Schlüssel: ELEVENLABS_API_KEY aus der Umgebung oder aus /Users/benediktheld/Desktop/app/UniMatheApp/.env
-// Stimme: Chris (iir30Q1pQmHS1AgZ2mNe), Modell ELEVEN_MODEL (Standard eleven_v4), Deutsch.
+// Stimme: Chris (iir30Q1pQmHS1AgZ2mNe), Modell ELEVEN_MODEL (Standard eleven_v4).
+// Andere Stimme/Sprache: ELEVEN_VOICE=<id> ELEVEN_LANG=en (Standard: Chris, de)
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 
@@ -44,11 +45,13 @@ const estimate = (text) => {
   return {characters: chars, character_start_times_seconds: s, character_end_times_seconds: e, estimated: true};
 };
 
-const api = async (path, init = {}) => {
+const api = async (path, init = {}, tries = 3) => {
   const r = await fetch('https://api.elevenlabs.io' + path, {
     ...init,
+    signal: AbortSignal.timeout(150000),
     headers: {'xi-api-key': key(), 'Content-Type': 'application/json', ...(init.headers ?? {})},
-  });
+  }).catch((e) => { if (tries > 1) return null; throw e; });
+  if (!r || ((r.status === 429 || r.status >= 500) && tries > 1)) { await new Promise((z) => setTimeout(z, 4000)); return api(path, init, tries - 1); }
   if (!r.ok) throw new Error(`${r.status} ${await r.text()}`);
   return r.json();
 };
@@ -68,7 +71,7 @@ if (cmd === 'estimate') {
   const text = readText(a);
   const res = await api(`/v1/text-to-speech/${VOICE_ID}/with-timestamps?output_format=mp3_44100_128`, {
     method: 'POST',
-    body: JSON.stringify({text, model_id: MODEL, language_code: 'de'}),
+    body: JSON.stringify({text, model_id: MODEL, language_code: process.env.ELEVEN_LANG ?? 'de'}),
   });
   fs.writeFileSync(b, Buffer.from(res.audio_base64, 'base64'));
   fs.writeFileSync(c, JSON.stringify(res.alignment));

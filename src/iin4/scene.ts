@@ -32,7 +32,7 @@ const phaseBars = (ctx: Ctx, t: number) => {
     label(ctx, [x + 24, BASE - r * PX - 22], String(r), {size: 22, color: LAV, alpha: va, weight: 700, mono: true});
     label(ctx, [x, BASE + 28], `n = ${n}`, {size: 22, color: MIST, alpha: va, weight: 600});
     const res = l > r ? 'w' : l === r ? '=' : 'f';
-    label(ctx, [x, BASE + 62], res === '=' ? 'gleich' : res, {size: res === '=' ? 22 : 30, color: res === 'w' ? MINT : KOR, alpha: va, weight: 700, mono: res !== '='});
+    label(ctx, [x, BASE + 62], res === '=' ? 'equal' : res, {size: res === '=' ? 22 : 30, color: res === 'w' ? MINT : KOR, alpha: va, weight: 700, mono: res !== '='});
   });
   // Kette beginnt bei 5
   const ca = a * prog(t, T.gilt, 0.6);
@@ -64,7 +64,7 @@ const phaseGrowth = (ctx: Ctx, t: number) => {
   label(ctx, [xr, B - 36 * PX2 - 26], '+ 11', {size: 28, color: MINT, alpha: a * gr, weight: 800});
   label(ctx, [xl + 80, B - 64 * PX2 + 14], '64', {size: 24, color: CHALK, alpha: a * gl, weight: 700, mono: true, align: 'left'});
   label(ctx, [xr + 44, B - 36 * PX2 + 14], '36', {size: 24, color: CHALK, alpha: a * gr, weight: 700, mono: true, align: 'left'});
-  label(ctx, [1170, 300], 'Schritt von 5 zu 6', {size: 28, color: MIST, alpha: a, weight: 600});
+  label(ctx, [1170, 300], 'Step from 5 to 6', {size: 28, color: MIST, alpha: a, weight: 600});
   // Hilfsungleichung als Punktbild: Quadrat 3 × 3 gegen Winkel 2·3 + 1
   const q = a * prog(t, T.quad, 0.6);
   const S = 40;
@@ -95,8 +95,8 @@ const phaseChain = (ctx: Ctx, t: number) => {
     chainCard(ctx, sl, `A(${n})`, {alpha: a * prog(t, T.kette + i * 0.08, 0.4), state: truth[i] * (n >= 5 ? 1 : w), size: 26, glow: n === 5 ? bump(t, T.uebr + 2.0, 1.4) : 0});
     if (i < 6) chainArrow(ctx, sl, CHK[i + 1], {alpha: a, ok: n >= 3 ? prog(t, T.uebr + 0.3, 0.6) : 0, glow: n >= 3 ? bump(t, T.uebr + 0.6, 1.4) * 0.8 : 0});
   });
-  label(ctx, [(CHK[2].c[0] + CHK[6].c[0]) / 2, 580], 'Schritt gilt ab 3', {size: 28, color: MINT, alpha: a * prog(t, T.uebr + 0.6, 0.5), weight: 700});
-  label(ctx, [CHK[4].c[0], 760], 'erster wahrer Anfang', {size: 26, color: YEL, alpha: a * prog(t, T.uebr + 2.0, 0.5), weight: 700});
+  label(ctx, [(CHK[2].c[0] + CHK[6].c[0]) / 2, 580], 'step works from 3', {size: 28, color: MINT, alpha: a * prog(t, T.uebr + 0.6, 0.5), weight: 700});
+  label(ctx, [CHK[4].c[0], 760], 'first true start', {size: 26, color: YEL, alpha: a * prog(t, T.uebr + 2.0, 0.5), weight: 700});
 };
 
 /* ---------- Bernoulli ---------- */
@@ -159,7 +159,7 @@ const phaseBernoulli = (ctx: Ctx, t: number) => {
   dotPx(ctx, [gx(-4), gy(-11)], 10, LAV, g, bump(t, T.fuer3 + 2.6, 1.4));
   label(ctx, [gx(-4) + 22, gy(-27)], '−27', {size: 26, color: KOR, alpha: g * prog(t, T.fuer3 + 1.6, 0.4), weight: 700, align: 'left', mono: true});
   label(ctx, [gx(-4) + 22, gy(-11)], '−11', {size: 26, color: LAV, alpha: g * prog(t, T.fuer3 + 2.6, 0.4), weight: 700, align: 'left', mono: true});
-  label(ctx, [gx(-2.6), gy(-19)], 'Kurve unter der Geraden', {size: 24, color: KOR, alpha: g * prog(t, T.fuer3 + 3.2, 0.5) * clamp(1), weight: 700, align: 'left'});
+  label(ctx, [gx(-2.6), gy(-19)], 'curve below the line', {size: 24, color: KOR, alpha: g * prog(t, T.fuer3 + 3.2, 0.5) * clamp(1), weight: 700, align: 'left'});
   // Hinweis Vorzeichen
   label(ctx, [gx(-2.8), GY0 + 24], '1 + x < 0', {size: 26, color: KOR, alpha: a * life(t, T.erlaubt + 1.0, T.ausm, 0.5, 0.5), weight: 700});
 };

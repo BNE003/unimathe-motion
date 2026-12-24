@@ -29,60 +29,60 @@ export const VideoIIN4: React.FC = () => {
       <Stage grid={false} light={[1400, 580]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>Ausprobieren</Kicker>
-      <Kicker x={X} y={110} p={s2}>Was dazukommt</Kicker>
-      <Kicker x={X} y={110} p={s3}>Die Kette</Kicker>
+      <Kicker x={X} y={110} p={s1}>Trying it out</Kicker>
+      <Kicker x={X} y={110} p={s2}>What is added</Kicker>
+      <Kicker x={X} y={110} p={s3}>The chain</Kicker>
       <Kicker x={X} y={110} p={s4}>Bernoulli</Kicker>
 
       <Lead x={X} y={210} size={40} width={760} p={s1 * prog(t, T.bei, 0.6)}>
-        Bei Ungleichungen ist der Schritt eine Abschätzung.
+        With inequalities, the step is an estimate.
       </Lead>
       <Tex tex={String.raw`2^n > n^2\ ?`} x={X} y={420} size={52} opacity={s1 * prog(t, T.beh, 0.6)} />
       <Lead x={X} y={500} size={36} width={760} p={s1 * prog(t, T.drei, 0.6)} color={TEXT.secondary}>
-        Bei 2 und 4 Gleichstand, bei 3 liegt n² vorn.
+        A tie at 2 and 4; at 3, n² is ahead.
       </Lead>
       <Lead x={X} y={600} size={38} width={760} p={s1 * prog(t, T.gilt, 0.6)}>
-        Die Aussage gilt erst <Marker p={prog(t, T.gilt + 1.0, 0.6)}>ab n = 5.</Marker>
+        The statement only holds <Marker p={prog(t, T.gilt + 1.0, 0.6)}>from n = 5 on.</Marker>
       </Lead>
 
       <Lead x={X} y={210} size={40} width={760} p={s2 * prog(t, T.wie, 0.6)}>
-        Wer vorn liegt und mindestens so viel dazugewinnt, <Marker p={prog(t, T.wer + 1.6, 0.6)}>bleibt vorn.</Marker>
+        Whoever is ahead and gains at least as much <Marker p={prog(t, T.wer + 1.6, 0.6)}>stays ahead.</Marker>
       </Lead>
-      <Tex tex={String.raw`\text{links: } 2^n \to 2^{n+1},\ \ \text{Zuwachs } \cS{2^n}`} x={X} y={420} size={38} opacity={s2 * prog(t, T.links, 0.6)} />
-      <Tex tex={String.raw`\text{rechts: } n^2 \to (n+1)^2,\ \ \text{Zuwachs } \cM{2n + 1}`} x={X} y={500} size={38} opacity={s2 * prog(t, T.rechts, 0.6)} />
-      <Tex tex={String.raw`\cS{2^n} \overset{\text{IV}}{>} n^2 \overset{?}{\ge} \cM{2n+1}`} x={X} y={620} size={44} opacity={s2 * prog(t, T.linksK, 0.6)} />
+      <Tex tex={String.raw`\text{left: } 2^n \to 2^{n+1},\ \ \text{gain } \cS{2^n}`} x={X} y={420} size={38} opacity={s2 * prog(t, T.links, 0.6)} />
+      <Tex tex={String.raw`\text{right: } n^2 \to (n+1)^2,\ \ \text{gain } \cM{2n + 1}`} x={X} y={500} size={38} opacity={s2 * prog(t, T.rechts, 0.6)} />
+      <Tex tex={String.raw`\cS{2^n} \overset{\text{IH}}{>} n^2 \overset{?}{\ge} \cM{2n+1}`} x={X} y={620} size={44} opacity={s2 * prog(t, T.linksK, 0.6)} />
       <Lead x={X} y={700} size={36} width={760} p={s2 * prog(t, T.stimmt, 0.6)} color={TEXT.secondary}>
-        n² ≥ 2n + 1 gilt für n ≥ 3.
+        n² ≥ 2n + 1 holds for n ≥ 3.
       </Lead>
 
       <Lead x={X} y={210} size={40} width={760} p={s3 * prog(t, T.kette, 0.6)}>
-        Der Schritt als Kette von Abschätzungen:
+        The step as a chain of estimates:
       </Lead>
       <Lead x={X} y={420} size={34} width={760} p={s3 * prog(t, T.nachV, 0.6)} color={TEXT.secondary}>
-        IV: 2ⁿ &gt; n², mal 2.
+        IH: 2ⁿ &gt; n², times 2.
       </Lead>
       <Lead x={X} y={480} size={34} width={760} p={s3 * prog(t, T.mind, 0.6)} color={TEXT.secondary}>
-        (*): n² ≥ 2n + 1, gilt ab n = 3.
+        (*): n² ≥ 2n + 1, holds from n = 3 on.
       </Lead>
       <Lead x={X} y={600} size={38} width={760} p={s3 * prog(t, T.uebr, 0.6)}>
-        Schritt ab 3, aber <Marker p={prog(t, T.uebr + 2.0, 0.6)}>Anfang erst bei 5.</Marker>
+        The step works from 3, but <Marker p={prog(t, T.uebr + 2.0, 0.6)}>the start only at 5.</Marker>
       </Lead>
-      <Tex tex={String.raw`2^{n+1} = 2 \cdot 2^n \;\overset{\text{IV}}{>}\; 2n^2`} x={1000} y={320} size={42} opacity={s3 * prog(t, T.kette + 0.6, 0.6)} />
+      <Tex tex={String.raw`2^{n+1} = 2 \cdot 2^n \;\overset{\text{IH}}{>}\; 2n^2`} x={1000} y={320} size={42} opacity={s3 * prog(t, T.kette + 0.6, 0.6)} />
       <Tex tex={String.raw`= n^2 + n^2 \;\overset{(*)}{\ge}\; n^2 + 2n + 1 = \cY{(n+1)^2}`} x={1000} y={430} size={42} opacity={s3 * prog(t, T.mind, 0.6)} />
 
-      <Tex tex={String.raw`(1 + x)^n \ge 1 + nx \quad \text{für } x \ge -1`} x={X} y={230} size={40} opacity={s4 * prog(t, T.bern, 0.6)} />
+      <Tex tex={String.raw`(1 + x)^n \ge 1 + nx \quad \text{for } x \ge -1`} x={X} y={230} size={40} opacity={s4 * prog(t, T.bern, 0.6)} />
       <Tex tex={String.raw`(1+x)^{n+1} = (1+x)^n \cdot \cY{(1+x)}`} x={X} y={360} size={36} opacity={s4 * prog(t, T.mult, 0.6)} />
-      <Tex tex={String.raw`\overset{\text{IV}}{\ge}\; (1 + nx)\cdot\cY{(1+x)} \quad \text{nur wenn } \cY{1 + x \ge 0}`} x={X} y={440} size={36} opacity={s4 * prog(t, T.erlaubt, 0.6)} />
+      <Tex tex={String.raw`\overset{\text{IH}}{\ge}\; (1 + nx)\cdot\cY{(1+x)} \quad \text{only if } \cY{1 + x \ge 0}`} x={X} y={440} size={36} opacity={s4 * prog(t, T.erlaubt, 0.6)} />
       <Tex tex={String.raw`= 1 + (n+1)x + \cS{nx^2}`} x={X} y={530} size={36} opacity={s4 * prog(t, T.ausm, 0.6)} />
       <Tex tex={String.raw`\ge 1 + (n+1)x \qquad \cS{nx^2 \ge 0}`} x={X} y={610} size={36} opacity={s4 * prog(t, T.letzte, 0.6)} />
       <Tex tex={String.raw`\cK{n = 3,\ x = -4\colon\ -27 < -11}`} x={X} y={720} size={38} opacity={s4 * prog(t, T.fuer3, 0.6)} />
 
       <Takeaway x={X} y={360} width={760} size={42} p={clamp((t - T.ketteA) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Eine Kette von Abschätzungen. <Marker p={prog(t, T.ketteA + 2.0, 0.7)}>Jede braucht ihren Grund.</Marker>
+        A chain of estimates. <Marker p={prog(t, T.ketteA + 2.0, 0.7)}>Each one needs its reason.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C4} step={60} kicker="Vollständige Induktion · Kapitel 4" title="Wer schneller wächst" size={110} lead={<>Ungleichungen <Marker p={prog(t, T.mark, 0.7)}>Schritt für Schritt abschätzen.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C4} step={60} title="Ungleichungen" />
+      <TitleLayer t={t} T={T} origin={C4} step={60} kicker="Mathematical Induction · Chapter 4" title="Who grows faster" size={110} lead={<>Estimating inequalities <Marker p={prog(t, T.mark, 0.7)}>step by step.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C4} step={60} title="Estimating inequalities" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.drei} src="sfx/tick.wav" vol={0.08} />

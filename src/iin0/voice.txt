@@ -1,7 +1,7 @@
-Eins ist eins. Eins plus drei ist vier. Eins plus drei plus fünf ist neun. Immer kommt eine Quadratzahl heraus. Aber gilt das für jede Zahl? Unendlich viele Fälle kann niemand nachrechnen.
+One is one. One plus three is four. One plus three plus five is nine. The result is always a square number. But is that true for every number? Nobody can check infinitely many cases.
 
-Die vollständige Induktion beweist sie trotzdem alle, mit nur zwei Bausteinen: einem Anfang und einem Schritt, der jeden Fall mit dem nächsten verbindet.
+Mathematical induction proves them all anyway, with only two building blocks: a start, and a step that connects every case with the next one.
 
-In dieser Lektion siehst du, warum diese Kette wirklich hält. Warum die Voraussetzung im Schritt kein Zirkelschluss ist. Wie man in jedem neuen Fall den alten wiederfindet. Wie man Ungleichungen Schritt für Schritt abschätzt. Und wo die Kette reißen kann, sodass plötzlich alle Pferde dieselbe Farbe haben.
+In this lesson, you'll see why this chain really holds. Why the hypothesis in the step is not circular reasoning. How to find the old case again in every new one. How to estimate inequalities step by step. And where the chain can break, so that suddenly all horses have the same colour.
 
-Fangen wir an.
+Let's begin.

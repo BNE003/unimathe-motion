@@ -1,0 +1,33 @@
+One is one. One plus three is four. One plus three plus five is nine. The result is always a square number. But is that true for every number? Nobody can check infinitely many cases.
+
+Mathematical induction proves them all anyway, with only two building blocks: a start, and a step that connects every case with the next one.
+
+In this lesson, you'll see why this chain really holds. Why the hypothesis in the step is not circular reasoning. How to find the old case again in every new one. How to estimate inequalities step by step. And where the chain can break, so that suddenly all horses have the same colour.
+
+Let's begin.
+===
+every case with the next one. | One is one | One plus three is | One plus three plus five | The result is always | But is that true | Nobody can check | Mathematical induction proves | a start, | and a step | In this lesson, you'll see | Why the hypothesis | How to find the old | How to estimate inequalities | And where the chain | Let's begin
+===
+V0=Start
+V1=Step
+V2=The chain
+V3=One step for every n
+V4=The old case inside the new one
+V5=Who grows faster
+V6=Where the chain breaks
+V7=Infinitely many cases
+V8=Two building blocks
+V9=In this lesson
+V11=always a square.
+V12=Is that true for every number?
+V13=Nobody can check infinitely many cases.
+V14=Mathematical induction proves
+V15=all of them at once.
+V16=A start, and a step that connects every case with the next one.
+V17=Videos in this lesson
+V18=Mathematical Induction · Introduction
+V19=Infinitely many at once
+V20=One start, one step,
+V21=all cases.
+V22=Mathematical induction
+V23=Let’s go

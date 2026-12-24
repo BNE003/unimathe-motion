@@ -30,7 +30,7 @@ const phaseSquares = (ctx: Ctx, t: number) => {
     chainCard(ctx, sl, `A(${i + 1})`, {alpha: a * ap, state: sure ? prog(t, T.summe + 0.3 * (i + 1), 0.4) : 0, size: 28});
     if (!sure) label(ctx, [sl.c[0], sl.c[1] - 62], '?', {size: 38, color: MIST, alpha: a * ap, weight: 700});
   });
-  pill(ctx, [1415, 860], 'n² + n + 41:  40 Treffer, dann 41 · 41', KOR, {alpha: a * prog(t, T.euler, 0.6), size: 28});
+  pill(ctx, [1415, 860], 'n² + n + 41:  40 hits, then 41 · 41', KOR, {alpha: a * prog(t, T.euler, 0.6), size: 28});
 };
 
 /* ---------- die Kette ---------- */
@@ -59,8 +59,8 @@ const phaseChain = (ctx: Ctx, t: number) => {
   dots(ctx, a * prog(t, T.kette + 3.2, 0.6));
   // Pfeil als Versprechen: Fuß und Spitze beschriften
   const v = a * life(t, T.sagtnicht, T.nimm, 0.5, 0.4);
-  label(ctx, [CH[2].c[0], CH[2].c[1] + 72], 'falls ja …', {size: 24, color: MIST, alpha: v, weight: 600});
-  label(ctx, [CH[3].c[0], CH[3].c[1] + 72], '… dann auch', {size: 24, color: MINT, alpha: v * prog(t, T.fallsja + 1.0, 0.5), weight: 600});
+  label(ctx, [CH[2].c[0], CH[2].c[1] + 72], 'if this one …', {size: 24, color: MIST, alpha: v, weight: 600});
+  label(ctx, [CH[3].c[0], CH[3].c[1] + 72], '… then the next', {size: 24, color: MINT, alpha: v * prog(t, T.fallsja + 1.0, 0.5), weight: 600});
 };
 
 // Tafel der Implikation (wie LG-V2)
@@ -95,7 +95,7 @@ const phaseNoStart = (ctx: Ctx, t: number) => {
     }
   });
   dots(ctx, a);
-  label(ctx, [1410, 420], 'kein Anfang: nichts fällt', {size: 34, color: KOR, alpha: a * prog(t, T.keine + 1.6, 0.6), weight: 700});
+  label(ctx, [1410, 420], 'no start: nothing falls', {size: 34, color: KOR, alpha: a * prog(t, T.keine + 1.6, 0.6), weight: 700});
 };
 
 /* ---------- ohne einen Pfeil: Euler ---------- */
@@ -123,7 +123,7 @@ const phaseEuler = (ctx: Ctx, t: number) => {
       chainArrow(ctx, sA, sB, {alpha: al, ok: isB ? 0 : st, broken: isB ? brk : 0, glow: isB ? bump(t, T.gebrochen + 1.2, 1.6) : 0});
     }
   });
-  label(ctx, [1428, 760], 'ein Pfeil fehlt: die Kette reißt', {size: 34, color: KOR, alpha: a * prog(t, T.einziger, 0.6), weight: 700});
+  label(ctx, [1428, 760], 'one arrow missing: the chain breaks', {size: 34, color: KOR, alpha: a * prog(t, T.einziger, 0.6), weight: 700});
 };
 
 /* ---------- die kleinste falsche Karte ---------- */
@@ -150,14 +150,14 @@ const phaseSmallest = (ctx: Ctx, t: number) => {
   dots(ctx, a);
   const lm = a * life(t, T.kleinste + 1.0, T.keinef + 0.4, 0.4, 0.4);
   label(ctx, [CH[3].c[0], CH[3].c[1] + 76], 'A(m)', {size: 28, color: YEL, alpha: lm, weight: 700, italic: true});
-  label(ctx, [CH[3].c[0], CH[3].c[1] + 110], 'kleinste falsche', {size: 22, color: YEL, alpha: lm, weight: 600});
+  label(ctx, [CH[3].c[0], CH[3].c[1] + 110], 'smallest false one', {size: 22, color: YEL, alpha: lm, weight: 600});
   const lv = a * life(t, T.vorg + 0.6, T.keinef + 0.4, 0.4, 0.4);
   label(ctx, [CH[2].c[0], CH[2].c[1] + 76], 'A(m − 1)', {size: 28, color: MINT, alpha: lv, weight: 700, italic: true});
-  label(ctx, [CH[2].c[0], CH[2].c[1] + 110], 'wahr', {size: 22, color: MINT, alpha: lv, weight: 600});
+  label(ctx, [CH[2].c[0], CH[2].c[1] + 110], 'true', {size: 22, color: MINT, alpha: lv, weight: 600});
   const m: XY = [(CH[2].c[0] + CH[3].c[0]) / 2, CH[2].c[1] - 76];
-  label(ctx, m, 'w ⇒ f', {size: 30, color: KOR, alpha: a * life(t, T.pfeilvom + 1.2, T.keinef + 0.4, 0.4, 0.4), weight: 700, mono: true});
-  label(ctx, [1410, 760], 'Widerspruch', {size: 46, color: KOR, alpha: a * life(t, T.wid, T.keinef + 0.6, 0.3, 0.5) * (0.75 + 0.25 * clamp(bump(t, T.wid + 0.2, 0.8))), weight: 800});
-  label(ctx, [1410, 760], 'keine falsche Karte', {size: 40, color: MINT, alpha: a * prog(t, T.keinef + 0.8, 0.6), weight: 700});
+  label(ctx, m, 't ⇒ f', {size: 30, color: KOR, alpha: a * life(t, T.pfeilvom + 1.2, T.keinef + 0.4, 0.4, 0.4), weight: 700, mono: true});
+  label(ctx, [1410, 760], 'contradiction', {size: 46, color: KOR, alpha: a * life(t, T.wid, T.keinef + 0.6, 0.3, 0.5) * (0.75 + 0.25 * clamp(bump(t, T.wid + 0.2, 0.8))), weight: 800});
+  label(ctx, [1410, 760], 'no false card', {size: 40, color: MINT, alpha: a * prog(t, T.keinef + 0.8, 0.6), weight: 700});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

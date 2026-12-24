@@ -1,11 +1,11 @@
-Im Induktionsschritt nehmen wir an, dass A von N gilt, und zeigen A von N plus eins. Viele finden das verdächtig. Setzen wir da nicht voraus, was wir beweisen wollen? Nein, und der Unterschied steckt in einem kleinen Wort.
+In the induction step, we assume that A of N holds and show A of N plus one. Many people find that suspicious. Aren't we assuming what we want to prove? No, and the difference lies in one small word.
 
-Nehmen wir die Gaußsche Summenformel: Eins plus zwei bis N ist N mal N plus eins, halbe. Der Schritt behauptet: Wenn die Formel für N stimmt, dann auch für N plus eins. Setzen wir drei ein. Wenn eins plus zwei plus drei gleich sechs ist, dann ist eins bis vier gleich zehn. Setzen wir vier ein, entsteht der nächste Pfeil. Ein Beweis, in dem N ein Platzhalter bleibt, liefert alle Pfeile der Kette auf einmal. Die Voraussetzung gilt also für ein N, ein beliebiges, aber festes. Nicht für alle. Sie ist das Wenn des Versprechens.
+Let's take Gauss's sum formula: one plus two up to N is N times N plus one, over two. The step claims: if the formula is true for N, then it is also true for N plus one. Let's plug in three. If one plus two plus three equals six, then one up to four equals ten. If we plug in four, we get the next arrow. A proof in which N remains a placeholder delivers all the arrows of the chain at once. So the hypothesis holds for one N, arbitrary, but fixed. Not for all of them. It is the if of the promise.
 
-Bevor man rechnet, schreibt man das Ziel hin, die Induktionsbehauptung. Dazu ersetzt man jedes N durch N plus eins, und zwar in Klammern. Aus N mal N plus eins, halbe, wird N plus eins mal N plus zwei, halbe. Ohne Klammern geht es schnell schief. Aus N Quadrat wird N plus eins in Klammern zum Quadrat, nicht N plus eins Quadrat.
+Before you calculate, you write down the goal, the induction claim. To do that, you replace every N by N plus one, in brackets. N times N plus one, over two, becomes N plus one times N plus two, over two. Without brackets, this quickly goes wrong. N squared becomes N plus one in brackets, squared, not N plus one squared.
 
-Jetzt der Schritt. Die Summe bis N plus eins ist die alte Treppe bis N und eine neue Spalte der Höhe N plus eins. In der alten Treppe steckt der alte Fall, und genau dort setzen wir die Voraussetzung ein. Aus der Summe wird N mal N plus eins, halbe. Dazu kommt N plus eins. Klammert man N plus eins aus, steht da N plus eins mal N plus zwei, halbe. Das ist das Ziel.
+Now the step. The sum up to N plus one is the old staircase up to N and a new column of height N plus one. The old staircase contains the old case, and that is exactly where we use the hypothesis. The sum becomes N times N plus one, over two. Then N plus one is added. If you factor out N plus one, you get N plus one times N plus two, over two. That is the goal.
 
-Damit hat jedes Wort seinen Platz in der Kette. Der Induktionsanfang ist die erste Karte. Die Voraussetzung ist der Fuß eines Pfeils, die Behauptung seine Spitze, und der Induktionsschritt beweist den Pfeil.
+So every word has its place in the chain. The base case is the first card. The hypothesis is the foot of an arrow, the claim is its tip, and the induction step proves the arrow.
 
-Bewiesen wird der Pfeil, nicht die Karte.
+What is proved is the arrow, not the card.

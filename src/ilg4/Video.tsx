@@ -46,23 +46,23 @@ export const VideoILG4: React.FC = () => {
       <Stage grid={false} light={[1420, 640]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>Konvergenz gegen null</Kicker>
-      <Kicker x={X} y={110} p={s2}>Das Spiel mit 1/n</Kicker>
-      <Kicker x={X} y={110} p={s3}>Verneinen, von außen nach innen</Kicker>
-      <Kicker x={X} y={110} p={s4}>Die Rollen getauscht</Kicker>
+      <Kicker x={X} y={110} p={s1}>Convergence to zero</Kicker>
+      <Kicker x={X} y={110} p={s2}>The game with 1/n</Kicker>
+      <Kicker x={X} y={110} p={s3}>Negating, from the outside in</Kicker>
+      <Kicker x={X} y={110} p={s4}>The roles are swapped</Kicker>
 
       <Tex tex={tex1} x={fx} y={fy} size={fs} opacity={fA * (1 - neg)} />
       <Tex tex={tex2} x={X} y={215} size={44} opacity={fA * neg} />
       <Lead x={X} y={430} size={38} width={760} p={s1 * prog(t, T.drei + 0.6, 0.6)}>
-        Drei Quantoren, <Marker p={prog(t, T.spielen, 0.6)}>drei Züge.</Marker>
+        Three quantifiers, <Marker p={prog(t, T.spielen, 0.6)}>three moves.</Marker>
       </Lead>
 
       <Tex tex={String.raw`a_n = \tfrac{1}{n}`} x={X} y={470} size={52} opacity={s2 * prog(t, T.einsn, 0.6)} />
-      <Tex tex={String.raw`\cK{\varepsilon = 0{,}3} \;\to\; \cM{N = 4}`} x={X} y={590} size={44} opacity={s2 * prog(t, T.mitN4, 0.6)} />
-      <Tex tex={String.raw`\cK{\varepsilon = 0{,}1} \;\to\; \cM{N = 11}`} x={X} y={680} size={44} opacity={s2 * prog(t, T.elf, 0.6)} />
-      <Tex tex={String.raw`\text{allgemein: } N > \tfrac{1}{\varepsilon}`} x={X} y={780} size={40} opacity={s2 * prog(t, T.egal, 0.6)} />
+      <Tex tex={String.raw`\cK{\varepsilon = 0.3} \;\to\; \cM{N = 4}`} x={X} y={590} size={44} opacity={s2 * prog(t, T.mitN4, 0.6)} />
+      <Tex tex={String.raw`\cK{\varepsilon = 0.1} \;\to\; \cM{N = 11}`} x={X} y={680} size={44} opacity={s2 * prog(t, T.elf, 0.6)} />
+      <Tex tex={String.raw`\text{in general: } N > \tfrac{1}{\varepsilon}`} x={X} y={780} size={40} opacity={s2 * prog(t, T.egal, 0.6)} />
       <Lead x={X} y={830} size={36} width={760} p={s2 * prog(t, T.konv, 0.6)} color={MATH.mint.base}>
-        Du hast immer eine Antwort: Die Folge konvergiert gegen 0.
+        You always have an answer: the sequence converges to 0.
       </Lead>
 
       <Tex tex={String.raw`b_n = 0,\ 1,\ 0,\ 1,\ \dots`} x={X} y={450} size={48} opacity={s3 * prog(t, T.andere, 0.6)} />
@@ -71,26 +71,26 @@ export const VideoILG4: React.FC = () => {
       <Tex tex={String.raw`\forall n \;\to\; \cY{\exists n}`} x={X} y={650} size={42} opacity={s3 * prog(t, T.fueralle, 0.6)} />
       <Tex tex={String.raw`< \;\to\; \cY{\ge}`} x={X + 380} y={650} size={42} opacity={s3 * prog(t, T.innen, 0.6)} />
       <Lead x={X} y={720} size={36} width={760} p={s3 * prog(t, T.nicht, 0.6)}>
-        Bereiche bleiben: <Marker p={prog(t, T.eps, 0.6)}>ε &gt; 0</Marker> und <Marker p={prog(t, T.nab, 0.6)}>n ≥ N.</Marker>
+        Ranges stay: <Marker p={prog(t, T.eps, 0.6)}>ε &gt; 0</Marker> and <Marker p={prog(t, T.nab, 0.6)}>n ≥ N.</Marker>
       </Lead>
       <Lead x={X} y={800} size={34} width={760} p={s3 * prog(t, T.eps + 1.2, 0.6)} color={MATH.coral.base}>
-        Falsch wäre: ε ≤ 0.
+        Wrong would be: ε ≤ 0.
       </Lead>
 
       <Lead x={X} y={420} size={38} width={760} p={s4 * prog(t, T.wer, 0.6)}>
-        Wer widerlegen will, <Marker p={prog(t, T.wer + 1.2, 0.6)}>wählt den Schlauch:</Marker> ε = ½.
+        Whoever wants to disprove <Marker p={prog(t, T.wer + 1.2, 0.6)}>chooses the tube:</Marker> ε = ½.
       </Lead>
       <Tex tex={String.raw`N = 5 \;\to\; n = 6\colon\ \ b_6 = 1 \ge \tfrac12`} x={X} y={580} size={42} opacity={s4 * prog(t, T.dahinter, 0.6)} />
       <Tex tex={String.raw`N = 12 \;\to\; n = 12\colon\ \ b_{12} = 1 \ge \tfrac12`} x={X} y={665} size={42} opacity={s4 * prog(t, T.welches + 3.6, 0.6)} />
       <Lead x={X} y={700} size={36} width={760} p={s4 * prog(t, T.nichtkonv, 0.6)} color={MATH.coral.base}>
-        Die Folge konvergiert nicht gegen 0.
+        The sequence does not converge to 0.
       </Lead>
       <Takeaway x={X} y={790} width={760} size={36} p={clamp((t - T.spiel2) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Rollen tauschen, Bereiche behalten, <Marker p={prog(t, T.spiel2 + 2.4, 0.7)}>innen verneinen.</Marker>
+        Swap the roles, keep the ranges, <Marker p={prog(t, T.spiel2 + 2.4, 0.7)}>negate the inside.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C4} step={60} kicker="Logik · Kapitel 5" title="Der ε-Schlauch" size={120} lead={<>Drei Quantoren <Marker p={prog(t, T.mark, 0.7)}>als Spiel.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C4} step={60} title="Verschachtelt verneinen" />
+      <TitleLayer t={t} T={T} origin={C4} step={60} kicker="Logic · Chapter 5" title="The ε-tube" size={120} lead={<>Three quantifiers <Marker p={prog(t, T.mark, 0.7)}>as a game.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C4} step={60} title="Negating nested statements" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.viertel} src="sfx/accent_small.wav" vol={0.1} />

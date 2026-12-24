@@ -1,0 +1,38 @@
+In analysis, you will meet this statement all the time. A sequence converges to zero if for every epsilon greater than zero there is a capital N, such that for all small n from capital N on, the absolute value of a n is less than epsilon. Three quantifiers in a row. Let's play the game.
+
+The sequence is one over n. The opponent chooses first: an epsilon, so a tube around zero. Let's say zero point three. Now you choose an N. With N equal to four, all later terms lie inside the tube, because one quarter is less than zero point three. The opponent makes the tube narrower, zero point one. You answer with N equal to eleven. No matter how narrow the tube gets, you always have an answer. The sequence converges to zero.
+
+Now another sequence: zero, one, zero, one, always alternating. Does it converge to zero? To disprove this, we need the negation, and we form it from the outside in. For every epsilon becomes: there is an epsilon. There is an N becomes: for every N. For all small n becomes: there is a small n. And inside, less than turns into greater than or equal to.
+
+What is not negated are the ranges. Epsilon greater than zero stays epsilon greater than zero, and small n from capital N on stays small n from capital N on.
+
+Now the roles are swapped. Whoever wants to disprove chooses the tube, for example with epsilon equal to one half. Whichever N the other player names, after it there comes an even position, and there we find a one, outside the tube. The sequence does not converge to zero.
+
+If you read quantifiers as a game, you negate without mistakes: swap the roles, keep the ranges, negate the inside.
+===
+The sequence converges to zero. | greater than or equal to. | stays small n from capital N on. | In analysis | A sequence converges | for every epsilon | there is a capital N | for all small n from | the absolute value of a n | Three quantifiers | Let's play the game | The sequence is one over | The opponent chooses first | Let's say zero point three | Now you choose an N | With N equal to four | because one quarter | The opponent makes the tube | You answer with N | No matter how narrow | The sequence converges to zero. | Now another sequence | Does it converge to zero? | To disprove this | For every epsilon becomes | There is an N becomes | For all small n becomes | And inside, less than | What is not negated | Epsilon greater than zero stays | and small n from capital N on stays | Now the roles are swapped | Whoever wants to disprove | Whichever N the other | after it there comes an even | The sequence does not converge | If you read quantifiers as a game
+===
+V0=Convergence to zero
+V1=The game with 1/n
+V2=Negating, from the outside in
+V3=The roles are swapped
+V4=Three quantifiers,
+V5=three moves.
+V6=\text{in general: } N > \tfrac{1}{\varepsilon}
+V7=You always have an answer: the sequence converges to 0.
+V8=Ranges stay:
+V10=and
+V12=Wrong would be: ε ≤ 0.
+V13=Whoever wants to disprove
+V14=chooses the tube:
+V16=The sequence does not converge to 0.
+V17=Swap the roles, keep the ranges,
+V18=negate the inside.
+V19=Logic · Chapter 5
+V20=The ε-tube
+V21=Three quantifiers
+V22=as a game.
+V23=Negating nested statements
+s0=0.3
+s1=0.1
+s7=Opponent

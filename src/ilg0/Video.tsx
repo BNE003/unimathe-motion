@@ -27,9 +27,9 @@ import {CLIPS, OUTRO, T, VOICE, VOICE_READY} from './timeline';
 const X = SAFE;
 const [FX, FY, FW, FH] = [800, 250, 1050, 620];
 const CARDS: {text: string; c: XY; v: number}[] = [
-  {text: '7 ist eine Primzahl', c: [1200, 330], v: 1},
+  {text: '7 is a prime number', c: [1200, 330], v: 1},
   {text: '2 + 2 = 5', c: [1620, 470], v: -1},
-  {text: 'Jede Primzahl ist ungerade', c: [1230, 620], v: -1},
+  {text: 'Every prime number is odd', c: [1230, 620], v: -1},
   {text: 'x > 3', c: [1600, 780], v: 0},
 ];
 const CIRC = {c: [1180, 700] as XY, r: 190};
@@ -54,9 +54,9 @@ const drawMain = (ctx: Ctx, t: number) => {
   });
   // Jede Aussage über Zahlen ist eine Menge
   const m = a * prog(t, T.werkzeug + 0.4, 0.6);
-  sentenceCard(ctx, [1400, 300], 'n ist gerade', {alpha: m, size: 32, state: 0.8 * prog(t, T.jede + 3.4, 0.6)});
+  sentenceCard(ctx, [1400, 300], 'n is even', {alpha: m, size: 32, state: 0.8 * prog(t, T.jede + 3.4, 0.6)});
   ring(ctx, CIRC, MATH.sky.base, a * prog(t, T.jede, 0.6), {glow: bump(t, T.jede + 3.4, 1.8)});
-  label(ctx, [CIRC.c[0], CIRC.c[1] + CIRC.r + 40], 'Wahrheitsmenge', {size: 28, color: MATH.sky.base, alpha: a * prog(t, T.jede + 3.4, 0.6), weight: 600});
+  label(ctx, [CIRC.c[0], CIRC.c[1] + CIRC.r + 40], 'Truth set', {size: 28, color: MATH.sky.base, alpha: a * prog(t, T.jede + 3.4, 0.6), weight: 600});
   for (let n = 1; n <= 12; n++) {
     const s: XY = [935 + (n - 1) * 80, 420];
     const k = prog(t, T.jede + 0.6 + n * 0.18, 0.9, glide);
@@ -66,11 +66,11 @@ const drawMain = (ctx: Ctx, t: number) => {
 };
 
 const PREVIEWS = [
-  {at: () => T.lektion, end: () => T.p2, src: () => T1.oder - 0.6, speed: 1.3, draw: draw1, box: [880, 170, 1880, 1000], title: 'Vier Felder'},
-  {at: () => T.p2, end: () => T.p3, src: () => T2.menge + 0.6, speed: 1.6, draw: draw2, box: [880, 170, 1880, 1000], title: 'Wer bricht das Versprechen?'},
-  {at: () => T.p3, end: () => T.p4, src: () => T3.general - 0.4, speed: 1.4, draw: draw3, box: [980, 160, 1780, 1000], title: 'Wer wählt zuerst?'},
-  {at: () => T.p4, end: () => T.p5, src: () => T4.waehlt, speed: 1.8, draw: draw4, box: [990, 320, 1880, 1000], title: 'Der ε-Schlauch'},
-  {at: () => T.p5, end: () => T.an + 0.6, src: () => T5.doch + 0.4, speed: 1.5, draw: draw5, box: [1100, 280, 1780, 900], title: 'Der Punkt, der übrig bleibt'},
+  {at: () => T.lektion, end: () => T.p2, src: () => T1.oder - 0.6, speed: 1.3, draw: draw1, box: [880, 170, 1880, 1000], title: 'Four regions'},
+  {at: () => T.p2, end: () => T.p3, src: () => T2.menge + 0.6, speed: 1.6, draw: draw2, box: [880, 170, 1880, 1000], title: 'Who breaks the promise?'},
+  {at: () => T.p3, end: () => T.p4, src: () => T3.general - 0.4, speed: 1.4, draw: draw3, box: [980, 160, 1780, 1000], title: 'Who chooses first?'},
+  {at: () => T.p4, end: () => T.p5, src: () => T4.waehlt, speed: 1.8, draw: draw4, box: [990, 320, 1880, 1000], title: 'The ε-tube'},
+  {at: () => T.p5, end: () => T.an + 0.6, src: () => T5.doch + 0.4, speed: 1.5, draw: draw5, box: [1100, 280, 1780, 900], title: 'The dot that is left over'},
 ];
 
 export const VideoILG0: React.FC = () => {
@@ -101,29 +101,29 @@ export const VideoILG0: React.FC = () => {
           );
         })}
 
-      <Kicker x={X} y={110} p={s1}>Wahr oder falsch</Kicker>
-      <Kicker x={X} y={110} p={s2}>Ein Werkzeug</Kicker>
-      <Kicker x={X} y={110} p={s4}>In dieser Lektion</Kicker>
+      <Kicker x={X} y={110} p={s1}>True or false</Kicker>
+      <Kicker x={X} y={110} p={s2}>A tool</Kicker>
+      <Kicker x={X} y={110} p={s4}>In this lesson</Kicker>
       <Lead x={X} y={230} size={42} width={680} p={s1 * prog(t, T.satz, 0.6)}>
-        Jede Aussage ist <Marker p={prog(t, T.satz + 2.0, 0.6)}>wahr oder falsch.</Marker>
+        Every statement is <Marker p={prog(t, T.satz + 2.0, 0.6)}>true or false.</Marker>
       </Lead>
       <Lead x={X} y={370} size={36} width={680} p={s1 * prog(t, T.dritt, 0.6)} color={TEXT.secondary}>
-        Ein Drittes gibt es nicht.
+        There is no third option.
       </Lead>
       <Lead x={X} y={520} size={38} width={680} p={s1 * prog(t, T.folgt, 0.5)}>
-        Was folgt woraus?
+        What follows from what?
       </Lead>
       <Lead x={X} y={590} size={38} width={680} p={s1 * prog(t, T.vern, 0.5)}>
-        Wie verneint man richtig?
+        How do you negate correctly?
       </Lead>
       <Lead x={X} y={660} size={38} width={680} p={s1 * prog(t, T.bewiesen, 0.5)}>
-        Wann ist etwas bewiesen?
+        When is something proved?
       </Lead>
       <Lead x={X} y={260} size={42} width={680} p={s2 * prog(t, T.jede, 0.6)}>
-        Jede Aussage über Zahlen ist <Marker p={prog(t, T.jede + 1.6, 0.6)}>eine Menge:</Marker>
+        Every statement about numbers is <Marker p={prog(t, T.jede + 1.6, 0.6)}>a set:</Marker>
       </Lead>
       <Lead x={X} y={400} size={36} width={680} p={s2 * prog(t, T.jede + 2.4, 0.6)} color={TEXT.secondary}>
-        die Zahlen, für die sie stimmt.
+        the numbers for which it is true.
       </Lead>
       {PREVIEWS.map((p, i) => {
         const a = s4 * prog(t, (i === 0 ? T.lektion : p.at()) - 0.2, 0.5);
@@ -136,11 +136,11 @@ export const VideoILG0: React.FC = () => {
         );
       })}
       <Lab x={FX} y={FY - 26} a={s4 * prog(t, T.lektion - 0.2, 0.5)} align={0} size={24}>
-        Videos dieser Lektion
+        Videos in this lesson
       </Lab>
 
-      <TitleLayer t={t} T={T} origin={[1390, 560]} step={60} kicker="Logik · Einstieg" title="Wahr oder falsch" size={120} lead={<>Die Grammatik <Marker p={prog(t, T.mark, 0.7)}>jedes Beweises.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[1390, 560]} step={60} kicker="Logik" title="Los geht’s" />
+      <TitleLayer t={t} T={T} origin={[1390, 560]} step={60} kicker="Logic · Introduction" title="True or false" size={120} lead={<>The grammar <Marker p={prog(t, T.mark, 0.7)}>of every proof.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[1390, 560]} step={60} kicker="Logic" title="Let’s go" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.satz + 2.6} src="sfx/tick.wav" vol={0.08} />

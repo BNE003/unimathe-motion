@@ -1,11 +1,11 @@
-Wenn eine Zahl durch vier teilbar ist, dann ist sie gerade. Dieser Satz ist wahr, für jede ganze Zahl. Prüfen wir ihn an den Zahlen von eins bis zwölf und sortieren jede Zahl in die vier Zeilen der Tafel.
+If a number is divisible by four, then it is even. This theorem is true, for every integer. Let's check it on the numbers from one to twelve and sort each number into the four rows of the table.
 
-Vier, acht und zwölf sind durch vier teilbar und gerade. Zwei, sechs und zehn sind gerade, aber nicht durch vier teilbar. Die ungeraden Zahlen sind keins von beidem. Und die Zeile durch vier teilbar, aber ungerade? Sie bleibt leer.
+Four, eight and twelve are divisible by four and even. Two, six and ten are even, but not divisible by four. The odd numbers are neither. And the row divisible by four, but odd? It stays empty.
 
-Genau diese Zeile ist die einzige, die den Satz brechen könnte. Über Zahlen, die nicht durch vier teilbar sind, verspricht der Satz nichts. Die Sechs und die Drei halten das Versprechen also nicht, aber sie brechen es auch nicht. Würden wir die Implikation für sie falsch nennen, wäre ein wahrer Satz plötzlich falsch. Darum ist A impliziert B in drei Zeilen wahr und nur in einer falsch: A wahr, B falsch.
+Exactly this row is the only one that could break the theorem. About numbers that are not divisible by four, the theorem promises nothing. So six and three don't fulfil the promise, but they don't break it either. If we called the implication false for them, a true theorem would suddenly be false. That's why A implies B is true in three rows and false in only one: A true, B false.
 
-Im Mengenbild heißt das: Das Feld A ohne B ist leer. Der Kreis A liegt ganz im Kreis B. Implikation heißt Teilmenge.
+In the set picture, this means: the region A without B is empty. The circle A lies entirely inside the circle B. Implication means subset.
 
-Jetzt lässt sich alles ablesen. Was außerhalb von B liegt, liegt auch außerhalb von A. Eine ungerade Zahl ist nie durch vier teilbar. Das ist die Kontraposition, und sie beschreibt dasselbe leere Feld. Die Umkehrung dagegen behauptet, B liege in A, und die Sechs widerlegt das. Durch vier teilbar ist also hinreichend dafür, gerade zu sein. Gerade zu sein ist notwendig. Liegen beide Kreise genau aufeinander, gelten beide Richtungen. Das ist eine Äquivalenz.
+Now everything can be read off. Whatever lies outside of B also lies outside of A. An odd number is never divisible by four. This is the contrapositive, and it describes the same empty region. The converse, however, claims that B lies inside A, and six disproves that. So being divisible by four is sufficient for being even. Being even is necessary. If the two circles coincide exactly, both directions hold. That is an equivalence.
 
-Und die Verneinung? Wer eine Implikation widerlegen will, muss einen Bewohner des leeren Feldes finden: A und nicht B. Die Verneinung einer Implikation ist also keine Implikation, sondern ein Und.
+And the negation? If you want to disprove an implication, you must find an inhabitant of the empty region: A and not B. So the negation of an implication is not an implication, but an and.

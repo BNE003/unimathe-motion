@@ -20,11 +20,11 @@ const KEYS = ['a', 'b', 'c', 'd'];
 const phaseRoles = (ctx: Ctx, t: number) => {
   // Einführung groß in der Mitte
   const intro = prog(t, T.spiel, 0.6) * (1 - prog(t, T.hier, 0.6));
-  roleChip(ctx, [1380, 470], 'gegner', {alpha: intro * prog(t, T.gegner, 0.5), active: 1, size: 44, text: 'für alle: Gegner wählt'});
-  roleChip(ctx, [1380, 600], 'du', {alpha: intro * prog(t, T.gegner + 1.4, 0.5), active: 1, size: 44, text: 'es gibt: du wählst'});
+  roleChip(ctx, [1380, 470], 'gegner', {alpha: intro * prog(t, T.gegner, 0.5), active: 1, size: 44, text: 'for all: opponent chooses'});
+  roleChip(ctx, [1380, 600], 'du', {alpha: intro * prog(t, T.gegner + 1.4, 0.5), active: 1, size: 44, text: 'there exists: you choose'});
   const ord = intro * prog(t, T.reihen + 0.6, 0.6);
   arrowPx(ctx, [1080, 740], [1680, 740], {color: MATH.mist.base, alpha: ord, width: 3, draw: prog(t, T.reihen + 0.6, 1.2)});
-  label(ctx, [1380, 790], 'gewählt wird von links nach rechts', {size: 28, color: MATH.mist.base, alpha: ord, weight: 500});
+  label(ctx, [1380, 790], 'choices are made from left to right', {size: 28, color: MATH.mist.base, alpha: ord, weight: 500});
 
   // Zugfolge oben: Reihenfolge je nach Phase
   const a = prog(t, T.zujedem, 0.6) * (1 - prog(t, T.reell - 0.3, 0.5)) + life(t, T.tauscht, Infinity, 0.6);
@@ -39,11 +39,11 @@ const phaseRoles = (ctx: Ctx, t: number) => {
   const turn1 = (t > T.zeigt && t < T.zeigt + 1.6) || (t > T.sucht && t < T.keine) ? 1 : 0;
   const turn2 = (t > T.zeigt + 1.6 && t < T.gelingt + 3) || (t > T.zuerst && t < T.sucht) ? 1 : 0;
   const ga = a * (1 - neg);
-  roleChip(ctx, g, 'gegner', {alpha: ga, active: Math.max(turn1, 0.3), size: 30, text: 'Gegner: Schloss'});
-  roleChip(ctx, d, 'du', {alpha: ga, active: Math.max(turn2, 0.3), size: 30, text: 'du: Schlüssel'});
+  roleChip(ctx, g, 'gegner', {alpha: ga, active: Math.max(turn1, 0.3), size: 30, text: 'opponent: lock'});
+  roleChip(ctx, d, 'du', {alpha: ga, active: Math.max(turn2, 0.3), size: 30, text: 'you: key'});
   arrowPx(ctx, [1365, 215], [1400, 215], {color: MATH.mist.base, alpha: a * 0.8, width: 3, head: 14});
-  roleChip(ctx, P1, 'du', {alpha: a * neg, active: 1, size: 30, text: 'du: Schloss'});
-  roleChip(ctx, P2, 'gegner', {alpha: a * neg, active: 0.4, size: 30, text: 'Gegner: Schlüssel'});
+  roleChip(ctx, P1, 'du', {alpha: a * neg, active: 1, size: 30, text: 'you: lock'});
+  roleChip(ctx, P2, 'gegner', {alpha: a * neg, active: 0.4, size: 30, text: 'opponent: key'});
 };
 
 /* ---------- Gitter ---------- */
@@ -71,7 +71,7 @@ const phaseGrid = (ctx: Ctx, t: number) => {
   // leere Spalte
   const empty = a * prog(t, T.nichtjede + 0.4, 0.6);
   band(ctx, gx(2) - 52, gy(3) - 62, gx(2) + 52, gy(0) + 62, KOR, 0.2 * empty);
-  label(ctx, [gx(2), gy(3) - 95], 'leere Spalte', {size: 28, color: KOR, alpha: empty, weight: 700});
+  label(ctx, [gx(2), gy(3) - 95], 'empty column', {size: 28, color: KOR, alpha: empty, weight: 700});
   // Gitterpunkte und Achsen
   for (let i = 0; i < 4; i++)
     for (let j = 0; j < 4; j++) {
@@ -84,8 +84,8 @@ const phaseGrid = (ctx: Ctx, t: number) => {
   ctx.globalAlpha = 1;
   for (let i = 0; i < 4; i++) token(ctx, [gx(i), gy(0) + 110], String(i + 1), {alpha: a * prog(t, T.hier + 0.3 + i * 0.12, 0.4), color: MATH.sky.base, r: 28});
   for (let j = 0; j < 4; j++) token(ctx, [gx(0) - 120, gy(j)], KEYS[j], {alpha: a * prog(t, T.hier + 0.9 + j * 0.12, 0.4), color: MATH.lavender.base, r: 28});
-  label(ctx, [gx(1.5), gy(0) + 175], 'Schlösser', {size: 28, color: MATH.sky.base, alpha: a * prog(t, T.hier + 0.6, 0.5), weight: 600});
-  label(ctx, [gx(0) - 120, gy(3) - 80], 'Schlüssel', {size: 28, color: MATH.lavender.base, alpha: a * prog(t, T.hier + 1.2, 0.5), weight: 600});
+  label(ctx, [gx(1.5), gy(0) + 175], 'locks', {size: 28, color: MATH.sky.base, alpha: a * prog(t, T.hier + 0.6, 0.5), weight: 600});
+  label(ctx, [gx(0) - 120, gy(3) - 80], 'keys', {size: 28, color: MATH.lavender.base, alpha: a * prog(t, T.hier + 1.2, 0.5), weight: 600});
   // Punkte „passt“
   const pts: [number, number][] = [...DIAG, ...ROW_B];
   pts.forEach(([x, y]) => {

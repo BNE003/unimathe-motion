@@ -63,18 +63,18 @@ const phaseFields = (ctx: Ctx, t: number) => {
   const two = prog(t, T.zweite + 0.4, 1.4);
   // Satzkarten
   const cardA: XY = lerpXY([1380, 250], [1160, 250], two);
-  const wA = sentenceCard(ctx, cardA, 'n ist gerade', {alpha: a * prog(t, T.satz, 0.6), state: 0.8 * life(t, T.erste, T.zweite, 0.4, 0.5), size: 32});
+  const wA = sentenceCard(ctx, cardA, 'n is even', {alpha: a * prog(t, T.satz, 0.6), state: 0.8 * life(t, T.erste, T.zweite, 0.4, 0.5), size: 32});
   label(ctx, [cardA[0] - (wA ?? 300) / 2 - 34, cardA[1]], 'A', {size: 40, color: MATH.sky.base, alpha: a * prog(t, T.satz, 0.6), weight: 700});
   const cb = a * prog(t, T.zweite + 0.8, 0.6);
-  const wB = sentenceCard(ctx, [1615, 250], 'n durch 3 teilbar', {alpha: cb, size: 32});
+  const wB = sentenceCard(ctx, [1615, 250], 'n divisible by 3', {alpha: cb, size: 32});
   label(ctx, [1615 - (wB ?? 300) / 2 - 34, 250], 'B', {size: 40, color: MATH.lavender.base, alpha: cb, weight: 700});
   // Grundmenge und Kreise
   const one = a * prog(t, T.setzen + 0.2, 0.7) * (1 - two);
   ring(ctx, CA1, MATH.sky.base, one, {glow: bump(t, T.erste, 1.8)});
-  label(ctx, [CA1.c[0], CA1.c[1] + CA1.r + 40], 'Wahrheitsmenge', {size: 28, color: MATH.sky.base, alpha: one * prog(t, T.erste, 0.6), weight: 600});
+  label(ctx, [CA1.c[0], CA1.c[1] + CA1.r + 40], 'truth set', {size: 28, color: MATH.sky.base, alpha: one * prog(t, T.erste, 0.6), weight: 600});
   const cA: Circle = {c: lerpXY(CA1.c, CA.c, two), r: CA1.r + (CA.r - CA1.r) * two};
   const ua = a * two;
-  universe(ctx, U, ua, 'Zahlen 1 bis 12');
+  universe(ctx, U, ua, 'Numbers 1 to 12');
   for (let f = 0; f < 4; f++) fillField(ctx, U, [CA, CB], FIELDS2[f], YEL, ua * 0.3 * fieldFill(t, f));
   // De Morgan: ¬A und ¬B einzeln, halbtransparent
   const dm = ua * life(t, T.nichtoder + 0.3, T.gleich + 0.6, 0.6, 0.6);
@@ -166,7 +166,7 @@ const CORN: V3[] = [];
 for (let i = 0; i < 8; i++) CORN.push([i & 1, (i >> 1) & 1, (i >> 2) & 1]);
 const EDG: [number, number][] = [];
 for (let i = 0; i < 8; i++) for (const b of [1, 2, 4]) if (!(i & b)) EDG.push([i, i | b]);
-const wfLabel = (c: V3) => `(${c.map((v) => (v ? 'w' : 'f')).join(', ')})`;
+const wfLabel = (c: V3) => `(${c.map((v) => (v ? 't' : 'f')).join(', ')})`;
 const phaseCube = (ctx: Ctx, t: number) => {
   const a = prog(t, T.ecke, 0.9);
   if (a <= 0.005) return;

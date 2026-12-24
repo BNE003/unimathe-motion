@@ -1,0 +1,37 @@
+Every statement in mathematics is either true or false. There is no third option. And yet almost everyone stumbles over the same questions in their first semester: what follows from what? How do you negate correctly? And when is something really proved?
+
+Logic has a simple tool for this. Every statement about numbers is a set, namely the set of numbers for which it is true.
+
+In this lesson, you'll see why a truth table is nothing other than a picture of sets. Who can really break a promise. How columns and rows reveal the order in which to read for all and there exists. How to win a limit as a game. And why forty correct examples prove nothing.
+
+Let's begin.
+===
+for which it is true. | Every statement in mathematics | There is no third option | And yet almost everyone | what follows from what | How do you negate | And when is something | Logic has a simple | Every statement about numbers | In this lesson, you'll see | Who can really break | How columns and rows | How to win a limit | And why forty | Let's begin
+===
+V0=7 is a prime number
+V1=Every prime number is odd
+V2=n is even
+V3=Truth set
+V4=Four regions
+V5=Who breaks the promise?
+V6=Who chooses first?
+V7=The ε-tube
+V8=The dot that is left over
+V9=True or false
+V10=A tool
+V11=In this lesson
+V12=Every statement is
+V13=true or false.
+V14=There is no third option.
+V15=What follows from what?
+V16=How do you negate correctly?
+V17=When is something proved?
+V18=Every statement about numbers is
+V19=a set:
+V20=the numbers for which it is true.
+V21=Videos in this lesson
+V22=Logic · Introduction
+V24=The grammar
+V25=of every proof.
+V26=Logic
+V27=Let’s go

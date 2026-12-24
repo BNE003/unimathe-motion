@@ -41,7 +41,7 @@ const phaseRows = (ctx: Ctx, t: number) => {
       frame(ctx, [cx - 1.5 * S - 4, 540 - S / 2 - 4, cx + 1.5 * S + 4, 540 + S / 2 + 4], MINT, a * life(t, T.punkte + 0.6, T.satz, 0.4, 0.4) * 0.8, {dash: [6, 6], width: 2});
       frame(ctx, [cx - 1.5 * S - 4, 540 + S / 2 - 4, cx + 1.5 * S + 4, 540 + 1.5 * S + 4], MINT, a * life(t, T.punkte + 1.0, T.satz, 0.4, 0.4) * 0.8, {dash: [6, 6], width: 2});
     }
-    if (n === 7) label(ctx, [cx + 2 * S + 54, 600 + S * 1.3], 'übrig', {size: 28, color: KOR, alpha: a * prog(t, T.ungerade + 1.8, 0.5), weight: 600, align: 'left'});
+    if (n === 7) label(ctx, [cx + 2 * S + 54, 600 + S * 1.3], 'left over', {size: 28, color: KOR, alpha: a * prog(t, T.ungerade + 1.8, 0.5), weight: 600, align: 'left'});
   }
 };
 
@@ -105,8 +105,8 @@ const flipCard = (ctx: Ctx, c: XY, front: string, back: string, k: number, alpha
 const phaseOdd = (ctx: Ctx, t: number) => {
   const a = prog(t, T.umkehr, 0.7) * (1 - prog(t, T.damit, 0.6));
   if (a <= 0.005) return;
-  flipCard(ctx, [1380, 250], 'n² gerade  ⇒  n gerade', 'n ungerade  ⇒  n² ungerade', prog(t, T.kontra + 0.6, 1.0), a);
-  label(ctx, [1380, 315], 'Kontraposition', {size: 28, color: MINT, alpha: a * prog(t, T.kontra + 1.4, 0.5), weight: 700});
+  flipCard(ctx, [1380, 250], 'n² even  ⇒  n even', 'n odd  ⇒  n² odd', prog(t, T.kontra + 0.6, 1.0), a);
+  label(ctx, [1380, 315], 'contrapositive', {size: 28, color: MINT, alpha: a * prog(t, T.kontra + 1.4, 0.5), weight: 700});
   const c: XY = [1380, 650];
   const m = 7;
   const S = 56;
@@ -144,18 +144,18 @@ const phaseOdd = (ctx: Ctx, t: number) => {
       const p: XY = [c[0] + (i - 3) * S, c[1] + (j - 3) * S];
       linePx(ctx, p, [p[0], p[1] + S], {color: SKY, alpha: a * 0.5 * pairing, width: 3});
     }
-  label(ctx, [c[0] + 3 * S + gap + 60, c[1] + 3 * S + gap + 6], 'übrig', {size: 30, color: KOR, alpha: a * prog(t, T.paart + 2.0, 0.5), weight: 700, align: 'left'});
+  label(ctx, [c[0] + 3 * S + gap + 60, c[1] + 3 * S + gap + 6], 'left over', {size: 30, color: KOR, alpha: a * prog(t, T.paart + 2.0, 0.5), weight: 700, align: 'left'});
   label(ctx, [c[0] - 3 * S - 50, c[1] - 0.5 * S], '2k', {size: 30, color: SKY, alpha: a * sh, weight: 700, italic: true});
   label(ctx, [c[0] + 3 * S + gap, c[1] - 3 * S - 44], '1', {size: 30, color: LAV, alpha: a * sh, weight: 700});
 };
 
 /* ---------- √2: Kette mit Widerspruch ---------- */
 const CHAIN: {at: () => number; text: string; color: string}[] = [
-  {at: () => T.angen, text: 'Annahme: √2 = p / q, gekürzt', color: MATH.chalk.base},
-  {at: () => T.pq, text: 'p² = 2 q²  ⇒  p² gerade', color: MATH.chalk.base},
-  {at: () => T.pger, text: 'nach dem Satz: p gerade, p = 2r', color: MINT},
+  {at: () => T.angen, text: 'Assumption: √2 = p / q, reduced', color: MATH.chalk.base},
+  {at: () => T.pq, text: 'p² = 2 q²  ⇒  p² even', color: MATH.chalk.base},
+  {at: () => T.pger, text: 'by the theorem: p even, p = 2r', color: MINT},
   {at: () => T.setzt, text: '4r² = 2q²  ⇒  q² = 2r²', color: MATH.chalk.base},
-  {at: () => T.setzt + 1.4, text: 'nach dem Satz: q gerade', color: MINT},
+  {at: () => T.setzt + 1.4, text: 'by the theorem: q even', color: MINT},
 ];
 const phaseRoot = (ctx: Ctx, t: number) => {
   const a = prog(t, T.damit + 0.4, 0.7) * (1 - prog(t, T.warum, 0.6));
@@ -175,12 +175,12 @@ const phaseRoot = (ctx: Ctx, t: number) => {
   const r: XY = [x + 330 - 230 * hit, yb];
   const ca = a * prog(t, T.bruch, 0.4);
   frame(ctx, [l[0] - 110, yb - 32, l[0] + 110, yb + 32], SKY, ca, {fill: 0.12});
-  label(ctx, l, 'gekürzt', {size: 30, color: SKY, alpha: ca, weight: 700});
+  label(ctx, l, 'reduced', {size: 30, color: SKY, alpha: ca, weight: 700});
   frame(ctx, [r[0] - 110, yb - 32, r[0] + 110, yb + 32], MINT, ca, {fill: 0.12});
-  label(ctx, r, 'p, q gerade', {size: 30, color: MINT, alpha: ca, weight: 700});
+  label(ctx, r, 'p, q even', {size: 30, color: MINT, alpha: ca, weight: 700});
   const boom = bump(t, T.bruch + 1.3, 1.8);
   if (boom > 0.01) dotPx(ctx, [x, yb], 30, KOR, a * boom, 2);
-  label(ctx, [x, yb + 62], 'Widerspruch', {size: 34, color: KOR, alpha: a * prog(t, T.bruch + 1.4, 0.5), weight: 700});
+  label(ctx, [x, yb + 62], 'contradiction', {size: 34, color: KOR, alpha: a * prog(t, T.bruch + 1.4, 0.5), weight: 700});
   cross(ctx, [x - 360, 270], 34, KOR, a * prog(t, T.annahme + 0.3, 0.5));
 };
 
@@ -202,7 +202,7 @@ const phaseEuler = (ctx: Ctx, t: number) => {
     label(ctx, [p[0], p[1] + 11], String(v), {size: 22, color: MINT, alpha: al, weight: 700, mono: true});
   });
   const cnt = Math.min(40, Math.max(0, Math.floor((t - T.ausdruck - 1.6) / 0.16) + 1));
-  label(ctx, [1440, 660], `${cnt} Treffer`, {size: 40, color: MINT, alpha: tiles * prog(t, T.ausdruck + 1.6, 0.5), weight: 700});
+  label(ctx, [1440, 660], `${cnt} hits`, {size: 40, color: MINT, alpha: tiles * prog(t, T.ausdruck + 1.6, 0.5), weight: 700});
   // n = 40: Rechteck 40 × 41 plus eine Reihe 41 ergibt 41 × 41
   const q = a * prog(t, T.doch + 0.8, 0.8);
   if (q <= 0.005) return;
@@ -225,7 +225,7 @@ const phaseEuler = (ctx: Ctx, t: number) => {
   label(ctx, [x0 + 20.5 * cell, y0 - 30], '41', {size: 30, color: SKY, alpha: q, weight: 700});
   label(ctx, [x0 + 41 * cell + 20, y0 + 40.5 * cell + 30 * (1 - grow)], '+ 41', {size: 30, color: LAV, alpha: q * grow, align: 'left', weight: 700});
   label(ctx, [1440, y0 + 41 * cell + 60], '40² + 40 + 41 = 40 · 41 + 41 = 41 · 41', {size: 32, color: MATH.chalk.base, alpha: q * prog(t, T.doch + 1.6, 0.6), weight: 600});
-  label(ctx, [1440, y0 + 41 * cell + 110], '1681 = 41², keine Primzahl', {size: 34, color: KOR, alpha: sqA, weight: 700});
+  label(ctx, [1440, y0 + 41 * cell + 110], '1681 = 41², not a prime', {size: 34, color: KOR, alpha: sqA, weight: 700});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

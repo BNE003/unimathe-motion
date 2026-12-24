@@ -1,7 +1,7 @@
-Jeder Satz der Mathematik ist entweder wahr oder falsch. Ein Drittes gibt es nicht. Und doch stolpert fast jeder im ersten Semester über dieselben Fragen: Was folgt woraus? Wie verneint man richtig? Und wann ist etwas wirklich bewiesen?
+Every statement in mathematics is either true or false. There is no third option. And yet almost everyone stumbles over the same questions in their first semester: what follows from what? How do you negate correctly? And when is something really proved?
 
-Die Logik hat dafür ein einfaches Werkzeug. Jede Aussage über Zahlen ist eine Menge, nämlich die Menge der Zahlen, für die sie stimmt.
+Logic has a simple tool for this. Every statement about numbers is a set, namely the set of numbers for which it is true.
 
-In dieser Lektion siehst du, warum eine Wahrheitstafel nichts anderes ist als ein Mengenbild. Wer ein Versprechen wirklich brechen kann. Wie Spalten und Zeilen verraten, in welcher Reihenfolge man für alle und es gibt lesen muss. Wie man einen Grenzwert als Spiel gewinnt. Und warum vierzig richtige Beispiele nichts beweisen.
+In this lesson, you'll see why a truth table is nothing other than a picture of sets. Who can really break a promise. How columns and rows reveal the order in which to read for all and there exists. How to win a limit as a game. And why forty correct examples prove nothing.
 
-Fangen wir an.
+Let's begin.

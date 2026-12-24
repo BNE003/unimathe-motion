@@ -1,0 +1,65 @@
+If a number is divisible by four, then it is even. This theorem is true, for every integer. Let's check it on the numbers from one to twelve and sort each number into the four rows of the table.
+
+Four, eight and twelve are divisible by four and even. Two, six and ten are even, but not divisible by four. The odd numbers are neither. And the row divisible by four, but odd? It stays empty.
+
+Exactly this row is the only one that could break the theorem. About numbers that are not divisible by four, the theorem promises nothing. So six and three don't fulfil the promise, but they don't break it either. If we called the implication false for them, a true theorem would suddenly be false. That's why A implies B is true in three rows and false in only one: A true, B false.
+
+In the set picture, this means: the region A without B is empty. The circle A lies entirely inside the circle B. Implication means subset.
+
+Now everything can be read off. Whatever lies outside of B also lies outside of A. An odd number is never divisible by four. This is the contrapositive, and it describes the same empty region. The converse, however, claims that B lies inside A, and six disproves that. So being divisible by four is sufficient for being even. Being even is necessary. If the two circles coincide exactly, both directions hold. That is an equivalence.
+
+And the negation? If you want to disprove an implication, you must find an inhabitant of the empty region: A and not B. So the negation of an implication is not an implication, but an and.
+===
+It stays empty. | Implication means subset. | That is an equivalence. | If a number is divisible by four | This theorem is true | Let's check it | Four, eight and twelve | Two, six and ten | The odd numbers | And the row divisible by four | It stays empty | Exactly this row | About numbers that are not | So six and three | If we called the implication | That's why A implies | In the set picture | The circle A lies | Implication means subset | Now everything can be | Whatever lies outside of B | An odd number is never | This is the contrapositive | The converse, however | and six disproves | So being divisible by four is | Being even is necessary | If the two circles | That is an equivalence | And the negation | If you want to disprove | So the negation of an implication
+===
+V0=A true theorem
+V1=Who can break it?
+V2=Implication as a set picture
+V3=Everything from one picture
+V4=Negation
+V5=\cS{A}\colon\ n \text{ divisible by } 4
+V6=\cL{B}\colon\ n \text{ even}
+V7=True for every integer.
+V8=The row
+V9=t f stays empty.
+V10=Only the row
+V11=A true, B false
+V12=could break the theorem.
+V13=About numbers outside of A, the theorem promises nothing.
+V14=If 6 counted as “false”, the true theorem would be false.
+V15=A \Rightarrow B \text{ is false only for } \cS{A}\ \text{true},\ \cL{B}\ \text{false}
+V16=The region
+V17=A without B
+V18=is empty.
+V19=for the truth sets
+V20=Contrapositive: equivalent
+V21=Converse: 6 disproves it
+V22=A is sufficient
+V23=for B,
+V24=B is necessary
+V25=for A.
+V26=A \Leftrightarrow B\colon\ \text{both directions}
+V27=The two circles coincide.
+V28=“prime ⇒ odd” is false: 2 lives in the region A without B.
+V29=Implication means:
+V30=the region A without B is empty.
+V31=Logic · Chapter 3
+V32=Who breaks the promise?
+V33=Why the table for implication
+V34=must look like this.
+V35=Implication and equivalence
+s0=breaks the theorem
+s1=Numbers 1 to 12
+s2=A: divisible by 4
+s3=B: even
+s4=A: n even
+s5=B: n² even
+s6=A: prime
+s7=B: odd
+s8=A without B: empty
+s9=sufficient
+s10=necessary
+s11=both equal
+s12=A and not B
+s13=Divisible by 4  ⇒  even
+s14=theorem false?

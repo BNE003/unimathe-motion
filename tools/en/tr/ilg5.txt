@@ -1,0 +1,59 @@
+A proof begins with definitions. Even means: the number is twice an integer. Laid out as dots, an even number fits into two rows of equal length. With an odd number, one dot is left over.
+
+Theorem: if N is even, then so is N squared. A direct proof. N is two K. Then N squared is a square of dots with side two K, and it splits into two equal halves. So N squared is even, and this is true for every K, not just for this picture.
+
+The converse, if N squared is even, then so is N, is hard to show directly. Instead, we show the contrapositive: if N is odd, then so is N squared. An odd N is two K plus one. Its square consists of an even block, two equal strips and a single dot in the corner. If you pair everything up, exactly this dot is left over. N squared is odd.
+
+With this, we prove a famous theorem by contradiction: the square root of two is irrational. Suppose the square root of two were a reduced fraction P over Q. Then P squared equals two Q squared, so it is even, and by our theorem P is even. If you substitute that, Q becomes even, too. A reduced fraction in which numerator and denominator are both even is impossible. So the assumption was false.
+
+Why all the effort? Why not simply check examples? The expression N squared plus N plus forty-one gives only primes for N equal to zero, one, two, up to thirty-nine. Forty hits in a row. But for N equal to forty, we get forty times forty-one plus forty-one, and that is forty-one times forty-one. A square, not a prime.
+
+Examples help with finding. Only an argument that holds for every N can prove.
+===
+not just for this picture. | N squared is odd. | So the assumption was false. | A proof begins | Even means | Laid out as dots | With an odd number, one | Theorem: if N is even | A direct proof | N is two K. | Then N squared is a square | and it splits | So N squared is even | and this is true for every K | The converse, if N | Instead, we show | An odd N is | Its square consists | If you pair everything | N squared is odd | With this, we prove | Suppose the square | Then P squared | and by our theorem | If you substitute | A reduced fraction in which | So the assumption | Why all the effort | The expression N squared | Forty hits | But for N equal to forty | and that is forty-one times | A square, not a prime | Examples help with finding
+===
+V0=Definitions first
+V1=Direct proof
+V2=Contrapositive
+V3=Contradiction
+V4=Examples prove nothing
+V5=A proof begins with
+V6=definitions.
+V7=n \text{ even} \;\iff\; \cM{n = 2k},\ k \in \mathbb{Z}
+V8=As dots: two rows of equal length.
+V9=n \text{ odd} \;\iff\; \cK{n = 2k + 1}
+V10=One dot is left over.
+V11=n \text{ even} \;\Rightarrow\; n^2 \text{ even}
+V12=Direct: write out the assumption, calculate.
+V13=For
+V14=every k
+V15=, not just for this picture.
+V16=n^2 \text{ even} \;\Rightarrow\; n \text{ even}\ \ ?
+V17=Hard to show directly.
+V18=\cM{n \text{ odd} \;\Rightarrow\; n^2 \text{ odd}}
+V19=Block and strips are even, one dot is left over.
+V20=\sqrt{2} \text{ is irrational}
+V21=Assume it is false and derive something impossible.
+V22=The previous theorem is
+V23=used twice.
+V24=For n = 0, 1, …, 39 always a prime.
+V25=Examples help with finding.
+V26=Only an argument for every n can prove.
+V27=Logic · Chapter 6
+V28=The dot that is left over
+V29=Proofs
+V30=with pictures of dots.
+V31=Methods of proof
+s0=left over
+s1=n² even  ⇒  n even
+s2=n odd  ⇒  n² odd
+s3=contrapositive
+s5=Assumption: √2 = p / q, reduced
+s6=p² = 2 q²  ⇒  p² even
+s7=by the theorem: p even, p = 2r
+s8=by the theorem: q even
+s9=reduced
+s10=p, q even
+s11=contradiction
+s12=${cnt} hits
+s13=1681 = 41², not a prime

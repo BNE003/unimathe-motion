@@ -1,9 +1,9 @@
-Eine Aussage ist wahr oder falsch. Ein Satz wie N ist gerade dagegen hängt von N ab. Das ist eine Aussageform. Setzen wir die Zahlen von eins bis zwölf ein, fällt jede in eine von zwei Gruppen. Für sechs Zahlen stimmt die Aussage, für sechs nicht. Die erste Gruppe ist eine Menge, die Wahrheitsmenge.
+A statement is either true or false. A sentence like N is even, however, depends on N. That is a predicate. If we plug in the numbers from one to twelve, each one falls into one of two groups. For six numbers the statement is true, for six it is not. The first group is a set, the truth set.
 
-Nehmen wir eine zweite Aussageform dazu: N ist durch drei teilbar. Jetzt gibt es vier Felder. Sechs und zwölf erfüllen beide Aussagen. Zwei, vier, acht und zehn nur die erste, drei und neun nur die zweite, und eins, fünf, sieben und elf keine. Diese vier Felder sind genau die vier Zeilen der Wahrheitstafel: wahr wahr, wahr falsch, falsch wahr, falsch falsch.
+Let's add a second predicate: N is divisible by three. Now there are four regions. Six and twelve satisfy both statements. Two, four, eight and ten only the first, three and nine only the second, and one, five, seven and eleven neither. These four regions are exactly the four rows of the truth table: true true, true false, false true, false false.
 
-Jetzt wird Logik zum Färben. Nicht A färbt alles außerhalb von A. A und B färbt nur die Mitte, die Schnittmenge. A oder B färbt alles, was in mindestens einem Kreis liegt, die Vereinigung. Auch die Mitte gehört dazu. Die Sechs ist durch zwei oder durch drei teilbar, obwohl sie beides ist. Das mathematische Oder schließt den Fall beide ein.
+Now logic becomes colouring. Not A colours everything outside of A. A and B colours only the middle, the intersection. A or B colours everything that lies in at least one circle, the union. The middle belongs to it, too. Six is divisible by two or by three, although it is both. The mathematical or includes the case both.
 
-Mit diesem Bild sieht man auch die Regel von De Morgan. Nicht, A und B, färbt alles außer der Mitte. Nicht A oder nicht B färbt dieselben drei Felder. Gleiches Bild, also gleiche Aussage.
+This picture also shows De Morgan's law. Not, A and B, colours everything except the middle. Not A or not B colours the same three regions. Same picture, so same statement.
 
-Bei drei Aussageformen gibt es acht Felder und acht Zeilen. Jede Zeile ist eine Ecke des Würfels aus der letzten Lektion. Wahr, falsch, wahr ist die Ecke eins, null, eins. Eine Formel färbt einfach einige dieser Ecken. Bei N Aussagen sind es zwei hoch N Zeilen.
+With three predicates, there are eight regions and eight rows. Every row is a corner of the cube from the last lesson. True, false, true is the corner one, zero, one. A formula simply colours some of these corners. With N statements, there are two to the N rows.

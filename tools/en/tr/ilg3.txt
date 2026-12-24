@@ -1,0 +1,63 @@
+With quantifiers, we talk about many things at once: for all, and there exists. Read them as a game. For for all, your opponent chooses; for there exists, you choose. The choices are made in the order in which the quantifiers appear.
+
+Here are four locks and four keys. A point in the grid means: this key fits this lock. For every lock there is a key that fits. The opponent points to a lock, and you look for a point in its column. This always works, because every column has a point.
+
+Now we swap the order. There is a key that fits all the locks. Now you have to choose first, namely an entire row. Then the opponent looks for a lock that your key doesn't fit. Here, no row is full, so you lose. The same symbols, a different order, and it is already a different statement.
+
+Only a master key makes the second statement true, in other words, a full row. With it, every column automatically has a point, too. So from there exists, for all, it follows that for all, there exists. But not the other way round.
+
+The same over the real numbers. Y greater than X is everything above the diagonal. Every vertical line hits this region: for every X there is a larger Y. But no horizontal line lies entirely inside it, because no Y is greater than every X.
+
+And the negation? It swaps the roles. Not every column has a point means: there is an empty column. For all becomes there exists, there exists becomes for all, and the inside is negated.
+===
+every column has a point. | a different statement. | greater than every X. | With quantifiers, we | Read them as a game | For for all, your | The choices are made in the order | Here are four locks | A point in the grid means | For every lock there is | The opponent points | This always works | Now we swap | There is a key that fits | Now you have to choose | Then the opponent looks | Here, no row is full | The same symbols | Only a master key | With it, every column | So from there exists, for all | But not the other way | The same over the real | Y greater than X is | Every vertical line | But no horizontal | And the negation? | It swaps the roles | Not every column has | For all becomes
+===
+V0=Quantifiers as a game
+V1=For all, there exists
+V2=There exists, for all
+V3=The master key
+V4=Over the real numbers
+V5=Negating
+V6=\forall \quad \text{for all}
+V7=\exists \quad \text{there exists}
+V8=For “for all”,
+V9=your opponent
+V10=chooses; for “there exists”,
+V11=you choose.
+V12=Moves are made in the order in which the quantifiers appear.
+V13=\forall\, \cS{x}\ \exists\, \cL{y}\colon\ y \text{ fits } x
+V14=Point in the grid: the key fits the lock.
+V15=For every lock, a key that fits.
+V16=Every column has a point.
+V17=\exists\, \cL{y}\ \forall\, \cS{x}\colon\ y \text{ fits } x
+V18=One key for all the locks.
+V19=You choose first:
+V20=an entire row.
+V21=No row is full.
+V22=Same symbols, different order, different statement.
+V23=Master key:
+V24=a full row.
+V25=Then every column has a point, too.
+V26=true
+V27=Every vertical line hits the region.
+V28=false
+V29=No horizontal line lies entirely inside.
+V30=Not every column has a point:
+V31=there is an empty column.
+V32=The order of the quantifiers is
+V33=the order of the moves.
+V34=Logic · Chapter 5
+V35=Who chooses first?
+V36=Quantifiers
+V37=as a game.
+V38=The order of quantifiers
+s1=for all: opponent chooses
+s3=there exists: you choose
+s4=choices are made from left to right
+s6=opponent: lock
+s8=you: key
+s10=you: lock
+s12=opponent: key
+s13=empty column
+s14=locks
+s15=keys

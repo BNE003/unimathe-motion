@@ -94,7 +94,7 @@ const phaseTable = (ctx: Ctx, t: number, tok: boolean) => {
     const warn = empty ? life(t, T.zeile, Infinity, 0.5) : 0;
     const pulse = empty ? bump(t, T.leer, 1.6) + bump(t, T.einzige, 1.6) : 0;
     frame(ctx, [BIN[0], y - 50, BIN[1], y + 50], empty && warn > 0.3 ? KOR : 'rgba(169,190,255,0.5)', ra * (0.7 + 0.3 * warn), {dash: empty ? [10, 8] : undefined, width: 2.5 + 2 * pulse, fill: 0.05 + 0.1 * pulse});
-    if (empty) label(ctx, [(BIN[0] + BIN[1]) / 2, y], 'bricht den Satz', {size: 30, color: KOR, alpha: ra * prog(t, T.einzige + 0.6, 0.6), weight: 600});
+    if (empty) label(ctx, [(BIN[0] + BIN[1]) / 2, y], 'breaks the theorem', {size: 30, color: KOR, alpha: ra * prog(t, T.einzige + 0.6, 0.6), weight: 600});
     // Ergebnisspalte
     const hyp = r === 2 ? life(t, T.wuerden + 0.4, T.darum, 0.4, 0.3) : 0;
     const fin = prog(t, T.darum + 1.0 + r * 0.35, 0.4);
@@ -133,7 +133,7 @@ const tokenAt = (t: number, n: number): {p: XY; col: string; al: number; glow: n
 const phaseSets = (ctx: Ctx, t: number) => {
   const a = prog(t, T.menge, 0.8);
   if (a <= 0.005) return;
-  universe(ctx, U, a, 'Zahlen 1 bis 12');
+  universe(ctx, U, a, 'Numbers 1 to 12');
   const slide = prog(t, T.kreis, 1.6);
   const eq = life(t, T.liegen + 0.4, T.vern + 0.2, 1.2, 0.8);
   const k3 = prog(t, T.bewohner + 0.4, 1.3);
@@ -155,24 +155,24 @@ const phaseSets = (ctx: Ctx, t: number) => {
   const l1 = a * (1 - prog(t, T.liegen, 0.4)) * (1 - k3) + a * life(t, T.vern, T.bewohner + 0.4, 0.4, 0.3);
   const l2 = a * life(t, T.liegen + 0.4, T.vern, 0.5, 0.3);
   const l3 = a * prog(t, T.bewohner + 1.0, 0.6);
-  label(ctx, [cA.c[0], cA.c[1] - cA.r - 30], 'A: durch 4 teilbar', {size: 28, color: SKY, alpha: l1, weight: 700});
-  label(ctx, [cB.c[0] + 120, cB.c[1] - cB.r - 2], 'B: gerade', {size: 28, color: LAV, alpha: l1, weight: 700});
-  label(ctx, [1020, 600], 'A: n gerade', {size: 28, color: SKY, alpha: l2, weight: 700});
-  label(ctx, [1020, 645], 'B: n² gerade', {size: 28, color: LAV, alpha: l2, weight: 700});
-  label(ctx, [cA.c[0] - 40, cA.c[1] - cA.r - 28], 'A: prim', {size: 28, color: SKY, alpha: l3, weight: 700});
-  label(ctx, [cB.c[0] + 90, cB.c[1] - cB.r - 4], 'B: ungerade', {size: 28, color: LAV, alpha: l3, weight: 700});
+  label(ctx, [cA.c[0], cA.c[1] - cA.r - 30], 'A: divisible by 4', {size: 28, color: SKY, alpha: l1, weight: 700});
+  label(ctx, [cB.c[0] + 120, cB.c[1] - cB.r - 2], 'B: even', {size: 28, color: LAV, alpha: l1, weight: 700});
+  label(ctx, [1020, 600], 'A: n even', {size: 28, color: SKY, alpha: l2, weight: 700});
+  label(ctx, [1020, 645], 'B: n² even', {size: 28, color: LAV, alpha: l2, weight: 700});
+  label(ctx, [cA.c[0] - 40, cA.c[1] - cA.r - 28], 'A: prime', {size: 28, color: SKY, alpha: l3, weight: 700});
+  label(ctx, [cB.c[0] + 90, cB.c[1] - cB.r - 4], 'B: odd', {size: 28, color: LAV, alpha: l3, weight: 700});
   // A ohne B: leer
   const lh = a * life(t, T.menge + 1.4, T.ablesen, 0.5, 0.4) * (1 - k3);
-  label(ctx, [cA.c[0] - 70, cA.c[1] + cA.r + 36], 'A ohne B: leer', {size: 28, color: KOR, alpha: lh, weight: 600});
+  label(ctx, [cA.c[0] - 70, cA.c[1] + cA.r + 36], 'A without B: empty', {size: 28, color: KOR, alpha: lh, weight: 600});
   // hinreichend / notwendig
   const hn = a * life(t, T.hinr + 0.4, T.liegen, 0.5, 0.4);
-  label(ctx, [A1.c[0], A1.c[1] + A1.r + 30], 'hinreichend', {size: 28, color: SKY, alpha: hn, weight: 700});
+  label(ctx, [A1.c[0], A1.c[1] + A1.r + 30], 'sufficient', {size: 28, color: SKY, alpha: hn, weight: 700});
   const nn = a * life(t, T.notw, T.liegen, 0.5, 0.4);
-  label(ctx, [B1.c[0] + 150, B1.c[1] + B1.r - 10], 'notwendig', {size: 28, color: LAV, alpha: nn, weight: 700});
+  label(ctx, [B1.c[0] + 150, B1.c[1] + B1.r - 10], 'necessary', {size: 28, color: LAV, alpha: nn, weight: 700});
   // Äquivalenz: beide Seitenfelder leer
-  label(ctx, [1020, 700], 'beide gleich', {size: 28, color: YEL, alpha: a * life(t, T.aequi - 0.6, T.vern, 0.5, 0.3), weight: 700});
+  label(ctx, [1020, 700], 'both equal', {size: 28, color: YEL, alpha: a * life(t, T.aequi - 0.6, T.vern, 0.5, 0.3), weight: 700});
   // A und nicht B
-  label(ctx, [1060, 882], 'A und nicht B', {size: 28, color: KOR, alpha: a * prog(t, T.bewohner + 1.8, 0.6), weight: 700});
+  label(ctx, [1060, 882], 'A and not B', {size: 28, color: KOR, alpha: a * prog(t, T.bewohner + 1.8, 0.6), weight: 700});
   // Umkehrung: Kreuz an der 6
   cross(ctx, [P2[6][0] + 46, P2[6][1] - 44], 26, KOR, a * life(t, T.sechsW + 0.4, T.hinr + 0.6, 0.4, 0.4));
 };
@@ -192,8 +192,8 @@ const phaseTokens = (ctx: Ctx, t: number) => {
 export const drawScene = (ctx: Ctx, t: number) => {
   const card = prog(t, T.satz, 0.6) * (1 - prog(t, T.menge, 0.6));
   const st = life(t, T.wahr, T.wuerden + 0.4, 0.5, 0.3) - life(t, T.wuerden + 0.4, T.darum + 0.6, 0.3, 0.4) + life(t, T.darum + 1.2, Infinity, 0.5);
-  sentenceCard(ctx, [1380, 210], 'Durch 4 teilbar  ⇒  gerade', {alpha: card, state: 0.8 * st, size: 34});
-  label(ctx, [1380, 270], 'Satz falsch?', {size: 28, color: KOR, alpha: card * life(t, T.wuerden + 0.5, T.darum + 0.6, 0.4, 0.4), weight: 700});
+  sentenceCard(ctx, [1380, 210], 'Divisible by 4  ⇒  even', {alpha: card, state: 0.8 * st, size: 34});
+  label(ctx, [1380, 270], 'theorem false?', {size: 28, color: KOR, alpha: card * life(t, T.wuerden + 0.5, T.darum + 0.6, 0.4, 0.4), weight: 700});
   phaseTable(ctx, t, true);
   phaseSets(ctx, t);
   phaseTokens(ctx, t);

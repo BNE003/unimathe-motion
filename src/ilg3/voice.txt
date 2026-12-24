@@ -1,11 +1,11 @@
-Mit Quantoren spricht man über viele Dinge zugleich: für alle, und es gibt. Lies sie als Spiel. Bei für alle wählt dein Gegner, bei es gibt wählst du. Gewählt wird in der Reihenfolge, in der die Quantoren dastehen.
+With quantifiers, we talk about many things at once: for all, and there exists. Read them as a game. For for all, your opponent chooses; for there exists, you choose. The choices are made in the order in which the quantifiers appear.
 
-Hier sind vier Schlösser und vier Schlüssel. Ein Punkt im Gitter heißt: Dieser Schlüssel passt in dieses Schloss. Zu jedem Schloss gibt es einen passenden Schlüssel. Der Gegner zeigt auf ein Schloss, und du suchst in seiner Spalte einen Punkt. Das gelingt immer, denn jede Spalte hat einen Punkt.
+Here are four locks and four keys. A point in the grid means: this key fits this lock. For every lock there is a key that fits. The opponent points to a lock, and you look for a point in its column. This always works, because every column has a point.
 
-Jetzt tauschen wir die Reihenfolge. Es gibt einen Schlüssel, der in alle Schlösser passt. Jetzt musst du zuerst wählen, und zwar eine ganze Zeile. Danach sucht der Gegner ein Schloss, in das dein Schlüssel nicht passt. Hier ist keine Zeile voll, also verlierst du. Dieselben Zeichen, eine andere Reihenfolge, und schon ist es ein anderer Satz.
+Now we swap the order. There is a key that fits all the locks. Now you have to choose first, namely an entire row. Then the opponent looks for a lock that your key doesn't fit. Here, no row is full, so you lose. The same symbols, a different order, and it is already a different statement.
 
-Erst ein Generalschlüssel macht die zweite Aussage wahr, also eine volle Zeile. Mit ihr hat automatisch auch jede Spalte einen Punkt. Aus es gibt, für alle, folgt also für alle, es gibt. Umgekehrt nicht.
+Only a master key makes the second statement true, in other words, a full row. With it, every column automatically has a point, too. So from there exists, for all, it follows that for all, there exists. But not the other way round.
 
-Dasselbe über den reellen Zahlen. Y größer X ist alles über der Diagonalen. Jede senkrechte Linie trifft dieses Gebiet: Zu jedem X gibt es ein größeres Y. Aber keine waagerechte Linie liegt ganz darin, denn kein Y ist größer als alle X.
+The same over the real numbers. Y greater than X is everything above the diagonal. Every vertical line hits this region: for every X there is a larger Y. But no horizontal line lies entirely inside it, because no Y is greater than every X.
 
-Und die Verneinung? Sie tauscht die Rollen. Nicht jede Spalte hat einen Punkt heißt: Es gibt eine leere Spalte. Aus für alle wird es gibt, aus es gibt wird für alle, und innen wird verneint.
+And the negation? It swaps the roles. Not every column has a point means: there is an empty column. For all becomes there exists, there exists becomes for all, and the inside is negated.

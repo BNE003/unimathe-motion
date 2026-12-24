@@ -70,7 +70,7 @@ const phasePlot = (ctx: Ctx, t: number) => {
   // Schlauch: erst Gegner (koralle), in der Widerlegung du (mint)
   const e = epsAt(t);
   drawBand(ctx, e, al * epsA(t), KOR);
-  if (epsA(t) > 0.05) label(ctx, [OX + NMAX * UX + 20, OY - e * UY - 24], `ε = ${t < T.enger + 1.0 ? '0,3' : t < T.egal + 0.6 ? '0,1' : '…'}`, {size: 28, color: KOR, alpha: al * epsA(t) * (e > 0.05 ? 1 : 0), align: 'right', weight: 700});
+  if (epsA(t) > 0.05) label(ctx, [OX + NMAX * UX + 20, OY - e * UY - 24], `ε = ${t < T.enger + 1.0 ? '0.3' : t < T.egal + 0.6 ? '0.1' : '…'}`, {size: 28, color: KOR, alpha: al * epsA(t) * (e > 0.05 ? 1 : 0), align: 'right', weight: 700});
   const eB = 0.5 * prog(t, T.wer + 0.6, 1.0);
   const bA = life(t, T.wer + 0.4, Infinity, 0.5);
   drawBand(ctx, eB, al * bA, MINT);
@@ -132,8 +132,8 @@ const phaseChips = (ctx: Ctx, t: number) => {
   for (let i = 0; i < 3; i++) {
     const who1 = i === 1 ? 'du' : 'gegner';
     const who2 = i === 1 ? 'gegner' : 'du';
-    roleChip(ctx, CH[i], who1, {alpha: a * (1 - neg), active: 0.35 + 0.65 * clamp(act(i)), size: 28, text: `${who1 === 'du' ? 'du' : 'Gegner'}: ${txt[i]}`});
-    roleChip(ctx, CH[i], who2, {alpha: a * neg, active: 0.35 + 0.65 * clamp(actB(i)), size: 28, text: `${who2 === 'du' ? 'du' : 'Gegner'}: ${txt[i]}`});
+    roleChip(ctx, CH[i], who1, {alpha: a * (1 - neg), active: 0.35 + 0.65 * clamp(act(i)), size: 28, text: `${who1 === 'du' ? 'You' : 'Opponent'}: ${txt[i]}`});
+    roleChip(ctx, CH[i], who2, {alpha: a * neg, active: 0.35 + 0.65 * clamp(actB(i)), size: 28, text: `${who2 === 'du' ? 'You' : 'Opponent'}: ${txt[i]}`});
   }
 };
 

@@ -31,81 +31,81 @@ export const VideoILG3: React.FC = () => {
       <Stage grid={false} light={[1380, 600]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>Quantoren als Spiel</Kicker>
-      <Kicker x={X} y={110} p={s2}>Für alle, es gibt</Kicker>
-      <Kicker x={X} y={110} p={s3}>Es gibt, für alle</Kicker>
-      <Kicker x={X} y={110} p={s4}>Der Generalschlüssel</Kicker>
-      <Kicker x={X} y={110} p={s5}>Über den reellen Zahlen</Kicker>
-      <Kicker x={X} y={110} p={s6}>Verneinen</Kicker>
+      <Kicker x={X} y={110} p={s1}>Quantifiers as a game</Kicker>
+      <Kicker x={X} y={110} p={s2}>For all, there exists</Kicker>
+      <Kicker x={X} y={110} p={s3}>There exists, for all</Kicker>
+      <Kicker x={X} y={110} p={s4}>The master key</Kicker>
+      <Kicker x={X} y={110} p={s5}>Over the real numbers</Kicker>
+      <Kicker x={X} y={110} p={s6}>Negating</Kicker>
 
-      <Tex tex={String.raw`\forall \quad \text{für alle}`} x={X} y={260} size={56} opacity={s1 * prog(t, T.quant + 1.2, 0.6)} />
-      <Tex tex={String.raw`\exists \quad \text{es gibt}`} x={X} y={360} size={56} opacity={s1 * prog(t, T.quant + 2.2, 0.6)} />
+      <Tex tex={String.raw`\forall \quad \text{for all}`} x={X} y={260} size={56} opacity={s1 * prog(t, T.quant + 1.2, 0.6)} />
+      <Tex tex={String.raw`\exists \quad \text{there exists}`} x={X} y={360} size={56} opacity={s1 * prog(t, T.quant + 2.2, 0.6)} />
       <Lead x={X} y={460} size={38} width={720} p={s1 * prog(t, T.gegner, 0.6)}>
-        Bei „für alle“ wählt <Marker p={prog(t, T.gegner + 0.8, 0.6)}>der Gegner</Marker>, bei „es gibt“ <Marker p={prog(t, T.gegner + 2.0, 0.6)}>wählst du.</Marker>
+        For “for all”, <Marker p={prog(t, T.gegner + 0.8, 0.6)}>your opponent</Marker>chooses; for “there exists”, <Marker p={prog(t, T.gegner + 2.0, 0.6)}>you choose.</Marker>
       </Lead>
       <Lead x={X} y={600} size={36} width={720} p={s1 * prog(t, T.reihen, 0.6)} color={TEXT.secondary}>
-        Gezogen wird in der Reihenfolge, in der die Quantoren stehen.
+        Moves are made in the order in which the quantifiers appear.
       </Lead>
 
-      <Tex tex={String.raw`\forall\, \cS{x}\ \exists\, \cL{y}\colon\ y \text{ passt in } x`} x={X} y={260} size={48} opacity={s2 * prog(t, T.zujedem, 0.6)} />
+      <Tex tex={String.raw`\forall\, \cS{x}\ \exists\, \cL{y}\colon\ y \text{ fits } x`} x={X} y={260} size={48} opacity={s2 * prog(t, T.zujedem, 0.6)} />
       <Lead x={X} y={330} size={36} width={720} p={s2 * prog(t, T.punkt, 0.6)} color={TEXT.secondary}>
-        Punkt im Gitter: Schlüssel passt in Schloss.
+        Point in the grid: the key fits the lock.
       </Lead>
       <Lead x={X} y={470} size={40} width={720} p={s2 * prog(t, T.zujedem + 0.6, 0.6)}>
-        Zu jedem Schloss ein passender Schlüssel.
+        For every lock, a key that fits.
       </Lead>
       <Lead x={X} y={620} size={40} width={720} p={s2 * prog(t, T.gelingt, 0.6)}>
-        <Marker p={prog(t, T.gelingt + 1.0, 0.6)}>Jede Spalte hat einen Punkt.</Marker>
+        <Marker p={prog(t, T.gelingt + 1.0, 0.6)}>Every column has a point.</Marker>
       </Lead>
 
-      <Tex tex={String.raw`\exists\, \cL{y}\ \forall\, \cS{x}\colon\ y \text{ passt in } x`} x={X} y={260} size={48} opacity={s3 * prog(t, T.tausch + 0.4, 0.6)} />
+      <Tex tex={String.raw`\exists\, \cL{y}\ \forall\, \cS{x}\colon\ y \text{ fits } x`} x={X} y={260} size={48} opacity={s3 * prog(t, T.tausch + 0.4, 0.6)} />
       <Lead x={X} y={330} size={36} width={720} p={s3 * prog(t, T.esgibt, 0.6)} color={TEXT.secondary}>
-        Ein Schlüssel für alle Schlösser.
+        One key for all the locks.
       </Lead>
       <Lead x={X} y={470} size={40} width={720} p={s3 * prog(t, T.zuerst, 0.6)}>
-        Du wählst zuerst: <Marker p={prog(t, T.zuerst + 1.4, 0.6)}>eine ganze Zeile.</Marker>
+        You choose first: <Marker p={prog(t, T.zuerst + 1.4, 0.6)}>an entire row.</Marker>
       </Lead>
       <Lead x={X} y={600} size={40} width={720} p={s3 * prog(t, T.keine, 0.6)} color={MATH.coral.base}>
-        Keine Zeile ist voll.
+        No row is full.
       </Lead>
       <Lead x={X} y={700} size={36} width={720} p={s3 * prog(t, T.dieselben, 0.6)} color={TEXT.secondary}>
-        Dieselben Zeichen, andere Reihenfolge, anderer Satz.
+        Same symbols, different order, different statement.
       </Lead>
 
       <Lead x={X} y={210} size={40} width={720} p={s4 * prog(t, T.general, 0.6)}>
-        Generalschlüssel: <Marker p={prog(t, T.general + 1.4, 0.6)}>eine volle Zeile.</Marker>
+        Master key: <Marker p={prog(t, T.general + 1.4, 0.6)}>a full row.</Marker>
       </Lead>
       <Lead x={X} y={340} size={36} width={720} p={s4 * prog(t, T.mitihr, 0.6)} color={TEXT.secondary}>
-        Dann hat auch jede Spalte einen Punkt.
+        Then every column has a point, too.
       </Lead>
       <Tex tex={String.raw`\cM{\exists y\, \forall x \;\Longrightarrow\; \forall x\, \exists y}`} x={X} y={520} size={48} opacity={s4 * prog(t, T.aus, 0.6)} />
       <Tex tex={String.raw`\cK{\forall x\, \exists y \;\not\Longrightarrow\; \exists y\, \forall x}`} x={X} y={620} size={48} opacity={s4 * prog(t, T.umgekehrt, 0.5)} />
 
       <Tex tex={String.raw`\forall x\ \exists y\colon\ y > x`} x={X} y={300} size={50} opacity={s5 * prog(t, T.senk, 0.6)} />
       <Lead x={X + 420} y={276} size={36} width={300} p={s5 * prog(t, T.senk + 2.4, 0.6)} color={MATH.mint.base}>
-        wahr
+        true
       </Lead>
       <Lead x={X} y={350} size={32} width={720} p={s5 * prog(t, T.senk + 1.0, 0.6)} color={TEXT.secondary}>
-        Jede senkrechte Linie trifft das Gebiet.
+        Every vertical line hits the region.
       </Lead>
       <Tex tex={String.raw`\exists y\ \forall x\colon\ y > x`} x={X} y={540} size={50} opacity={s5 * prog(t, T.waag, 0.6)} />
       <Lead x={X + 420} y={516} size={36} width={300} p={s5 * prog(t, T.waag + 2.4, 0.6)} color={MATH.coral.base}>
-        falsch
+        false
       </Lead>
       <Lead x={X} y={590} size={32} width={720} p={s5 * prog(t, T.waag + 1.0, 0.6)} color={TEXT.secondary}>
-        Keine waagerechte Linie liegt ganz darin.
+        No horizontal line lies entirely inside.
       </Lead>
 
       <Tex tex={String.raw`\neg\, \forall x\, \exists y\colon P \;\equiv\; \exists x\, \forall y\colon \neg P`} x={X} y={270} size={46} opacity={s6 * prog(t, T.tauscht, 0.6)} />
       <Lead x={X} y={330} size={38} width={720} p={s6 * prog(t, T.nichtjede, 0.6)}>
-        Nicht jede Spalte hat einen Punkt: <Marker p={prog(t, T.nichtjede + 1.6, 0.6)}>Es gibt eine leere Spalte.</Marker>
+        Not every column has a point: <Marker p={prog(t, T.nichtjede + 1.6, 0.6)}>there is an empty column.</Marker>
       </Lead>
       <Takeaway x={X} y={560} width={720} size={40} p={clamp((t - T.ausfa - 1.0) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Die Reihenfolge der Quantoren ist <Marker p={prog(t, T.ausfa + 2.4, 0.7)}>die Reihenfolge der Züge.</Marker>
+        The order of the quantifiers is <Marker p={prog(t, T.ausfa + 2.4, 0.7)}>the order of the moves.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C3} step={60} kicker="Logik · Kapitel 5" title="Wer wählt zuerst?" size={120} lead={<>Quantoren <Marker p={prog(t, T.mark, 0.7)}>als Spiel.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C3} step={60} title="Reihenfolge der Quantoren" />
+      <TitleLayer t={t} T={T} origin={C3} step={60} kicker="Logic · Chapter 5" title="Who chooses first?" size={120} lead={<>Quantifiers <Marker p={prog(t, T.mark, 0.7)}>as a game.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C3} step={60} title="The order of quantifiers" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.zeigt + 1.6} src="sfx/click.wav" vol={0.1} />

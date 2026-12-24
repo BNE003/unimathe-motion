@@ -1,0 +1,46 @@
+A statement is either true or false. A sentence like N is even, however, depends on N. That is a predicate. If we plug in the numbers from one to twelve, each one falls into one of two groups. For six numbers the statement is true, for six it is not. The first group is a set, the truth set.
+
+Let's add a second predicate: N is divisible by three. Now there are four regions. Six and twelve satisfy both statements. Two, four, eight and ten only the first, three and nine only the second, and one, five, seven and eleven neither. These four regions are exactly the four rows of the truth table: true true, true false, false true, false false.
+
+Now logic becomes colouring. Not A colours everything outside of A. A and B colours only the middle, the intersection. A or B colours everything that lies in at least one circle, the union. The middle belongs to it, too. Six is divisible by two or by three, although it is both. The mathematical or includes the case both.
+
+This picture also shows De Morgan's law. Not, A and B, colours everything except the middle. Not A or not B colours the same three regions. Same picture, so same statement.
+
+With three predicates, there are eight regions and eight rows. Every row is a corner of the cube from the last lesson. True, false, true is the corner one, zero, one. A formula simply colours some of these corners. With N statements, there are two to the N rows.
+===
+the truth set. | false false. | includes the case both. | A statement is either true | A sentence like | That is a predicate | If we plug in the numbers | For six numbers | The first group | Let's add a second | Now there are four regions | Six and twelve | Two, four, eight | three and nine | and one, five | These four regions are | true true | true false, | false true | false false | Now logic becomes | Not A colours | A and B colours | A or B colours | The middle belongs | Six is divisible by | The mathematical or | This picture also | Not, A and B | Not A or not B | Same picture | With three predicates | Every row is a corner | True, false, true | A formula simply colours | With N statements
+===
+V0=Predicate
+V1=Four regions, four rows
+V2=Logic is colouring
+V3=De Morgan
+V4=Three statements
+V5=A statement is
+V6=true or false.
+V7=\cS{A(n)}\colon\ n \text{ is even}
+V8=Depends on n: a predicate.
+V9=The
+V10=truth set.
+V11=\cL{B(n)}\colon\ n \text{ is divisible by } 3
+V12=Two predicates:
+V13=four regions.
+V14=Every region is
+V15=a row of the table.
+V16=\neg A \;\leftrightarrow\; \text{outside of } A
+V17=The or includes “both”.
+V18=Same picture,
+V19=same statement.
+V20=2 \cdot 2 \cdot 2 = \cY{8} \text{ rows}
+V21=(\mathrm{t},\, \mathrm{f},\, \mathrm{t}) \;\leftrightarrow\; \cM{(1,\, 0,\, 1)}
+V22=\cY{A \land (B \lor C)}\colon\ 3 \text{ corners}
+V23=Logic is colouring regions.
+V24=n statements, 2ⁿ rows.
+V25=Logic · Chapter 2
+V26=Four regions
+V27=The truth table
+V28=as a set picture.
+V29=Not, and, or
+s0=n is even
+s1=n divisible by 3
+s2=truth set
+s3=Numbers 1 to 12

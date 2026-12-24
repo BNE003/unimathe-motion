@@ -30,67 +30,67 @@ export const VideoILG2: React.FC = () => {
       <Stage grid={false} light={[1380, 620]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>Ein wahrer Satz</Kicker>
-      <Kicker x={X} y={110} p={s2}>Wer kann ihn brechen?</Kicker>
-      <Kicker x={X} y={110} p={s3}>Implikation im Mengenbild</Kicker>
-      <Kicker x={X} y={110} p={s4}>Alles am selben Bild</Kicker>
-      <Kicker x={X} y={110} p={s5}>Verneinung</Kicker>
+      <Kicker x={X} y={110} p={s1}>A true theorem</Kicker>
+      <Kicker x={X} y={110} p={s2}>Who can break it?</Kicker>
+      <Kicker x={X} y={110} p={s3}>Implication as a set picture</Kicker>
+      <Kicker x={X} y={110} p={s4}>Everything from one picture</Kicker>
+      <Kicker x={X} y={110} p={s5}>Negation</Kicker>
 
-      <Tex tex={String.raw`\cS{A}\colon\ n \text{ durch } 4 \text{ teilbar}`} x={X} y={250} size={46} opacity={s1 * prog(t, T.satz, 0.6)} />
-      <Tex tex={String.raw`\cL{B}\colon\ n \text{ gerade}`} x={X} y={330} size={46} opacity={s1 * prog(t, T.satz + 0.6, 0.6)} />
+      <Tex tex={String.raw`\cS{A}\colon\ n \text{ divisible by } 4`} x={X} y={250} size={46} opacity={s1 * prog(t, T.satz, 0.6)} />
+      <Tex tex={String.raw`\cL{B}\colon\ n \text{ even}`} x={X} y={330} size={46} opacity={s1 * prog(t, T.satz + 0.6, 0.6)} />
       <Tex tex={String.raw`A \Rightarrow B`} x={X} y={450} size={60} opacity={s1 * prog(t, T.wahr, 0.6)} />
       <Lead x={X} y={500} size={36} width={720} p={s1 * prog(t, T.wahr + 0.6, 0.6)} color={TEXT.secondary}>
-        Wahr für jede ganze Zahl.
+        True for every integer.
       </Lead>
       <Lead x={X} y={640} size={38} width={720} p={s1 * prog(t, T.leer, 0.6)}>
-        Die Zeile <Marker p={prog(t, T.leer + 0.6, 0.6)}>w f bleibt leer.</Marker>
+        The row <Marker p={prog(t, T.leer + 0.6, 0.6)}>t f stays empty.</Marker>
       </Lead>
 
       <Lead x={X} y={210} size={40} width={720} p={s2 * prog(t, T.einzige, 0.6)}>
-        Nur die Zeile <Marker p={prog(t, T.einzige + 1.0, 0.6)}>A wahr, B falsch</Marker> könnte den Satz brechen.
+        Only the row <Marker p={prog(t, T.einzige + 1.0, 0.6)}>A true, B false</Marker> could break the theorem.
       </Lead>
       <Lead x={X} y={380} size={36} width={720} p={s2 * prog(t, T.verspricht, 0.6)} color={TEXT.secondary}>
-        Über Zahlen außerhalb von A verspricht der Satz nichts.
+        About numbers outside of A, the theorem promises nothing.
       </Lead>
       <Lead x={X} y={510} size={38} width={720} p={s2 * prog(t, T.wuerden, 0.6)} color={MATH.coral.base}>
-        Wäre 6 ein Fall von „falsch“, wäre der wahre Satz falsch.
+        If 6 counted as “false”, the true theorem would be false.
       </Lead>
-      <Tex tex={String.raw`A \Rightarrow B \text{ ist falsch nur bei } \cS{A}\ \text{wahr},\ \cL{B}\ \text{falsch}`} x={X} y={720} size={36} opacity={s2 * prog(t, T.darum + 1.2, 0.6)} />
+      <Tex tex={String.raw`A \Rightarrow B \text{ is false only for } \cS{A}\ \text{true},\ \cL{B}\ \text{false}`} x={X} y={720} size={36} opacity={s2 * prog(t, T.darum + 1.2, 0.6)} />
 
       <Lead x={X} y={210} size={40} width={720} p={s3 * prog(t, T.menge, 0.6)}>
-        Das Feld <Marker p={prog(t, T.menge + 1.4, 0.6)}>A ohne B</Marker> ist leer.
+        The region <Marker p={prog(t, T.menge + 1.4, 0.6)}>A without B</Marker> is empty.
       </Lead>
       <Tex tex={String.raw`A \Rightarrow B \quad\leftrightarrow\quad \cS{A} \subseteq \cL{B}`} x={X} y={420} size={54} opacity={s3 * prog(t, T.teil, 0.6)} />
       <Lead x={X} y={470} size={34} width={720} p={s3 * prog(t, T.teil + 0.8, 0.6)} color={TEXT.secondary}>
-        für die Wahrheitsmengen
+        for the truth sets
       </Lead>
 
       <Tex tex={String.raw`\cM{\neg B \Rightarrow \neg A}`} x={X} y={250} size={50} opacity={s4 * prog(t, T.kontra, 0.6)} />
       <Lead x={X + 290} y={226} size={32} width={430} p={s4 * prog(t, T.kontra + 0.6, 0.6)} color={TEXT.secondary}>
-        Kontraposition: gleichwertig
+        Contrapositive: equivalent
       </Lead>
       <Tex tex={String.raw`\cK{B \not\Rightarrow A}`} x={X} y={350} size={50} opacity={s4 * prog(t, T.sechsW, 0.6)} />
       <Lead x={X + 290} y={326} size={32} width={430} p={s4 * prog(t, T.sechsW + 0.6, 0.6)} color={TEXT.secondary}>
-        Umkehrung: 6 widerlegt sie
+        Converse: 6 disproves it
       </Lead>
       <Lead x={X} y={430} size={36} width={720} p={s4 * prog(t, T.hinr, 0.6)}>
-        <Marker p={prog(t, T.hinr + 1.2, 0.6)}>A ist hinreichend</Marker> für B, <Marker p={prog(t, T.notw + 0.6, 0.6)}>B ist notwendig</Marker> für A.
+        <Marker p={prog(t, T.hinr + 1.2, 0.6)}>A is sufficient</Marker> for B, <Marker p={prog(t, T.notw + 0.6, 0.6)}>B is necessary</Marker> for A.
       </Lead>
-      <Tex tex={String.raw`A \Leftrightarrow B\colon\ \text{beide Richtungen}`} x={X} y={640} size={44} opacity={s4 * prog(t, T.liegen + 0.6, 0.6)} />
+      <Tex tex={String.raw`A \Leftrightarrow B\colon\ \text{both directions}`} x={X} y={640} size={44} opacity={s4 * prog(t, T.liegen + 0.6, 0.6)} />
       <Lead x={X} y={690} size={34} width={720} p={s4 * prog(t, T.aequi, 0.6)} color={TEXT.secondary}>
-        Beide Kreise decken sich.
+        The two circles coincide.
       </Lead>
 
       <Tex tex={String.raw`\neg(A \Rightarrow B) \;\equiv\; \cK{A \land \neg B}`} x={X} y={250} size={52} opacity={s5 * prog(t, T.bewohner, 0.6)} />
       <Lead x={X} y={310} size={36} width={720} p={s5 * prog(t, T.bewohner + 1.8, 0.6)} color={TEXT.secondary}>
-        „prim ⇒ ungerade“ ist falsch: Die 2 wohnt im Feld A ohne B.
+        “prime ⇒ odd” is false: 2 lives in the region A without B.
       </Lead>
       <Takeaway x={X} y={540} width={720} size={40} p={clamp((t - T.keine) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Implikation heißt: <Marker p={prog(t, T.keine + 1.6, 0.7)}>Das Feld A ohne B ist leer.</Marker>
+        Implication means: <Marker p={prog(t, T.keine + 1.6, 0.7)}>the region A without B is empty.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C2} step={60} kicker="Logik · Kapitel 3" title="Wer bricht das Versprechen?" size={104} lead={<>Warum die Tafel der Implikation <Marker p={prog(t, T.mark, 0.7)}>so sein muss.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C2} step={60} title="Implikation und Äquivalenz" />
+      <TitleLayer t={t} T={T} origin={C2} step={60} kicker="Logic · Chapter 3" title="Who breaks the promise?" size={104} lead={<>Why the table for implication <Marker p={prog(t, T.mark, 0.7)}>must look like this.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C2} step={60} title="Implication and equivalence" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.leer} src="sfx/tick.wav" vol={0.1} />

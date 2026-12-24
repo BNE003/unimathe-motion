@@ -1,0 +1,35 @@
+Calculus exam problem, worth eight points.
+With this integral, halfway through the calculation, you'll think you made a mistake.
+But you're actually on exactly the right track.
+We're looking for an antiderivative of E to the two X times cosine X.
+Under the integral, there's a product, and that's exactly what integration by parts is for.
+Here's the formula.
+The integral of U times V prime equals U times V, minus the integral of U prime times V.
+E to the two X stays almost the same when you differentiate it.
+So we choose U equals E to the two X, and V prime equals cosine X.
+Then U prime is two E to the two X, and V is sine X.
+Let's plug that in.
+E to the two X times sine X, minus two times the integral of E to the two X times sine X.
+And this is where many people get stuck.
+The new integral isn't any simpler.
+Did you do something wrong?
+No.
+We just integrate by parts one more time.
+Once again, U is E to the two X.
+V prime is now sine X, so V is negative cosine X.
+That gives us negative E to the two X times cosine X.
+Minus times minus is plus, so plus two times the integral of E to the two X times cosine X.
+Wait a second.
+Take a close look at this integral.
+That's exactly the integral we started with!
+We'll call both of them I.
+We plug everything into the first line, and distribute the minus two over the parentheses.
+Now we have I on both sides.
+That's not a dead end, it's an equation.
+Adding four I to both sides gives us five I on the left.
+We divide by five, factor out E to the two X, and add the constant C.
+The result.
+F of X equals E to the two X over five, times the quantity two cosine X plus sine X, plus C.
+To check, we differentiate F.
+The sine terms cancel out, and what's left is exactly E to the two X times cosine X.
+If you want to practice problems like this, UniMath has full practice exams, practice problems, and animated explainer videos.

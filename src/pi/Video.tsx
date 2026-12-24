@@ -55,7 +55,7 @@ const TaskCard: React.FC = () => {
         transform: `translateY(${(1 - appear) * 24}px) scale(${0.97 + 0.03 * appear})`,
       }}
     >
-      <div style={{position: 'absolute', left: 34, top: 24, fontFamily: F.mono, fontWeight: 600, fontSize: 24, letterSpacing: '.1em', color: C.eig}}>MATHE 1 · KLAUSUR</div>
+      <div style={{position: 'absolute', left: 34, top: 24, fontFamily: F.mono, fontWeight: 600, fontSize: 24, letterSpacing: '.1em', color: C.eig}}>CALCULUS EXAM</div>
       <div
         style={{
           position: 'absolute',
@@ -75,12 +75,12 @@ const TaskCard: React.FC = () => {
           opacity: show(t, 1.2, 0.4),
         }}
       >
-        8 PUNKTE
+        8 POINTS
       </div>
       {big > 0.01 ? (
         <>
           <div style={{position: 'absolute', left: 34, right: 34, top: 88, fontFamily: F.body, fontWeight: 500, fontSize: 38, lineHeight: 1.3, color: C.txt, opacity: big * show(t, 0.15, 0.4)}}>
-            Bestimme mithilfe partieller Integration eine Stammfunktion von
+            Use integration by parts to find an antiderivative of
           </div>
           <div style={{position: 'absolute', left: 0, right: 0, top: 300, display: 'flex', justifyContent: 'center', transform: 'translateY(-50%)', opacity: big * show(t, 0.3, 0.45)}}>
             <Tex tex={TASK} size={68} style={{color: C.txt}} />
@@ -89,7 +89,7 @@ const TaskCard: React.FC = () => {
       ) : null}
       {small > 0.01 ? (
         <div style={{position: 'absolute', left: 34, right: 34, top: 66, display: 'flex', alignItems: 'center', gap: 18, opacity: small, whiteSpace: 'nowrap'}}>
-          <span style={{fontFamily: F.body, fontWeight: 500, fontSize: 32, color: C.txt2}}>Stammfunktion von</span>
+          <span style={{fontFamily: F.body, fontWeight: 500, fontSize: 32, color: C.txt2}}>Antiderivative of</span>
           <Tex tex={TASK} size={42} style={{color: C.txt}} />
         </div>
       ) : null}
@@ -103,10 +103,10 @@ const CHIP_Y = 500;
 const CHIP_H = 58;
 type ChipState = 'idle' | 'active' | 'ok';
 const STEPS: {label: string; on: number; ok: number}[] = [
-  {label: 'Formel', on: T.formel, ok: T.eing},
-  {label: '1. Runde', on: T.eing, ok: T.runde2},
-  {label: '2. Runde', on: T.runde2, ok: T.angef},
-  {label: 'auflösen', on: T.einsetzen, ok: T.res + 0.3},
+  {label: 'Formula', on: T.formel, ok: T.eing},
+  {label: 'Round 1', on: T.eing, ok: T.runde2},
+  {label: 'Round 2', on: T.runde2, ok: T.angef},
+  {label: 'Solve', on: T.einsetzen, ok: T.res + 0.3},
 ];
 const CW = 204;
 const CG = 8;
@@ -571,21 +571,21 @@ const Notes: React.FC = () => {
   return (
     <>
       <Text y={NY - 30} from={T.produkt} to={T.fL - 0.3} color={C.txt}>
-        Produkt zweier Funktionen
+        Product of two functions
       </Text>
       <Text y={NY + 40} from={T.partiell - 0.1} to={T.fL - 0.3} color={C.eig} size={36}>
-        → partielle Integration
+        → integration by parts
       </Text>
       <Reveal y={NY} size={46} from={T.ableit - 0.1} to={T.uS - 0.2} parts={[[`\\big(${am('e^{2x}')}\\big)' = ${am('2e^{2x}')}`, T.ableit - 0.1]]} />
       <Text y={NY + 76} from={T.ableit + 0.6} to={T.uS - 0.2} color={C.txt2} size={30}>
-        fast gleich – nur Faktor 2
+        almost the same – just a factor of 2
       </Text>
       <WhatQ t={t} />
       <ILabels t={t} />
       <Arc t={t} />
       <Strikes t={t} />
       <Text y={NY + 10} from={T.gleichung - 0.1} to={T.plus4 - 0.2} color={C.txt}>
-        keine Sackgasse – eine Gleichung für <span style={{color: CO}}>I</span>
+        not a dead end – an equation for <span style={{color: CO}}>I</span>
       </Text>
     </>
   );
@@ -756,9 +756,9 @@ const Centered: React.FC<{y: number; at: number; size: number; color?: string; w
 };
 
 const FEATURES: [string, number][] = [
-  ['Probeklausuren', T.probekl],
-  ['Übungsaufgaben', T.uebung],
-  ['Erklärvideos', T.videos],
+  ['Practice exams', T.probekl],
+  ['Practice problems', T.uebung],
+  ['Explainer videos', T.videos],
 ];
 const Outro: React.FC = () => {
   const t = useSec();
@@ -766,10 +766,10 @@ const Outro: React.FC = () => {
   return (
     <AbsoluteFill>
       <Centered y={400} at={T.cta + 0.1} size={46} weight={700} color={C.txt2}>
-        Für deine nächste Matheklausur
+        For your next math exam
       </Centered>
       <Centered y={826} at={T.unimathe - 0.3} size={104}>
-        UniMathe
+        UniMath
       </Centered>
       <div style={{position: 'absolute', left: 0, right: 0, top: 970, display: 'flex', justifyContent: 'center', gap: 10}}>
         {FEATURES.map(([label, a0]) => {
@@ -784,7 +784,7 @@ const Outro: React.FC = () => {
         })}
       </div>
       <Centered y={1090} at={T.videos + 0.9} size={44} weight={700} color={C.txt}>
-        Für <span style={{color: C.blue}}>iOS</span> &amp; <span style={{color: OK}}>Android</span>
+        For <span style={{color: C.blue}}>iOS</span> &amp; <span style={{color: OK}}>Android</span>
       </Centered>
     </AbsoluteFill>
   );
@@ -803,7 +803,7 @@ const Subtitles: React.FC = () => {
   const o = clamp((t - c.from) / 0.12) * clamp((c.to - t) / 0.12);
   return (
     <div style={{position: 'absolute', left: 0, right: 0, top: 1446, display: 'flex', justifyContent: 'center', opacity: o}}>
-      <div style={{maxWidth: 820, padding: '8px 18px', borderRadius: 12, background: 'rgba(7,8,26,.62)', fontFamily: F.body, fontWeight: 500, fontSize: 30, lineHeight: 1.3, color: 'rgba(243,244,251,.88)', textAlign: 'center'}}>{c.text}</div>
+      <div style={{maxWidth: 820, padding: '8px 18px', borderRadius: 12, background: 'rgba(7,8,26,.62)', fontFamily: F.body, fontWeight: 500, fontSize: 30, lineHeight: 1.3, color: 'rgba(243,244,251,.88)', textAlign: 'center', textWrap: 'balance'}}>{c.text}</div>
     </div>
   );
 };

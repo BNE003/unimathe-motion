@@ -1,0 +1,31 @@
+A map is called linear if two things hold. Adding first and then mapping gives the same as mapping first and then adding. And you may stretch before or after the map. How can you tell this by looking at a map?
+
+Let's take the map F that sends X, Y to two X plus Y and Y. And two arrows: U equals one, zero and V equals zero, two. They span a parallelogram, and its diagonal is U plus V. After the map, F of U and F of V again span a parallelogram. Its diagonal is exactly F of U plus V. Both ways end at the same point, four, two.
+
+The same happens in the whole grid. Every grid point is a sum of multiples of E one and E two. That's why the grid lines land on straight, parallel lines again, with equal spacing. And the origin stays where it is, because F of zero is zero.
+
+Now a shift by one to the right. The lines stay straight, but the origin moves away. F of zero is not zero, so the shift is not linear.
+
+And what about this map? It keeps every point in its column and lifts it by half of X squared. The origin stays fixed, but the horizontal lines become curved. If we stretch U to double its length before the map, we land at two, two. If we stretch afterwards, we land at two, one. So F of zero equals zero is not enough.
+
+In the picture, linear means: the grid stays straight, parallel and evenly spaced, and the origin stays fixed. Then, if you know where E one and E two go, you know where the whole grid goes.
+===
+at the same point, four, two. | so the shift is not linear. | equals zero is not enough. | A map is called linear | Adding first and then | And you may stretch | How can you tell | Let's take the map F | And two arrows | They span a parallelogram | After the map, F of U | Its diagonal is exactly | Both ways end | The same happens in | Every grid point is | That's why the grid lines | And the origin stays | Now a shift by one | The lines stay straight | F of zero is not zero | And what about this map? | It keeps every point | The origin stays fixed | If we stretch U | If we stretch afterwards | So F of zero equals zero | In the picture, linear | Then, if you know
+===
+V0=Two conditions
+V1=A linear map
+V2=A shift
+V3=A bend
+V4=Grid lines stay
+V5=straight, parallel and evenly spaced.
+V6=The origin moves: not linear.
+V7=f(0) = 0 is not enough: lines become curved.
+V8=Linear means: the grid stays
+V9=straight, parallel and evenly spaced
+V10=, and the origin stays fixed.
+V11=Linear Maps · Chapter 1
+V12=Straight stays straight
+V13=How to recognise
+V14=linear maps
+V15=.
+V16=Proving linearity

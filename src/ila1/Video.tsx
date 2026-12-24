@@ -56,10 +56,10 @@ export const VideoILA1: React.FC = () => {
       {tex(String.raw`\cM{(2,\,2)}`, h([2, 0]), life(t, T.vorher + 1.0, T.bild + 0.6, 0.5, 0.5), 36, 64, 0)}
       {tex(String.raw`\cS{(2,\,1)}`, sc(h(U), 2), life(t, T.danach + 1.2, T.bild + 0.6, 0.5, 0.5), 36, 64, 10)}
 
-      <Kicker x={X} y={110} p={s1}>Zwei Bedingungen</Kicker>
-      <Kicker x={X} y={110} p={s23}>Eine lineare Abbildung</Kicker>
-      <Kicker x={X} y={110} p={s4}>Eine Verschiebung</Kicker>
-      <Kicker x={X} y={110} p={s5}>Eine Biegung</Kicker>
+      <Kicker x={X} y={110} p={s1}>Two conditions</Kicker>
+      <Kicker x={X} y={110} p={s23}>A linear map</Kicker>
+      <Kicker x={X} y={110} p={s4}>A shift</Kicker>
+      <Kicker x={X} y={110} p={s5}>A bend</Kicker>
 
       <Tex tex={F.add} x={X} y={260} size={56} opacity={s1 * prog(t, T.add, 0.6)} />
       <Tex tex={F.hom} x={X} y={360} size={56} opacity={s1 * prog(t, T.strecken, 0.6)} />
@@ -68,27 +68,27 @@ export const VideoILA1: React.FC = () => {
       <Tex tex={F.w1} x={X} y={450} size={44} opacity={s23 * prog(t, T.beide, 0.6) * (1 - prog(t, T.gitter, 0.5))} />
       <Tex tex={F.w2} x={X} y={530} size={42} opacity={s23 * prog(t, T.beide + 0.8, 0.6) * (1 - prog(t, T.gitter, 0.5))} />
       <Lead x={X} y={360} size={40} width={800} p={s23 * prog(t, T.linien, 0.6)}>
-        Gitterlinien bleiben <Marker p={prog(t, T.linien + 0.8, 0.7)}>gerade, parallel und gleichmäßig.</Marker>
+        Grid lines stay <Marker p={prog(t, T.linien + 0.8, 0.7)}>straight, parallel and evenly spaced.</Marker>
       </Lead>
       <Tex tex={F.f0} x={X} y={520} size={54} opacity={s23 * prog(t, T.ursprung, 0.6)} />
       <Tex tex={F.g} x={X} y={250} size={54} opacity={s4 * prog(t, T.shift, 0.6)} />
       <Tex tex={F.g0} x={X} y={350} size={54} opacity={s4 * prog(t, T.nichtLin, 0.6)} />
       <Lead x={X} y={430} size={38} width={800} p={s4 * prog(t, T.nichtLin + 0.8, 0.6)} color={TEXT.secondary}>
-        Der Ursprung wandert: nicht linear.
+        The origin moves: not linear.
       </Lead>
       <Tex tex={F.h} x={X} y={250} size={54} opacity={s5 * prog(t, T.spalte, 0.6)} />
       <Tex tex={F.h0} x={X} y={350} size={54} opacity={s5 * prog(t, T.krumm, 0.6)} />
       <Tex tex={F.h2} x={X} y={450} size={50} opacity={s5 * prog(t, T.danach + 0.8, 0.6)} />
       <Lead x={X} y={530} size={38} width={800} p={s5 * prog(t, T.reicht, 0.6)} color={TEXT.secondary}>
-        f(0) = 0 reicht nicht: Linien werden krumm.
+        f(0) = 0 is not enough: lines become curved.
       </Lead>
 
       <Takeaway x={X} y={260} width={820} size={44} p={clamp((t - T.bild) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Linear heißt: Das Gitter bleibt <Marker p={prog(t, T.bild + 1.6, 0.7)}>gerade, parallel und gleichmäßig</Marker>, und der Ursprung bleibt fest.
+        Linear means: the grid stays <Marker p={prog(t, T.bild + 1.6, 0.7)}>straight, parallel and evenly spaced</Marker>, and the origin stays fixed.
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={[W1.ox, W1.oy]} step={W1.u} kicker="Lineare Abbildungen · Kapitel 1" title="Gerade bleibt gerade" lead={<>Woran man <Marker p={prog(t, T.mark, 0.7)}>lineare Abbildungen</Marker> erkennt.</>} />
-      <OutroLayer t={t} at={OUTRO} origin={[W1.ox, W1.oy]} step={W1.u} title="Linearität nachweisen" />
+      <TitleLayer t={t} T={T} origin={[W1.ox, W1.oy]} step={W1.u} kicker="Linear Maps · Chapter 1" title="Straight stays straight" lead={<>How to recognise <Marker p={prog(t, T.mark, 0.7)}>linear maps</Marker>.</>} />
+      <OutroLayer t={t} at={OUTRO} origin={[W1.ox, W1.oy]} step={W1.u} title="Proving linearity" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.beide + 1.3} src="sfx/accent_small.wav" vol={0.1} />

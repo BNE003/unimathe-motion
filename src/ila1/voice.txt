@@ -1,11 +1,11 @@
-Eine Abbildung heißt linear, wenn zwei Dinge gelten. Erst addieren und dann abbilden ergibt dasselbe wie erst abbilden und dann addieren. Und Strecken darf man vor oder nach der Abbildung. Wie sieht man einer Abbildung das an?
+A map is called linear if two things hold. Adding first and then mapping gives the same as mapping first and then adding. And you may stretch before or after the map. How can you tell this by looking at a map?
 
-Nehmen wir die Abbildung Eff, die X, Y auf zwei X plus Y und Y schickt. Dazu zwei Pfeile: U gleich eins, null und V gleich null, zwei. Sie spannen ein Parallelogramm auf, und seine Diagonale ist U plus V. Nach der Abbildung spannen Eff von U und Eff von V wieder ein Parallelogramm auf. Seine Diagonale ist genau Eff von U plus V. Beide Wege enden im selben Punkt, vier, zwei.
+Let's take the map F that sends X, Y to two X plus Y and Y. And two arrows: U equals one, zero and V equals zero, two. They span a parallelogram, and its diagonal is U plus V. After the map, F of U and F of V again span a parallelogram. Its diagonal is exactly F of U plus V. Both ways end at the same point, four, two.
 
-Dasselbe passiert im ganzen Gitter. Jeder Gitterpunkt ist eine Summe von Vielfachen von E eins und E zwei. Darum landen die Gitterlinien wieder auf geraden, parallelen Linien mit gleichen Abständen. Und der Ursprung bleibt, wo er ist, denn Eff von null ist null.
+The same happens in the whole grid. Every grid point is a sum of multiples of E one and E two. That's why the grid lines land on straight, parallel lines again, with equal spacing. And the origin stays where it is, because F of zero is zero.
 
-Jetzt eine Verschiebung um eins nach rechts. Die Linien bleiben gerade, aber der Ursprung wandert weg. Eff von null ist nicht null, also ist die Verschiebung nicht linear.
+Now a shift by one to the right. The lines stay straight, but the origin moves away. F of zero is not zero, so the shift is not linear.
 
-Und diese Abbildung? Sie lässt jeden Punkt in seiner Spalte und hebt ihn um die Hälfte von X Quadrat an. Der Ursprung bleibt fest, aber die waagerechten Linien werden krumm. Strecken wir U vorher auf das Doppelte, landen wir bei zwei, zwei. Strecken wir erst danach, landen wir bei zwei, eins. Eff von null gleich null reicht also nicht.
+And what about this map? It keeps every point in its column and lifts it by half of X squared. The origin stays fixed, but the horizontal lines become curved. If we stretch U to double its length before the map, we land at two, two. If we stretch afterwards, we land at two, one. So F of zero equals zero is not enough.
 
-Linear heißt im Bild: Das Gitter bleibt gerade, parallel und gleichmäßig, und der Ursprung bleibt fest. Wer weiß, wohin E eins und E zwei gehen, weiß dann, wohin das ganze Gitter geht.
+In the picture, linear means: the grid stays straight, parallel and evenly spaced, and the origin stays fixed. Then, if you know where E one and E two go, you know where the whole grid goes.

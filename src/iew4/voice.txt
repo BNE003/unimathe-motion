@@ -1,13 +1,13 @@
-Was ist A hoch zehn mal eins, null? Zehnmal multiplizieren müssen wir nicht. Die Eigenvektoren nehmen uns die Arbeit ab.
+What is A to the ten times one, zero? We don't have to multiply ten times. The eigenvectors do the work for us.
 
-Zuerst übersetzen wir. Wir zerlegen den Pfeil eins, null in zwei Anteile entlang der Eigenrichtungen: ein halb mal eins, eins und minus ein halb mal minus eins, eins.
+First, we translate. We split the arrow one, zero into two parts along the eigendirections: one half times one, one and minus one half times minus one, one.
 
-Jetzt wirkt A, und zwar auf jeden Anteil getrennt. Der Anteil auf eins, eins wird verdreifacht, der andere bleibt, wie er ist. Zusammengesetzt ergibt das zwei, eins, genau die erste Spalte von A.
+Now A acts, on each part separately. The part along one, one is tripled, the other stays as it is. Put together, this gives two, one, exactly the first column of A.
 
-Und noch einmal, und noch einmal. Der erste Anteil wird jedes Mal verdreifacht, der zweite bleibt gleich. Nach drei Schritten sind wir bei vierzehn, dreizehn. Der Pfeil dreht sich immer weiter zur Richtung eins, eins, denn der größte Eigenwert setzt sich durch.
+And once more, and once more. The first part is tripled every time, the second stays the same. After three steps, we are at fourteen, thirteen. The arrow keeps turning towards the direction one, one, because the largest eigenvalue wins out.
 
-In Matrizen geschrieben: P hoch minus eins übersetzt in Eigenkoordinaten. D streckt, und wer k-mal streckt, nimmt einfach drei hoch k und eins hoch k. P übersetzt zurück. A hoch k ist also P mal D hoch k mal P hoch minus eins.
+Written with matrices: P to the minus one translates into eigencoordinates. D stretches, and to stretch K times, you simply take three to the K and one to the K. P translates back. So A to the K is P times D to the K times P to the minus one.
 
-Für k gleich zehn steht das Ergebnis da: zwei Zahlen knapp unter dreißigtausend, die sich nur um eins unterscheiden. Ohne eine einzige Matrixmultiplikation.
+For K equal to ten, there is the result: two numbers just under thirty thousand that differ by only one. Without a single matrix multiplication.
 
-Diagonalisieren heißt also: die Richtungen finden, in denen eine Matrix nur streckt. Dort wird jede Potenz zu einfacher Zahlenrechnung.
+So diagonalising means: finding the directions in which a matrix only stretches. There, every power becomes simple arithmetic with numbers.

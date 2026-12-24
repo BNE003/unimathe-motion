@@ -1,7 +1,7 @@
-Eine Matrix schickt jeden Pfeil der Ebene an einen neuen Ort. Fast alle kippen dabei aus ihrer Richtung. Fast alle, aber nicht alle. Pfeile auf zwei besonderen Geraden bleiben auf ihrer Geraden. Sie werden nur länger, kürzer oder umgeklappt.
+A matrix sends every arrow of the plane to a new place. Almost all of them tilt out of their direction. Almost all, but not all. Arrows on two special lines stay on their line. They only become longer, shorter or flipped.
 
-Diese Richtungen heißen Eigenvektoren, die Streckfaktoren Eigenwerte. Wer sie kennt, versteht die ganze Matrix.
+These directions are called eigenvectors, the stretch factors eigenvalues. If you know them, you understand the whole matrix.
 
-In dieser Lektion suchst du sie erst mit dem Auge, dann mit einer Rechnung, die genau dort zusammenklappt, wo sie liegen. Du siehst, warum ein doppelter Eigenwert manchmal eine ganze Ebene liefert und manchmal nur eine Gerade. Und wie man damit die zehnte Potenz einer Matrix ausrechnet, ohne zu multiplizieren.
+In this lesson, you'll search for them first by eye, then with a calculation that collapses exactly where they are. You'll see why a double eigenvalue sometimes gives a whole plane and sometimes only a line. And how to use this to calculate the tenth power of a matrix without multiplying.
 
-Gehen wir auf die Suche.
+Let's start the search.

@@ -40,51 +40,51 @@ export const VideoIEW4: React.FC = () => {
       {tex(String.raw`\cS{\lambda = 3}`, [0, 0], on * prog(t, T.eigen + 0.6, 0.6), 36, 300, -190, 0)}
       {tex(String.raw`\cM{\lambda = 1}`, [0, 0], on * prog(t, T.eigen + 0.9, 0.6), 36, -330, -250, 0)}
 
-      <Kicker x={X} y={110} p={s1}>1. Übersetzen</Kicker>
-      <Kicker x={X} y={110} p={s2}>2. Strecken, 3. zurück</Kicker>
-      <Kicker x={X} y={110} p={s3}>Immer wieder</Kicker>
-      <Kicker x={X} y={110} p={s4}>In Matrizen</Kicker>
+      <Kicker x={X} y={110} p={s1}>1. Translate</Kicker>
+      <Kicker x={X} y={110} p={s2}>2. Stretch, 3. back</Kicker>
+      <Kicker x={X} y={110} p={s3}>Again and again</Kicker>
+      <Kicker x={X} y={110} p={s4}>With matrices</Kicker>
       <Kicker x={X} y={110} p={s5}>k = 10</Kicker>
 
       <Tex tex={String.raw`A^{10}\begin{pmatrix} 1 \\ 0 \end{pmatrix} = \;?`} x={X} y={250} size={60} opacity={s1 * prog(t, T.frage, 0.6)} />
       <Lead x={X} y={380} size={38} width={700} p={s1 * prog(t, T.eigen, 0.6)} color={TEXT.secondary}>
-        Die Eigenrichtungen kennen wir schon.
+        We already know the eigendirections.
       </Lead>
       <Tex tex={String.raw`\begin{pmatrix} 1 \\ 0 \end{pmatrix} = \cS{\tfrac12\begin{pmatrix} 1 \\ 1 \end{pmatrix}} \;\cM{-\;\tfrac12\begin{pmatrix} -1 \\ 1 \end{pmatrix}}`} x={X} y={530} size={48} opacity={s1 * prog(t, T.halb1, 0.6)} />
-      <Tex tex={String.raw`\text{Eigenkoordinaten: } \big(\cS{\tfrac12},\ \cM{-\tfrac12}\big)`} x={X} y={680} size={42} opacity={s1 * prog(t, T.halb2 + 1.4, 0.6)} />
+      <Tex tex={String.raw`\text{Eigencoordinates: } \big(\cS{\tfrac12},\ \cM{-\tfrac12}\big)`} x={X} y={680} size={42} opacity={s1 * prog(t, T.halb2 + 1.4, 0.6)} />
 
       <Tex tex={String.raw`\cS{\tfrac12\begin{pmatrix} 1 \\ 1 \end{pmatrix}} \;\xrightarrow{\ \cdot 3\ }\; \cS{\tfrac32\begin{pmatrix} 1 \\ 1 \end{pmatrix}}`} x={X} y={270} size={46} opacity={s2 * prog(t, T.dreifach, 0.6)} />
       <Tex tex={String.raw`\cM{-\tfrac12\begin{pmatrix} -1 \\ 1 \end{pmatrix}} \;\xrightarrow{\ \cdot 1\ }\; \cM{-\tfrac12\begin{pmatrix} -1 \\ 1 \end{pmatrix}}`} x={X} y={420} size={46} opacity={s2 * prog(t, T.dreifach + 2.0, 0.6)} />
       <Tex tex={String.raw`A\begin{pmatrix} 1 \\ 0 \end{pmatrix} = \cY{\begin{pmatrix} 2 \\ 1 \end{pmatrix}}`} x={X} y={580} size={50} opacity={s2 * prog(t, T.zusammen, 0.6)} />
       <Lead x={X} y={690} size={38} width={700} p={s2 * prog(t, T.spalte, 0.6)} color={TEXT.secondary}>
-        Genau die erste Spalte von A.
+        Exactly the first column of A.
       </Lead>
 
       <Tex
-        tex={String.raw`\begin{array}{c|c|c} k & \text{Eigenkoordinaten} & A^k \begin{pmatrix} 1 \\ 0 \end{pmatrix} \\[4pt] \hline 1 & (\cS{\tfrac32},\ \cM{-\tfrac12}) & (2,\,1) \\[2pt] 2 & (\cS{\tfrac92},\ \cM{-\tfrac12}) & (5,\,4) \\[2pt] 3 & (\cS{\tfrac{27}{2}},\ \cM{-\tfrac12}) & (14,\,13) \end{array}`}
+        tex={String.raw`\begin{array}{c|c|c} k & \text{eigencoordinates} & A^k \begin{pmatrix} 1 \\ 0 \end{pmatrix} \\[4pt] \hline 1 & (\cS{\tfrac32},\ \cM{-\tfrac12}) & (2,\,1) \\[2pt] 2 & (\cS{\tfrac92},\ \cM{-\tfrac12}) & (5,\,4) \\[2pt] 3 & (\cS{\tfrac{27}{2}},\ \cM{-\tfrac12}) & (14,\,13) \end{array}`}
         x={X}
         y={330}
         size={40}
         opacity={s3 * prog(t, T.noch + 0.4, 0.6)}
       />
       <Lead x={X} y={560} size={40} width={720} p={s3 * prog(t, T.dreht, 0.6)}>
-        Der Pfeil dreht zur Richtung (1, 1): <Marker p={prog(t, T.groesst, 0.7)}>der größte Eigenwert setzt sich durch.</Marker>
+        The arrow turns towards (1, 1): <Marker p={prog(t, T.groesst, 0.7)}>the largest eigenvalue wins out.</Marker>
       </Lead>
 
-      <Tex tex={String.raw`A^k = \underbrace{P}_{\text{zurück}}\ \underbrace{D^k}_{\text{strecken}}\ \underbrace{P^{-1}}_{\text{übersetzen}}`} x={X} y={300} size={56} opacity={s4 * prog(t, T.pinv, 0.6)} />
+      <Tex tex={String.raw`A^k = \underbrace{P}_{\text{back}}\ \underbrace{D^k}_{\text{stretch}}\ \underbrace{P^{-1}}_{\text{translate}}`} x={X} y={300} size={56} opacity={s4 * prog(t, T.pinv, 0.6)} />
       <Tex tex={String.raw`D^k = \begin{pmatrix} \cS{3^k} & 0 \\ 0 & \cM{1^k} \end{pmatrix}`} x={X} y={520} size={48} opacity={s4 * prog(t, T.dstreckt + 1.0, 0.6)} />
       <Tex tex={String.raw`P = \begin{pmatrix} \cS{1} & \cM{-1} \\ \cS{1} & \cM{1} \end{pmatrix}`} x={X} y={680} size={48} opacity={s4 * prog(t, T.pzur, 0.6)} />
 
       <Tex tex={String.raw`A^{10}\begin{pmatrix} 1 \\ 0 \end{pmatrix} = \cY{\begin{pmatrix} 29525 \\ 29524 \end{pmatrix}}`} x={X} y={270} size={54} opacity={s5 * prog(t, T.k10 + 2.4, 0.6)} />
       <Lead x={X} y={420} size={38} width={700} p={s5 * prog(t, T.ohne, 0.6)} color={TEXT.secondary}>
-        Ohne eine einzige Matrixmultiplikation.
+        Without a single matrix multiplication.
       </Lead>
       <Takeaway x={X} y={540} width={720} size={40} p={clamp((t - T.diag) / 1.2) * (1 - prog(t, OUTRO, 0.4))}>
-        Diagonalisieren heißt: die Richtungen finden, in denen A nur streckt. Dort werden Potenzen zu <Marker p={prog(t, T.dort + 1.0, 0.7)}>Zahlenpotenzen.</Marker>
+        Diagonalising means: finding the directions in which A only stretches. There, powers become <Marker p={prog(t, T.dort + 1.0, 0.7)}>powers of numbers.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={[1180, 760]} step={118} kicker="Eigenwerte · Kapitel 7" title="Übersetzen, strecken, zurück" size={112} lead={<>Potenzen <Marker p={prog(t, T.mark, 0.7)}>ohne Multiplizieren.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[1180, 760]} step={118} title="Potenzen allgemein" />
+      <TitleLayer t={t} T={T} origin={[1180, 760]} step={118} kicker="Eigenvalues · Chapter 7" title="Translate, stretch, back" size={112} lead={<>Powers <Marker p={prog(t, T.mark, 0.7)}>without multiplying.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[1180, 760]} step={118} title="Powers in general" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.zusammen + 0.4} src="sfx/accent_small.wav" vol={0.1} />

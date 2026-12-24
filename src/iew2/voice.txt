@@ -1,11 +1,11 @@
-Mit dem Auge findet man Eigenvektoren nur selten. Wir brauchen eine Rechnung. Bringt man in A V gleich Lambda V alles auf eine Seite, steht da: A minus Lambda I, angewandt auf V, ist null.
+You can rarely find eigenvectors by eye. We need a calculation. If we bring everything in A V equals lambda V to one side, we get: A minus lambda I, applied to V, is zero.
 
-Die Matrix A minus Lambda I muss also einen Pfeil, der nicht null ist, auf null schicken. Das kann sie nur, wenn sie die Ebene zusammenquetscht. Ihre Determinante muss null sein.
+So the matrix A minus lambda I must send an arrow that is not zero to zero. It can only do that if it squeezes the plane together. Its determinant must be zero.
 
-Schauen wir zu. Links siehst du, was A minus Lambda I mit dem Gitter macht, rechts ihre Determinante. Bei Lambda gleich null ist das einfach A, mit der Determinante drei. Jetzt lassen wir Lambda wachsen. Das Parallelogramm wird flacher, die Determinante sinkt.
+Let's watch. On the left you see what A minus lambda I does to the grid, on the right its determinant. For lambda equal to zero, this is simply A, with determinant three. Now we let lambda grow. The parallelogram gets flatter, and the determinant falls.
 
-Bei Lambda gleich eins liegt alles auf einer Geraden. Und die Richtung minus eins, eins wird dabei ganz auf null geschickt. Das ist genau unsere Eigenrichtung zum Eigenwert eins.
+At lambda equal to one, everything lies on one line. And the direction minus one, one is sent entirely to zero. This is exactly our eigendirection for the eigenvalue one.
 
-Danach wird die Determinante negativ, die Orientierung ist umgedreht. Bei Lambda gleich zwei ist A minus zwei I sogar die Spiegelung an der Diagonalen. Bei Lambda gleich drei klappt die Ebene noch einmal zusammen, und diesmal verschwindet die Richtung eins, eins.
+After that, the determinant becomes negative, the orientation is reversed. At lambda equal to two, A minus two I is even the reflection across the diagonal. At lambda equal to three, the plane collapses once more, and this time the direction one, one disappears.
 
-Rechts ist eine Parabel entstanden: Lambda Quadrat minus vier Lambda plus drei, das charakteristische Polynom. Seine Nullstellen eins und drei sind die Eigenwerte. Und was A minus Lambda I dort auf null schickt, also ihr Kern, das sind die Eigenvektoren.
+On the right, a parabola has formed: lambda squared minus four lambda plus three, the characteristic polynomial. Its zeros, one and three, are the eigenvalues. And what A minus lambda I sends to zero there, its kernel, gives the eigenvectors.

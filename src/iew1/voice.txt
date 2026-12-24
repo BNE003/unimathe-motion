@@ -1,11 +1,11 @@
-Hier ist die Matrix A mit den Zeilen zwei, eins und eins, zwei. Wir lassen einen Pfeil V einmal im Kreis laufen und zeichnen bei jeder Stellung dazu, wohin A ihn schickt.
+Here is the matrix A with the rows two, one and one, two. We let an arrow V run once around a circle, and at every position we also draw where A sends it.
 
-Meistens zeigt das Bild A V in eine andere Richtung als V. Mal läuft es voraus, mal hinterher. Und die Spitzen aller Bilder zeichnen eine Ellipse.
+Most of the time, the image A V points in a different direction from V. Sometimes it runs ahead, sometimes it lags behind. And the tips of all the images trace out an ellipse.
 
-Aber an manchen Stellen holt das Bild den Pfeil genau ein. In Richtung eins, eins zeigt A V genau dorthin, wo auch V hinzeigt, und ist dreimal so lang. In Richtung minus eins, eins bleibt der Pfeil sogar ganz unverändert, der Faktor ist eins. Auf der Gegenseite passiert dasselbe, denn minus V liegt auf derselben Geraden wie V.
+But in some places, the image catches up with the arrow exactly. In the direction one, one, A V points exactly where V points, and it is three times as long. In the direction minus one, one, the arrow even stays completely unchanged: the factor is one. On the opposite side the same thing happens, because minus V lies on the same line as V.
 
-Für solche Pfeile gilt A mal V gleich Lambda mal V. V heißt Eigenvektor, die Zahl Lambda Eigenwert. Auf der Geraden durch V wirkt die Matrix wie eine gewöhnliche Multiplikation mit einer Zahl, hier mit drei und mit eins. Und genau diese beiden Geraden sind die Achsen der Ellipse.
+For such arrows, A times V equals lambda times V. V is called an eigenvector, and the number lambda an eigenvalue. On the line through V, the matrix acts like an ordinary multiplication by a number, here by three and by one. And exactly these two lines are the axes of the ellipse.
 
-Nicht jede Matrix hat solche Richtungen. Eine Drehung um neunzig Grad schickt jeden Pfeil im rechten Winkel weiter. Das Bild holt den Pfeil nie ein, und es gibt keinen reellen Eigenvektor.
+Not every matrix has such directions. A rotation by ninety degrees sends every arrow off at a right angle. The image never catches up with the arrow, and there is no real eigenvector.
 
-Eigenvektoren sind also die Richtungen, die eine Matrix nicht verdreht. Und Eigenwerte sagen, wie stark sie dort streckt.
+So eigenvectors are the directions that a matrix does not turn. And eigenvalues say how strongly it stretches there.

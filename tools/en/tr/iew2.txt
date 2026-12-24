@@ -1,0 +1,32 @@
+You can rarely find eigenvectors by eye. We need a calculation. If we bring everything in A V equals lambda V to one side, we get: A minus lambda I, applied to V, is zero.
+
+So the matrix A minus lambda I must send an arrow that is not zero to zero. It can only do that if it squeezes the plane together. Its determinant must be zero.
+
+Let's watch. On the left you see what A minus lambda I does to the grid, on the right its determinant. For lambda equal to zero, this is simply A, with determinant three. Now we let lambda grow. The parallelogram gets flatter, and the determinant falls.
+
+At lambda equal to one, everything lies on one line. And the direction minus one, one is sent entirely to zero. This is exactly our eigendirection for the eigenvalue one.
+
+After that, the determinant becomes negative, the orientation is reversed. At lambda equal to two, A minus two I is even the reflection across the diagonal. At lambda equal to three, the plane collapses once more, and this time the direction one, one disappears.
+
+On the right, a parabola has formed: lambda squared minus four lambda plus three, the characteristic polynomial. Its zeros, one and three, are the eigenvalues. And what A minus lambda I sends to zero there, its kernel, gives the eigenvectors.
+===
+Its determinant must be zero. | for the eigenvalue one. | the direction one, one disappears. | You can rarely find | If we bring everything | we get | So the matrix A minus lambda I must | It can only do that | Its determinant must | Let's watch | On the left you see | on the right its determinant | For lambda equal to zero | Now we let lambda | The parallelogram gets | At lambda equal to one | And the direction minus | This is exactly our | After that, the determinant | At lambda equal to two | At lambda equal to three | and this time the direction | On the right, a parabola | the characteristic polynomial | Its zeros | And what A minus lambda I sends
+===
+V0=A calculation for the search
+V1=λ grows
+V2=The characteristic polynomial
+V3=An arrow v ≠ 0 is sent to 0.
+V4=That is only possible if A − λI squeezes the plane together.
+V5=\cM{\lambda = 1:}\ \text{a line},\ (-1,\,1) \mapsto 0
+V6=\cK{\lambda = 2:}\ \text{reflection},\ \det = -1
+V7=\cS{\lambda = 3:}\ \text{a line},\ (1,\,1) \mapsto 0
+V8=Zeros =
+V9=eigenvalues
+V10=What A − λI sends to 0 there, the
+V11=kernel
+V12=, gives the eigenvectors.
+V13=Eigenvalues · Chapter 3
+V14=Where A − λI collapses
+V15=Determinant zero,
+V16=eigenvector found.
+V17=Calculating the polynomial

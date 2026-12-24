@@ -1,0 +1,35 @@
+What is A to the ten times one, zero? We don't have to multiply ten times. The eigenvectors do the work for us.
+
+First, we translate. We split the arrow one, zero into two parts along the eigendirections: one half times one, one and minus one half times minus one, one.
+
+Now A acts, on each part separately. The part along one, one is tripled, the other stays as it is. Put together, this gives two, one, exactly the first column of A.
+
+And once more, and once more. The first part is tripled every time, the second stays the same. After three steps, we are at fourteen, thirteen. The arrow keeps turning towards the direction one, one, because the largest eigenvalue wins out.
+
+Written with matrices: P to the minus one translates into eigencoordinates. D stretches, and to stretch K times, you simply take three to the K and one to the K. P translates back. So A to the K is P times D to the K times P to the minus one.
+
+For K equal to ten, there is the result: two numbers just under thirty thousand that differ by only one. Without a single matrix multiplication.
+
+So diagonalising means: finding the directions in which a matrix only stretches. There, every power becomes simple arithmetic with numbers.
+===
+the first column of A. | the largest eigenvalue wins out. | times P to the minus one. | What is A to the ten | We don't have to multiply | The eigenvectors do | First, we translate | We split the arrow | one half times one, one | and minus one half | Now A acts | The part along one, one is | Put together, this gives | exactly the first column | And once more | The first part is tripled | After three steps | The arrow keeps turning | because the largest eigenvalue | Written with matrices | P to the minus one translates | D stretches | P translates back | So A to the K is | For K equal to ten | Without a single | So diagonalising means | There, every power
+===
+V0=1. Translate
+V1=2. Stretch, 3. back
+V2=Again and again
+V3=With matrices
+V5=We already know the eigendirections.
+V6=\text{Eigencoordinates: } \big(\cS{\tfrac12},\ \cM{-\tfrac12}\big)
+V7=Exactly the first column of A.
+V8=\begin{array}{c|c|c} k & \text{eigencoordinates} & A^k \begin{pmatrix} 1 \\ 0 \end{pmatrix} \\[4pt] \hline 1 & (\cS{\tfrac32},\ \cM{-\tfrac12}) & (2,\,1) \\[2pt] 2 & (\cS{\tfrac92},\ \cM{-\tfrac12}) & (5,\,4) \\[2pt] 3 & (\cS{\tfrac{27}{2}},\ \cM{-\tfrac12}) & (14,\,13) \end{array}
+V9=The arrow turns towards (1, 1):
+V10=the largest eigenvalue wins out.
+V11=A^k = \underbrace{P}_{\text{back}}\ \underbrace{D^k}_{\text{stretch}}\ \underbrace{P^{-1}}_{\text{translate}}
+V12=Without a single matrix multiplication.
+V13=Diagonalising means: finding the directions in which A only stretches. There, powers become
+V14=powers of numbers.
+V15=Eigenvalues · Chapter 7
+V16=Translate, stretch, back
+V17=Powers
+V18=without multiplying.
+V19=Powers in general

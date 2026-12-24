@@ -57,10 +57,10 @@ const drawMain = (ctx: Ctx, t: number) => {
 };
 
 const PREVIEWS = [
-  {at: () => T.lektion, end: () => T.p2, src: () => T1.r11 - 3.0, speed: 1.4, draw: draw1, box: [900, 150, 1860, 1040], title: 'Die Suche nach der Richtung'},
-  {at: () => T.p2, end: () => T.p3, src: () => T2.wachsen, speed: 1.9, draw: draw2, box: [730, 160, 1870, 1040], title: 'Wo A − λI zusammenklappt'},
-  {at: () => T.p3, end: () => T.p4, src: () => T3.drei, speed: 1.4, draw: draw3, box: [900, 150, 1860, 1040], title: 'Doppelt heißt nicht immer zwei'},
-  {at: () => T.p4, end: () => T.gehen + 0.3, src: () => T4.zerlegen + 3, speed: 1.6, draw: draw4, box: [800, 160, 1850, 1040], title: 'Übersetzen, strecken, zurück'},
+  {at: () => T.lektion, end: () => T.p2, src: () => T1.r11 - 3.0, speed: 1.4, draw: draw1, box: [900, 150, 1860, 1040], title: 'The search for the direction'},
+  {at: () => T.p2, end: () => T.p3, src: () => T2.wachsen, speed: 1.9, draw: draw2, box: [730, 160, 1870, 1040], title: 'Where A − λI collapses'},
+  {at: () => T.p3, end: () => T.p4, src: () => T3.drei, speed: 1.4, draw: draw3, box: [900, 150, 1860, 1040], title: 'Double does not always mean two'},
+  {at: () => T.p4, end: () => T.gehen + 0.3, src: () => T4.zerlegen + 3, speed: 1.6, draw: draw4, box: [800, 160, 1850, 1040], title: 'Translate, stretch, back'},
 ];
 
 export const VideoIEW0: React.FC = () => {
@@ -91,19 +91,19 @@ export const VideoIEW0: React.FC = () => {
       {main * prog(t, T.heissen + 0.6, 0.6) > 0.005 && <Tex tex={String.raw`\cS{\lambda = 3}`} x={at([2.35, 1.75])[0]} y={at([2.35, 1.75])[1]} align={0.5} valign={0.5} size={40} opacity={main * prog(t, T.heissen + 0.6, 0.6)} />}
       {main * prog(t, T.heissen + 1.0, 0.6) > 0.005 && <Tex tex={String.raw`\cM{\lambda = 1}`} x={at([-1.9, 2.5])[0]} y={at([-1.9, 2.5])[1]} align={0.5} valign={0.5} size={40} opacity={main * prog(t, T.heissen + 1.0, 0.6)} />}
 
-      <Kicker x={X} y={110} p={s1}>Richtungen, die bleiben</Kicker>
-      <Kicker x={X} y={110} p={s4}>In dieser Lektion</Kicker>
+      <Kicker x={X} y={110} p={s1}>Directions that remain</Kicker>
+      <Kicker x={X} y={110} p={s4}>In this lesson</Kicker>
       <Lead x={X} y={280} size={42} width={760} p={s1 * prog(t, T.kippen, 0.6)}>
-        Fast jeder Pfeil kippt aus seiner Richtung.
+        Almost every arrow tilts out of its direction.
       </Lead>
       <Lead x={X} y={420} size={42} width={760} p={s1 * prog(t, T.pfeile, 0.6)}>
-        Auf zwei Geraden <Marker p={prog(t, T.pfeile + 1.4, 0.7)}>bleiben die Pfeile.</Marker>
+        On two lines <Marker p={prog(t, T.pfeile + 1.4, 0.7)}>the arrows stay.</Marker>
       </Lead>
       <Lead x={X} y={540} size={38} width={760} p={s1 * prog(t, T.laenger, 0.6)} color={TEXT.secondary}>
-        Sie werden nur länger, kürzer oder umgeklappt.
+        They only become longer, shorter or flipped.
       </Lead>
       <Lead x={X} y={660} size={40} width={760} p={s1 * prog(t, T.heissen, 0.6)}>
-        <Marker p={prog(t, T.heissen + 0.6, 0.6)}>Eigenvektoren</Marker> und ihre Streckfaktoren, die <Marker p={prog(t, T.heissen + 1.8, 0.6)}>Eigenwerte.</Marker>
+        <Marker p={prog(t, T.heissen + 0.6, 0.6)}>Eigenvectors</Marker> and their stretch factors, the <Marker p={prog(t, T.heissen + 1.8, 0.6)}>eigenvalues.</Marker>
       </Lead>
       <Tex tex={String.raw`A\,v = \lambda\, v`} x={X} y={830} size={64} opacity={s1 * prog(t, T.kennt, 0.6)} />
       {PREVIEWS.map((p, i) => {
@@ -117,11 +117,11 @@ export const VideoIEW0: React.FC = () => {
         );
       })}
       <Lab x={FX} y={FY - 26} a={s4 * prog(t, T.lektion - 0.2, 0.5)} align={0} size={24}>
-        Videos dieser Lektion
+        Videos in this lesson
       </Lab>
 
-      <TitleLayer t={t} T={T} origin={[W0.ox, W0.oy]} step={W0.u} kicker="Eigenwerte · Einstieg" title="Richtungen, die bleiben" size={120} lead={<>Was eine Matrix <Marker p={prog(t, T.mark, 0.7)}>nicht verdreht.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[W0.ox, W0.oy]} step={W0.u} kicker="Eigenwerte und Eigenvektoren" title="Los geht’s" />
+      <TitleLayer t={t} T={T} origin={[W0.ox, W0.oy]} step={W0.u} kicker="Eigenvalues · Introduction" title="Directions that remain" size={120} lead={<>What a matrix <Marker p={prog(t, T.mark, 0.7)}>does not turn.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[W0.ox, W0.oy]} step={W0.u} kicker="Eigenvalues and eigenvectors" title="Let’s go" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.pfeile + 1.4} src="sfx/accent_small.wav" vol={0.1} />

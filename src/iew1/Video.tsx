@@ -53,56 +53,56 @@ export const VideoIEW1: React.FC = () => {
       {tex(String.raw`\cS{\lambda = 3}`, [2.95, 1.55], wa * life(t, T.hier, Infinity, 0.6), 40)}
       {tex(String.raw`\cM{\lambda = 1}`, [-2.2, 2.75], wa * life(t, T.hier + 1.0, Infinity, 0.6), 40)}
 
-      <Kicker x={X} y={110} p={s1}>Die Suche</Kicker>
-      <Kicker x={X} y={110} p={s2}>Eingeholt</Kicker>
-      <Kicker x={X} y={110} p={s3}>Eigenvektor und Eigenwert</Kicker>
-      <Kicker x={X} y={110} p={s4}>Drehung um 90°</Kicker>
+      <Kicker x={X} y={110} p={s1}>The search</Kicker>
+      <Kicker x={X} y={110} p={s2}>Caught up</Kicker>
+      <Kicker x={X} y={110} p={s3}>Eigenvector and eigenvalue</Kicker>
+      <Kicker x={X} y={110} p={s4}>Rotation by 90°</Kicker>
 
       <Tex tex={String.raw`A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}`} x={X} y={250} size={56} opacity={s1 * prog(t, T.matrix, 0.6)} />
       <Lead x={X} y={380} size={38} width={760} p={s1 * prog(t, T.kreis, 0.6)} color={TEXT.secondary}>
-        Weiß: v läuft im Kreis. Gelb: das Bild A v.
+        White: v. Yellow: the image A v.
       </Lead>
       <Lead x={X} y={460} size={38} width={760} p={s1 * prog(t, T.voraus, 0.6)} color={TEXT.secondary}>
-        Mal läuft es voraus, mal hinterher.
+        Sometimes it runs ahead, sometimes it lags behind.
       </Lead>
       <Lead x={X} y={560} size={40} width={760} p={s1 * prog(t, T.ellipse, 0.6)}>
-        Die Spitzen von A v bilden eine <Marker p={prog(t, T.ellipse + 1.2, 0.7)}>Ellipse.</Marker>
+        The tips of A v trace out an <Marker p={prog(t, T.ellipse + 1.2, 0.7)}>ellipse.</Marker>
       </Lead>
-      <Tex tex={String.raw`\text{Winkel zwischen } v \text{ und } \cY{Av}: \ \cK{${de(ang)}^\circ}`} x={X} y={880} size={40} opacity={life(t, T.meistens, T.formel, 0.6, 0.5)} />
+      <Tex tex={String.raw`\text{Angle between } v \text{ and } \cY{Av}: \ \cK{${de(ang)}^\circ}`} x={X} y={880} size={40} opacity={life(t, T.meistens, T.formel, 0.6, 0.5)} />
 
       <Tex tex={String.raw`A\begin{pmatrix} 1 \\ 1 \end{pmatrix} = \begin{pmatrix} 3 \\ 3 \end{pmatrix} = \cS{3}\begin{pmatrix} 1 \\ 1 \end{pmatrix}`} x={X} y={270} size={50} opacity={s2 * prog(t, T.r11 + 1.0, 0.6)} />
       <Tex tex={String.raw`A\begin{pmatrix} -1 \\ 1 \end{pmatrix} = \begin{pmatrix} -1 \\ 1 \end{pmatrix} = \cM{1}\cdot\begin{pmatrix} -1 \\ 1 \end{pmatrix}`} x={X} y={460} size={50} opacity={s2 * prog(t, T.r_11 + 1.2, 0.6)} />
       <Lead x={X} y={620} size={38} width={760} p={s2 * prog(t, T.gegen + 0.6, 0.6)} color={TEXT.secondary}>
-        −v liegt auf derselben Geraden wie v.
+        −v lies on the same line as v.
       </Lead>
 
       <Tex tex={String.raw`A\,v = \lambda\, v, \qquad v \neq 0`} x={X} y={260} size={68} opacity={s3 * prog(t, T.formel, 0.6)} />
       <Lead x={X} y={390} size={40} width={780} p={s3 * prog(t, T.namen, 0.6)}>
-        v heißt <Marker p={prog(t, T.namen + 0.5, 0.6)}>Eigenvektor</Marker>, λ <Marker p={prog(t, T.namen + 1.6, 0.6)}>Eigenwert.</Marker>
+        v is an <Marker p={prog(t, T.namen + 0.5, 0.6)}>eigenvector</Marker>, λ its <Marker p={prog(t, T.namen + 1.6, 0.6)}>eigenvalue.</Marker>
       </Lead>
       <Lead x={X} y={480} size={38} width={780} p={s3 * prog(t, T.gerade, 0.6)} color={TEXT.secondary}>
-        Auf der Geraden durch v wirkt A wie Multiplizieren mit λ.
+        On the line through v, A acts like multiplying by λ.
       </Lead>
-      <Tex tex={String.raw`\cS{\lambda = 3} \text{ auf } (1,\,1), \qquad \cM{\lambda = 1} \text{ auf } (-1,\,1)`} x={X} y={640} size={42} opacity={s3 * prog(t, T.hier, 0.6)} />
+      <Tex tex={String.raw`\cS{\lambda = 3} \text{ on } (1,\,1), \qquad \cM{\lambda = 1} \text{ on } (-1,\,1)`} x={X} y={640} size={42} opacity={s3 * prog(t, T.hier, 0.6)} />
       <Lead x={X} y={740} size={40} width={780} p={s3 * prog(t, T.achsen, 0.6)}>
-        Die Eigengeraden sind die <Marker p={prog(t, T.achsen + 1.0, 0.7)}>Achsen der Ellipse.</Marker>
+        The eigenlines are the <Marker p={prog(t, T.achsen + 1.0, 0.7)}>axes of the ellipse.</Marker>
       </Lead>
 
       <Tex tex={String.raw`R = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}`} x={X} y={250} size={56} opacity={s4 * prog(t, T.dreh, 0.6)} />
       <Lead x={X} y={390} size={38} width={760} p={s4 * prog(t, T.dreh + 1.4, 0.6)} color={TEXT.secondary}>
-        Das Bild steht immer im rechten Winkel zu v.
+        The image is always at a right angle to v.
       </Lead>
-      <Tex tex={String.raw`\text{Winkel zwischen } v \text{ und } \cY{Rv}: \ \cK{90^\circ}`} x={X} y={540} size={40} opacity={s4 * prog(t, T.dreh + 2.0, 0.6)} />
+      <Tex tex={String.raw`\text{Angle between } v \text{ and } \cY{Rv}: \ \cK{90^\circ}`} x={X} y={540} size={40} opacity={s4 * prog(t, T.dreh + 2.0, 0.6)} />
       <Lead x={X} y={640} size={42} width={760} p={s4 * prog(t, T.nie + 1.6, 0.6)}>
-        <Marker p={prog(t, T.nie + 2.2, 0.7)}>Kein reeller Eigenvektor.</Marker>
+        <Marker p={prog(t, T.nie + 2.2, 0.7)}>No real eigenvector.</Marker>
       </Lead>
 
       <Takeaway x={X} y={300} width={780} size={44} p={clamp((t - T.fazit) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Eigenvektoren sind die Richtungen, die A <Marker p={prog(t, T.fazit + 1.4, 0.7)}>nicht verdreht.</Marker> Der Eigenwert ist der Streckfaktor dort.
+        Eigenvectors are the directions that A <Marker p={prog(t, T.fazit + 1.4, 0.7)}>does not turn.</Marker> The eigenvalue is the stretch factor there.
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={[W1.ox, W1.oy]} step={W1.u} kicker="Eigenwerte · Kapitel 1" title="Die Suche nach der Richtung" size={116} lead={<>Wo das Bild den Pfeil <Marker p={prog(t, T.mark, 0.7)}>einholt.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[W1.ox, W1.oy]} step={W1.u} title="Die genaue Definition" />
+      <TitleLayer t={t} T={T} origin={[W1.ox, W1.oy]} step={W1.u} kicker="Eigenvalues · Chapter 1" title="The search for the direction" size={116} lead={<>Where the image <Marker p={prog(t, T.mark, 0.7)}>catches the arrow.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[W1.ox, W1.oy]} step={W1.u} title="The precise definition" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.r11 + 0.6} src="sfx/accent_small.wav" vol={0.1} />

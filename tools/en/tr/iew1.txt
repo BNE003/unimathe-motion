@@ -1,0 +1,43 @@
+Here is the matrix A with the rows two, one and one, two. We let an arrow V run once around a circle, and at every position we also draw where A sends it.
+
+Most of the time, the image A V points in a different direction from V. Sometimes it runs ahead, sometimes it lags behind. And the tips of all the images trace out an ellipse.
+
+But in some places, the image catches up with the arrow exactly. In the direction one, one, A V points exactly where V points, and it is three times as long. In the direction minus one, one, the arrow even stays completely unchanged: the factor is one. On the opposite side the same thing happens, because minus V lies on the same line as V.
+
+For such arrows, A times V equals lambda times V. V is called an eigenvector, and the number lambda an eigenvalue. On the line through V, the matrix acts like an ordinary multiplication by a number, here by three and by one. And exactly these two lines are the axes of the ellipse.
+
+Not every matrix has such directions. A rotation by ninety degrees sends every arrow off at a right angle. The image never catches up with the arrow, and there is no real eigenvector.
+
+So eigenvectors are the directions that a matrix does not turn. And eigenvalues say how strongly it stretches there.
+===
+trace out an ellipse. | on the same line as V. | the axes of the ellipse. | Here is the matrix A | We let an arrow | where A sends it | Most of the time | Sometimes it runs ahead | And the tips of all | But in some places | In the direction one, one | and it is three times as long | In the direction minus one | On the opposite side | For such arrows | V is called an eigenvector | On the line through V | here by three and by one | And exactly these two | Not every matrix | A rotation by ninety | The image never catches | So eigenvectors are | And eigenvalues say
+===
+V0=The search
+V1=Caught up
+V2=Eigenvector and eigenvalue
+V3=Rotation by 90°
+V4=White: v. Yellow: the image A v.
+V5=Sometimes it runs ahead, sometimes it lags behind.
+V6=The tips of A v trace out an
+V7=ellipse.
+V8=\text{Angle between } v \text{ and } \cY{Av}: \ \cK{${de(ang)}^\circ}
+V9=−v lies on the same line as v.
+V10=v is an
+V11=eigenvector
+V12=, λ its
+V13=eigenvalue.
+V14=On the line through v, A acts like multiplying by λ.
+V15=\cS{\lambda = 3} \text{ on } (1,\,1), \qquad \cM{\lambda = 1} \text{ on } (-1,\,1)
+V16=The eigenlines are the
+V17=axes of the ellipse.
+V18=The image is always at a right angle to v.
+V19=\text{Angle between } v \text{ and } \cY{Rv}: \ \cK{90^\circ}
+V20=No real eigenvector.
+V21=Eigenvectors are the directions that A
+V22=does not turn.
+V23=The eigenvalue is the stretch factor there.
+V24=Eigenvalues · Chapter 1
+V25=The search for the direction
+V26=Where the image
+V27=catches the arrow.
+V28=The precise definition

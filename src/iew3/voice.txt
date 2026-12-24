@@ -1,11 +1,11 @@
-Im Raum hat die Matrix B das charakteristische Polynom drei minus Lambda zum Quadrat mal fünf minus Lambda. Der Eigenwert fünf ist einfach, der Eigenwert drei kommt doppelt vor. Was bedeutet doppelt?
+In space, the matrix B has the characteristic polynomial three minus lambda, squared, times five minus lambda. The eigenvalue five is simple, the eigenvalue three appears twice. What does twice mean?
 
-Zuerst die fünf. Auf der Geraden durch eins, zwei, eins streckt B jeden Pfeil auf das Fünffache. Ein Pfeil außerhalb, etwa E eins, kippt dagegen weg.
+First, the five. On the line through one, two, one, B stretches every arrow to five times its length. An arrow outside it, such as E one, tilts away instead.
 
-Jetzt die drei. Hier bleibt nicht nur eine Gerade, sondern eine ganze Ebene. Jeder Pfeil in ihr wird verdreifacht und bleibt in der Ebene, egal in welche Richtung er zeigt. Der Eigenraum zum Eigenwert drei ist zweidimensional.
+Now the three. Here it is not just a line that stays, but a whole plane. Every arrow in it is tripled and stays in the plane, no matter which direction it points in. The eigenspace for the eigenvalue three is two-dimensional.
 
-Die doppelte Nullstelle liefert hier also zwei unabhängige Eigenvektoren. Man sagt: Die algebraische und die geometrische Vielfachheit sind beide zwei.
+So here the double zero gives two independent eigenvectors. We say: the algebraic and the geometric multiplicity are both two.
 
-Aber das ist kein Gesetz. Die Scherung mit den Zeilen eins, eins und null, eins hat ebenfalls eine doppelte Nullstelle, beim Eigenwert eins. Doch nur die waagerechte Gerade bleibt liegen. Jede andere Richtung wird schräg geschoben. Bei der Einheitsmatrix mit demselben Polynom bleibt dagegen jede Richtung.
+But this is not a law. The shear with the rows one, one and zero, one also has a double zero, at the eigenvalue one. Yet only the horizontal line stays in place. Every other direction is pushed sideways. For the identity matrix, with the same polynomial, every direction stays.
 
-Die algebraische Vielfachheit zählt also, wie oft ein Eigenwert im Polynom steht. Die geometrische zählt, wie viele unabhängige Richtungen wirklich bleiben. Sie kann kleiner sein, aber nie größer.
+So the algebraic multiplicity counts how often an eigenvalue appears in the polynomial. The geometric one counts how many independent directions really stay. It can be smaller, but never larger.

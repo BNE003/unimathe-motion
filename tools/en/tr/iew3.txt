@@ -1,0 +1,36 @@
+In space, the matrix B has the characteristic polynomial three minus lambda, squared, times five minus lambda. The eigenvalue five is simple, the eigenvalue three appears twice. What does twice mean?
+
+First, the five. On the line through one, two, one, B stretches every arrow to five times its length. An arrow outside it, such as E one, tilts away instead.
+
+Now the three. Here it is not just a line that stays, but a whole plane. Every arrow in it is tripled and stays in the plane, no matter which direction it points in. The eigenspace for the eigenvalue three is two-dimensional.
+
+So here the double zero gives two independent eigenvectors. We say: the algebraic and the geometric multiplicity are both two.
+
+But this is not a law. The shear with the rows one, one and zero, one also has a double zero, at the eigenvalue one. Yet only the horizontal line stays in place. Every other direction is pushed sideways. For the identity matrix, with the same polynomial, every direction stays.
+
+So the algebraic multiplicity counts how often an eigenvalue appears in the polynomial. The geometric one counts how many independent directions really stay. It can be smaller, but never larger.
+===
+tilts away instead. | is two-dimensional. | every direction stays. | In space, the matrix B | The eigenvalue five is simple | What does twice mean | First, the five | B stretches every arrow | An arrow outside | Now the three | but a whole plane | Every arrow in it | no matter which direction | The eigenspace for the | So here the double zero | We say | But this is not a law | The shear with the rows | Yet only the horizontal | Every other direction | For the identity matrix | So the algebraic multiplicity counts | The geometric one counts | It can be smaller
+===
+V0=A double eigenvalue
+V1=Eigenvalue 5
+V2=Eigenvalue 3
+V3=Shear
+V4=Two multiplicities
+V5=5 is simple, 3 appears twice.
+V6=What does
+V7=twice mean?
+V8=Not a multiple of e₁: the arrow tilts away.
+V9=The whole plane x + z = 0 is tripled.
+V10=Only the x-axis stays in place.
+V11=\text{every direction stays:}\ \ \mu_g(1) = 2
+V12=\mu_a\text{: how often in the polynomial}
+V13=\mu_g = \dim E_\lambda\text{: directions that stay}
+V14=The geometric multiplicity is
+V15=at most as large
+V16=as the algebraic one.
+V17=Eigenvalues · Chapter 6
+V18=Double does not always mean two
+V19=Algebraic and
+V20=geometric multiplicity.
+V21=The shear in detail

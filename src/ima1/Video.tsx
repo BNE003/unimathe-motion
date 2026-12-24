@@ -23,8 +23,8 @@ const F = {
   mat: String.raw`\begin{pmatrix} \cS{2} & \cK{1} \\ \cS{1} & \cK{3} \end{pmatrix}\begin{pmatrix} x_1 \\ x_2 \end{pmatrix}`,
   cols: String.raw`x_1 \cS{\begin{pmatrix} 2 \\ 1 \end{pmatrix}} + x_2 \cK{\begin{pmatrix} 1 \\ 3 \end{pmatrix}}`,
   goal: String.raw`x_1\,\cS{a_1} + x_2\,\cK{a_2} = \cM{b}`,
-  hit: String.raw`1{,}6\,\cS{a_1} + 1{,}8\,\cK{a_2} = \cM{(5,\,7)}`,
-  solv: String.raw`A x = \cM{b} \text{ lösbar} \iff \cM{b} \in \operatorname{span}(\cS{a_1},\,\cK{a_2})`,
+  hit: String.raw`1.6\,\cS{a_1} + 1.8\,\cK{a_2} = \cM{(5,\,7)}`,
+  solv: String.raw`A x = \cM{b} \text{ solvable} \iff \cM{b} \in \operatorname{span}(\cS{a_1},\,\cK{a_2})`,
 };
 
 export const VideoIMA1: React.FC = () => {
@@ -58,16 +58,16 @@ export const VideoIMA1: React.FC = () => {
 
       {/* Kopfzeilen der Hälften */}
       <Lab x={560} y={365} a={prog(t, T.reveal + 0.6, 0.6) * (1 - s7)} align={0} size={26}>
-        Zeilenbild
+        Row picture
       </Lab>
       <Lab x={1190} y={330} a={ra * (1 - s7)} align={0} size={26}>
-        Spaltenbild
+        Column picture
       </Lab>
       <Lab x={520} y={365} a={s7 * prog(t, T.zeilenweise, 0.6)} align={0} size={28} color={TEXT.primary}>
-        Zeilen: Schnittpunkt
+        Rows: intersection
       </Lab>
       <Lab x={1190} y={330} a={s7 * prog(t, T.spaltenweise, 0.6)} align={0} size={28} color={TEXT.primary}>
-        Spalten: Bauanleitung
+        Columns: building plan
       </Lab>
 
       {/* Achsen und Marken */}
@@ -95,15 +95,15 @@ export const VideoIMA1: React.FC = () => {
         <>
           {tex(String.raw`\cS{${de(w[0])}}`, R(L2([0, 0], a1end, 0.55)), live, 36, 26, 26, 0)}
           {tex(String.raw`\cK{${de(w[1])}}`, R(L2(a1end, a2end, 0.5)), live, 36, -26, 0, 1)}
-          {tex(String.raw`(${de(x[0])};\ ${de(x[1])})`, L(x), live * pulse, 36, 26, -32, 0)}
+          {tex(String.raw`(${de(x[0])},\ ${de(x[1])})`, L(x), live * pulse, 36, 26, -32, 0)}
         </>
       )}
 
       {/* Kapitelzeile */}
-      <Kicker x={X} y={110} p={s12}>Zeilenbild</Kicker>
-      <Kicker x={X} y={110} p={s34}>Spaltenbild</Kicker>
-      <Kicker x={X} y={110} p={s5}>Dieselben Zahlen</Kicker>
-      <Kicker x={X} y={110} p={s6}>Wann lösbar?</Kicker>
+      <Kicker x={X} y={110} p={s12}>Row picture</Kicker>
+      <Kicker x={X} y={110} p={s34}>Column picture</Kicker>
+      <Kicker x={X} y={110} p={s5}>The same numbers</Kicker>
+      <Kicker x={X} y={110} p={s6}>When is it solvable?</Kicker>
 
       {/* S1/S2 */}
       <Tex tex={F.sys} x={X} y={195} size={52} opacity={s12} keys={{a: {opacity: prog(t, T.sys, 0.6)}, b: {opacity: prog(t, T.sys + 2.4, 0.6)}}} />
@@ -122,33 +122,33 @@ export const VideoIMA1: React.FC = () => {
       <Tex tex={F.goal} x={X} y={200} size={52} opacity={s34 * prog(t, T.gesucht, 0.6) * (1 - prog(t, T.treffer + 1.0, 0.5))} />
       <Tex tex={F.hit} x={X} y={200} size={52} opacity={life(t, T.treffer + 1.0, T.links, 0.5, 0.5)} />
       <Lead x={X + 980} y={150} size={34} width={760} p={life(t, T.linkomb, T.gesucht, 0.6, 0.5)}>
-        Eine Linearkombination der Spalten
+        A linear combination of the columns
       </Lead>
 
       {/* S5 */}
       <Lead x={X} y={175} size={46} width={1700} p={s5 * prog(t, T.dieselben, 0.6)}>
-        <Marker p={prog(t, T.dieselben + 0.3, 0.7)}>Dieselben zwei Zahlen</Marker> lösen beide Bilder.
+        <Marker p={prog(t, T.dieselben + 0.3, 0.7)}>The same two numbers</Marker> solve both pictures.
       </Lead>
       <Lead x={X + 20} y={262} size={34} width={760} p={s5 * prog(t, T.zeilenbild, 0.6)} color={TEXT.secondary}>
-        Koordinaten des Schnittpunkts
+        Coordinates of the intersection
       </Lead>
       <Lead x={1050} y={262} size={34} width={760} p={s5 * prog(t, T.spaltenbild, 0.6)} color={TEXT.secondary}>
-        Gewichte der Spalten
+        Weights of the columns
       </Lead>
 
       {/* S6 */}
       <Tex tex={F.solv} x={X} y={200} size={50} opacity={s6 * prog(t, T.bauen, 0.6)} />
       <Lead x={X} y={268} size={36} width={1500} p={s6 * life(t, T.ganze, T.dieselbeR, 0.6, 0.5)} color={TEXT.secondary}>
-        Hier spannen <span style={{color: MATH.sky.base}}>a₁</span> und <span style={{color: MATH.coral.base}}>a₂</span> die ganze Ebene auf: Jedes b ist erreichbar.
+        Here <span style={{color: MATH.sky.base}}>a₁</span> and <span style={{color: MATH.coral.base}}>a₂</span> span the whole plane: every b can be reached.
       </Lead>
       <Lead x={X} y={268} size={36} width={1500} p={s6 * prog(t, T.dieselbeR, 0.6)} color={TEXT.secondary}>
-        Zeigen beide Spalten in dieselbe Richtung, bleibt nur eine Gerade.
+        If both columns point in the same direction, only a line remains.
       </Lead>
 
       {/* S7 */}
       <Takeaway x={X} y={130} width={1720} size={40} p={clamp((t - T.zeilenweise) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Zeilenweise ist Ax = b ein System von Gleichungen, spaltenweise eine{' '}
-        <Marker p={prog(t, T.spaltenweise + 0.6, 0.7)}>Bauanleitung</Marker>.
+        Row by row, Ax = b is a system of equations; column by column, a{' '}
+        <Marker p={prog(t, T.spaltenweise + 0.6, 0.7)}>building plan</Marker>.
       </Takeaway>
 
       <TitleLayer
@@ -156,15 +156,15 @@ export const VideoIMA1: React.FC = () => {
         T={T}
         origin={[LEFT.ox, LEFT.oy]}
         step={LEFT.u}
-        kicker="Matrizen · Kapitel 3"
-        title="Zwei Bilder einer Gleichung"
+        kicker="Matrices · Chapter 3"
+        title="Two pictures of one equation"
         lead={
           <>
-            Zeilen oder Spalten: <Marker p={prog(t, T.mark, 0.7)}>dieselbe Lösung.</Marker>
+            Rows or columns: <Marker p={prog(t, T.mark, 0.7)}>the same solution.</Marker>
           </>
         }
       />
-      <OutroLayer t={t} at={OUTRO} origin={[LEFT.ox, LEFT.oy]} step={LEFT.u} title="Was passiert mit allen x?" />
+      <OutroLayer t={t} at={OUTRO} origin={[LEFT.ox, LEFT.oy]} step={LEFT.u} title="What happens to all x?" />
 
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />

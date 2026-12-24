@@ -1,0 +1,39 @@
+Here is our system of equations: two X one plus X two equals five, and X one plus three X two equals seven. Each equation has two unknowns, and all the points that satisfy it lie on a line. The first equation gives this line, the second one gives this one. A solution must lie on both lines. It is their point of intersection.
+
+Let's try a point: X equals one, one. The first row gives two plus one, so three instead of five. The second row gives one plus three, so four instead of seven. Here, A times X is the vector three, four. But we want to get B, which is five, seven.
+
+Now we sort the same calculation by columns. X one always comes with the first column, two, one. X two always comes with the second column, one, three. So A times X is X one times the first column plus X two times the second. That is a linear combination, and we can draw it with arrows. For X equals one, one, we attach each column once. The tip is at three, four. That is the same vector as before, only built instead of calculated.
+
+So we are looking for the weights that make the arrows arrive exactly at five, seven. Two times the first column and one times the second gives five, five. The first entry is already right, and on the left, the point two, one lies exactly on the first line. We keep changing the weights until the tip hits five, seven. That happens at one point six and one point eight.
+
+And on the left? The point one point six, one point eight is exactly the intersection of the two lines. The same two numbers solve both pictures. In the row picture, they are the coordinates of the point that satisfies both equations. In the column picture, they tell us how much to take of each column.
+
+The column picture immediately answers an important question: when does A times X equals B have a solution at all? Exactly when B can be built from the columns, in other words, when B lies in the span of the columns. Our two columns point in different directions. Their span is the whole plane, so we can reach every B. If both columns point in the same direction, we can only reach points on a line. We'll look at that case in chapter seven.
+
+So a matrix equation can be read in two ways. Row by row, it is a system of equations, and the solution is a point of intersection. Column by column, it is a building plan: the entries of X tell us how much to take of each column.
+===
+one point six and one point eight. | solve both pictures. | we can reach every B. | Here is our | lie on a line | The first equation gives | the second one gives | A solution must | It is their point | Let's try a point | The first row gives | The second row gives | Here, A times X | But we want to get | Now we sort | X one always comes | X two always comes | So A times X is X one | That is a linear combination | we attach each column | The tip is at three | That is the same vector | So we are looking for | Two times the first column | The first entry is already | and on the left, the point | We keep changing | That happens at | six and one point eight | And on the left? | is exactly the intersection | The same two numbers | In the row picture | In the column picture | The column picture immediately | Exactly when B can | when B lies in the span | Our two columns point | Their span is the whole | If both columns point | We'll look at that case | So a matrix equation | Row by row, it is | Column by column, it is
+===
+V0=A x = \cM{b} \text{ solvable} \iff \cM{b} \in \operatorname{span}(\cS{a_1},\,\cK{a_2})
+V1=Row picture
+V2=Column picture
+V3=Rows: intersection
+V4=Columns: building plan
+V9=The same numbers
+V10=When is it solvable?
+V11=A linear combination of the columns
+V12=The same two numbers
+V13=solve both pictures.
+V14=Coordinates of the intersection
+V15=Weights of the columns
+V16=Here
+V18=and
+V20=span the whole plane: every b can be reached.
+V21=If both columns point in the same direction, only a line remains.
+V22=Row by row, Ax = b is a system of equations; column by column, a
+V23=building plan
+V25=Matrices · Chapter 3
+V26=Two pictures of one equation
+V27=Rows or columns:
+V28=the same solution.
+V29=What happens to all x?

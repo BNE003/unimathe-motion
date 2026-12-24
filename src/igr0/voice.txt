@@ -1,7 +1,7 @@
-Ein Dreieck dreht sich um hundertzwanzig Grad. Ein Uhrzeiger springt fünf Stunden weiter. Zu einer Zahl kommt drei dazu. Drei ganz verschiedene Dinge, und doch verhalten sie sich gleich. Man kann sie hintereinander ausführen, es gibt ein Nichtstun, und alles lässt sich rückgängig machen.
+A triangle rotates by one hundred and twenty degrees. The hand of a clock jumps five hours ahead. Three is added to a number. Three completely different things, and yet they behave the same way. You can carry them out one after the other, there is a way of doing nothing, and everything can be undone.
 
-Diese gemeinsame Struktur heißt Gruppe. Was man einmal für Gruppen beweist, gilt in allen Beispielen auf einmal.
+This common structure is called a group. What you prove once for groups holds in all the examples at the same time.
 
-In dieser Lektion siehst du, welche Regeln eine Gruppe ausmachen. Warum beim Dreieck die Reihenfolge zählt. Wie weit man auf der Uhr mit festen Schritten kommt. Warum die Größe einer Untergruppe immer die Größe der Gruppe teilt. Und welche Abbildungen die Struktur mitnehmen.
+In this lesson, you'll see which rules make up a group. Why the order matters for the triangle. How far you get on the clock with fixed steps. Why the size of a subgroup always divides the size of the group. And which maps take the structure along.
 
-Fangen wir an.
+Let's begin.

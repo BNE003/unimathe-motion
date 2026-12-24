@@ -1,0 +1,53 @@
+Can this clock have a subgroup with five elements? Can the triangle have one with four symmetries? The answer is no both times, and the picture behind it is simple.
+
+Take the subgroup zero, four, eight, the triangle on the clock. Shift it by one. It becomes one, five, nine, a rotated triangle. Shifted by two, it gives two, six, ten, by three it gives three, seven, eleven. Four copies, each with three points, without any overlap, and together every hour is included exactly once. Twelve is four times three.
+
+This is no stroke of luck. Two things always hold. First, every copy has just as many elements as the subgroup itself, because shifting can be undone, and no two points fall together in the process. Second, two copies are either equal or completely separate. If you shift by five, you land on one, five, nine again, so on a copy that already exists. If two copies share a single point, they are the same.
+
+So the copies divide the whole group into pieces of equal size. The size of the group is the number of pieces times the size of the subgroup. That's why the size of every subgroup divides the size of the group. This is Lagrange's theorem. The shifted copies are called cosets.
+
+For the triangle, it works the same way. The rotations form a subgroup with three elements. Its only other copy is the three flips, so front and back. Six is two times three. The subgroup of doing nothing and one flip has two elements and three copies. Six is three times two. A subgroup with four elements cannot exist, because four does not divide six.
+
+It also follows that the order of every element divides the size of the group, because its path back to the start is a subgroup. And if the size of a group is a prime number, then every element except the neutral one generates the whole group. It is cyclic.
+
+Subgroups divide the group into copies of equal size. That's why their size always divides the size of the group.
+===
+the picture behind it is simple. | Twelve is four times three. | are called cosets. | Can this clock | Can the triangle | The answer is | Take the subgroup | Shift it by one | It becomes one | Shifted by two | by three it gives | Four copies | and together every | Twelve is four | This is no stroke | First, every copy | because shifting can | Second, two copies | If you shift by five | If two copies share | So the copies divide | The size of the group is | That's why the size of every | This is Lagrange's | The shifted copies | For the triangle, it | The rotations form | Its only other | Six is two times three | The subgroup of doing nothing | Six is three times two | A subgroup with four | It also follows | because its path | And if the size of a group | It is cyclic | Subgroups divide the group into
+===
+V0=Two questions
+V1=Shifted copies
+V2=Lagrange’s theorem
+V3=The triangle
+V4=Consequences
+V5=What sizes can a subgroup have?
+V6=The subgroup
+V7=, shifted by 1, 2 and 3.
+V8=1. Every copy is as large as the subgroup.
+V9=2. Two copies are equal or disjoint.
+V10=The copies divide the group into
+V11=pieces of equal size.
+V12=H \le G \;\Rightarrow\; \cY{|H| \text{ divides } |G|}
+V13=The copies g + H are called cosets.
+V14=D₃ also splits into copies of equal size.
+V15=\operatorname{ord}(a) = |\langle a \rangle| \text{ divides } |G|
+V16=If |G| is a prime number, every element except e generates the whole group.
+V17=Subgroups divide the group into
+V18=copies of equal size.
+V19=Groups · Chapter 5
+V21=Why
+V22=|H| always divides |G|.
+V23=Lagrange’s theorem
+s0=ℤ/12: a subgroup with 5 elements?
+s1=D₃: a subgroup with 4 elements?
+s2=no
+s3=equal size:
+s4=equal or separate:
+s5=one common point
+s6=⇒ the same copy
+s7=|G| = number of copies · |H|
+s8=5 does not divide 12: no subgroup with 5 elements
+s9=cosets
+s10=copy
+s11=4 does not divide 6: no subgroup with 4 elements
+s12=path lengths divide 12
+s13=|G| = 7: every element except 0 generates everything

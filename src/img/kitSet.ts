@@ -49,9 +49,10 @@ export const hull = (
 export const label = (
   ctx: Ctx,
   p: XY,
-  s: string,
+  s0: string,
   o: {size?: number; color?: string; alpha: number; weight?: number; align?: CanvasTextAlign; mono?: boolean; italic?: boolean},
 ) => {
+  const s = s0 === 'w' && o.mono ? 't' : s0; // Wahrheitswert „wahr“ heißt im Englischen t (true)
   const {size = 34, color = MATH.chalk.base, alpha, weight = 600, align = 'center', mono = false, italic = false} = o;
   if (alpha <= 0.005) return;
   ctx.globalAlpha = alpha;

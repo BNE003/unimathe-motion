@@ -1,0 +1,63 @@
+Three worlds. A triangle that you can rotate. A clock with twelve hours. And the integers on a line. In each of them, you can combine two things into a third. Rotating by one hundred and twenty degrees twice gives a rotation by two hundred and forty degrees. Nine o'clock and five hours later gives two o'clock. Three plus four gives seven. And the result stays in its world: again a rotation, again a time, again an integer.
+
+In each of them, there is also a way of doing nothing: the rotation by zero degrees, zero hours, plus zero. What matters is that it is one and the same element that changes nothing for every other one. As in the quantifier game from logic: first the neutral element is chosen, and then it has to stand up to every element.
+
+And everything can be undone. You take back one hundred and twenty degrees with two hundred and forty, five hours with seven, plus three with minus three. Here, the order is reversed. First comes the element, then you may choose its inverse to match. Each one has its own.
+
+You hardly notice the fourth rule, it seems so obvious. With three steps, it doesn't matter which two you combine first. Nine plus five, then plus seven, gives nine on the clock. Five plus seven first, then added to nine, gives nine as well. Brackets don't matter. This is called associativity. For movements it always holds, because both ways of bracketing mean the same: first the first movement, then the second, then the third.
+
+Still, it is not to be taken for granted. Five minus three, and then one taken away, gives one. Three minus one first, and that taken away from five, gives three. And for the multiplication of integers, one is neutral, but two cannot be undone, because one half is not an integer.
+
+Now we have the definition. A group is a set with an operation for which brackets don't matter, a neutral element exists and every element has an inverse. That A combined with B is the same as B combined with A is not required. As soon as you are also allowed to flip the triangle, this is no longer true.
+
+Combine, do nothing, undo, and brackets don't matter.
+===
+again an integer. | Each one has its own. | is not an integer. | Three worlds | A triangle that | A clock with | And the integers on | In each of them, you can | Rotating by one | Nine o'clock and | again a rotation | Three plus four | And the result stays | In each of them, there is also | What matters is | As in the quantifier game | first the neutral element | And everything can | You take back one | five hours with | plus three with | Here, the order | First comes the element | Each one has its own | You hardly notice the fourth | With three steps | Nine plus five, then | Five plus seven first | Brackets don't matter | For movements it always | Still, it is not | Three minus one first | And for the multiplication | because one half | Now we have the definition | A group is a set | That A combined with B | As soon as you are | Combine, do nothing
+===
+V0=Combining
+V1=The neutral element
+V2=The inverse
+V3=Associativity
+V4=Counterexamples
+V5=The definition
+V6=Two elements give a third.
+V7=The result lies in the same set again: closed.
+V8=A way of doing nothing that changes nothing for
+V9=every
+V10=element.
+V11=First e is chosen, then it has to stand up to every a.
+V12=Every element can be undone.
+V13=First comes a, then the inverse is chosen to match.
+V14=With three steps,
+V15=brackets don’t matter.
+V16=For movements this always holds: both ways of bracketing describe the same sequence.
+V17=This is not to be taken for granted.
+V18=In (ℤ, ·), the inverse of 2 is missing.
+V19=A group is a set with an operation that satisfies (G1) to (G3).
+V20=Combine, do nothing, undo, and
+V22=Groups · Chapter 2
+V23=Three worlds, four rules
+V24=What rotating, clocks and numbers
+V25=have in common.
+s0=Triangle
+s1=Clock
+s2=Integers
+s3=back with 240°
+s4=+ 0 hours
+s5=The result stays in its world.
+s7=1. you choose e
+s9=2. opponent chooses a
+s10=one e for all
+s12=1. opponent chooses a
+s14=2. you choose a⁻¹
+s15=every a has its own a⁻¹
+s16=Movement ${i + 1}
+s17=the same sequence, only bracketed differently
+s18=neutral: 1
+s19=½ is not an integer
+s20=associative
+s21=doing nothing e
+s22=undoing a⁻¹
+s23=operation on G
+s24=is not required
+s25=not when flipping

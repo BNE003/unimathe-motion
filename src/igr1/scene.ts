@@ -35,9 +35,9 @@ const phaseWorlds = (ctx: Ctx, t: number) => {
   const aT = a * prog(t, T.dreieck, 0.6);
   const aC = a * prog(t, T.uhr, 0.6);
   const aL = a * prog(t, T.zahlen, 0.6);
-  label(ctx, [TRI[0], 250], 'Dreieck', {size: 28, color: MIST, alpha: aT, weight: 700});
-  label(ctx, [CLK[0], 250], 'Uhr', {size: 28, color: MIST, alpha: aC, weight: 700});
-  label(ctx, [nx(LINE, 3), 250], 'ganze Zahlen', {size: 28, color: MIST, alpha: aL, weight: 700});
+  label(ctx, [TRI[0], 250], 'Triangle', {size: 28, color: MIST, alpha: aT, weight: 700});
+  label(ctx, [CLK[0], 250], 'Clock', {size: 28, color: MIST, alpha: aC, weight: 700});
+  label(ctx, [nx(LINE, 3), 250], 'Integers', {size: 28, color: MIST, alpha: aL, weight: 700});
   // Abschnitte
   const s1 = life(t, T.ueberall, T.nichts - 0.2, 0.4, 0.4);
   const s2 = life(t, T.nichts, T.rueck - 0.2, 0.4, 0.4);
@@ -55,7 +55,7 @@ const phaseWorlds = (ctx: Ctx, t: number) => {
   label(ctx, [TRI[0], yB], '= 240°', {size: 28, color: YEL, alpha: aT * s1 * prog(t, T.zweimal + 2.5, 0.5), weight: 800});
   label(ctx, [TRI[0], yA], '0°', {size: 30, color: MINT, alpha: aT * ring, weight: 800});
   label(ctx, [TRI[0], yA], '120°', {size: 26, color: SKY, alpha: aT * s3 * prog(t, T.hundert + 0.3, 0.5), weight: 700});
-  label(ctx, [TRI[0], yB], 'zurück mit 240°', {size: 24, color: SKY, alpha: aT * s3 * prog(t, T.hundert + 1.4, 0.5), weight: 700});
+  label(ctx, [TRI[0], yB], 'back with 240°', {size: 24, color: SKY, alpha: aT * s3 * prog(t, T.hundert + 1.4, 0.5), weight: 700});
 
   // Uhr
   const hi = (k: number) => {
@@ -73,7 +73,7 @@ const phaseWorlds = (ctx: Ctx, t: number) => {
   }
   if (s2 > 0.005) {
     clockHand(ctx, CLK, 105, 12, 0, {alpha: aC * s2 * prog(t, T.nichts + 1.4, 0.4), color: MINT, width: 5});
-    label(ctx, [CLK[0], yA], '+ 0 Stunden', {size: 26, color: MINT, alpha: aC * s2 * prog(t, T.nichts + 1.4, 0.5), weight: 800});
+    label(ctx, [CLK[0], yA], '+ 0 hours', {size: 26, color: MINT, alpha: aC * s2 * prog(t, T.nichts + 1.4, 0.5), weight: 800});
   }
   if (s3 > 0.005) {
     const d1 = prog(t, T.fuenfS, 0.9);
@@ -112,22 +112,22 @@ const phaseWorlds = (ctx: Ctx, t: number) => {
   frame(ctx, [TRI[0] - 130, 290, TRI[0] + 130, 700], YEL, st, {width: 3, r: 22});
   frame(ctx, [CLK[0] - 165, 290, CLK[0] + 165, 700], YEL, st * prog(t, T.bleibt + 1.3, 0.4), {width: 3, r: 22});
   frame(ctx, [LINE.x0 - 26, 290, nx(LINE, LINE.to) + 26, 700], YEL, st * prog(t, T.bleibt + 2.4, 0.4), {width: 3, r: 22});
-  label(ctx, [1400, 760], 'Das Ergebnis bleibt in seiner Welt.', {size: 30, color: YEL, alpha: st * prog(t, T.bleibt + 0.4, 0.5), weight: 700});
+  label(ctx, [1400, 760], 'The result stays in its world.', {size: 30, color: YEL, alpha: st * prog(t, T.bleibt + 0.4, 0.5), weight: 700});
 
   // Quantorenspiel
   const q2 = s2 * prog(t, T.quant, 0.6);
   if (q2 > 0.005) {
-    roleChip(ctx, [1140, 820], 'du', {alpha: q2, active: life(t, T.erst, T.erst + 1.6, 0.3, 0.3), text: '1. du wählst e', size: 28});
+    roleChip(ctx, [1140, 820], 'du', {alpha: q2, active: life(t, T.erst, T.erst + 1.6, 0.3, 0.3), text: '1. you choose e', size: 28});
     arrowPx(ctx, [1290, 820], [1420, 820], {color: MIST, alpha: q2, width: 3, head: 14});
-    roleChip(ctx, [1600, 820], 'gegner', {alpha: q2, active: life(t, T.erst + 1.6, T.rueck, 0.3, 0.3), text: '2. Gegner wählt a', size: 28});
-    label(ctx, [1370, 900], 'ein e für alle', {size: 28, color: MINT, alpha: q2 * prog(t, T.erst + 2.4, 0.5), weight: 700});
+    roleChip(ctx, [1600, 820], 'gegner', {alpha: q2, active: life(t, T.erst + 1.6, T.rueck, 0.3, 0.3), text: '2. opponent chooses a', size: 28});
+    label(ctx, [1370, 900], 'one e for all', {size: 28, color: MINT, alpha: q2 * prog(t, T.erst + 2.4, 0.5), weight: 700});
   }
   const q3 = s3 * prog(t, T.umgek, 0.6);
   if (q3 > 0.005) {
-    roleChip(ctx, [1140, 820], 'gegner', {alpha: q3, active: life(t, T.erstk, T.erstk + 1.6, 0.3, 0.3), text: '1. Gegner wählt a', size: 28});
+    roleChip(ctx, [1140, 820], 'gegner', {alpha: q3, active: life(t, T.erstk, T.erstk + 1.6, 0.3, 0.3), text: '1. opponent chooses a', size: 28});
     arrowPx(ctx, [1310, 820], [1430, 820], {color: MIST, alpha: q3, width: 3, head: 14});
-    roleChip(ctx, [1610, 820], 'du', {alpha: q3, active: life(t, T.erstk + 1.6, T.vierte, 0.3, 0.3), text: '2. du wählst a⁻¹', size: 28});
-    label(ctx, [1370, 900], 'jedes a hat sein eigenes a⁻¹', {size: 28, color: SKY, alpha: q3 * prog(t, T.jedes, 0.5), weight: 700});
+    roleChip(ctx, [1610, 820], 'du', {alpha: q3, active: life(t, T.erstk + 1.6, T.vierte, 0.3, 0.3), text: '2. you choose a⁻¹', size: 28});
+    label(ctx, [1370, 900], 'every a has its own a⁻¹', {size: 28, color: SKY, alpha: q3 * prog(t, T.jedes, 0.5), weight: 700});
   }
 };
 
@@ -161,14 +161,14 @@ const phaseAssoc = (ctx: Ctx, t: number) => {
   const b = a * prog(t, T.bew, 0.6);
   if (b > 0.005) {
     const xs = [1120, 1370, 1620];
-    xs.forEach((x, i) => chip(ctx, [x, 850], `Bewegung ${i + 1}`, CHALK, {alpha: b * prog(t, T.bew + i * 0.25, 0.4), size: 26}));
+    xs.forEach((x, i) => chip(ctx, [x, 850], `Movement ${i + 1}`, CHALK, {alpha: b * prog(t, T.bew + i * 0.25, 0.4), size: 26}));
     arrowPx(ctx, [1215, 850], [1272, 850], {color: MIST, alpha: b, width: 3, head: 12});
     arrowPx(ctx, [1465, 850], [1522, 850], {color: MIST, alpha: b, width: 3, head: 12});
     const k1 = prog(t, T.bew + 1.6, 0.5);
     const k2 = prog(t, T.bew + 3.0, 0.5);
     linePx(ctx, [1030, 910], [1460, 910], {color: SKY, alpha: b * k1, width: 4});
     linePx(ctx, [1280, 790], [1710, 790], {color: LAV, alpha: b * k2, width: 4});
-    label(ctx, [1370, 960], 'dieselbe Folge, nur anders geklammert', {size: 26, color: YEL, alpha: b * prog(t, T.bew + 4.2, 0.5), weight: 700});
+    label(ctx, [1370, 960], 'the same sequence, only bracketed differently', {size: 26, color: YEL, alpha: b * prog(t, T.bew + 4.2, 0.5), weight: 700});
   }
 };
 
@@ -213,22 +213,22 @@ const phaseCounter = (ctx: Ctx, t: number) => {
     ctx.globalAlpha = 1;
     label(ctx, [nx(NL2, 0.5), 470], '½', {size: 34, color: KOR, alpha: m * h, weight: 800});
     cross(ctx, [nx(NL2, 0.5), 650], 20, KOR, m * prog(t, T.halb + 0.8, 0.4));
-    label(ctx, [nx(NL2, 0.5), 710], '½ ist keine ganze Zahl', {size: 28, color: KOR, alpha: m * prog(t, T.halb + 0.8, 0.5), weight: 700});
+    label(ctx, [nx(NL2, 0.5), 710], '½ is not an integer', {size: 28, color: KOR, alpha: m * prog(t, T.halb + 0.8, 0.5), weight: 700});
   }
 };
 
 /* ---------- Definition ---------- */
 const CARDS = [
-  {k: '(G1)', t: 'Klammern egal', c: CHALK, at: () => T.gruppe + 2.6},
-  {k: '(G2)', t: 'Nichtstun e', c: MINT, at: () => T.gruppe + 4.0},
-  {k: '(G3)', t: 'Rückgängig a⁻¹', c: SKY, at: () => T.gruppe + 5.4},
+  {k: '(G1)', t: 'associative', c: CHALK, at: () => T.gruppe + 2.6},
+  {k: '(G2)', t: 'doing nothing e', c: MINT, at: () => T.gruppe + 4.0},
+  {k: '(G3)', t: 'undoing a⁻¹', c: SKY, at: () => T.gruppe + 5.4},
 ];
 const phaseDef = (ctx: Ctx, t: number) => {
   const a = prog(t, T.def, 0.6) * (1 - prog(t, T.voiceEnd + 1.6, 0.8));
   if (a <= 0.005) return;
   const f = a * prog(t, T.gruppe + 0.6, 0.6);
   frame(ctx, [930, 640, 1810, 720], YEL, f, {width: 3, r: 16, fill: 0.08});
-  label(ctx, [1370, 680], 'Verknüpfung auf G', {size: 30, color: YEL, alpha: f, weight: 700});
+  label(ctx, [1370, 680], 'operation on G', {size: 30, color: YEL, alpha: f, weight: 700});
   CARDS.forEach((c, i) => {
     const x = 1080 + i * 290;
     const k = a * prog(t, c.at(), 0.5);
@@ -237,10 +237,10 @@ const phaseDef = (ctx: Ctx, t: number) => {
     label(ctx, [x, 550], c.t, {size: 27, color: CHALK, alpha: k, weight: 700});
   });
   const kc = a * prog(t, T.komm, 0.5);
-  label(ctx, [1260, 890], 'wird nicht verlangt', {size: 26, color: MIST, alpha: kc * prog(t, T.komm + 1.2, 0.5), weight: 700});
+  label(ctx, [1260, 890], 'is not required', {size: 26, color: MIST, alpha: kc * prog(t, T.komm + 1.2, 0.5), weight: 700});
   const fl = a * prog(t, T.sobald, 0.5);
   plateFlat(ctx, [1610, 840], 62, pose([{kind: 's', at: T.sobald + 0.6, dur: 1.2}], t, (x) => x * x * (3 - 2 * x)), {alpha: fl, size: 20});
-  label(ctx, [1610, 930], 'beim Wenden nicht', {size: 24, color: KOR, alpha: fl * prog(t, T.sobald + 1.6, 0.5), weight: 700});
+  label(ctx, [1610, 930], 'not when flipping', {size: 24, color: KOR, alpha: fl * prog(t, T.sobald + 1.6, 0.5), weight: 700});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

@@ -1,0 +1,36 @@
+A triangle rotates by one hundred and twenty degrees. The hand of a clock jumps five hours ahead. Three is added to a number. Three completely different things, and yet they behave the same way. You can carry them out one after the other, there is a way of doing nothing, and everything can be undone.
+
+This common structure is called a group. What you prove once for groups holds in all the examples at the same time.
+
+In this lesson, you'll see which rules make up a group. Why the order matters for the triangle. How far you get on the clock with fixed steps. Why the size of a subgroup always divides the size of the group. And which maps take the structure along.
+
+Let's begin.
+===
+everything can be undone. | A triangle rotates | The hand of a clock | Three is added | Three completely different | You can carry them | there is a way of doing nothing | and everything can | This common structure | What you prove once | In this lesson, you'll see | Why the order matters | How far you get | Why the size | And which maps | Let's begin
+===
+V0=combine
+V1=do nothing
+V2=undo
+V3=Group
+V4=proved once, valid everywhere
+V5=Three worlds, four rules
+V6=Rotating and flipping
+V7=Steps on the clock
+V8=Shifted copies
+V9=Maps that calculate along
+V10=Three examples
+V11=One structure
+V12=In this lesson
+V13=Rotation, time, numbers:
+V14=they behave the same way.
+V15=Carry out one after the other, do nothing, undo.
+V16=This common structure is called a
+V17=group.
+V18=What you prove for groups holds in all the examples.
+V19=Videos in this lesson
+V20=Groups · Introduction
+V21=Rotating, calculating, undoing
+V22=One structure,
+V23=many examples.
+V24=Groups
+V25=Let’s go

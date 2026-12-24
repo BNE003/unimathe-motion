@@ -1,15 +1,15 @@
-Hier ist das Dreieck als dünne Platte im Raum. Vorne ist sie blau, hinten violett, und an den Ecken stehen eins, zwei, drei. Eine Symmetrie bewegt die Platte so, dass sie wieder genau in ihren Umriss passt.
+Here is the triangle as a thin plate in space. The front is blue, the back is purple, and at the corners are the numbers one, two, three. A symmetry moves the plate so that it fits exactly into its outline again.
 
-Die Drehung R dreht um hundertzwanzig Grad gegen den Uhrzeigersinn. Die Ecke oben wandert nach links unten, die von links nach rechts, die von rechts nach oben. Nach drei Drehungen ist alles wie vorher.
+The rotation R turns it by one hundred and twenty degrees counterclockwise. The top corner moves to the bottom left, the left one to the right, the right one to the top. After three rotations, everything is as before.
 
-Und die Spiegelung S? In der Ebene tauscht sie links und rechts. Im Raum ist sie etwas ganz Handfestes: Man wendet die Platte um die senkrechte Achse. Die obere Ecke bleibt, die beiden unteren tauschen, und jetzt liegt die Rückseite oben. Damit können wir alle Symmetrien zählen. Die Ecke eins hat drei mögliche Plätze, und die Platte kann vorne oder hinten oben liegen. Drei mal zwei, also sechs Symmetrien: drei Drehungen und drei Wendungen.
+And the reflection S? In the plane, it swaps left and right. In space, it is something very tangible: you flip the plate around the vertical axis. The top corner stays, the two lower ones swap, and now the back is facing up. With this, we can count all the symmetries. Corner one has three possible places, and the plate can lie with its front or its back up. Three times two, so six symmetries: three rotations and three flips.
 
-Jetzt die Reihenfolge. S nach R heißt: erst drehen, dann wenden. Gelesen wird von rechts nach links, wie bei Abbildungen. Oben steht danach die Drei. Erst wenden, dann drehen ergibt oben die Zwei. Zwei verschiedene Lagen. In dieser Gruppe ist die Reihenfolge nicht egal.
+Now the order. S after R means: first rotate, then flip. It is read from right to left, as with mappings. Afterwards, three is at the top. First flip, then rotate puts two at the top. Two different positions. In this group, the order does matter.
 
-Warum? Nach dem Wenden sieht man die Platte von hinten. Und von hinten läuft jede Drehung andersherum, wie der Zeiger einer Uhr, die man durch eine Glasrückseite betrachtet. Deshalb ist erst wenden und dann drehen dasselbe wie erst andersherum drehen und dann wenden.
+Why? After flipping, you see the plate from behind. And from behind, every rotation runs the other way, like the hand of a clock seen through a glass back. That's why first flipping and then rotating is the same as first rotating the other way and then flipping.
 
-Für die Seiten gilt eine einfache Regel. Zwei Drehungen lassen die Vorderseite oben. Zweimal wenden auch. Nur ein einzelnes Wenden bringt die Rückseite nach oben. Deshalb bilden die Wendungen allein keine Gruppe.
+For the sides, there is a simple rule. Two rotations leave the front facing up. So does flipping twice. Only a single flip brings the back up. That's why the flips alone don't form a group.
 
-Wie macht man R nach S rückgängig, also erst wenden, dann drehen? Morgens zieht man erst die Socken an und dann die Schuhe. Abends zieht man zuerst die Schuhe aus. Hier genauso. Zuerst wird die Drehung zurückgenommen, denn sie kam zuletzt, und dann das Wenden. Wer zuerst zurückwendet und dann zurückdreht, hat die Platte zwar richtig herum, aber verdreht. Das Inverse von A nach B ist B invers nach A invers.
+How do you undo R after S, so first flip, then rotate? In the morning, you put on your socks first and then your shoes. In the evening, you take off your shoes first. It is the same here. First the rotation is taken back, because it came last, and then the flip. If you flip back first and then rotate back, the plate is the right way up, but turned. The inverse of A after B is B inverse after A inverse.
 
-Bei Bewegungen zählt die Reihenfolge, und rückgängig macht man rückwärts.
+With movements, the order matters, and you undo them backwards.

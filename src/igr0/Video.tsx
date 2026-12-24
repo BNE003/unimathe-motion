@@ -54,21 +54,21 @@ const drawMain = (ctx: Ctx, t: number) => {
   arrowPx(ctx, [LX(5), 478], [LX(2), 478], {color: SKY, alpha: aL, width: 3.5, head: 14, bend: -30, dash: [10, 8], draw: prog(t, T.rueck + 0.9, 0.8)});
   // gemeinsame Chips
   const cs = [
-    {s: 'verknüpfen', c: CHALK, at: T.man},
-    {s: 'nichts tun', c: MINT, at: T.nichts},
-    {s: 'rückgängig', c: SKY, at: T.rueck},
+    {s: 'combine', c: CHALK, at: T.man},
+    {s: 'do nothing', c: MINT, at: T.nichts},
+    {s: 'undo', c: SKY, at: T.rueck},
   ];
   cs.forEach((c, i) => chip(ctx, [1040 + i * 340, 700], c.s, c.c, {alpha: a * prog(t, c.at, 0.5), size: 32}));
-  label(ctx, [1385, 260], 'Gruppe', {size: 72, color: YEL, alpha: a * prog(t, T.gruppe + 0.6, 0.6), weight: 800});
-  label(ctx, [1385, 850], 'einmal bewiesen, überall gültig', {size: 32, color: YEL, alpha: a * prog(t, T.was + 0.4, 0.6), weight: 700});
+  label(ctx, [1385, 260], 'Group', {size: 72, color: YEL, alpha: a * prog(t, T.gruppe + 0.6, 0.6), weight: 800});
+  label(ctx, [1385, 850], 'proved once, valid everywhere', {size: 32, color: YEL, alpha: a * prog(t, T.was + 0.4, 0.6), weight: 700});
 };
 
 const PREVIEWS = [
-  {at: () => T.lektion, end: () => T.p2, src: () => T1.bleibt - 0.6, speed: 1.1, draw: draw1, box: [840, 220, 1900, 780], title: 'Drei Welten, vier Regeln'},
-  {at: () => T.p2, end: () => T.p3, src: () => T2.wend + 0.2, speed: 1.0, draw: draw2, box: [1030, 230, 1710, 820], title: 'Drehen und Wenden'},
-  {at: () => T.p3, end: () => T.p4, src: () => T3.fuenf - 0.4, speed: 1.6, draw: draw3, box: [960, 260, 1860, 800], title: 'Schritte auf der Uhr'},
-  {at: () => T.p4, end: () => T.p5, src: () => T4.daraus, speed: 1.6, draw: draw4, box: [960, 270, 1880, 790], title: 'Verschobene Kopien'},
-  {at: () => T.p5, end: () => T.an + 0.6, src: () => T5.wick + 0.6, speed: 1.4, draw: draw5, box: [960, 180, 1820, 1000], title: 'Abbildungen, die mitrechnen'},
+  {at: () => T.lektion, end: () => T.p2, src: () => T1.bleibt - 0.6, speed: 1.1, draw: draw1, box: [840, 220, 1900, 780], title: 'Three worlds, four rules'},
+  {at: () => T.p2, end: () => T.p3, src: () => T2.wend + 0.2, speed: 1.0, draw: draw2, box: [1030, 230, 1710, 820], title: 'Rotating and flipping'},
+  {at: () => T.p3, end: () => T.p4, src: () => T3.fuenf - 0.4, speed: 1.6, draw: draw3, box: [960, 260, 1860, 800], title: 'Steps on the clock'},
+  {at: () => T.p4, end: () => T.p5, src: () => T4.daraus, speed: 1.6, draw: draw4, box: [960, 270, 1880, 790], title: 'Shifted copies'},
+  {at: () => T.p5, end: () => T.an + 0.6, src: () => T5.wick + 0.6, speed: 1.4, draw: draw5, box: [960, 180, 1820, 1000], title: 'Maps that calculate along'},
 ];
 
 export const VideoIGR0: React.FC = () => {
@@ -99,20 +99,20 @@ export const VideoIGR0: React.FC = () => {
           );
         })}
 
-      <Kicker x={X} y={110} p={s1}>Drei Beispiele</Kicker>
-      <Kicker x={X} y={110} p={s2}>Eine Struktur</Kicker>
-      <Kicker x={X} y={110} p={s4}>In dieser Lektion</Kicker>
+      <Kicker x={X} y={110} p={s1}>Three examples</Kicker>
+      <Kicker x={X} y={110} p={s2}>One structure</Kicker>
+      <Kicker x={X} y={110} p={s4}>In this lesson</Kicker>
       <Lead x={X} y={230} size={42} width={640} p={s1 * prog(t, T.dreieck, 0.6)}>
-        Drehen, Uhrzeit, Zahlen: <Marker p={prog(t, T.drei + 1.0, 0.6)}>Sie verhalten sich gleich.</Marker>
+        Rotation, time, numbers: <Marker p={prog(t, T.drei + 1.0, 0.6)}>they behave the same way.</Marker>
       </Lead>
       <Lead x={X} y={400} size={34} width={640} p={s1 * prog(t, T.man, 0.6)} color={TEXT.secondary}>
-        Hintereinander ausführen, nichts tun, rückgängig machen.
+        Carry out one after the other, do nothing, undo.
       </Lead>
       <Lead x={X} y={260} size={42} width={640} p={s2 * prog(t, T.gruppe, 0.6)}>
-        Diese gemeinsame Struktur heißt <Marker p={prog(t, T.gruppe + 1.4, 0.6)}>Gruppe.</Marker>
+        This common structure is called a <Marker p={prog(t, T.gruppe + 1.4, 0.6)}>group.</Marker>
       </Lead>
       <Lead x={X} y={420} size={34} width={640} p={s2 * prog(t, T.was, 0.6)} color={TEXT.secondary}>
-        Was man für Gruppen beweist, gilt in allen Beispielen.
+        What you prove for groups holds in all the examples.
       </Lead>
       {PREVIEWS.map((p, i) => {
         const a = s4 * prog(t, (i === 0 ? T.lektion : p.at()) - 0.2, 0.5);
@@ -125,11 +125,11 @@ export const VideoIGR0: React.FC = () => {
         );
       })}
       <Lab x={FX} y={FY - 26} a={s4 * prog(t, T.lektion - 0.2, 0.5)} align={0} size={24}>
-        Videos dieser Lektion
+        Videos in this lesson
       </Lab>
 
-      <TitleLayer t={t} T={T} origin={[1385, 520]} step={60} kicker="Gruppen · Einstieg" title="Drehen, rechnen, rückgängig machen" size={96} lead={<>Eine Struktur, <Marker p={prog(t, T.mark, 0.7)}>viele Beispiele.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[1385, 520]} step={60} kicker="Gruppen" title="Los geht’s" />
+      <TitleLayer t={t} T={T} origin={[1385, 520]} step={60} kicker="Groups · Introduction" title="Rotating, calculating, undoing" size={96} lead={<>One structure, <Marker p={prog(t, T.mark, 0.7)}>many examples.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[1385, 520]} step={60} kicker="Groups" title="Let’s go" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.man} src="sfx/tick.wav" vol={0.08} />

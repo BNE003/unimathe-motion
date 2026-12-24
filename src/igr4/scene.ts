@@ -20,14 +20,14 @@ const phaseQ = (ctx: Ctx, t: number) => {
   const a = prog(t, T.kann, 0.6) * (1 - prog(t, T.nimm - 0.3, 0.6));
   if (a <= 0.005) return;
   const q = [
-    {s: 'ℤ/12: Untergruppe mit 5 Elementen?', at: T.kann},
-    {s: 'D₃: Untergruppe mit 4 Elementen?', at: T.dreieck},
+    {s: 'ℤ/12: a subgroup with 5 elements?', at: T.kann},
+    {s: 'D₃: a subgroup with 4 elements?', at: T.dreieck},
   ];
   q.forEach((c, i) => {
     const k = a * prog(t, c.at, 0.5);
     frame(ctx, [960, 360 + i * 170, 1780, 480 + i * 170], MIST, k, {width: 2.5, r: 20, fill: 0.06});
     label(ctx, [1330, 420 + i * 170], c.s, {size: 34, color: CHALK, alpha: k, weight: 700});
-    label(ctx, [1730, 420 + i * 170], 'nein', {size: 30, color: KOR, alpha: a * prog(t, T.antwort + 0.6 + i * 0.4, 0.4), weight: 800, align: 'right'});
+    label(ctx, [1730, 420 + i * 170], 'no', {size: 30, color: KOR, alpha: a * prog(t, T.antwort + 0.6 + i * 0.4, 0.4), weight: 800, align: 'right'});
   });
 };
 
@@ -68,7 +68,7 @@ const phaseClock = (ctx: Ctx, t: number) => {
       const q = clockPos(CA, RA + 34, 12, k + 1);
       arrowPx(ctx, p, q, {color: YEL, alpha: a * e1, width: 4, head: 16, bend: -14, draw: prog(t, T.erstens + 0.9 + i * 0.25, 0.6)});
     });
-    label(ctx, [1530, 680], 'gleich groß:', {size: 28, color: CHALK, alpha: a * e1, weight: 700, align: 'left'});
+    label(ctx, [1530, 680], 'equal size:', {size: 28, color: CHALK, alpha: a * e1, weight: 700, align: 'left'});
     label(ctx, [1530, 725], '|g + H| = |H|', {size: 32, color: YEL, alpha: a * e1, weight: 800, mono: true, align: 'left'});
   }
   // 2. gleich oder getrennt: Verschieben um 5 landet auf 1 + H
@@ -78,10 +78,10 @@ const phaseClock = (ctx: Ctx, t: number) => {
     const vis = life(t, T.um5 + 0.2, T.teilen + 2.0, 0.3, 0.4);
     const o = 5 * mv;
     clockPath(ctx, CA, RA, 12, [o, o + 4, o + 8, o], {alpha: a * vis, color: YEL, width: 5, dash: [12, 8]});
-    label(ctx, [1530, 680], 'gleich oder getrennt:', {size: 28, color: CHALK, alpha: a * e2, weight: 700, align: 'left'});
+    label(ctx, [1530, 680], 'equal or separate:', {size: 28, color: CHALK, alpha: a * e2, weight: 700, align: 'left'});
     label(ctx, [1530, 725], '5 + H = 1 + H', {size: 32, color: SKY, alpha: a * e2 * prog(t, T.um5 + 2.2, 0.5), weight: 800, mono: true, align: 'left'});
-    label(ctx, [1530, 790], 'ein gemeinsamer Punkt', {size: 26, color: YEL, alpha: a * e2 * prog(t, T.teilen + 0.4, 0.5), weight: 700, align: 'left'});
-    label(ctx, [1530, 830], '⇒ dieselbe Kopie', {size: 26, color: YEL, alpha: a * e2 * prog(t, T.teilen + 1.2, 0.5), weight: 700, align: 'left'});
+    label(ctx, [1530, 790], 'one common point', {size: 26, color: YEL, alpha: a * e2 * prog(t, T.teilen + 0.4, 0.5), weight: 700, align: 'left'});
+    label(ctx, [1530, 830], '⇒ the same copy', {size: 26, color: YEL, alpha: a * e2 * prog(t, T.teilen + 1.2, 0.5), weight: 700, align: 'left'});
   }
 };
 
@@ -101,10 +101,10 @@ const phaseLagrange = (ctx: Ctx, t: number) => {
     label(ctx, [1020 + g * 200, 290], ['H', '1 + H', '2 + H', '3 + H'][g], {size: 30, color: COL[g], alpha: a * prog(t, T.also + 1.6, 0.5), weight: 800, mono: true});
     frame(ctx, [1020 + g * 200 - 70, 325, 1020 + g * 200 + 70, 655], COL[g], a * prog(t, T.also + 1.8 + g * 0.15, 0.5), {width: 2.5, r: 22});
   }
-  label(ctx, [1320, 740], '|G| = Anzahl der Kopien · |H|', {size: 36, color: CHALK, alpha: a * prog(t, T.groesse, 0.5), weight: 700, mono: true});
+  label(ctx, [1320, 740], '|G| = number of copies · |H|', {size: 36, color: CHALK, alpha: a * prog(t, T.groesse, 0.5), weight: 700, mono: true});
   label(ctx, [1320, 800], '12 = 4 · 3', {size: 36, color: YEL, alpha: a * prog(t, T.groesse + 2.0, 0.5), weight: 800, mono: true});
-  label(ctx, [1320, 880], '5 teilt 12 nicht: keine Untergruppe mit 5 Elementen', {size: 28, color: KOR, alpha: a * prog(t, T.deshalb + 1.6, 0.5), weight: 700});
-  label(ctx, [1320, 940], 'Nebenklassen', {size: 30, color: YEL, alpha: a * prog(t, T.neben, 0.5), weight: 800});
+  label(ctx, [1320, 880], '5 does not divide 12: no subgroup with 5 elements', {size: 28, color: KOR, alpha: a * prog(t, T.deshalb + 1.6, 0.5), weight: 700});
+  label(ctx, [1320, 940], 'cosets', {size: 30, color: YEL, alpha: a * prog(t, T.neben, 0.5), weight: 800});
 };
 
 /* ---------- D₃ ---------- */
@@ -132,7 +132,7 @@ const phaseD3 = (ctx: Ctx, t: number) => {
   frame(ctx, [960, 290, 1820, 530], YEL, a * sA, {width: 3, r: 22});
   frame(ctx, [960, 570, 1820, 810], LAV, a * sA * prog(t, T.einzige, 0.5), {width: 3, r: 22});
   label(ctx, [940, 410], 'N', {size: 34, color: YEL, alpha: a * sA, weight: 800, align: 'right', italic: true});
-  label(ctx, [940, 690], 'Kopie', {size: 26, color: LAV, alpha: a * sA * prog(t, T.einzige, 0.5), weight: 700, align: 'right'});
+  label(ctx, [940, 690], 'copy', {size: 26, color: LAV, alpha: a * sA * prog(t, T.einzige, 0.5), weight: 700, align: 'right'});
   label(ctx, [1390, 880], '6 = 2 · 3', {size: 36, color: YEL, alpha: a * sA * prog(t, T.sechs23, 0.5), weight: 800, mono: true});
   // Paare {e, s}, {r, sr²}, {r², sr}
   PAIR_IDX.forEach((p, k) => {
@@ -140,7 +140,7 @@ const phaseD3 = (ctx: Ctx, t: number) => {
     linePx(ctx, at6(p[0]), at6(p[1]), {color: PAIR_COL[k], alpha: a * s * 0.8, width: 3, dash: [10, 8]});
   });
   label(ctx, [1390, 880], '6 = 3 · 2', {size: 36, color: YEL, alpha: a * sB * prog(t, T.sechs32, 0.5), weight: 800, mono: true});
-  label(ctx, [1390, 945], '4 teilt 6 nicht: keine Untergruppe mit 4 Elementen', {size: 28, color: KOR, alpha: a * prog(t, T.vierE + 0.6, 0.5), weight: 700});
+  label(ctx, [1390, 945], '4 does not divide 6: no subgroup with 4 elements', {size: 28, color: KOR, alpha: a * prog(t, T.vierE + 0.6, 0.5), weight: 700});
 };
 
 /* ---------- Folgerungen ---------- */
@@ -160,7 +160,7 @@ const phaseCons = (ctx: Ctx, t: number) => {
     clockPath(ctx, c, 52, 12, pts, {alpha: k, color: col, width: 3, fill: 0.12});
     label(ctx, [c[0], 448], String(pts.length - 1), {size: 32, color: col, alpha: k * prog(t, T.weg, 0.5), weight: 800, mono: true});
   });
-  label(ctx, [1400, 500], 'Weglängen teilen 12', {size: 28, color: YEL, alpha: a * top * prog(t, T.weg + 1.0, 0.5), weight: 700});
+  label(ctx, [1400, 500], 'path lengths divide 12', {size: 28, color: YEL, alpha: a * top * prog(t, T.weg + 1.0, 0.5), weight: 700});
   // ℤ/7: jeder Weg ein Stern durch alle Punkte
   const p = a * prog(t, T.prim, 0.6);
   if (p > 0.005) {
@@ -169,7 +169,7 @@ const phaseCons = (ctx: Ctx, t: number) => {
       const d = prog(t, T.prim + 1.0 + (s - 1) * 0.8, 0.9);
       clockPath(ctx, C7, 140, 7, walk(7, s), {alpha: p * 0.75, color: STAR_COL[s - 1], width: 3, draw: d});
     }
-    label(ctx, [1400, 950], '|G| = 7: jedes Element außer 0 erzeugt alles', {size: 28, color: YEL, alpha: a * prog(t, T.zykl, 0.5), weight: 700});
+    label(ctx, [1400, 950], '|G| = 7: every element except 0 generates everything', {size: 28, color: YEL, alpha: a * prog(t, T.zykl, 0.5), weight: 700});
   }
 };
 

@@ -173,7 +173,7 @@ export const Takeaway: React.FC<Pos & {label?: string; children: React.ReactNode
   x,
   y,
   style,
-  label = 'Merksatz',
+  label = 'Key idea',
   children,
   p = 1,
   width = 880,

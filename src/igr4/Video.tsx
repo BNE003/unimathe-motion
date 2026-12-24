@@ -29,50 +29,50 @@ export const VideoIGR4: React.FC = () => {
       <Stage grid={false} light={[1300, 520]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s0}>Zwei Fragen</Kicker>
-      <Kicker x={X} y={110} p={s1}>Verschobene Kopien</Kicker>
-      <Kicker x={X} y={110} p={s2}>Der Satz von Lagrange</Kicker>
-      <Kicker x={X} y={110} p={s3}>Das Dreieck</Kicker>
-      <Kicker x={X} y={110} p={s4}>Folgerungen</Kicker>
+      <Kicker x={X} y={110} p={s0}>Two questions</Kicker>
+      <Kicker x={X} y={110} p={s1}>Shifted copies</Kicker>
+      <Kicker x={X} y={110} p={s2}>Lagrange’s theorem</Kicker>
+      <Kicker x={X} y={110} p={s3}>The triangle</Kicker>
+      <Kicker x={X} y={110} p={s4}>Consequences</Kicker>
 
       <Lead x={X} y={210} size={40} width={620} p={s0 * prog(t, T.kann, 0.6)}>
-        Welche Größen kann eine Untergruppe haben?
+        What sizes can a subgroup have?
       </Lead>
 
       <Lead x={X} y={210} size={40} width={620} p={s1 * prog(t, T.nimm, 0.6)}>
-        Die Untergruppe {'{0, 4, 8}'}, verschoben um 1, 2 und 3.
+        The subgroup {'{0, 4, 8}'}, shifted by 1, 2 and 3.
       </Lead>
       <Lead x={X} y={400} size={32} width={620} p={s1 * prog(t, T.erstens, 0.6)} color={TEXT.secondary}>
-        1. Jede Kopie ist so groß wie die Untergruppe.
+        1. Every copy is as large as the subgroup.
       </Lead>
       <Lead x={X} y={480} size={32} width={620} p={s1 * prog(t, T.zweitens, 0.6)} color={TEXT.secondary}>
-        2. Zwei Kopien sind gleich oder disjunkt.
+        2. Two copies are equal or disjoint.
       </Lead>
 
       <Lead x={X} y={210} size={40} width={620} p={s2 * prog(t, T.also, 0.6)}>
-        Die Kopien zerlegen die Gruppe in <Marker p={prog(t, T.also + 2.0, 0.6)}>gleich große Stücke.</Marker>
+        The copies divide the group into <Marker p={prog(t, T.also + 2.0, 0.6)}>pieces of equal size.</Marker>
       </Lead>
-      <Tex tex={String.raw`H \le G \;\Rightarrow\; \cY{|H| \text{ teilt } |G|}`} x={X} y={420} size={44} opacity={s2 * prog(t, T.deshalb, 0.6)} />
+      <Tex tex={String.raw`H \le G \;\Rightarrow\; \cY{|H| \text{ divides } |G|}`} x={X} y={420} size={44} opacity={s2 * prog(t, T.deshalb, 0.6)} />
       <Lead x={X} y={500} size={32} width={620} p={s2 * prog(t, T.neben, 0.6)} color={TEXT.secondary}>
-        Die Kopien g + H heißen Nebenklassen.
+        The copies g + H are called cosets.
       </Lead>
 
       <Lead x={X} y={210} size={40} width={620} p={s3 * prog(t, T.beim, 0.6)}>
-        Auch D₃ zerfällt in gleich große Kopien.
+        D₃ also splits into copies of equal size.
       </Lead>
       <Tex tex={String.raw`\{\cS{e, r, r^2}\},\ \{\cL{s, sr, sr^2}\}`} x={X} y={400} size={36} opacity={s3 * prog(t, T.einzige, 0.6)} />
       <Tex tex={String.raw`\{e, s\},\ \{r, sr^2\},\ \{r^2, sr\}`} x={X} y={480} size={36} opacity={s3 * prog(t, T.nicht + 1.6, 0.6)} />
 
-      <Tex tex={String.raw`\operatorname{ord}(a) = |\langle a \rangle| \text{ teilt } |G|`} x={X} y={230} size={42} opacity={s4 * prog(t, T.folgt, 0.6)} />
+      <Tex tex={String.raw`\operatorname{ord}(a) = |\langle a \rangle| \text{ divides } |G|`} x={X} y={230} size={42} opacity={s4 * prog(t, T.folgt, 0.6)} />
       <Lead x={X} y={320} size={32} width={620} p={s4 * prog(t, T.prim, 0.6)} color={TEXT.secondary}>
-        Ist |G| eine Primzahl, erzeugt jedes Element außer e die ganze Gruppe.
+        If |G| is a prime number, every element except e generates the whole group.
       </Lead>
       <Takeaway x={X} y={520} width={620} size={40} p={clamp((t - T.schluss) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Untergruppen zerlegen die Gruppe in <Marker p={prog(t, T.schluss + 2.2, 0.7)}>gleich große Kopien.</Marker>
+        Subgroups divide the group into <Marker p={prog(t, T.schluss + 2.2, 0.7)}>copies of equal size.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C4} step={60} kicker="Gruppen · Kapitel 5" title="Verschobene Kopien" size={116} lead={<>Warum <Marker p={prog(t, T.mark, 0.7)}>|H| immer |G| teilt.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C4} step={60} title="Satz von Lagrange" />
+      <TitleLayer t={t} T={T} origin={C4} step={60} kicker="Groups · Chapter 5" title="Shifted copies" size={116} lead={<>Why <Marker p={prog(t, T.mark, 0.7)}>|H| always divides |G|.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C4} step={60} title="Lagrange’s theorem" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.daraus + 0.9} src="sfx/tick.wav" vol={0.08} />

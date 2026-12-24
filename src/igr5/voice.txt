@@ -1,13 +1,13 @@
-Wickeln wir die Zahlengerade zu einer Wendel über der Uhr auf. Jede Windung hat zwölf Zahlen, und jede Zahl steht genau über ihrem Rest beim Teilen durch zwölf. Von oben gesehen liegen die Windungen übereinander. Vierzehn und sechsundzwanzig fallen auf die Zwei, minus drei fällt auf die Neun.
+Let's wind the number line into a helix above the clock. Every turn has twelve numbers, and every number stands exactly above its remainder on division by twelve. Seen from above, the turns lie on top of each other. Fourteen and twenty-six fall onto two, minus three falls onto nine.
 
-Diese Abbildung rechnet mit. Neun plus fünf ist vierzehn, und vierzehn fällt auf die Zwei. Bildet man zuerst ab, fallen neun und fünf auf neun und fünf, und auf der Uhr ist neun plus fünf wieder zwei. Erst rechnen und dann abbilden ergibt dasselbe wie erst abbilden und dann rechnen. So eine Abbildung heißt Homomorphismus.
+This map calculates along. Nine plus five is fourteen, and fourteen falls onto two. If you map first, nine and five fall onto nine and five, and on the clock nine plus five is two again. Calculating first and then mapping gives the same as mapping first and then calculating. Such a map is called a homomorphism.
 
-Was geht dabei verloren? Schauen wir, was auf der Null landet: null, zwölf, vierundzwanzig, minus zwölf, alle Vielfachen von zwölf. Diese Säule ist der Kern. Die Säule über der Zwei ist eine verschobene Kopie davon: zwei, vierzehn, sechsundzwanzig, minus zehn. Die Nebenklassen aus dem letzten Video kommen hier wieder.
+What gets lost along the way? Let's see what lands on zero: zero, twelve, twenty-four, minus twelve, all multiples of twelve. This column is the kernel. The column above two is a shifted copy of it: two, fourteen, twenty-six, minus ten. The cosets from the last video are back again.
 
-Zwei Zahlen fallen genau dann auf denselben Punkt, wenn ihre Differenz im Kern liegt. Vierzehn minus zwei ist zwölf. Darum ist ein Homomorphismus genau dann injektiv, wenn nur das neutrale Element auf das neutrale Element fällt. Man muss nur ein einziges Element prüfen, wie bei linearen Abbildungen.
+Two numbers fall onto the same point exactly when their difference lies in the kernel. Fourteen minus two is twelve. That's why a homomorphism is injective exactly when only the neutral element falls onto the neutral element. You only have to check a single element, as with linear maps.
 
-Ein zweites Beispiel kommt vom Dreieck. Jede Symmetrie bekommt ein Vorzeichen: plus eins, wenn die Vorderseite oben bleibt, minus eins, wenn die Rückseite oben liegt. Die Seitenregel ist dann einfach die Multiplikation der Vorzeichen. Minus mal minus ist plus, denn zweimal wenden bringt die Vorderseite zurück. Der Kern sind die drei Drehungen.
+A second example comes from the triangle. Every symmetry gets a sign: plus one if the front stays up, minus one if the back is facing up. The side rule is then simply the multiplication of the signs. Minus times minus is plus, because flipping twice brings the front back. The kernel is the three rotations.
 
-Ist ein Homomorphismus sogar bijektiv, heißt er Isomorphismus. Dann sind die beiden Gruppen bis auf die Namen gleich. Die Tafel der Uhr mit nur zwei Stunden, null und eins, hat genau dasselbe Muster wie die Tafel von plus eins und minus eins mit der Multiplikation.
+If a homomorphism is even bijective, it is called an isomorphism. Then the two groups are the same except for the names. The table of the clock with only two hours, zero and one, has exactly the same pattern as the table of plus one and minus one with multiplication.
 
-Ein Homomorphismus nimmt die Verknüpfung mit. Sein Kern zeigt, was verloren geht.
+A homomorphism takes the operation along. Its kernel shows what gets lost.

@@ -1,0 +1,65 @@
+Here is the triangle as a thin plate in space. The front is blue, the back is purple, and at the corners are the numbers one, two, three. A symmetry moves the plate so that it fits exactly into its outline again.
+
+The rotation R turns it by one hundred and twenty degrees counterclockwise. The top corner moves to the bottom left, the left one to the right, the right one to the top. After three rotations, everything is as before.
+
+And the reflection S? In the plane, it swaps left and right. In space, it is something very tangible: you flip the plate around the vertical axis. The top corner stays, the two lower ones swap, and now the back is facing up. With this, we can count all the symmetries. Corner one has three possible places, and the plate can lie with its front or its back up. Three times two, so six symmetries: three rotations and three flips.
+
+Now the order. S after R means: first rotate, then flip. It is read from right to left, as with mappings. Afterwards, three is at the top. First flip, then rotate puts two at the top. Two different positions. In this group, the order does matter.
+
+Why? After flipping, you see the plate from behind. And from behind, every rotation runs the other way, like the hand of a clock seen through a glass back. That's why first flipping and then rotating is the same as first rotating the other way and then flipping.
+
+For the sides, there is a simple rule. Two rotations leave the front facing up. So does flipping twice. Only a single flip brings the back up. That's why the flips alone don't form a group.
+
+How do you undo R after S, so first flip, then rotate? In the morning, you put on your socks first and then your shoes. In the evening, you take off your shoes first. It is the same here. First the rotation is taken back, because it came last, and then the flip. If you flip back first and then rotate back, the plate is the right way up, but turned. The inverse of A after B is B inverse after A inverse.
+
+With movements, the order matters, and you undo them backwards.
+===
+exactly into its outline again. | the order does matter. | alone don't form a group. | Here is the triangle | The front is | at the corners | A symmetry moves | The rotation R turns | The top corner moves | After three rotations | And the reflection S | In the plane, it swaps | In space, it is | you flip the plate | The top corner stays | now the back is facing | With this, we can | Corner one has | Three times two | Now the order | S after R means | It is read from right | Afterwards, three is | First flip, then rotate puts | Two different positions | In this group | Why? After flipping | And from behind, every | That's why first flipping | For the sides, there | Two rotations leave | So does flipping twice | Only a single flip | That's why the flips | How do you undo R after S | In the morning, you | In the evening, you | It is the same here | First the rotation is | If you flip back first | The inverse of A after B | With movements, the order
+===
+V0=The plate
+V1=Six symmetries
+V2=The order
+V3=The side rule
+V4=Socks and shoes
+V5=A symmetry brings the plate back exactly into its outline.
+V6=r: rotation by 120° counterclockwise.
+V7=s: reflection, in space a
+V8=flip
+V9=around the vertical axis.
+V10=Three rotations and three flips.
+V11=It is read
+V12=from right to left
+V13=, as with mappings.
+V14=From behind, every rotation runs the other way.
+V15=One flip brings the back up, two cancel each other out.
+V16=The flips alone don’t form a group.
+V17=What came last is taken back first.
+V18=With movements, the order matters.
+V19=You undo them backwards.
+V20=Groups · Chapter 3
+V21=Rotating and flipping
+V22=Why for the triangle
+V23=the order matters.
+V24=Not abelian
+s0=Reflecting = flipping
+s1=front
+s2=back
+s3=Corner 1: 3 places  ·  2 sides
+s4=3 · 2 = 6 symmetries
+s5=first r, then s
+s6=first s, then r
+s7=top: 3
+s8=top: 2
+s9=from the front
+s10=from behind: the other way
+s11=after
+s12=rotation
+s13=flip
+s18=not a flip
+s19=socks on
+s20=shoes on
+s21=shoes off
+s22=socks off
+s23=rotate back, then flip back
+s24=flip back, then rotate back
+s25=right way up, but turned

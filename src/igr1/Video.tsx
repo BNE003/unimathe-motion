@@ -30,62 +30,62 @@ export const VideoIGR1: React.FC = () => {
       <Stage grid={false} light={[1370, 540]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>Verknüpfen</Kicker>
-      <Kicker x={X} y={110} p={s2}>Das neutrale Element</Kicker>
-      <Kicker x={X} y={110} p={s3}>Das Inverse</Kicker>
-      <Kicker x={X} y={110} p={s4}>Assoziativität</Kicker>
-      <Kicker x={X} y={110} p={s5}>Gegenbeispiele</Kicker>
-      <Kicker x={X} y={110} p={s6}>Die Definition</Kicker>
+      <Kicker x={X} y={110} p={s1}>Combining</Kicker>
+      <Kicker x={X} y={110} p={s2}>The neutral element</Kicker>
+      <Kicker x={X} y={110} p={s3}>The inverse</Kicker>
+      <Kicker x={X} y={110} p={s4}>Associativity</Kicker>
+      <Kicker x={X} y={110} p={s5}>Counterexamples</Kicker>
+      <Kicker x={X} y={110} p={s6}>The definition</Kicker>
 
       <Lead x={X} y={210} size={40} width={640} p={s1 * prog(t, T.ueberall, 0.6)}>
-        Zwei Elemente ergeben ein drittes.
+        Two elements give a third.
       </Lead>
       <Lead x={X} y={360} size={34} width={640} p={s1 * prog(t, T.bleibt, 0.6)} color={TEXT.secondary}>
-        Das Ergebnis liegt wieder in derselben Menge: abgeschlossen.
+        The result lies in the same set again: closed.
       </Lead>
 
       <Lead x={X} y={210} size={40} width={640} p={s2 * prog(t, T.nichts, 0.6)}>
-        Ein Nichtstun, das bei <Marker p={prog(t, T.wichtig + 1.0, 0.6)}>jedem</Marker> Element nichts ändert.
+        A way of doing nothing that changes nothing for <Marker p={prog(t, T.wichtig + 1.0, 0.6)}>every</Marker> element.
       </Lead>
       <Tex tex={String.raw`\cM{\exists e}\; \forall a\colon\; e \circ a = a \circ e = a`} x={X} y={430} size={40} opacity={s2 * prog(t, T.quant, 0.6)} />
       <Lead x={X} y={510} size={32} width={640} p={s2 * prog(t, T.erst, 0.6)} color={TEXT.secondary}>
-        Erst wird e gewählt, dann muss es gegen jedes a bestehen.
+        First e is chosen, then it has to stand up to every a.
       </Lead>
 
       <Lead x={X} y={210} size={40} width={640} p={s3 * prog(t, T.rueck, 0.6)}>
-        Jedes Element lässt sich rückgängig machen.
+        Every element can be undone.
       </Lead>
       <Tex tex={String.raw`\forall a\; \cS{\exists a^{-1}}\colon\; a \circ a^{-1} = a^{-1} \circ a = e`} x={X} y={430} size={38} opacity={s3 * prog(t, T.umgek, 0.6)} />
       <Lead x={X} y={510} size={32} width={640} p={s3 * prog(t, T.erstk, 0.6)} color={TEXT.secondary}>
-        Erst kommt a, dann wird das Inverse passend gewählt.
+        First comes a, then the inverse is chosen to match.
       </Lead>
 
       <Lead x={X} y={210} size={40} width={640} p={s4 * prog(t, T.vierte, 0.6)}>
-        Bei drei Schritten sind <Marker p={prog(t, T.klam, 0.6)}>Klammern egal.</Marker>
+        With three steps, <Marker p={prog(t, T.klam, 0.6)}>brackets don’t matter.</Marker>
       </Lead>
       <Tex tex={String.raw`(a \circ b) \circ c = a \circ (b \circ c)`} x={X} y={420} size={42} opacity={s4 * prog(t, T.klam, 0.6)} />
       <Lead x={X} y={500} size={32} width={640} p={s4 * prog(t, T.bew, 0.6)} color={TEXT.secondary}>
-        Bei Bewegungen gilt das immer: Beide Klammerungen beschreiben dieselbe Folge.
+        For movements this always holds: both ways of bracketing describe the same sequence.
       </Lead>
 
       <Lead x={X} y={210} size={40} width={640} p={s5 * prog(t, T.selbst, 0.6)}>
-        Selbstverständlich ist das nicht.
+        This is not to be taken for granted.
       </Lead>
       <Tex tex={String.raw`\cK{(5 - 3) - 1 \neq 5 - (3 - 1)}`} x={X} y={380} size={40} opacity={s5 * prog(t, T.minus2 + 2.4, 0.6)} />
       <Lead x={X} y={470} size={32} width={640} p={s5 * prog(t, T.mult, 0.6)} color={TEXT.secondary}>
-        Bei (ℤ, ·) fehlt das Inverse der 2.
+        In (ℤ, ·), the inverse of 2 is missing.
       </Lead>
 
       <Lead x={X} y={210} size={40} width={640} p={s6 * prog(t, T.gruppe, 0.6)}>
-        Eine Gruppe ist eine Menge mit einer Verknüpfung, die (G1) bis (G3) erfüllt.
+        A group is a set with an operation that satisfies (G1) to (G3).
       </Lead>
       <Tex tex={String.raw`a \circ b = b \circ a\;?`} x={1140} y={815} size={36} opacity={s6 * prog(t, T.komm, 0.5)} />
       <Takeaway x={X} y={460} width={640} size={40} p={clamp((t - T.schluss) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Verknüpfen, nichts tun, rückgängig machen, und <Marker p={prog(t, T.schluss + 2.4, 0.7)}>Klammern egal.</Marker>
+        Combine, do nothing, undo, and <Marker p={prog(t, T.schluss + 2.4, 0.7)}>brackets don’t matter.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C1} step={60} kicker="Gruppen · Kapitel 2" title="Drei Welten, vier Regeln" size={116} lead={<>Was Drehen, Uhr und Zahlen <Marker p={prog(t, T.mark, 0.7)}>gemeinsam haben.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C1} step={60} title="Die Definition" />
+      <TitleLayer t={t} T={T} origin={C1} step={60} kicker="Groups · Chapter 2" title="Three worlds, four rules" size={116} lead={<>What rotating, clocks and numbers <Marker p={prog(t, T.mark, 0.7)}>have in common.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C1} step={60} title="The definition" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.bleibt} src="sfx/tick.wav" vol={0.08} />

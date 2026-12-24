@@ -1,13 +1,13 @@
-Kann diese Uhr eine Untergruppe mit fünf Elementen haben? Kann das Dreieck eine mit vier Symmetrien haben? Die Antwort ist zweimal nein, und das Bild dahinter ist einfach.
+Can this clock have a subgroup with five elements? Can the triangle have one with four symmetries? The answer is no both times, and the picture behind it is simple.
 
-Nimm die Untergruppe null, vier, acht, das Dreieck auf der Uhr. Verschiebe es um eins. Daraus wird eins, fünf, neun, ein gedrehtes Dreieck. Um zwei verschoben ergibt es zwei, sechs, zehn, um drei ergibt es drei, sieben, elf. Vier Kopien, jede mit drei Punkten, ohne Überschneidung, und zusammen ist jede Stunde genau einmal dabei. Zwölf ist vier mal drei.
+Take the subgroup zero, four, eight, the triangle on the clock. Shift it by one. It becomes one, five, nine, a rotated triangle. Shifted by two, it gives two, six, ten, by three it gives three, seven, eleven. Four copies, each with three points, without any overlap, and together every hour is included exactly once. Twelve is four times three.
 
-Das ist kein Glück. Zwei Dinge gelten immer. Erstens hat jede Kopie genauso viele Elemente wie die Untergruppe selbst, denn Verschieben lässt sich rückgängig machen, und dabei fallen keine zwei Punkte zusammen. Zweitens sind zwei Kopien entweder gleich oder ganz getrennt. Verschiebt man um fünf, landet man wieder bei eins, fünf, neun, also auf einer Kopie, die es schon gibt. Teilen sich zwei Kopien einen einzigen Punkt, sind sie dieselbe.
+This is no stroke of luck. Two things always hold. First, every copy has just as many elements as the subgroup itself, because shifting can be undone, and no two points fall together in the process. Second, two copies are either equal or completely separate. If you shift by five, you land on one, five, nine again, so on a copy that already exists. If two copies share a single point, they are the same.
 
-Also zerlegen die Kopien die ganze Gruppe in gleich große Stücke. Die Größe der Gruppe ist die Zahl der Stücke mal die Größe der Untergruppe. Deshalb teilt die Größe jeder Untergruppe die Größe der Gruppe. Das ist der Satz von Lagrange. Die verschobenen Kopien heißen Nebenklassen.
+So the copies divide the whole group into pieces of equal size. The size of the group is the number of pieces times the size of the subgroup. That's why the size of every subgroup divides the size of the group. This is Lagrange's theorem. The shifted copies are called cosets.
 
-Beim Dreieck geht es genauso. Die Drehungen bilden eine Untergruppe mit drei Elementen. Ihre einzige weitere Kopie sind die drei Wendungen, also Vorderseite und Rückseite. Sechs ist zwei mal drei. Die Untergruppe aus dem Nichtstun und einer Wendung hat zwei Elemente und drei Kopien. Sechs ist drei mal zwei. Eine Untergruppe mit vier Elementen kann es nicht geben, denn vier teilt sechs nicht.
+For the triangle, it works the same way. The rotations form a subgroup with three elements. Its only other copy is the three flips, so front and back. Six is two times three. The subgroup of doing nothing and one flip has two elements and three copies. Six is three times two. A subgroup with four elements cannot exist, because four does not divide six.
 
-Daraus folgt auch: Die Ordnung jedes Elements teilt die Größe der Gruppe, denn sein Weg zurück zum Anfang ist eine Untergruppe. Und ist die Größe einer Gruppe eine Primzahl, dann erzeugt jedes Element außer dem neutralen die ganze Gruppe. Sie ist zyklisch.
+It also follows that the order of every element divides the size of the group, because its path back to the start is a subgroup. And if the size of a group is a prime number, then every element except the neutral one generates the whole group. It is cyclic.
 
-Untergruppen zerlegen die Gruppe in gleich große Kopien. Darum teilt ihre Größe immer die Größe der Gruppe.
+Subgroups divide the group into copies of equal size. That's why their size always divides the size of the group.

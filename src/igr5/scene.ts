@@ -119,10 +119,10 @@ const phaseHelix = (ctx: Ctx, t: number) => {
     token(ctx, p, String(n), {alpha: a * dimTop, r: 20 * sc, size: 17 * sc, color: h ?? CHALK, ring: h ? 3 : 1.5, glow: h ? 0.5 : 0});
   }
   // Beschriftungen
-  label(ctx, [1390, 960], '14 und 26 fallen auf 2, −3 fällt auf 9', {size: 30, color: YEL, alpha: a * life(t, T.vierzehn + 0.6, T.diese, 0.5, 0.3), weight: 700});
-  label(ctx, [1390, 960], 'Kern: …, −12, 0, 12, 24, …', {size: 30, color: YEL, alpha: a * life(t, T.saeule, T.saeule2, 0.4, 0.3), weight: 700, mono: true});
-  label(ctx, [1390, 960], '2 + Kern: …, −10, 2, 14, 26, …', {size: 30, color: SKY, alpha: a * life(t, T.saeule2 + 0.4, T.zweiZ, 0.4, 0.3), weight: 700, mono: true});
-  label(ctx, [1390, 960], '14 − 2 = 12 liegt im Kern', {size: 30, color: YEL, alpha: a * life(t, T.diff, T.zweitB, 0.4, 0.3), weight: 700, mono: true});
+  label(ctx, [1390, 960], '14 and 26 fall onto 2, −3 falls onto 9', {size: 30, color: YEL, alpha: a * life(t, T.vierzehn + 0.6, T.diese, 0.5, 0.3), weight: 700});
+  label(ctx, [1390, 960], 'kernel: …, −12, 0, 12, 24, …', {size: 30, color: YEL, alpha: a * life(t, T.saeule, T.saeule2, 0.4, 0.3), weight: 700, mono: true});
+  label(ctx, [1390, 960], '2 + kernel: …, −10, 2, 14, 26, …', {size: 30, color: SKY, alpha: a * life(t, T.saeule2 + 0.4, T.zweiZ, 0.4, 0.3), weight: 700, mono: true});
+  label(ctx, [1390, 960], '14 − 2 = 12 lies in the kernel', {size: 30, color: YEL, alpha: a * life(t, T.diff, T.zweitB, 0.4, 0.3), weight: 700, mono: true});
   const dd = a * life(t, T.diff, T.zweitB, 0.4, 0.3);
   if (dd > 0.005) {
     const p2 = cam.p(pos(2));
@@ -152,14 +152,14 @@ const phaseSquare = (ctx: Ctx, t: number) => {
   chip(ctx, BL, '9 + 5', SKY, {alpha: a * left, size: 34});
   token(ctx, BR, '2', {alpha: a * Math.max(right, bottom), r: 46, size: 38, color: YEL, glow: meet});
   arrowPx(ctx, [TL[0] + 110, TL[1]], [TR[0] - 60, TR[1]], {color: CHALK, alpha: a, width: 4, head: 18, draw: top});
-  label(ctx, [1380, 360], 'rechnen', {size: 28, color: CHALK, alpha: a * top, weight: 700});
+  label(ctx, [1380, 360], 'calculate', {size: 28, color: CHALK, alpha: a * top, weight: 700});
   arrowPx(ctx, [TR[0], TR[1] + 60], [BR[0], BR[1] - 60], {color: YEL, alpha: a, width: 4, head: 18, draw: right});
-  label(ctx, [TR[0] + 30, 580], 'abbilden', {size: 28, color: YEL, alpha: a * right, weight: 700, align: 'left'});
+  label(ctx, [TR[0] + 30, 580], 'map', {size: 28, color: YEL, alpha: a * right, weight: 700, align: 'left'});
   arrowPx(ctx, [TL[0], TL[1] + 40], [BL[0], BL[1] - 40], {color: SKY, alpha: a, width: 4, head: 18, draw: left});
-  label(ctx, [TL[0] - 30, 580], 'abbilden', {size: 28, color: SKY, alpha: a * left, weight: 700, align: 'right'});
+  label(ctx, [TL[0] - 30, 580], 'map', {size: 28, color: SKY, alpha: a * left, weight: 700, align: 'right'});
   arrowPx(ctx, [BL[0] + 110, BL[1]], [BR[0] - 60, BR[1]], {color: SKY, alpha: a, width: 4, head: 18, draw: bottom});
-  label(ctx, [1380, 800], 'rechnen auf der Uhr', {size: 28, color: SKY, alpha: a * bottom, weight: 700});
-  label(ctx, [1380, 900], 'Homomorphismus', {size: 38, color: YEL, alpha: a * prog(t, T.so + 0.6, 0.5), weight: 800});
+  label(ctx, [1380, 800], 'calculate on the clock', {size: 28, color: SKY, alpha: a * bottom, weight: 700});
+  label(ctx, [1380, 900], 'homomorphism', {size: 38, color: YEL, alpha: a * prog(t, T.so + 0.6, 0.5), weight: 800});
 };
 
 /* ---------- Vorzeichen ---------- */
@@ -175,7 +175,7 @@ const phaseSign = (ctx: Ctx, t: number) => {
     chip(ctx, [c[0], c[1] + 92], s ? '+1' : '−1', s ? SKY : LAV, {alpha: a * prog(t, s ? T.plus : T.minus, 0.5), size: 24});
   });
   frame(ctx, [915, 335, 1405, 545], YEL, a * prog(t, T.kern2, 0.5), {width: 3, r: 20});
-  label(ctx, [1160, 310], 'Kern: die Drehungen', {size: 28, color: YEL, alpha: a * prog(t, T.kern2 + 0.4, 0.5), weight: 700});
+  label(ctx, [1160, 310], 'kernel: the rotations', {size: 28, color: YEL, alpha: a * prog(t, T.kern2 + 0.4, 0.5), weight: 700});
   const at = (i: number, j: number) => (i === 1 && j === 1 ? T.mm : T.regel + 0.6 + (i + j) * 0.4);
   table(ctx, 1480, 380, 120, '·', ['+1', '−1'], [['+1', '−1'], ['−1', '+1']], {
     alpha: a * prog(t, T.regel, 0.6),
@@ -191,13 +191,13 @@ const phaseIso = (ctx: Ctx, t: number) => {
   if (a <= 0.005) return;
   const fill = (i: number, j: number) => (i === j ? MINT : LAV);
   const ka = a * prog(t, T.ist + 0.6, 0.6);
-  label(ctx, [1130, 330], 'ℤ/2 mit +', {size: 30, color: CHALK, alpha: ka, weight: 700});
-  label(ctx, [1610, 330], '{+1, −1} mit ·', {size: 30, color: CHALK, alpha: a * prog(t, T.dann + 0.6, 0.6), weight: 700});
+  label(ctx, [1130, 330], 'ℤ/2 with +', {size: 30, color: CHALK, alpha: ka, weight: 700});
+  label(ctx, [1610, 330], '{+1, −1} with ·', {size: 30, color: CHALK, alpha: a * prog(t, T.dann + 0.6, 0.6), weight: 700});
   table(ctx, 1000, 380, 130, '+', ['0', '1'], [['0', '1'], ['1', '0']], {alpha: ka, size: 36, fill});
   table(ctx, 1480, 380, 130, '·', ['+1', '−1'], [['+1', '−1'], ['−1', '+1']], {alpha: a * prog(t, T.dann + 0.6, 0.6), size: 34, fill});
   const rn = a * prog(t, T.tafel + 2.0, 0.6);
   label(ctx, [1370, 820], '0 ↔ +1      1 ↔ −1', {size: 34, color: YEL, alpha: rn, weight: 800, mono: true});
-  label(ctx, [1370, 890], 'dasselbe Muster, andere Namen', {size: 30, color: YEL, alpha: a * prog(t, T.tafel + 3.2, 0.5), weight: 700});
+  label(ctx, [1370, 890], 'the same pattern, different names', {size: 30, color: YEL, alpha: a * prog(t, T.tafel + 3.2, 0.5), weight: 700});
   void KOR;
 };
 

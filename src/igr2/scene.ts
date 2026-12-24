@@ -19,9 +19,9 @@ const MOVES_A = (): Move[] => [
   {kind: 's', at: T.wend + 0.5, dur: 2.0},
 ];
 const PLACE: {k: string; v: V3}[] = [
-  {k: 'oben', v: [0, 0, 1]},
-  {k: 'links', v: [-Math.sqrt(3) / 2, 0, -0.5]},
-  {k: 'rechts', v: [Math.sqrt(3) / 2, 0, -0.5]},
+  {k: 'top', v: [0, 0, 1]},
+  {k: 'left', v: [-Math.sqrt(3) / 2, 0, -0.5]},
+  {k: 'right', v: [Math.sqrt(3) / 2, 0, -0.5]},
 ];
 const phasePlate = (ctx: Ctx, t: number) => {
   const a = prog(t, T.hier, 0.8) * (1 - prog(t, T.damit, 0.7));
@@ -84,7 +84,7 @@ const phasePlate = (ctx: Ctx, t: number) => {
     arrowPx(ctx, L, Rr, {color: LAV, alpha: sw, width: 4, head: 16, bend: 40});
     arrowPx(ctx, Rr, L, {color: LAV, alpha: sw, width: 4, head: 16, bend: 40});
   }
-  label(ctx, [1370, 900], 'Spiegeln = Wenden', {size: 36, color: YEL, alpha: a * life(t, T.obere + 1.0, T.damit, 0.5, 0.4), weight: 800});
+  label(ctx, [1370, 900], 'Reflecting = flipping', {size: 36, color: YEL, alpha: a * life(t, T.obere + 1.0, T.damit, 0.5, 0.4), weight: 800});
 };
 
 /* ---------- sechs Symmetrien ---------- */
@@ -100,10 +100,10 @@ const phaseSix = (ctx: Ctx, t: number) => {
     plateFlat(ctx, [x, y], 92, poseOf(d.p), {alpha: k, glow: bump(t, T.ecke1 + 0.8 + (i % 3) * 0.7, 1.0) * 0.7});
     label(ctx, [x, y + 112], d.name, {size: 32, color: d.side > 0 ? SKY : LAV, alpha: k, weight: 800, italic: true});
   });
-  label(ctx, [930, GY[0]], 'vorn', {size: 28, color: SKY, alpha: a * prog(t, T.ecke1 + 3.0, 0.5), weight: 700, align: 'right'});
-  label(ctx, [930, GY[1]], 'hinten', {size: 28, color: LAV, alpha: a * prog(t, T.ecke1 + 3.0, 0.5), weight: 700, align: 'right'});
-  label(ctx, [1390, 920], 'Ecke 1: 3 Plätze  ·  2 Seiten', {size: 32, color: CHALK, alpha: a * prog(t, T.ecke1 + 0.4, 0.5), weight: 700});
-  label(ctx, [1390, 975], '3 · 2 = 6 Symmetrien', {size: 34, color: YEL, alpha: a * prog(t, T.dreimal, 0.5), weight: 800});
+  label(ctx, [930, GY[0]], 'front', {size: 28, color: SKY, alpha: a * prog(t, T.ecke1 + 3.0, 0.5), weight: 700, align: 'right'});
+  label(ctx, [930, GY[1]], 'back', {size: 28, color: LAV, alpha: a * prog(t, T.ecke1 + 3.0, 0.5), weight: 700, align: 'right'});
+  label(ctx, [1390, 920], 'Corner 1: 3 places  ·  2 sides', {size: 32, color: CHALK, alpha: a * prog(t, T.ecke1 + 0.4, 0.5), weight: 700});
+  label(ctx, [1390, 975], '3 · 2 = 6 symmetries', {size: 34, color: YEL, alpha: a * prog(t, T.dreimal, 0.5), weight: 800});
 };
 
 /* ---------- Reihenfolge ---------- */
@@ -117,13 +117,13 @@ const phaseOrder = (ctx: Ctx, t: number) => {
   const aR = a * prog(t, T.erstw - 0.3, 0.5);
   plateFlat(ctx, PL, 130, ML, {alpha: a, outline: 1, glow: bump(t, T.oben3 + 0.2, 1.4) * 0.6});
   plateFlat(ctx, PR, 130, MR, {alpha: aR, outline: 1, glow: bump(t, T.zwei + 0.2, 1.4) * 0.6});
-  label(ctx, [PL[0], 640], 'erst r, dann s', {size: 30, color: CHALK, alpha: a * prog(t, T.snr + 0.3, 0.5), weight: 700});
-  label(ctx, [PR[0], 640], 'erst s, dann r', {size: 30, color: CHALK, alpha: aR, weight: 700});
+  label(ctx, [PL[0], 640], 'first r, then s', {size: 30, color: CHALK, alpha: a * prog(t, T.snr + 0.3, 0.5), weight: 700});
+  label(ctx, [PR[0], 640], 'first s, then r', {size: 30, color: CHALK, alpha: aR, weight: 700});
   // Leseband von rechts nach links
   const g = a * life(t, T.gel, T.oben3 + 1.0, 0.4, 0.4);
   arrowPx(ctx, [PL[0] + 70, 300], [PL[0] - 70, 300], {color: YEL, alpha: g, width: 3, head: 14});
-  label(ctx, [PL[0], 690], 'oben: 3', {size: 30, color: YEL, alpha: a * prog(t, T.oben3 + 0.4, 0.5), weight: 800});
-  label(ctx, [PR[0], 690], 'oben: 2', {size: 30, color: YEL, alpha: aR * prog(t, T.erstw + 3.0, 0.5), weight: 800});
+  label(ctx, [PL[0], 690], 'top: 3', {size: 30, color: YEL, alpha: a * prog(t, T.oben3 + 0.4, 0.5), weight: 800});
+  label(ctx, [PR[0], 690], 'top: 2', {size: 30, color: YEL, alpha: aR * prog(t, T.erstw + 3.0, 0.5), weight: 800});
   label(ctx, [(PL[0] + PR[0]) / 2, 450], '≠', {size: 80, color: KOR, alpha: a * prog(t, T.zwei, 0.5), weight: 800});
   // die Uhr von hinten
   const w = a * prog(t, T.hinten, 0.6);
@@ -138,8 +138,8 @@ const phaseOrder = (ctx: Ctx, t: number) => {
     clockFace(ctx, c, 62, 12, {alpha: w, dot: 4, labels: false});
     clockHand(ctx, c, 62, 12, k, {alpha: w, color: flip > 0 ? CHALK : LAV, width: 4});
     ctx.restore();
-    label(ctx, [c[0] - 150, 850], 'von vorn', {size: 24, color: MIST, alpha: w * (1 - prog(t, T.hinten + 1.2, 0.5)), weight: 700, align: 'right'});
-    label(ctx, [c[0] + 110, 850], 'von hinten: andersherum', {size: 26, color: LAV, alpha: w * prog(t, T.hinten + 1.8, 0.5), weight: 700, align: 'left'});
+    label(ctx, [c[0] - 150, 850], 'from the front', {size: 24, color: MIST, alpha: w * (1 - prog(t, T.hinten + 1.2, 0.5)), weight: 700, align: 'right'});
+    label(ctx, [c[0] + 110, 850], 'from behind: the other way', {size: 26, color: LAV, alpha: w * prog(t, T.hinten + 1.8, 0.5), weight: 700, align: 'left'});
   }
 };
 
@@ -148,7 +148,7 @@ const phaseSides = (ctx: Ctx, t: number) => {
   const a = prog(t, T.seiten, 0.6) * (1 - prog(t, T.wie - 0.3, 0.6));
   if (a <= 0.005) return;
   const at = (i: number, j: number) => (i === 0 && j === 0 ? T.zweiD : i === 1 && j === 1 ? T.zweimalW : T.nur + 0.4);
-  table(ctx, 1080, 300, 190, 'nach', ['Drehung', 'Wendung'], [['vorn', 'hinten'], ['hinten', 'vorn']], {
+  table(ctx, 1080, 300, 190, 'after', ['rotation', 'flip'], [['front', 'back'], ['back', 'front']], {
     alpha: a,
     size: 32,
     headCol: CHALK,
@@ -169,7 +169,7 @@ const phaseSides = (ctx: Ctx, t: number) => {
   plateFlat(ctx, [1340, 900], 52, poseOf(D3[4].p), {alpha: n, size: 18});
   label(ctx, [1420, 900], '=', {size: 36, color: CHALK, alpha: n, weight: 700});
   plateFlat(ctx, [1500, 900], 52, poseOf(D3[1].p), {alpha: n * prog(t, T.desh2 + 0.8, 0.4), size: 18, ring: KOR, ringA: 1});
-  label(ctx, [1660, 900], 'keine Wendung', {size: 28, color: KOR, alpha: n * prog(t, T.desh2 + 1.2, 0.5), weight: 700, align: 'left'});
+  label(ctx, [1660, 900], 'not a flip', {size: 28, color: KOR, alpha: n * prog(t, T.desh2 + 1.2, 0.5), weight: 700, align: 'left'});
 };
 
 /* ---------- Socken und Schuhe ---------- */
@@ -183,12 +183,12 @@ const phaseUndo = (ctx: Ctx, t: number) => {
   if (a <= 0.005) return;
   // Socken und Schuhe
   const m = a * life(t, T.morgens, T.zuerst + 0.6, 0.4, 0.5);
-  chip(ctx, [1180, 300], 'Socken an', SKY, {alpha: m * prog(t, T.morgens + 0.6, 0.4), size: 26});
+  chip(ctx, [1180, 300], 'socks on', SKY, {alpha: m * prog(t, T.morgens + 0.6, 0.4), size: 26});
   arrowPx(ctx, [1275, 300], [1340, 300], {color: MIST, alpha: m * prog(t, T.morgens + 1.2, 0.4), width: 3, head: 12});
-  chip(ctx, [1430, 300], 'Schuhe an', LAV, {alpha: m * prog(t, T.morgens + 1.4, 0.4), size: 26});
-  chip(ctx, [1180, 370], 'Schuhe aus', LAV, {alpha: m * prog(t, T.abends + 0.6, 0.4), size: 26});
+  chip(ctx, [1430, 300], 'shoes on', LAV, {alpha: m * prog(t, T.morgens + 1.4, 0.4), size: 26});
+  chip(ctx, [1180, 370], 'shoes off', LAV, {alpha: m * prog(t, T.abends + 0.6, 0.4), size: 26});
   arrowPx(ctx, [1275, 370], [1340, 370], {color: MIST, alpha: m * prog(t, T.abends + 1.2, 0.4), width: 3, head: 12});
-  chip(ctx, [1430, 370], 'Socken aus', SKY, {alpha: m * prog(t, T.abends + 1.4, 0.4), size: 26});
+  chip(ctx, [1430, 370], 'socks off', SKY, {alpha: m * prog(t, T.abends + 1.4, 0.4), size: 26});
   // richtig: erst zurückdrehen, dann zurückwenden
   const L: XY = [1130, 560];
   const Rp: XY = [1630, 560];
@@ -196,13 +196,13 @@ const phaseUndo = (ctx: Ctx, t: number) => {
   const ML = pose([...base, {kind: 'r', dir: -1, at: T.zuerst + 1.4, dur: 1.1}, {kind: 's', dir: -1, at: T.zuerst + 2.8, dur: 1.1}], t, sm, start);
   const MR = pose([...base, {kind: 's', dir: -1, at: T.wer + 0.6, dur: 1.1}, {kind: 'r', dir: -1, at: T.wer + 2.0, dur: 1.1}], t, sm, start);
   plateFlat(ctx, L, 120, ML, {alpha: a, outline: 1});
-  label(ctx, [L[0], 730], 'zurückdrehen, dann zurückwenden', {size: 26, color: MINT, alpha: a * prog(t, T.zuerst + 0.8, 0.5), weight: 700});
+  label(ctx, [L[0], 730], 'rotate back, then flip back', {size: 26, color: MINT, alpha: a * prog(t, T.zuerst + 0.8, 0.5), weight: 700});
   check(ctx, [L[0], 800], 30, MINT, a * prog(t, T.zuerst + 4.0, 0.4), clamp((t - T.zuerst - 4.0) / 0.5));
   const ar = a * prog(t, T.wer, 0.5);
   plateFlat(ctx, Rp, 120, MR, {alpha: ar, outline: 1});
-  label(ctx, [Rp[0], 730], 'zurückwenden, dann zurückdrehen', {size: 26, color: KOR, alpha: ar * prog(t, T.wer + 0.3, 0.5), weight: 700});
+  label(ctx, [Rp[0], 730], 'flip back, then rotate back', {size: 26, color: KOR, alpha: ar * prog(t, T.wer + 0.3, 0.5), weight: 700});
   cross(ctx, [Rp[0], 800], 22, KOR, ar * prog(t, T.wer + 3.4, 0.4));
-  label(ctx, [Rp[0], 860], 'richtig herum, aber verdreht', {size: 26, color: KOR, alpha: ar * prog(t, T.wer + 3.6, 0.5), weight: 700});
+  label(ctx, [Rp[0], 860], 'right way up, but turned', {size: 26, color: KOR, alpha: ar * prog(t, T.wer + 3.6, 0.5), weight: 700});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

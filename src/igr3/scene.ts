@@ -76,7 +76,7 @@ const phaseWalks = (ctx: Ctx, t: number) => {
   const n5 = Math.min(12, Math.floor(d5 * 12 + 0.001));
   label(ctx, CA, String(n5), {size: 72, color: CHALK, alpha: a * life(t, T.fuenf, T.stern, 0.3, 0.4) * (n5 > 0 ? 1 : 0), weight: 800, mono: true});
   label(ctx, [1560, 600], 'ord(5) = 12', {size: 34, color: CHALK, alpha: a * prog(t, T.erst12 + 1.4, 0.5), weight: 800, mono: true, align: 'left'});
-  label(ctx, [1560, 660], 'erzeugt alles', {size: 30, color: YEL, alpha: a * prog(t, T.erzeugt, 0.5), weight: 700, align: 'left'});
+  label(ctx, [1560, 660], 'generates everything', {size: 30, color: YEL, alpha: a * prog(t, T.erzeugt, 0.5), weight: 700, align: 'left'});
 };
 
 /* ---------- Akt 2: der ggT ---------- */
@@ -100,16 +100,16 @@ const phaseGcd = (ctx: Ctx, t: number) => {
     const d = prog(t, T.acht + 1.2, 2.2, (x) => x);
     clockPath(ctx, CB, RB, 12, walk(12, 8), {alpha: a * s8, color: YEL, draw: d, width: 5});
     runner(ctx, along(CB, RB, 12, walk(12, 8), d), YEL, a * s8 * life(t, T.acht + 1.0, T.acht + 3.8, 0.3, 0.3));
-    label(ctx, [1440, 330], 'ggT(8, 12) = 4', {size: 30, color: YEL, alpha: a * s8 * prog(t, T.acht + 0.4, 0.5), weight: 700, mono: true, align: 'left'});
-    label(ctx, [1440, 390], 'Weg: 0, 8, 4', {size: 28, color: CHALK, alpha: a * s8 * prog(t, T.acht + 3.0, 0.5), weight: 600, mono: true, align: 'left'});
+    label(ctx, [1440, 330], 'gcd(8, 12) = 4', {size: 30, color: YEL, alpha: a * s8 * prog(t, T.acht + 0.4, 0.5), weight: 700, mono: true, align: 'left'});
+    label(ctx, [1440, 390], 'Path: 0, 8, 4', {size: 28, color: CHALK, alpha: a * s8 * prog(t, T.acht + 3.0, 0.5), weight: 600, mono: true, align: 'left'});
   }
   if (s9 > 0.005) {
     const d = prog(t, T.neun + 0.8, 2.4, (x) => x);
     clockPath(ctx, CB, RB, 12, walk(12, 9), {alpha: a * s9, color: SKY, draw: d, width: 5});
     runner(ctx, along(CB, RB, 12, walk(12, 9), d), SKY, a * s9 * life(t, T.neun + 0.6, T.neun + 3.6, 0.3, 0.3));
-    label(ctx, [1440, 330], 'ggT(9, 12) = 3', {size: 30, color: SKY, alpha: a * s9 * prog(t, T.neun + 0.4, 0.5), weight: 700, mono: true, align: 'left'});
-    label(ctx, [1440, 390], 'Vielfache von 3', {size: 28, color: CHALK, alpha: a * s9 * prog(t, T.vielf, 0.5), weight: 600, align: 'left'});
-    label(ctx, [1440, 450], '12 : 3 = 4 Punkte', {size: 28, color: SKY, alpha: a * s9 * prog(t, T.ordn, 0.5), weight: 700, mono: true, align: 'left'});
+    label(ctx, [1440, 330], 'gcd(9, 12) = 3', {size: 30, color: SKY, alpha: a * s9 * prog(t, T.neun + 0.4, 0.5), weight: 700, mono: true, align: 'left'});
+    label(ctx, [1440, 390], 'Multiples of 3', {size: 28, color: CHALK, alpha: a * s9 * prog(t, T.vielf, 0.5), weight: 600, align: 'left'});
+    label(ctx, [1440, 450], '12 ÷ 3 = 4 points', {size: 28, color: SKY, alpha: a * s9 * prog(t, T.ordn, 0.5), weight: 700, mono: true, align: 'left'});
   }
   // Leiste aller Schrittweiten
   const x0 = 920;
@@ -138,7 +138,7 @@ const phaseGcd = (ctx: Ctx, t: number) => {
     label(ctx, [x, 740], String(k), {size: 30, color: CHALK, alpha: ka, weight: 700, mono: true});
     label(ctx, [x, 810], String(o), {size: 30, color: c, alpha: ka, weight: 800, mono: true});
   }
-  label(ctx, [x0 + 6 * cw, 900], 'Erzeuger: ggT(a, 12) = 1', {size: 30, color: YEL, alpha: a * prog(t, T.ganze + 0.6, 0.5), weight: 700});
+  label(ctx, [x0 + 6 * cw, 900], 'Generators: gcd(a, 12) = 1', {size: 30, color: YEL, alpha: a * prog(t, T.ganze + 0.6, 0.5), weight: 700});
 };
 
 /* ---------- Akt 3: Untergruppen ---------- */
@@ -159,10 +159,10 @@ const phaseSubs = (ctx: Ctx, t: number) => {
   });
   const x3 = 990 + 2 * 165;
   label(ctx, [x3, 660], '4 + 8 = 0', {size: 28, color: YEL, alpha: a * life(t, T.zweiP + 0.8, T.groessen, 0.4, 0.4), weight: 700, mono: true});
-  label(ctx, [x3, 705], 'zurück: −4 = 8', {size: 26, color: YEL, alpha: a * life(t, T.zweiP + 3.2, T.groessen, 0.4, 0.4), weight: 600, mono: true});
-  label(ctx, [1400, 300], 'Untergruppen von ℤ/12', {size: 34, color: CHALK, alpha: a * prog(t, T.solche, 0.5), weight: 700});
-  label(ctx, [1400, 780], 'lauter Teiler von 12', {size: 38, color: YEL, alpha: a * prog(t, T.lauter, 0.5), weight: 800});
-  label(ctx, [1400, 860], 'Zufall?', {size: 34, color: MIST, alpha: a * prog(t, T.zufall, 0.5), weight: 700});
+  label(ctx, [x3, 705], 'back: −4 = 8', {size: 26, color: YEL, alpha: a * life(t, T.zweiP + 3.2, T.groessen, 0.4, 0.4), weight: 600, mono: true});
+  label(ctx, [1400, 300], 'Subgroups of ℤ/12', {size: 34, color: CHALK, alpha: a * prog(t, T.solche, 0.5), weight: 700});
+  label(ctx, [1400, 780], 'all divisors of 12', {size: 38, color: YEL, alpha: a * prog(t, T.lauter, 0.5), weight: 800});
+  label(ctx, [1400, 860], 'Coincidence?', {size: 34, color: MIST, alpha: a * prog(t, T.zufall, 0.5), weight: 700});
 };
 
 /* ---------- Akt 4: D₃ ---------- */
@@ -177,7 +177,7 @@ const phaseD3 = (ctx: Ctx, t: number) => {
     const o = ORD_D3[i];
     label(ctx, [c[0], 670], `ord ${o}`, {size: 28, color: SIZE_COL[o], alpha: a * prog(t, (o === 3 || o === 1 ? T.dreh : T.dreh + 2.0) + 0.3, 0.5), weight: 800, mono: true});
   });
-  label(ctx, [1400, 800], 'keine Ordnung 6: nicht zyklisch', {size: 34, color: KOR, alpha: a * prog(t, T.kein, 0.5), weight: 800});
+  label(ctx, [1400, 800], 'no order 6: not cyclic', {size: 34, color: KOR, alpha: a * prog(t, T.kein, 0.5), weight: 800});
   void gcd;
 };
 

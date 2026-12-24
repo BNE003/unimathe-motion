@@ -1,0 +1,50 @@
+Let's wind the number line into a helix above the clock. Every turn has twelve numbers, and every number stands exactly above its remainder on division by twelve. Seen from above, the turns lie on top of each other. Fourteen and twenty-six fall onto two, minus three falls onto nine.
+
+This map calculates along. Nine plus five is fourteen, and fourteen falls onto two. If you map first, nine and five fall onto nine and five, and on the clock nine plus five is two again. Calculating first and then mapping gives the same as mapping first and then calculating. Such a map is called a homomorphism.
+
+What gets lost along the way? Let's see what lands on zero: zero, twelve, twenty-four, minus twelve, all multiples of twelve. This column is the kernel. The column above two is a shifted copy of it: two, fourteen, twenty-six, minus ten. The cosets from the last video are back again.
+
+Two numbers fall onto the same point exactly when their difference lies in the kernel. Fourteen minus two is twelve. That's why a homomorphism is injective exactly when only the neutral element falls onto the neutral element. You only have to check a single element, as with linear maps.
+
+A second example comes from the triangle. Every symmetry gets a sign: plus one if the front stays up, minus one if the back is facing up. The side rule is then simply the multiplication of the signs. Minus times minus is plus, because flipping twice brings the front back. The kernel is the three rotations.
+
+If a homomorphism is even bijective, it is called an isomorphism. Then the two groups are the same except for the names. The table of the clock with only two hours, zero and one, has exactly the same pattern as the table of plus one and minus one with multiplication.
+
+A homomorphism takes the operation along. Its kernel shows what gets lost.
+===
+is called a homomorphism. | are back again. | the three rotations. | Let's wind | Every turn has | Seen from above | Fourteen and twenty-six | minus three falls | This map calculates | Nine plus five is fourteen | If you map first | and on the clock | Calculating first and then | Such a map is called | What gets lost along | Let's see what | This column is the kernel | The column above two | The cosets from the | Two numbers fall | Fourteen minus two | That's why a homomorphism | You only have to check | A second example | Every symmetry gets | plus one if | minus one if | The side rule is then | Minus times minus | The kernel is the three | If a homomorphism is even | Then the two groups | The table of the clock | A homomorphism takes
+===
+V0=Winding up
+V1=Homomorphism
+V2=The kernel
+V3=The sign
+V4=Isomorphism
+V5=Every number stands above its remainder on division by 12.
+V6=Calculating first, then mapping gives
+V7=the same
+V8=as the other way round.
+V9=The kernel: everything that falls onto the neutral element.
+V10=The other columns are its cosets.
+V11=\varphi \text{ injective} \iff \ker \varphi = \{e\}
+V12=Front up: +1. Back up: −1.
+V14=Bijective homomorphism:
+V15=the same except for the names.
+V16=A homomorphism takes the operation along.
+V17=Its kernel shows what gets lost.
+V18=Groups · Chapter 6
+V19=Maps that calculate along
+V20=Homomorphisms,
+V21=kernel and isomorphism.
+V22=Homomorphisms
+s0=14 and 26 fall onto 2, −3 falls onto 9
+s1=kernel: …, −12, 0, 12, 24, …
+s2=2 + kernel: …, −10, 2, 14, 26, …
+s3=14 − 2 = 12 lies in the kernel
+s4=calculate
+s5=map
+s7=calculate on the clock
+s8=homomorphism
+s9=kernel: the rotations
+s10=ℤ/2 with +
+s11={+1, −1} with ·
+s12=the same pattern, different names

@@ -1,0 +1,33 @@
+A stone is falling. After t seconds, it has fallen five t squared metres. How fast is it after exactly one second? Speed is distance over time. In the second after that, it falls fifteen metres. In the next tenth, it falls one point zero five metres, which is ten point five metres per second. In the next hundredth, it is ten point zero five. But exactly at one instant no time passes, and the stone covers no distance: zero over zero.
+
+Still, the values clearly head for ten. This number, which you can never plug in and yet know for certain, is a limit.
+
+You'll see why only the neighbourhood of a point counts, and how to make near precise. What happens on the left, on the right and at infinity. How to resolve zero over zero. Why the sine is almost a straight line for small angles. And why a continuous function must have a zero, even if nobody can calculate it.
+
+Let's begin.
+===
+zero over zero. | A stone is falling | After t seconds | How fast | Speed is | In the second after | In the next tenth | In the next hundredth | But exactly at | zero over zero. | Still, the values | This number | You'll see why | how to make near | What happens on | How to resolve | Why the sine | And why a continuous | Let's begin
+===
+V2=Limit
+V3=Only the neighbourhood counts
+V4=The ε-δ box
+V5=Left, right, infinity
+V6=Zero divided by zero
+V7=Small angles, large numbers
+V8=There must be a point
+V9=A falling stone
+V10=What you never plug in
+V11=In this lesson
+V12=How fast is the stone
+V13=after exactly one second?
+V14=Speed is distance over time: 15, then 10.5, then 10.05 metres per second.
+V15=At the instant itself:
+V16=0 metres over 0 seconds.
+V17=Still, the values clearly head for 10.
+V18=A number you never plug in and yet know for certain: a
+V19=limit.
+V20=Videos in this lesson
+V21=Limits · Introduction
+V24=and yet know.
+V25=Limits
+V26=Let’s go

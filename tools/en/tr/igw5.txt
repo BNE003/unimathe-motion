@@ -1,0 +1,38 @@
+A calculator in radian mode shows: sine of zero point one, divided by zero point one, is zero point nine nine eight three. For zero point zero one, it is zero point nine nine nine nine eight. It looks like one. Why?
+
+On the unit circle, x is the length of the arc. Three areas lie inside each other: the triangle under the arc with area sine x over two, the circular sector with area x over two, and the large triangle at the tangent with area tangent x over two. If you divide by sine x over two and take reciprocals, you get: cosine x is at most sine x over x, and that is at most one. When x goes to zero, cosine x tends to one. Sine x over x is squeezed in and tends to one as well. This only holds because x is an arc length. If you measure the angle in degrees, you get pi over one hundred and eighty, approximately zero point zero one seven. That's why analysis works in radians.
+
+What does the result mean? Magnify the graph of the sine around zero. The further you zoom in, the straighter it gets, until it can no longer be told apart from the line y equals x. For small x, sine x is approximately x. Under the magnifying glass, the cosine first looks like the horizontal line at one. More precisely, it hugs the parabola one minus x squared over two. It follows that one minus cosine x, divided by x squared, tends to one half.
+
+And very far out? x to the ten versus E to the x. At x equals ten, x to the ten is at ten billion, E to the x only at twenty-two thousand. Still, E to the x overtakes at about thirty-five point eight and then leaves the power further and further behind. x to the ten over E to the x tends to zero. In the same way, the logarithm loses against every power of x. An early lead doesn't win. Only the end counts.
+
+Near zero you compare with lines and parabolas, at infinity with the hierarchy: logarithm, power, exponential function.
+===
+works in radians. | tends to one half. | Only the end counts. | A calculator | For zero point zero one | It looks like | On the unit circle | Three areas | the triangle under | the circular sector | and the large triangle | If you divide by | When x goes to zero | Sine x over x is squeezed | This only holds | If you measure | That's why analysis | What does the result | Magnify | The further | For small x | Under the magnifying | More precisely | It follows that | And very far | At x equals ten | Still, E to the x | x to the ten over | In the same way | An early lead | Near zero you compare
+===
+V0=A calculator
+V1=On the unit circle
+V2=The magnifying glass
+V3=Very far out
+V4=It looks like 1. Why?
+V5=Only because x is an
+V6=arc length
+V7=. In degrees you would get π/180.
+V8=Under the magnifying glass, the graph gets straighter and straighter.
+V9=An early lead doesn’t win.
+V10=Only the end counts.
+V11=Near 0 you compare with lines and parabolas, at infinity with the
+V12=hierarchy: ln, power, eˣ.
+V13=Limits · Chapter 5
+V14=Small angles, large numbers
+V15=Two limits
+V16=you always need.
+V17=Important limits
+s0=sin(0.1) / 0.1 = 0.99833
+s1=sin(0.01) / 0.01 = 0.99998
+s2=radians
+s3=triangle:  sin x / 2
+s4=sector:   x / 2
+s5=tangent: tan x / 2
+s6=in degrees: π/180 ≈ 0.017
+s11=an early lead doesn’t win

@@ -29,42 +29,42 @@ export const VideoIGW5: React.FC = () => {
       <Stage grid={false} light={[1380, 540]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>Ein Taschenrechner</Kicker>
-      <Kicker x={X} y={110} p={s2}>Am Einheitskreis</Kicker>
-      <Kicker x={X} y={110} p={s3}>Die Lupe</Kicker>
-      <Kicker x={X} y={110} p={s4}>Ganz weit draußen</Kicker>
+      <Kicker x={X} y={110} p={s1}>A calculator</Kicker>
+      <Kicker x={X} y={110} p={s2}>On the unit circle</Kicker>
+      <Kicker x={X} y={110} p={s3}>The magnifying glass</Kicker>
+      <Kicker x={X} y={110} p={s4}>Very far out</Kicker>
 
       <Tex tex={String.raw`\lim_{x \to 0} \frac{\sin x}{x} = \;?`} x={X} y={250} size={46} opacity={s1 * prog(t, T.rechner + 0.4, 0.6)} />
       <Lead x={X} y={380} size={34} width={600} p={s1 * prog(t, T.sieht, 0.6)} color={TEXT.secondary}>
-        Es sieht nach 1 aus. Warum?
+        It looks like 1. Why?
       </Lead>
 
       <Tex tex={String.raw`\cS{\tfrac{\sin x}{2}} \le \cM{\tfrac{x}{2}} \le \cL{\tfrac{\tan x}{2}}`} x={X} y={240} size={42} opacity={s2 * prog(t, T.teilt - 0.6, 0.6)} />
       <Tex tex={String.raw`\cos x \le \frac{\sin x}{x} \le 1`} x={X} y={350} size={44} opacity={s2 * prog(t, T.teilt + 2.4, 0.6)} />
       <Tex tex={String.raw`\Longrightarrow\;\; \frac{\sin x}{x} \to \cY{1}`} x={X} y={460} size={42} opacity={s2 * prog(t, T.klemmt, 0.6)} />
       <Lead x={X} y={570} size={32} width={600} p={s2 * prog(t, T.gilt, 0.6)}>
-        Nur weil x eine <Marker p={prog(t, T.gilt + 1.4, 0.6)}>Bogenlänge</Marker> ist. In Grad käme π/180 heraus.
+        Only because x is an <Marker p={prog(t, T.gilt + 1.4, 0.6)}>arc length</Marker>. In degrees you would get π/180.
       </Lead>
 
       <Tex tex={String.raw`\sin x \approx x`} x={X} y={250} size={46} opacity={s3 * prog(t, T.klein, 0.6)} />
       <Tex tex={String.raw`\cos x \approx 1 - \frac{x^2}{2}`} x={X} y={370} size={44} opacity={s3 * prog(t, T.schmiegt, 0.6)} />
       <Tex tex={String.raw`\frac{1 - \cos x}{x^2} \to \cY{\tfrac12}`} x={X} y={500} size={44} opacity={s3 * prog(t, T.daraus, 0.6)} />
       <Lead x={X} y={610} size={32} width={600} p={s3 * prog(t, T.weiter, 0.6)} color={TEXT.secondary}>
-        In der Lupe wird der Graph immer gerader.
+        Under the magnifying glass, the graph gets straighter and straighter.
       </Lead>
 
       <Tex tex={String.raw`x = 10\colon\;\; \cS{x^{10}} = 10^{10},\;\; \cY{e^{10}} \approx 22\,026`} x={X} y={250} size={34} opacity={s4 * prog(t, T.zehn, 0.6) * f4} />
       <Tex tex={String.raw`\frac{x^{10}}{e^x} \to \cY{0}`} x={X} y={360} size={44} opacity={s4 * prog(t, T.quot, 0.6) * f4} />
       <Tex tex={String.raw`\ln x \;\ll\; x^a \;\ll\; e^x`} x={X} y={470} size={42} opacity={s4 * prog(t, T.log, 0.6) * f4} />
       <Lead x={X} y={580} size={36} width={600} p={s4 * prog(t, T.frueh, 0.6) * f4}>
-        Wer früh führt, gewinnt nicht. <Marker p={prog(t, T.frueh + 2.0, 0.6)}>Es zählt nur das Ende.</Marker>
+        An early lead doesn’t win. <Marker p={prog(t, T.frueh + 2.0, 0.6)}>Only the end counts.</Marker>
       </Lead>
       <Takeaway x={X} y={340} width={620} size={34} p={clamp((t - T.schluss) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Nahe 0 vergleicht man mit Geraden und Parabeln, im Unendlichen mit der <Marker p={prog(t, T.schluss + 3.6, 0.7)}>Hierarchie: ln, Potenz, eˣ.</Marker>
+        Near 0 you compare with lines and parabolas, at infinity with the <Marker p={prog(t, T.schluss + 3.6, 0.7)}>hierarchy: ln, power, eˣ.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C1} step={60} kicker="Grenzwerte · Kapitel 5" title="Kleine Winkel, große Zahlen" size={104} lead={<>Zwei Grenzwerte, <Marker p={prog(t, T.mark, 0.7)}>die man immer braucht.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C1} step={60} title="Wichtige Grenzwerte" />
+      <TitleLayer t={t} T={T} origin={C1} step={60} kicker="Limits · Chapter 5" title="Small angles, large numbers" size={104} lead={<>Two limits <Marker p={prog(t, T.mark, 0.7)}>you always need.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C1} step={60} title="Important limits" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.klemmt + 0.4} src="sfx/lock.wav" vol={0.08} />

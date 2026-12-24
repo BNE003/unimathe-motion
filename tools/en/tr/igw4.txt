@@ -1,0 +1,43 @@
+If you plug two into x squared minus four, divided by x minus two, you get zero over zero. Many people conclude: no limit. Or they write: zero over zero is one. Both are wrong. Look at three simple fractions at zero: x over x, x squared over x, and x over x squared. All three are of the type zero over zero. The first tends to one, the second to zero, the third to infinity from the right. It depends on who vanishes faster, the numerator or the denominator. Zero over zero is not a result but a task.
+
+First tool: cancelling. The numerator and the denominator become zero at two. From the lesson on rings, you know that both of them then contain the factor x minus two. x squared minus four is x minus two times x plus two. After cancelling, x plus two is left, and that tends to four. Cancelling is allowed because the limit doesn't look at the point two at all. Everywhere else, x minus two over x minus two is simply one.
+
+Second tool: expanding. The square root of one plus x, minus one, divided by x. Nothing can be factored out here. Expand with the sum, the square root of one plus x, plus one. By the difference of squares, only x is left in the numerator, and it cancels. What remains is one over the square root of one plus x, plus one, and that tends to one half. So the numerator vanishes half as fast as x.
+
+Third tool: squeezing. x times sine of one over x. Sine of one over x has no limit at zero, it oscillates faster and faster. But it stays between minus one and one. So, times x, the graph lies between minus the absolute value of x and the absolute value of x. This funnel closes to a point at zero, and the oscillation has to go along. The limit is zero. You must not use the product rule for limits here, because one of the factors has no limit.
+
+Zero over zero means: find out who vanishes faster. Cancel, expand or squeeze, and only then plug in.
+===
+not a result but a task. | is simply one. | half as fast as x. | If you plug two | Many people | Both are wrong | Look at three | All three are | The first tends | It depends | Zero over zero is not | First tool | The numerator and the denominator become | From the lesson on rings | x squared minus four is | After cancelling | Cancelling is allowed | Everywhere else | Second tool | Nothing can | Expand with the sum | By the difference | What remains is | So the numerator vanishes | Third tool | Sine of one over x has | But it stays | So, times x | This funnel | The limit is zero | You must not use | Zero over zero means
+===
+V0=Three fractions, 0/0 three times
+V1=Tool 1: cancelling
+V2=Tool 2: expanding
+V3=Tool 3: squeezing
+V4=“So there’s no limit.” “0/0 is 1.” Both are wrong.
+V5=It depends on who
+V6=vanishes faster.
+V7=Cancelling is allowed because the limit
+V8=doesn’t look at the point at all.
+V9=The numerator vanishes
+V10=half as fast as x.
+V11=sin(1/x) has no limit at 0, but stays between −1 and 1.
+V12=You must not use the product rule here: one factor has no limit.
+V13=0/0 means: find out who vanishes faster.
+V14=Cancel, expand, squeeze,
+V15=then plug in.
+V16=Limits · Chapter 4
+V17=Zero divided by zero
+V18=Not a result
+V19=but a task.
+V20=Techniques
+s0=0.1 / 0.1
+s1=0.01 / 0.1
+s2=0.1 / 0.01
+s3=x = 0.1: ${NUM[i]}
+s4=who vanishes faster?
+s5=not a result but a task
+s6=x = 2 doesn’t count
+s7=rings: root 2 → factor (x − 2)
+s8=for x ≠ 2, (x − 2)/(x − 2) = 1
+s18=does not exist

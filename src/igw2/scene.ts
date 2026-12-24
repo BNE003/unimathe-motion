@@ -29,7 +29,7 @@ const phaseIntro = (ctx: Ctx, t: number) => {
     vline(ctx, GS, 6.5, -0.2, 1.0, {alpha: aS * prog(t, T.folgen + 2.2, 0.6), color: YEL});
     label(ctx, gp(GS, 6.5, 1.06), 'N', {size: 30, color: YEL, alpha: aS * prog(t, T.folgen + 2.2, 0.6), italic: true, weight: 800});
     dots(ctx, GS, Array.from({length: 20}, (_, i) => 1 / (i + 1)), {alpha: aS, r: 7});
-    label(ctx, [1380, 200], 'Folgen: ab N im Schlauch', {size: 30, color: MIST, alpha: aS, weight: 700});
+    label(ctx, [1380, 200], 'sequences: in the tube from N on', {size: 30, color: MIST, alpha: aS, weight: 700});
   }
   const a = prog(t, T.funk + 1.0, 0.8) * (1 - prog(t, T.gerade - 0.3, 0.5));
   if (a <= 0.005) return;
@@ -50,8 +50,8 @@ const phaseIntro = (ctx: Ctx, t: number) => {
   hole(ctx, gp(G0, A0, 3), {alpha: a * prog(t, T.funk + 2.0, 0.5), r: 9, glow: bump(t, T.stelle + 0.4, 1.6)});
   label(ctx, [gp(G0, 4.1, 3 + eps)[0] - 6, gp(G0, 4.1, 3 + eps)[1] - 22], 'ε', {size: 32, color: MINT, alpha: aE, weight: 800, italic: true, align: 'right'});
   label(ctx, [gp(G0, A0 + d, 4.85)[0] + 22, gp(G0, A0 + d, 4.85)[1] + 8], 'δ', {size: 32, color: LAV, alpha: aD, weight: 800, italic: true});
-  roleChip(ctx, [1200, 190], 'gegner', {alpha: aE, active: 1, text: 'Gegner: ε'});
-  roleChip(ctx, [1560, 190], 'du', {alpha: aD, active: 1, text: 'du: δ'});
+  roleChip(ctx, [1200, 190], 'gegner', {alpha: aE, active: 1, text: 'opponent: ε'});
+  roleChip(ctx, [1560, 190], 'du', {alpha: aD, active: 1, text: 'you: δ'});
 };
 
 /* ---------- Akt 1: Geraden ---------- */
@@ -59,7 +59,7 @@ const G1 = gfAt([1380, 590], 2, 5, 770, 200);
 const phaseLine = (ctx: Ctx, t: number) => {
   const a = prog(t, T.gerade - 0.1, 0.6) * (1 - prog(t, T.kurve - 0.3, 0.5));
   if (a <= 0.005) return;
-  axes(ctx, G1, [1.4, 2.66], [3.25, 6.9], {alpha: a, y0: 3.25, xAt: 1.4, xt: [{v: 1.9, s: '1,9'}, {v: 2, s: '2'}, {v: 2.1, s: '2,1'}], yt: [{v: 4.7, s: '4,7'}, {v: 5, s: '5'}, {v: 5.3, s: '5,3'}]});
+  axes(ctx, G1, [1.4, 2.66], [3.25, 6.9], {alpha: a, y0: 3.25, xAt: 1.4, xt: [{v: 1.9, s: '1.9'}, {v: 2, s: '2'}, {v: 2.1, s: '2.1'}], yt: [{v: 4.7, s: '4.7'}, {v: 5, s: '5'}, {v: 5.3, s: '5.3'}]});
   const aE = a * prog(t, T.eps03, 0.6);
   epsBand(ctx, G1, 5, 0.3, 1.4, 2.62, {alpha: aE});
   deltaBand(ctx, G1, 2, 0.1, 3.25, 6.85, {alpha: aE * prog(t, T.eps03 + 1.0, 0.5)});
@@ -68,23 +68,23 @@ const phaseLine = (ctx: Ctx, t: number) => {
   deltaBand(ctx, G1, 2, 0.6, 3.25, 6.85, {alpha: aF * 0.6, fill: 0.05});
   fgraph(ctx, G1, linF, 1.4, 2.62, {alpha: aF, color: CHALK, width: 3.5, draw: prog(t, T.flach, 1.0)});
   box(ctx, G1, 2, 0.6, 5, 0.3, {alpha: aF * prog(t, T.flach + 0.8, 0.5)});
-  label(ctx, gp(G1, 2.42, 5.55), 'δ = 0,6', {size: 26, color: CHALK, alpha: aF * prog(t, T.flach + 0.8, 0.5), weight: 800, mono: true});
+  label(ctx, gp(G1, 2.42, 5.55), 'δ = 0.6', {size: 26, color: CHALK, alpha: aF * prog(t, T.flach + 0.8, 0.5), weight: 800, mono: true});
   fgraph(ctx, G1, lin3, 1.4, 2.62, {alpha: a, draw: prog(t, T.gerade + 0.6, 1.4), skip: (x) => Math.abs(x - 2) < 0.002});
   piece(ctx, G1, lin3, 1.9, 2.1, aE * prog(t, T.eps03 + 1.6, 0.5));
   box(ctx, G1, 2, 0.1, 5, 0.3, {alpha: aE * prog(t, T.eps03 + 1.4, 0.5), walls: bump(t, T.eps03 + 2.0, 1.4)});
-  label(ctx, gp(G1, 2.1 + 0.09, 6.1), 'δ = 0,1', {size: 26, color: SKY, alpha: aE * prog(t, T.eps03 + 1.4, 0.5), weight: 800, mono: true, align: 'left'});
+  label(ctx, gp(G1, 2.1 + 0.09, 6.1), 'δ = 0.1', {size: 26, color: SKY, alpha: aE * prog(t, T.eps03 + 1.4, 0.5), weight: 800, mono: true, align: 'left'});
   hole(ctx, gp(G1, 2, 5), {alpha: a * prog(t, T.gerade + 1.0, 0.5), r: 9});
   // Abstände: x = 2,3 → 0,3 und 0,9
   const aA = a * prog(t, T.abst5, 0.6) * (1 - prog(t, T.eps03 - 0.3, 0.5));
   const xs = 2.3;
   linePx(ctx, gp(G1, 2, 3.6), gp(G1, xs, 3.6), {color: LAV, alpha: aA, width: 5});
-  label(ctx, gp(G1, 2.15, 3.85), '0,3', {size: 26, color: LAV, alpha: aA, weight: 800, mono: true});
+  label(ctx, gp(G1, 2.15, 3.85), '0.3', {size: 26, color: LAV, alpha: aA, weight: 800, mono: true});
   linePx(ctx, gp(G1, xs, 5), gp(G1, xs, lin3(xs)), {color: MINT, alpha: aA, width: 5});
   linePx(ctx, gp(G1, 1.4, 5), gp(G1, 2.62, 5), {color: YEL, alpha: aA * 0.6, width: 2, dash: [8, 7]});
-  label(ctx, gp(G1, xs + 0.07, 5.45), '0,9', {size: 26, color: MINT, alpha: aA, weight: 800, mono: true});
+  label(ctx, gp(G1, xs + 0.07, 5.45), '0.9', {size: 26, color: MINT, alpha: aA, weight: 800, mono: true});
   dotPx(ctx, gp(G1, xs, lin3(xs)), 9, SKY, aA);
   label(ctx, gp(G1, 2.5, 6.6), '3x − 1', {size: 28, color: SKY, alpha: a * prog(t, T.gerade + 1.0, 0.5), weight: 800, mono: true});
-  chip(ctx, [1600, 880], 'steiler → schmaler', YEL, {alpha: a * prog(t, T.steil, 0.5), size: 28});
+  chip(ctx, [1600, 880], 'steeper → narrower', YEL, {alpha: a * prog(t, T.steil, 0.5), size: 28});
 };
 
 /* ---------- Akt 2: Parabel ---------- */
@@ -100,7 +100,7 @@ const phaseCurve = (ctx: Ctx, t: number) => {
     // Rahmen δ ≤ 1
     const aR = a * prog(t, T.trick + 0.6, 0.6) * (1 - prog(t, T.reicht, 0.8));
     deltaBand(ctx, G, 3, 1, 2, 17.5, {alpha: aR, fill: 0.08});
-    label(ctx, gp(G, 3, 18.3), 'x + 3 < 7 im ganzen Rahmen', {size: 28, color: LAV, alpha: aR * prog(t, T.liegt + 1.4, 0.5), weight: 800, mono: true});
+    label(ctx, gp(G, 3, 18.3), 'x + 3 < 7 in the whole frame', {size: 28, color: LAV, alpha: aR * prog(t, T.liegt + 1.4, 0.5), weight: 800, mono: true});
     // ε-Streifen und Kasten nach dem Zoom
     const aE = a * prog(t, T.eps1, 0.6);
     epsBand(ctx, G, 9, 1, 1.5, 4.5, {alpha: aE});
@@ -117,11 +117,11 @@ const phaseCurve = (ctx: Ctx, t: number) => {
   });
   const aX = a * prog(t, T.wand, 0.5) * z;
   const yb = gp(GD, 0, 7.75)[1];
-  label(ctx, [gp(GD, 3 + DR, 0)[0] + 6, yb], '0,162', {size: 26, color: CHALK, alpha: aX, weight: 800, mono: true, align: 'left'});
-  label(ctx, [gp(GD, 3 - DL, 0)[0] - 6, yb], '0,172', {size: 26, color: CHALK, alpha: aX * prog(t, T.wand + 1.6, 0.5), weight: 800, mono: true, align: 'right'});
-  label(ctx, [gp(GD, 3, 0)[0], gp(GD, 0, 10.32)[1]], 'δ = 1/7 ≈ 0,143', {size: 26, color: LAV, alpha: a * prog(t, T.eps1 + 1.2, 0.5) * z, weight: 800, mono: true});
+  label(ctx, [gp(GD, 3 + DR, 0)[0] + 6, yb], '0.162', {size: 26, color: CHALK, alpha: aX, weight: 800, mono: true, align: 'left'});
+  label(ctx, [gp(GD, 3 - DL, 0)[0] - 6, yb], '0.172', {size: 26, color: CHALK, alpha: aX * prog(t, T.wand + 1.6, 0.5), weight: 800, mono: true, align: 'right'});
+  label(ctx, [gp(GD, 3, 0)[0], gp(GD, 0, 10.32)[1]], 'δ = 1/7 ≈ 0.143', {size: 26, color: LAV, alpha: a * prog(t, T.eps1 + 1.2, 0.5) * z, weight: 800, mono: true});
   label(ctx, [gp(GD, 2.79, 0)[0], gp(GD, 0, 9)[1] - 22], 'L = 9', {size: 26, color: YEL, alpha: a * z * prog(t, T.eps1, 0.5), weight: 800, mono: true});
-  chip(ctx, [1380, 960], 'vorsichtig, aber es funktioniert', YEL, {alpha: a * prog(t, T.siebtel, 0.5), size: 28});
+  chip(ctx, [1380, 960], 'cautious, but it works', YEL, {alpha: a * prog(t, T.siebtel, 0.5), size: 28});
 };
 
 /* ---------- Akt 3: Sprung ---------- */
@@ -149,8 +149,8 @@ const phaseJump = (ctx: Ctx, t: number) => {
   if (fl > 0.01) dotPx(ctx, gp(G3, -d / 2, L - 0.5), 14, KOR, aK, fl);
   hole(ctx, gp(G3, 0, 1), {alpha: a * prog(t, T.betrag + 0.8, 0.5), r: 9, color: SKY});
   hole(ctx, gp(G3, 0, -1), {alpha: a * prog(t, T.betrag + 0.8, 0.5), r: 9, color: SKY});
-  label(ctx, gp(G3, -0.75, -1.35), 'bricht durch den Boden', {size: 26, color: KOR, alpha: aB * (1 - sw), weight: 800});
-  chip(ctx, [1380, 960], 'kein L gewinnt', KOR, {alpha: a * prog(t, T.anderes + 1.2, 0.5), size: 28});
+  label(ctx, gp(G3, -0.75, -1.35), 'breaks through the floor', {size: 26, color: KOR, alpha: aB * (1 - sw), weight: 800});
+  chip(ctx, [1380, 960], 'no L wins', KOR, {alpha: a * prog(t, T.anderes + 1.2, 0.5), size: 28});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

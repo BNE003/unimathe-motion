@@ -1,0 +1,44 @@
+For sequences, the opponent laid a tube around the limit, and you named an N. For functions there is no N, because x doesn't run off to the right but towards a point a. So the game goes like this: the opponent lays a horizontal strip of width epsilon around the limit L. You answer with a vertical strip of width delta around a. You win if the graph above your strip stays entirely within the opponent's strip. The point a itself doesn't count. Together, the strips form a box, and the graph may leave it only through the side walls, never through the lid or the floor.
+
+First a line: three x minus one at a equals two, with L equal to five. The distance to five is three times the distance from x to two. So you choose delta equal to epsilon over three. For epsilon equal to zero point three, delta is zero point one. A flatter line allows a wider box. The steeper the graph, the narrower delta has to be.
+
+Now a curve: x squared at a equals three, with L equal to nine. The distance to nine is the distance from x to three, times x plus three. The second factor changes with x. The trick: first decide that delta is at most one. Then x lies between two and four, and x plus three is less than seven. So delta equal to epsilon over seven is enough. For epsilon equal to one, that is one seventh. The right wall could go as far as zero point one six, the left one as far as zero point one seven. One seventh is a little cautious, but it works, and the game doesn't ask for more.
+
+And what if there is no limit? The absolute value of x over x jumps at zero from minus one to one. If you claim that the limit is one, the opponent lays a strip of width one half around one. No matter how narrow your box is: to the left of zero, the graph is at minus one and breaks through the floor. For every other L, it goes wrong in the same way.
+
+For every epsilon there is a delta: if you start close enough to a, you land arbitrarily close to L. First comes epsilon, then delta, and delta may depend on epsilon.
+===
+the lid or the floor. | doesn't ask for more. | in the same way. | For sequences, the opponent | For functions there | So the game goes | the opponent lays a horizontal | You answer with | You win if | The point a itself | Together, the strips | First a line | The distance to five | So you choose | For epsilon equal to zero point three | A flatter line | The steeper | Now a curve | The distance to nine | The second factor | The trick | Then x lies | So delta equal to epsilon over seven | For epsilon equal to one | The right wall | One seventh is a | And what if there | The absolute value of x | If you claim | No matter how narrow | to the left of zero | For every other | For every epsilon there | First comes
+===
+V0=From the tube to the box
+V1=A line
+V2=A curve
+V3=When there is no limit
+V4=For functions there is no N. x runs towards a point a.
+V5=\text{for } 0 < |x - a| < \cL{\delta}
+V6=The point a itself doesn’t count.
+V7=The graph leaves the box only through the
+V8=side walls.
+V9=The steeper the graph, the
+V10=narrower the box.
+V11=A little cautious,
+V12=but it works.
+V13=Claim: L = 1. The opponent chooses ε = 0.5.
+V14=To the left of 0, the graph breaks
+V15=through the floor.
+V16=Every other L fails in the same way.
+V17=For every ε there is a δ: if you start close enough to a,
+V18=you land arbitrarily close to L.
+V19=Limits · Chapter 2
+V20=The ε-δ box
+V21=How to make “near”
+V22=precise.
+V23=ε and δ
+s0=sequences: in the tube from N on
+s2=opponent: ε
+s4=you: δ
+s13=steeper → narrower
+s14=x + 3 < 7 in the whole frame
+s18=cautious, but it works
+s19=breaks through the floor
+s20=no L wins

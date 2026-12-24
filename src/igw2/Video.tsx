@@ -29,54 +29,54 @@ export const VideoIGW2: React.FC = () => {
       <Stage grid={false} light={[1380, 540]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>Vom Schlauch zum Kasten</Kicker>
-      <Kicker x={X} y={110} p={s2}>Eine Gerade</Kicker>
-      <Kicker x={X} y={110} p={s3}>Eine Kurve</Kicker>
-      <Kicker x={X} y={110} p={s4}>Wenn es keinen Grenzwert gibt</Kicker>
+      <Kicker x={X} y={110} p={s1}>From the tube to the box</Kicker>
+      <Kicker x={X} y={110} p={s2}>A line</Kicker>
+      <Kicker x={X} y={110} p={s3}>A curve</Kicker>
+      <Kicker x={X} y={110} p={s4}>When there is no limit</Kicker>
 
       <Lead x={X} y={220} size={34} width={600} p={s1 * prog(t, T.funk, 0.6) * (1 - prog(t, T.gegner, 0.5))} color={TEXT.secondary}>
-        Bei Funktionen gibt es kein N. x läuft auf eine Stelle a zu.
+        For functions there is no N. x runs towards a point a.
       </Lead>
       <Tex tex={String.raw`|f(x) - L| < \cM{\varepsilon}`} x={X} y={240} size={44} opacity={s1 * prog(t, T.gegner, 0.6)} />
-      <Tex tex={String.raw`\text{für } 0 < |x - a| < \cL{\delta}`} x={X} y={330} size={40} opacity={s1 * prog(t, T.du, 0.6)} />
+      <Tex tex={String.raw`\text{for } 0 < |x - a| < \cL{\delta}`} x={X} y={330} size={40} opacity={s1 * prog(t, T.du, 0.6)} />
       <Lead x={X} y={440} size={32} width={600} p={s1 * prog(t, T.stelle, 0.6)} color={TEXT.secondary}>
-        Die Stelle a selbst zählt nicht.
+        The point a itself doesn’t count.
       </Lead>
       <Lead x={X} y={540} size={36} width={600} p={s1 * prog(t, T.kasten, 0.6)}>
-        Der Graph verlässt den Kasten nur durch die <Marker p={prog(t, T.kasten + 3.2, 0.6)}>Seitenwände.</Marker>
+        The graph leaves the box only through the <Marker p={prog(t, T.kasten + 3.2, 0.6)}>side walls.</Marker>
       </Lead>
 
       <Tex tex={String.raw`|(3x - 1) - 5| = 3\,|x - 2|`} x={X} y={240} size={42} opacity={s2 * prog(t, T.abst5, 0.6)} />
       <Tex tex={String.raw`\cL{\delta} = \frac{\cM{\varepsilon}}{3}`} x={X} y={350} size={46} opacity={s2 * prog(t, T.waehlst, 0.6)} />
-      <Tex tex={String.raw`\varepsilon = 0{,}3\colon\;\; \delta = 0{,}1`} x={X} y={460} size={40} opacity={s2 * prog(t, T.eps03, 0.6)} />
+      <Tex tex={String.raw`\varepsilon = 0.3\colon\;\; \delta = 0.1`} x={X} y={460} size={40} opacity={s2 * prog(t, T.eps03, 0.6)} />
       <Lead x={X} y={570} size={36} width={600} p={s2 * prog(t, T.steil, 0.6)}>
-        Je steiler der Graph, desto <Marker p={prog(t, T.steil + 1.2, 0.6)}>schmaler der Kasten.</Marker>
+        The steeper the graph, the <Marker p={prog(t, T.steil + 1.2, 0.6)}>narrower the box.</Marker>
       </Lead>
 
       <Tex tex={String.raw`|x^2 - 9| = |x - 3| \cdot \cK{|x + 3|}`} x={X} y={240} size={40} opacity={s3 * prog(t, T.abst9, 0.6)} />
       <Tex tex={String.raw`\cL{\delta \le 1} \;\Rightarrow\; 2 < x < 4 \;\Rightarrow\; |x + 3| < 7`} x={X} y={335} size={32} opacity={s3 * prog(t, T.liegt, 0.6)} />
       <Tex tex={String.raw`\delta = \min\!\left(1,\, \tfrac{\varepsilon}{7}\right)`} x={X} y={440} size={42} opacity={s3 * prog(t, T.reicht, 0.6)} />
-      <Tex tex={String.raw`\varepsilon = 1\colon\;\; \delta = \tfrac17 \approx 0{,}143`} x={X} y={540} size={38} opacity={s3 * prog(t, T.eps1, 0.6)} />
+      <Tex tex={String.raw`\varepsilon = 1\colon\;\; \delta = \tfrac17 \approx 0.143`} x={X} y={540} size={38} opacity={s3 * prog(t, T.eps1, 0.6)} />
       <Lead x={X} y={640} size={34} width={600} p={s3 * prog(t, T.siebtel, 0.6)}>
-        Etwas vorsichtig, <Marker p={prog(t, T.siebtel + 1.0, 0.6)}>aber es funktioniert.</Marker>
+        A little cautious, <Marker p={prog(t, T.siebtel + 1.0, 0.6)}>but it works.</Marker>
       </Lead>
 
       <Tex tex={String.raw`f(x) = \frac{|x|}{x}`} x={X} y={240} size={46} opacity={s4 * prog(t, T.betrag, 0.6) * f4} />
       <Lead x={X} y={360} size={34} width={600} p={s4 * prog(t, T.behaupt, 0.6) * f4}>
-        Behauptung: L = 1. Der Gegner wählt ε = 0,5.
+        Claim: L = 1. The opponent chooses ε = 0.5.
       </Lead>
       <Lead x={X} y={480} size={36} width={600} p={s4 * prog(t, T.links, 0.6) * f4}>
-        Links von 0 bricht der Graph <Marker p={prog(t, T.links + 1.0, 0.6)}>durch den Boden.</Marker>
+        To the left of 0, the graph breaks <Marker p={prog(t, T.links + 1.0, 0.6)}>through the floor.</Marker>
       </Lead>
       <Lead x={X} y={600} size={32} width={600} p={s4 * prog(t, T.anderes, 0.6) * f4} color={TEXT.secondary}>
-        Jedes andere L scheitert genauso.
+        Every other L fails in the same way.
       </Lead>
       <Takeaway x={X} y={360} width={620} size={36} p={clamp((t - T.schluss) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Zu jedem ε gibt es ein δ: Wer nah genug an a startet, <Marker p={prog(t, T.schluss + 3.0, 0.7)}>landet beliebig nah an L.</Marker>
+        For every ε there is a δ: if you start close enough to a, <Marker p={prog(t, T.schluss + 3.0, 0.7)}>you land arbitrarily close to L.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C1} step={60} kicker="Grenzwerte · Kapitel 2" title="Der ε-δ-Kasten" size={116} lead={<>Wie man nah <Marker p={prog(t, T.mark, 0.7)}>genau macht.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C1} step={60} title="ε und δ" />
+      <TitleLayer t={t} T={T} origin={C1} step={60} kicker="Limits · Chapter 2" title="The ε-δ box" size={116} lead={<>How to make “near” <Marker p={prog(t, T.mark, 0.7)}>precise.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C1} step={60} title="ε and δ" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.kasten + 3.4} src="sfx/lock.wav" vol={0.08} />

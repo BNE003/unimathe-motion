@@ -17,7 +17,7 @@ const PX = [1070, 1390, 1710];
 const GP = (i: number): GF => ({o: [PX[i] - 120, 760], ux: 210, uy: 120});
 const NAMES = ['x / x', 'x² / x', 'x / x²'];
 const RES = ['1', '0', '∞'];
-const NUM = ['0,1 / 0,1', '0,01 / 0,1', '0,1 / 0,01'];
+const NUM = ['0.1 / 0.1', '0.01 / 0.1', '0.1 / 0.01'];
 const phaseThree = (ctx: Ctx, t: number) => {
   const a = prog(t, T.schau - 0.2, 0.6) * (1 - prog(t, T.w1 - 0.3, 0.5));
   if (a <= 0.005) return;
@@ -36,10 +36,10 @@ const phaseThree = (ctx: Ctx, t: number) => {
     label(ctx, [cx, 910], '0/0', {size: 34, color: KOR, alpha: a0, weight: 800, mono: true});
     const aR = a * prog(t, T.erste + 1.3 * i + 0.2, 0.5);
     label(ctx, [cx, 910], `→ ${RES[i]}`, {size: 36, color: YEL, alpha: aR, weight: 800, mono: true});
-    label(ctx, [cx, 965], `x = 0,1: ${NUM[i]}`, {size: 22, color: MIST, alpha: a * prog(t, T.kommt + 0.4 * i, 0.5), weight: 700, mono: true});
+    label(ctx, [cx, 965], `x = 0.1: ${NUM[i]}`, {size: 22, color: MIST, alpha: a * prog(t, T.kommt + 0.4 * i, 0.5), weight: 700, mono: true});
   });
-  chip(ctx, [1390, 175], 'wer verschwindet schneller?', YEL, {alpha: a * prog(t, T.kommt, 0.5) * (1 - prog(t, T.auftrag, 0.4)), size: 28});
-  chip(ctx, [1390, 175], 'kein Ergebnis, sondern ein Auftrag', YEL, {alpha: a * prog(t, T.auftrag + 0.2, 0.5), size: 28});
+  chip(ctx, [1390, 175], 'who vanishes faster?', YEL, {alpha: a * prog(t, T.kommt, 0.5) * (1 - prog(t, T.auftrag, 0.4)), size: 28});
+  chip(ctx, [1390, 175], 'not a result but a task', YEL, {alpha: a * prog(t, T.auftrag + 0.2, 0.5), size: 28});
 };
 
 /* ---------- Akt 2: kürzen ---------- */
@@ -76,10 +76,10 @@ const phaseCancel = (ctx: Ctx, t: number) => {
       linePx(ctx, [p[0], p[1]], [p[0], p[1] + hh], {color: LAV, alpha: a * 0.9, width: 2.5, dash: [6, 5]});
       linePx(ctx, [q[0], p[1]], [q[0], p[1] + hh], {color: LAV, alpha: a * 0.9, width: 2.5, dash: [6, 5]});
     }
-    label(ctx, gp(G2, 2.95, 0.6), 'x = 2 zählt nicht', {size: 26, color: LAV, alpha: a * prog(t, T.erlaubt + 1.6, 0.5), weight: 800});
+    label(ctx, gp(G2, 2.95, 0.6), 'x = 2 doesn’t count', {size: 26, color: LAV, alpha: a * prog(t, T.erlaubt + 1.6, 0.5), weight: 800});
   });
-  chip(ctx, [1250, 200], 'Ringe: Nullstelle 2 → Faktor (x − 2)', CHALK, {alpha: a * prog(t, T.ringe, 0.5) * (1 - prog(t, T.erlaubt, 0.5)), size: 26});
-  chip(ctx, [1250, 200], 'für x ≠ 2 ist (x − 2)/(x − 2) = 1', YEL, {alpha: a * prog(t, T.sonst, 0.5), size: 26});
+  chip(ctx, [1250, 200], 'rings: root 2 → factor (x − 2)', CHALK, {alpha: a * prog(t, T.ringe, 0.5) * (1 - prog(t, T.erlaubt, 0.5)), size: 26});
+  chip(ctx, [1250, 200], 'for x ≠ 2, (x − 2)/(x − 2) = 1', YEL, {alpha: a * prog(t, T.sonst, 0.5), size: 26});
 };
 
 /* ---------- Akt 3: erweitern ---------- */
@@ -102,9 +102,9 @@ const phaseExpand = (ctx: Ctx, t: number) => {
   });
   // Wertetabelle
   const rows = [
-    ['0,1', '0,4881'],
-    ['0,01', '0,4988'],
-    ['0,001', '0,49988'],
+    ['0.1', '0.4881'],
+    ['0.01', '0.4988'],
+    ['0.001', '0.49988'],
   ];
   const tx = 1500;
   rows.forEach(([x, y], i) => {
@@ -123,7 +123,7 @@ const phaseSqueeze = (ctx: Ctx, t: number) => {
   const amp = (x: number) => 1 - k + k * Math.abs(x) * R;
   const disp = (x: number) => Math.sin(1 / x) * amp(x);
   withClip(ctx, CLIP, () => {
-    axes(ctx, GA, [-0.53, 0.55], [-1.35, 1.4], {alpha: a, xt: [{v: -0.5, s: '−0,5'}, {v: 0.5, s: '0,5'}], yt: k < 0.5 ? [{v: 1, s: '1'}, {v: -1, s: '−1'}] : []});
+    axes(ctx, GA, [-0.53, 0.55], [-1.35, 1.4], {alpha: a, xt: [{v: -0.5, s: '−0.5'}, {v: 0.5, s: '0.5'}], yt: k < 0.5 ? [{v: 1, s: '1'}, {v: -1, s: '−1'}] : []});
     const aB = a * prog(t, T.aber, 0.6);
     fgraph(ctx, GA, amp, -0.52, 0.52, {alpha: aB, color: LAV, width: 3.5, dash: [10, 7]});
     fgraph(ctx, GA, (x) => -amp(x), -0.52, 0.52, {alpha: aB, color: LAV, width: 3.5, dash: [10, 7]});
@@ -149,7 +149,7 @@ const phaseSqueeze = (ctx: Ctx, t: number) => {
   label(ctx, [1180, 945], 'lim x · lim sin(1/x)', {size: 28, color: KOR, alpha: aP, weight: 800, mono: true});
   const st = prog(t, T.produkt + 0.6, 0.5);
   if (st > 0.01) linePx(ctx, [1010, 960], [1010 + 340 * st, 930], {color: KOR, alpha: aP, width: 4});
-  label(ctx, [1180, 990], 'existiert nicht', {size: 24, color: KOR, alpha: aP * prog(t, T.produkt + 1.0, 0.5), weight: 800});
+  label(ctx, [1180, 990], 'does not exist', {size: 24, color: KOR, alpha: aP * prog(t, T.produkt + 1.0, 0.5), weight: 800});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

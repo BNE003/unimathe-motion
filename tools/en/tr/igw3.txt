@@ -1,0 +1,41 @@
+The absolute value of x over x jumps at zero. There is no limit there. Still, you can say exactly what happens if you only come from one side. From the right, all the values are one, from the left all are minus one. These are two one-sided limits. The ordinary limit exists exactly when both of them exist and are equal.
+
+For one over x, it is even more extreme. If x comes from the right, the values grow beyond every bound: ten at zero point one, a thousand at zero point zero zero one. You write: the limit from the right is plus infinity. That is not a number but an abbreviation. For every height the opponent names, there is a strip to the right of zero on which the graph lies above it. From the left, the values fall below every bound. For one over x squared, however, both sides point upwards, because a square is never negative. Which sign you get is revealed by a number right next to the point.
+
+Now x runs to the right towards infinity. Take x squared plus x, divided by x squared plus one. If you divide the top and the bottom by x squared, one is left. The graph approaches the line y equals one. This is the tube game from the lesson on sequences, except that x may now be any real number: for every epsilon there is a bound from which on the graph stays in the tube.
+
+You often hear that a graph never touches its asymptote. Check it: at x equals one, the function value is exactly one. The graph crosses the asymptote, rises above it and then approaches it from above. Sine x over x goes to zero and even crosses the x axis infinitely often. An asymptote describes the end, it is not a ban.
+
+Different things can happen from the left and from the right, so you look at them separately. Infinity as a limit means: beyond every bound. And an asymptote only says where the graph goes in the end.
+===
+exist and are equal. | right next to the point. | it is not a ban. | The absolute value of x over x | Still, you can | From the right, all | These are two | The ordinary | For one over x, it | If x comes from | ten at | You write | That is not a number | For every height | From the left, the values | For one over x squared | Which sign | Now x runs | Take x squared | If you divide | The graph approaches | This is the tube game | for every epsilon | You often hear | Check it | The graph crosses | Sine x over x | An asymptote describes | Different things can
+===
+V0=From the left, from the right
+V1=Poles
+V2=Towards infinity
+V3=The asymptote
+V4=The limit exists exactly when both of them exist and
+V5=are equal.
+V6=Not a number but an abbreviation: beyond every bound M.
+V7=The sign is revealed by
+V8=a number right next to it.
+V9=The tube game for sequences: for every ε there is a
+V10=bound M.
+V11=The graph crosses the asymptote and then approaches it from above.
+V12=An asymptote describes the end,
+V13=not a ban.
+V14=Check left and right separately. Infinity means: beyond every bound.
+V15=An asymptote only describes the end.
+V16=Limits · Chapter 3
+V17=Left, right, infinity
+V18=When the neighbourhood splits
+V19=or reaches to infinity.
+V20=One-sided and infinite
+s0=from the right: 1
+s1=from the left: −1
+s2=two-sided only if both are equal
+s4=0.1 → 10
+s5=0.001 → 1000 ↑
+s6=test: plug in x = ±0.001
+s10=meets the asymptote
+s12=never touches the asymptote

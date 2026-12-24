@@ -1,7 +1,7 @@
-Ein Stein fällt. Nach t Sekunden ist er fünf t Quadrat Meter tief gefallen. Wie schnell ist er genau nach einer Sekunde? Geschwindigkeit ist Weg durch Zeit. In der Sekunde danach fällt er fünfzehn Meter. Im nächsten Zehntel fällt er eins Komma null fünf Meter, das sind zehn Komma fünf Meter pro Sekunde. Im nächsten Hundertstel sind es zehn Komma null fünf. Aber genau in einem Zeitpunkt vergeht keine Zeit, und der Stein legt keinen Weg zurück: null durch null.
+A stone is falling. After t seconds, it has fallen five t squared metres. How fast is it after exactly one second? Speed is distance over time. In the second after that, it falls fifteen metres. In the next tenth, it falls one point zero five metres, which is ten point five metres per second. In the next hundredth, it is ten point zero five. But exactly at one instant no time passes, and the stone covers no distance: zero over zero.
 
-Trotzdem steuern die Werte klar auf zehn zu. Diese Zahl, die man nie einsetzen kann und trotzdem sicher kennt, ist ein Grenzwert.
+Still, the values clearly head for ten. This number, which you can never plug in and yet know for certain, is a limit.
 
-Du siehst, warum nur die Nähe einer Stelle zählt, und wie man nah genau macht. Was links, rechts und im Unendlichen passiert. Wie man null durch null auflöst. Warum der Sinus bei kleinen Winkeln fast eine Gerade ist. Und warum eine stetige Funktion eine Nullstelle haben muss, auch wenn niemand sie ausrechnen kann.
+You'll see why only the neighbourhood of a point counts, and how to make near precise. What happens on the left, on the right and at infinity. How to resolve zero over zero. Why the sine is almost a straight line for small angles. And why a continuous function must have a zero, even if nobody can calculate it.
 
-Fangen wir an.
+Let's begin.

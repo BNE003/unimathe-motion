@@ -24,7 +24,7 @@ const phaseChecks = (ctx: Ctx, t: number) => {
   const a = prog(t, T.eine - 0.2, 0.6) * (1 - prog(t, T.oft - 0.3, 0.5));
   if (a <= 0.005) return;
   const at = [T.loch, T.sprung, T.versetzt, T.alle];
-  const names = ['Loch', 'Sprung', 'versetzter Punkt', 'stetig'];
+  const names = ['hole', 'jump', 'displaced point', 'continuous'];
   // Ergebnis der drei Prüfungen je Bild: 1 bestanden, 0 nicht, −1 nicht mehr geprüft
   const res = [
     [0, -1, -1],
@@ -67,7 +67,7 @@ const phaseInv = (ctx: Ctx, t: number) => {
   if (a <= 0.005) return;
   const aN = a * prog(t, T.nullG, 0.6);
   deltaBand(ctx, G2, 0, 0.05, -5.6, 5.6, {alpha: aN, color: MIST, fill: 0.25});
-  label(ctx, gp(G2, 0.08, -3.4), 'x = 0 gehört nicht dazu', {size: 24, color: MIST, alpha: aN, weight: 800, align: 'left'});
+  label(ctx, gp(G2, 0.08, -3.4), 'x = 0 doesn’t belong to it', {size: 24, color: MIST, alpha: aN, weight: 800, align: 'left'});
   axes(ctx, G2, [-1.6, 1.62], [-5.6, 5.7], {alpha: a, xt: [-1, 1], yt: [], size: 20});
   fgraph(ctx, G2, (x) => 1 / x, -1.6, -0.17, {alpha: a, draw: prog(t, T.einsx, 1.2)});
   fgraph(ctx, G2, (x) => 1 / x, 0.17, 1.6, {alpha: a, draw: prog(t, T.einsx + 0.6, 1.2)});
@@ -79,10 +79,10 @@ const phaseInv = (ctx: Ctx, t: number) => {
   point(ctx, p, {alpha: aP, r: 10, color: YEL});
   [0, 1, 2].forEach((j) => check(ctx, [p[0] + (x > 0 ? 40 : -100) + 30 * j, p[1] - 30], 20, MINT, aP));
   const aC = a * prog(t, T.oft, 0.5);
-  chip(ctx, [1640, 200], 'ohne Absetzen zeichnen', CHALK, {alpha: aC, size: 28});
+  chip(ctx, [1640, 200], 'draw without lifting the pen', CHALK, {alpha: aC, size: 28});
   const st = prog(t, T.einsx + 2.4, 0.5);
   if (st > 0.01) linePx(ctx, [1640 - 175, 215], [1640 - 175 + 350 * st, 185], {color: KOR, alpha: aC, width: 5});
-  chip(ctx, [1380, 960], 'stetig: Stelle für Stelle', MINT, {alpha: a * prog(t, T.stelle, 0.5), size: 28});
+  chip(ctx, [1380, 960], 'continuous: point by point', MINT, {alpha: a * prog(t, T.stelle, 0.5), size: 28});
 };
 
 /* ---------- Akt 3: der Wanderer ---------- */
@@ -104,8 +104,8 @@ const phaseHiker = (ctx: Ctx, t: number) => {
   ctx.fill();
   ctx.globalAlpha = 1;
   pxPath(ctx, mt, {alpha: a * 0.9, color: CHALK, width: 3});
-  label(ctx, [950, 465], 'Tal', {size: 22, color: MIST, alpha: a, weight: 700});
-  label(ctx, [1820, 175], 'Gipfel', {size: 22, color: MIST, alpha: a, weight: 700});
+  label(ctx, [950, 465], 'valley', {size: 22, color: MIST, alpha: a, weight: 700});
+  label(ctx, [1820, 175], 'summit', {size: 22, color: MIST, alpha: a, weight: 700});
   // Uhr und Wanderer
   const uMo = prog(t, T.wand + 0.6, 5.0);
   const uDi = prog(t, T.dienstag + 0.4, 4.0);
@@ -113,17 +113,17 @@ const phaseHiker = (ctx: Ctx, t: number) => {
   const both = prog(t, T.zeichne, 0.4);
   const u = both > 0.5 ? uBo : t < T.dienstag ? uMo : uDi;
   const h = 6 + 12 * u;
-  label(ctx, [1100, 200], `${Math.floor(h)}:${String(Math.floor((h % 1) * 60)).padStart(2, '0')} Uhr`, {size: 30, color: CHALK, alpha: a * prog(t, T.wand, 0.5), weight: 800, mono: true});
+  label(ctx, [1100, 200], `${Math.floor(h)}:${String(Math.floor((h % 1) * 60)).padStart(2, '0')}`, {size: 30, color: CHALK, alpha: a * prog(t, T.wand, 0.5), weight: 800, mono: true});
   const aMo = a * prog(t, T.wand + 0.3, 0.4) * (both > 0.5 ? 1 : 1 - prog(t, T.dienstag, 0.4));
   const aDi = a * prog(t, T.dienstag, 0.4);
   dotPx(ctx, path(MO(both > 0.5 ? uBo : uMo)), 12, SKY, aMo);
   dotPx(ctx, path(DI(both > 0.5 ? uBo : uDi)), 12, LAV, aDi);
-  label(ctx, [1100, 250], 'Montag', {size: 24, color: SKY, alpha: aMo, weight: 800, align: 'right'});
-  label(ctx, [1120, 250], 'Dienstag', {size: 24, color: LAV, alpha: aDi, weight: 800, align: 'left'});
+  label(ctx, [1100, 250], 'Monday', {size: 24, color: SKY, alpha: aMo, weight: 800, align: 'right'});
+  label(ctx, [1120, 250], 'Tuesday', {size: 24, color: LAV, alpha: aDi, weight: 800, align: 'left'});
   // Diagramm: Ort über Uhrzeit
   const aG = a * prog(t, T.zeichne, 0.5);
   const dq = prog(t, T.hier, 0.8);
-  axes(ctx, GW, [0, 12.6], [0, 1.1], {alpha: aG * (1 - dq), xt: [{v: 0, s: '6'}, {v: 6, s: '12'}, {v: 12, s: '18'}], yt: [{v: 0, s: 'Tal'}, {v: 1, s: 'Gipfel'}], xName: 'Uhr', size: 20});
+  axes(ctx, GW, [0, 12.6], [0, 1.1], {alpha: aG * (1 - dq), xt: [{v: 0, s: '6'}, {v: 6, s: '12'}, {v: 12, s: '18'}], yt: [{v: 0, s: 'valley'}, {v: 1, s: 'summit'}], xName: 'h', size: 20});
   fgraph(ctx, GW, (x) => MO(x / 12), 0, 12, {alpha: aG * (1 - dq), color: SKY, width: 4, draw: uBo, N: 300});
   fgraph(ctx, GW, (x) => DI(x / 12), 0, 12, {alpha: aG * (1 - dq), color: LAV, width: 4, draw: uBo, N: 300});
   const hit = uBo >= UX ? 1 : 0;
@@ -133,13 +133,13 @@ const phaseHiker = (ctx: Ctx, t: number) => {
   point(ctx, path(MO(UX)), {alpha: aX, r: 13, color: YEL, glow: fl});
   linePx(ctx, gp(GW, 12 * UX, 0), gp(GW, 12 * UX, MO(UX)), {color: YEL, alpha: aX * 0.7 * (1 - dq), width: 2, dash: [6, 6]});
   label(ctx, [gp(GW, 12 * UX, 0)[0], gp(GW, 0, 0)[1] + 52], CLOCK, {size: 26, color: YEL, alpha: aX * (1 - dq), weight: 800, mono: true});
-  label(ctx, [path(MO(UX))[0], path(MO(UX))[1] - 36], `${CLOCK} Uhr`, {size: 24, color: YEL, alpha: aX, weight: 800, mono: true});
+  label(ctx, [path(MO(UX))[0], path(MO(UX))[1] - 36], `${CLOCK}`, {size: 24, color: YEL, alpha: aX, weight: 800, mono: true});
   // Differenz
   const aD = a * dq;
-  axes(ctx, GDf, [0, 12.6], [-1.1, 1.15], {alpha: aD, xt: [{v: 6, s: '12'}, {v: 12, s: '18'}], yt: [1, -1], xName: 'Uhr', size: 20});
+  axes(ctx, GDf, [0, 12.6], [-1.1, 1.15], {alpha: aD, xt: [{v: 6, s: '12'}, {v: 12, s: '18'}], yt: [1, -1], xName: 'h', size: 20});
   fgraph(ctx, GDf, (x) => D(x / 12), 0, 12, {alpha: aD, color: MINT, width: 4.5, N: 300, draw: prog(t, T.hier + 0.2, 1.4)});
   point(ctx, gp(GDf, 12 * UX, 0), {alpha: aD * prog(t, T.hier + 1.2, 0.4), r: 11, color: YEL, glow: bump(t, T.hier + 1.4, 1.6)});
-  label(ctx, gp(GDf, 3.6, 0.72), 'Montag − Dienstag', {size: 24, color: MINT, alpha: aD, weight: 800, mono: true});
+  label(ctx, gp(GDf, 3.6, 0.72), 'Monday − Tuesday', {size: 24, color: MINT, alpha: aD, weight: 800, mono: true});
 };
 
 /* ---------- Akt 4: Voraussetzungen ---------- */
@@ -156,8 +156,8 @@ const phaseNeed = (ctx: Ctx, t: number) => {
   hole(ctx, gp(GL, 0, -1), {alpha: aL, r: 8, color: SKY});
   point(ctx, gp(GL, 0, 1), {alpha: aL, r: 8, color: SKY});
   arrowPx(ctx, gp(GL, -0.12, -0.85), gp(GL, -0.12, 0.85), {color: KOR, alpha: aL * prog(t, T.mitSprung + 1.0, 0.5), width: 4, head: 16, bend: -40, draw: prog(t, T.mitSprung + 1.0, 0.8)});
-  label(ctx, gp(GL, 0.55, -0.35), 'überspringt 0', {size: 24, color: KOR, alpha: aL * prog(t, T.mitSprung + 1.4, 0.5), weight: 800});
-  label(ctx, [GL.o[0], 230], 'ohne Stetigkeit', {size: 26, color: CHALK, alpha: aL, weight: 800});
+  label(ctx, gp(GL, 0.55, -0.35), 'skips 0', {size: 24, color: KOR, alpha: aL * prog(t, T.mitSprung + 1.4, 0.5), weight: 800});
+  label(ctx, [GL.o[0], 230], 'without continuity', {size: 26, color: CHALK, alpha: aL, weight: 800});
   // rechts: x² − 2 auf ℚ
   const aR = a * prog(t, T.rat, 0.5);
   axes(ctx, GR, [0.95, 2.05], [-1.3, 2.3], {alpha: aR, xAt: 1, xt: [{v: 1, s: '1'}, {v: 2, s: '2'}], yt: [], size: 20});
@@ -177,7 +177,7 @@ const phaseNeed = (ctx: Ctx, t: number) => {
   label(ctx, [s2[0], s2[1] + 46], '√2 ∉ ℚ', {size: 26, color: KOR, alpha: aH * (1 - fill), weight: 800, mono: true});
   point(ctx, s2, {alpha: aR * fill, r: 10, color: YEL, glow: bump(t, T.voll + 1.0, 1.6)});
   label(ctx, [s2[0], s2[1] + 46], '√2', {size: 26, color: YEL, alpha: aR * fill, weight: 800, mono: true});
-  label(ctx, [GR.o[0] + 1.5 * 380, 230], 'ohne die reellen Zahlen', {size: 26, color: CHALK, alpha: aR, weight: 800});
+  label(ctx, [GR.o[0] + 1.5 * 380, 230], 'without the real numbers', {size: 26, color: CHALK, alpha: aR, weight: 800});
   label(ctx, gp(GR, 1.75, 1.6), 'x² − 2', {size: 26, color: SKY, alpha: aR, weight: 800, mono: true});
 };
 
@@ -186,7 +186,7 @@ const G5 = gfAt([1380, 600], 0.5, 0, 800, 230);
 const phaseBisect = (ctx: Ctx, t: number) => {
   const a = prog(t, T.nur - 0.1, 0.6) * (1 - prog(t, T.schluss + 0.4, 0.6) * 0.6);
   if (a <= 0.005) return;
-  axes(ctx, G5, [-0.05, 1.08], [-1.15, 1.3], {alpha: a, xt: [{v: 0.5, s: '0,5'}, {v: 1, s: '1'}], yt: [1, -1]});
+  axes(ctx, G5, [-0.05, 1.08], [-1.15, 1.3], {alpha: a, xt: [{v: 0.5, s: '0.5'}, {v: 1, s: '1'}], yt: [1, -1]});
   fgraph(ctx, G5, p3, 0, 1.05, {alpha: a, draw: prog(t, T.poly, 1.2)});
   label(ctx, gp(G5, 0.93, 1.12), 'x³ + x − 1', {size: 28, color: SKY, alpha: a * prog(t, T.poly, 0.5), weight: 800, mono: true});
   // Schrittzeiten: 1 und 2 mit der Stimme, dann zügig
@@ -213,7 +213,7 @@ const phaseBisect = (ctx: Ctx, t: number) => {
     if (j < 2) label(ctx, [gp(G5, m, 0)[0], gp(G5, m, 0)[1] + (v < 0 ? -30 : 34)], v < 0 ? '−' : '+', {size: 34, color: c, alpha: aj, weight: 800, mono: true});
   }
   const nS = Math.max(0, k + 1);
-  label(ctx, [1380, 990], `Schritt ${nS}: Breite 1/${2 ** nS}`, {size: 28, color: MINT, alpha: aI * prog(t, T.mitte, 0.5), weight: 800, mono: true});
+  label(ctx, [1380, 990], `step ${nS}: width 1/${2 ** nS}`, {size: 28, color: MINT, alpha: aI * prog(t, T.mitte, 0.5), weight: 800, mono: true});
   // Lupe auf die Nullstelle
   const aL = a * prog(t, T.jedS + 1.0, 0.6);
   const zc: XY = [1650, 330];
@@ -226,7 +226,7 @@ const phaseBisect = (ctx: Ctx, t: number) => {
   label(ctx, [zc[0], zc[1] + 175], '×24', {size: 24, color: CHALK, alpha: aL, weight: 800, mono: true});
   const aE = a * prog(t, T.zehn + 1.8, 0.5);
   point(ctx, gp(G5, 0.6823, 0), {alpha: aE, r: 10, color: YEL, glow: bump(t, T.zehn + 2.0, 1.6)});
-  label(ctx, [gp(G5, 0.6823, 0)[0] + 20, gp(G5, 0.6823, 0)[1] + 48], 'ξ ≈ 0,682', {size: 30, color: YEL, alpha: aE, weight: 800, mono: true, align: 'left'});
+  label(ctx, [gp(G5, 0.6823, 0)[0] + 20, gp(G5, 0.6823, 0)[1] + 48], 'ξ ≈ 0.682', {size: 30, color: YEL, alpha: aE, weight: 800, mono: true, align: 'left'});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

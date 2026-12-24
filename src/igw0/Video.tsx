@@ -64,8 +64,8 @@ const drawMain = (ctx: Ctx, t: number) => {
   fgraph(ctx, G, sec, 0.45, 2.05, {alpha: aS, color: LAV, width: 3, yr: [-1, 22], N: 20});
   point(ctx, gp(G, 1, 5), {alpha: aG, r: 9, color: YEL});
   point(ctx, gp(G, 1 + h, s(1 + h)), {alpha: aS, r: 8, color: LAV});
-  label(ctx, [1520, 250], `${m.toFixed(lh < 0.5 ? 0 : lh < 1.5 ? 1 : 2).replace('.', ',')} m/s`, {size: 40, color: LAV, alpha: aS * (1 - prog(t, T.trotz + 0.3, 0.4)), weight: 800, mono: true});
-  label(ctx, [1520, 300], `h = ${h < 0.015 ? '0,01' : h < 0.15 ? '0,1' : '1'} s`, {size: 26, color: MIST, alpha: aS * (1 - prog(t, T.trotz + 0.3, 0.4)), weight: 700, mono: true});
+  label(ctx, [1520, 250], `${m.toFixed(lh < 0.5 ? 0 : lh < 1.5 ? 1 : 2)} m/s`, {size: 40, color: LAV, alpha: aS * (1 - prog(t, T.trotz + 0.3, 0.4)), weight: 800, mono: true});
+  label(ctx, [1520, 300], `h = ${h < 0.015 ? '0.01' : h < 0.15 ? '0.1' : '1'} s`, {size: 26, color: MIST, alpha: aS * (1 - prog(t, T.trotz + 0.3, 0.4)), weight: 700, mono: true});
   // 0/0
   const aN = a * prog(t, T.aber + 1.6, 0.5) * (1 - prog(t, T.trotz + 0.4, 0.5));
   label(ctx, [gp(G, 1, 5)[0] + 120, gp(G, 1, 5)[1] + 30], '0 m / 0 s', {size: 34, color: KOR, alpha: aN, weight: 800, mono: true});
@@ -73,16 +73,16 @@ const drawMain = (ctx: Ctx, t: number) => {
   const aT = a * prog(t, T.trotz + 0.6, 0.6);
   fgraph(ctx, G, (x) => 5 + 10 * (x - 1), 0.5, 2.05, {alpha: aT, color: YEL, width: 3.5, yr: [-1, 22], N: 10});
   label(ctx, [1520, 250], '→ 10 m/s', {size: 44, color: YEL, alpha: aT, weight: 800, mono: true});
-  label(ctx, [1520, 340], 'Grenzwert', {size: 52, color: YEL, alpha: a * prog(t, T.zahl + 2.6, 0.6), weight: 800});
+  label(ctx, [1520, 340], 'Limit', {size: 52, color: YEL, alpha: a * prog(t, T.zahl + 2.6, 0.6), weight: 800});
 };
 
 const PREVIEWS = [
-  {at: () => T.du, end: () => T.p2, src: () => T1.zu - 0.4, speed: 1.0, draw: draw1, box: [880, 150, 1890, 1010], title: 'Nur die Nähe zählt'},
-  {at: () => T.p2, end: () => T.p3, src: () => T2.kasten - 0.5, speed: 1.2, draw: draw2, box: [880, 150, 1890, 1010], title: 'Der ε-δ-Kasten'},
-  {at: () => T.p3, end: () => T.p4, src: () => T3.rechne, speed: 1.4, draw: draw3, box: [880, 150, 1890, 1010], title: 'Links, rechts, unendlich'},
-  {at: () => T.p4, end: () => T.p5, src: () => T4.erste - 0.5, speed: 1.4, draw: draw4, box: [880, 150, 1890, 1010], title: 'Null durch null'},
-  {at: () => T.p5, end: () => T.p6, src: () => T5.vergr, speed: 1.6, draw: draw5, box: [880, 150, 1890, 1010], title: 'Kleine Winkel, große Zahlen'},
-  {at: () => T.p6, end: () => T.an + 0.6, src: () => T6.zeichne + 0.4, speed: 1.8, draw: draw6, box: [880, 150, 1890, 1010], title: 'Es muss eine Stelle geben'},
+  {at: () => T.du, end: () => T.p2, src: () => T1.zu - 0.4, speed: 1.0, draw: draw1, box: [880, 150, 1890, 1010], title: 'Only the neighbourhood counts'},
+  {at: () => T.p2, end: () => T.p3, src: () => T2.kasten - 0.5, speed: 1.2, draw: draw2, box: [880, 150, 1890, 1010], title: 'The ε-δ box'},
+  {at: () => T.p3, end: () => T.p4, src: () => T3.rechne, speed: 1.4, draw: draw3, box: [880, 150, 1890, 1010], title: 'Left, right, infinity'},
+  {at: () => T.p4, end: () => T.p5, src: () => T4.erste - 0.5, speed: 1.4, draw: draw4, box: [880, 150, 1890, 1010], title: 'Zero divided by zero'},
+  {at: () => T.p5, end: () => T.p6, src: () => T5.vergr, speed: 1.6, draw: draw5, box: [880, 150, 1890, 1010], title: 'Small angles, large numbers'},
+  {at: () => T.p6, end: () => T.an + 0.6, src: () => T6.zeichne + 0.4, speed: 1.8, draw: draw6, box: [880, 150, 1890, 1010], title: 'There must be a point'},
 ];
 
 export const VideoIGW0: React.FC = () => {
@@ -113,24 +113,24 @@ export const VideoIGW0: React.FC = () => {
           );
         })}
 
-      <Kicker x={X} y={110} p={s1}>Ein fallender Stein</Kicker>
-      <Kicker x={X} y={110} p={s2}>Was man nie einsetzt</Kicker>
-      <Kicker x={X} y={110} p={s4}>In dieser Lektion</Kicker>
+      <Kicker x={X} y={110} p={s1}>A falling stone</Kicker>
+      <Kicker x={X} y={110} p={s2}>What you never plug in</Kicker>
+      <Kicker x={X} y={110} p={s4}>In this lesson</Kicker>
 
       <Lead x={X} y={230} size={36} width={600} p={s1 * prog(t, T.wie, 0.6)}>
-        Wie schnell ist der Stein <Marker p={prog(t, T.wie + 1.4, 0.6)}>genau nach einer Sekunde?</Marker>
+        How fast is the stone <Marker p={prog(t, T.wie + 1.4, 0.6)}>after exactly one second?</Marker>
       </Lead>
       <Lead x={X} y={380} size={32} width={600} p={s1 * prog(t, T.geschw, 0.6)} color={TEXT.secondary}>
-        Geschwindigkeit ist Weg durch Zeit: 15, dann 10,5, dann 10,05 Meter pro Sekunde.
+        Speed is distance over time: 15, then 10.5, then 10.05 metres per second.
       </Lead>
       <Lead x={X} y={520} size={36} width={600} p={s1 * prog(t, T.aber, 0.6)}>
-        Im Zeitpunkt selbst: <span style={{color: MATH.coral.base}}>0 Meter durch 0 Sekunden.</span>
+        At the instant itself: <span style={{color: MATH.coral.base}}>0 metres over 0 seconds.</span>
       </Lead>
       <Lead x={X} y={230} size={38} width={600} p={s2 * prog(t, T.trotz, 0.6)}>
-        Trotzdem steuern die Werte klar auf 10 zu.
+        Still, the values clearly head for 10.
       </Lead>
       <Lead x={X} y={400} size={36} width={600} p={s2 * prog(t, T.zahl, 0.6)}>
-        Eine Zahl, die man nie einsetzt und trotzdem sicher kennt: ein <Marker p={prog(t, T.zahl + 2.6, 0.6)}>Grenzwert.</Marker>
+        A number you never plug in and yet know for certain: a <Marker p={prog(t, T.zahl + 2.6, 0.6)}>limit.</Marker>
       </Lead>
 
       {PREVIEWS.map((p, i) => {
@@ -144,11 +144,11 @@ export const VideoIGW0: React.FC = () => {
         );
       })}
       <Lab x={FX} y={FY - 26} a={s4 * prog(t, T.du - 0.2, 0.5)} align={0} size={24}>
-        Videos dieser Lektion
+        Videos in this lesson
       </Lab>
 
-      <TitleLayer t={t} T={T} origin={[1340, 560]} step={60} kicker="Grenzwerte · Einstieg" title="Null durch null" size={116} lead={<>Was man nie einsetzt <Marker p={prog(t, T.mark, 0.7)}>und trotzdem kennt.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[1340, 560]} step={60} kicker="Grenzwerte" title="Los geht’s" />
+      <TitleLayer t={t} T={T} origin={[1340, 560]} step={60} kicker="Limits · Introduction" title="Zero divided by zero" size={116} lead={<>What you never plug in <Marker p={prog(t, T.mark, 0.7)}>and yet know.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[1340, 560]} step={60} kicker="Limits" title="Let’s go" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.stein + 2.6} src="sfx/tick.wav" vol={0.08} />

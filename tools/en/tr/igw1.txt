@@ -1,0 +1,45 @@
+Take the function x squared minus one, divided by x minus one. At x equals one, you get zero over zero, so the function is not defined there. Plug in numbers nearby: zero point nine gives one point nine, zero point nine nine gives one point nine nine. From the right, one point zero one gives the value two point zero one. From both sides, the values head for two. The graph is the line x plus one, with a hole at one.
+
+Now we plug the hole, once with the value two and once with the value five. Three functions that differ only at one single point. Their limit at one is two for all three. Because the limit doesn't look at the point itself, only at its neighbourhood. It covers its eyes to what happens exactly at one.
+
+What does nearby mean? The first definition uses sequences. Walk to one along any path: from the left, from the right, or jumping back and forth, but never onto one itself. If the function values then tend to two every time, two is the limit. The decisive word is every.
+
+Why, this function shows: sine of pi over x. At zero point one, a calculator gives the value zero. At zero point zero one, it gives zero, too, and at zero point zero zero one, once more zero. The limit at zero seems to be zero. But take the points two fifths, two ninths, two thirteenths. They run to zero as well, and there the function value is one every time. The graph oscillates faster and faster between minus one and one. Two paths to zero, two different targets: so there is no limit. A few values prove nothing. Two sequences with different targets disprove everything.
+
+The limit at a describes what happens near a, along every path that leads there. What happens exactly at a doesn't matter.
+===
+what happens exactly at one. | The decisive word is every. | disprove everything. | Take the function | At x equals one | Plug in numbers | From the right | From both sides | The graph is | Now we plug | Three functions | Their limit | Because the limit | It covers its | What does nearby mean | Walk to one | If the function values | The decisive | Why, this function | a calculator | The limit at zero seems | But take the points | They run to zero | The graph oscillates | Two paths to zero | A few values | The limit at a describes
+===
+V0=A hole in the graph
+V1=Plugging the hole
+V2=The definition with sequences
+V3=The calculator trap
+V4=At x = 1 you get 0/0. There, f is not defined.
+V5=The graph is the line x + 1
+V6=with a hole.
+V7=Three functions, different only at x = 1.
+V8=\lim_{x \to 1} = \cY{2} \;\;\text{for all three}
+V9=The limit doesn’t look at the point, only at its
+V10=neighbourhood.
+V11=This has to hold for
+V12=every
+V13=such sequence.
+V14=Two paths, two targets:
+V15=no limit.
+V16=A few values prove nothing. Two sequences with different targets disprove everything.
+V17=The limit at a describes what happens near a, along every path that leads there.
+V18=The point itself doesn’t count.
+V19=Limits · Chapter 2
+V20=Only the neighbourhood counts
+V21=What a limit looks at,
+V22=and what it doesn’t.
+V23=Limit
+s6=hole
+s8=the point x = 1 doesn’t count
+s9=only the neighbourhood counts
+s10=from the left
+s11=from the right
+s12=jumping
+s13=every sequence, never onto 1 itself
+s16=target 0
+s17=target 1

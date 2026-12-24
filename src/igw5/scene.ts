@@ -25,10 +25,10 @@ const phaseCalc = (ctx: Ctx, t: number) => {
   ctx.fill();
   ctx.stroke();
   ctx.globalAlpha = 1;
-  label(ctx, [1380, 440], 'sin(0,1) / 0,1 = 0,99833', {size: 40, color: CHALK, alpha: a * prog(t, T.rechner + 1.2, 0.5), weight: 800, mono: true});
-  label(ctx, [1380, 520], 'sin(0,01) / 0,01 = 0,99998', {size: 40, color: CHALK, alpha: a * prog(t, T.null01, 0.5), weight: 800, mono: true});
+  label(ctx, [1380, 440], 'sin(0.1) / 0.1 = 0.99833', {size: 40, color: CHALK, alpha: a * prog(t, T.rechner + 1.2, 0.5), weight: 800, mono: true});
+  label(ctx, [1380, 520], 'sin(0.01) / 0.01 = 0.99998', {size: 40, color: CHALK, alpha: a * prog(t, T.null01, 0.5), weight: 800, mono: true});
   label(ctx, [1380, 610], '→ 1 ?', {size: 48, color: YEL, alpha: a * prog(t, T.sieht, 0.5), weight: 800, mono: true});
-  label(ctx, [1380, 320], 'Bogenmaß', {size: 26, color: MIST, alpha: a, weight: 700});
+  label(ctx, [1380, 320], 'radians', {size: 26, color: MIST, alpha: a, weight: 700});
 };
 
 /* ---------- Akt 2: Einheitskreis ---------- */
@@ -74,12 +74,12 @@ const phaseCircle = (ctx: Ctx, t: number) => {
   point(ctx, Pt, {alpha: a, r: 8, color: CHALK});
   // Legende
   const leg: [string, string, number][] = [
-    ['Dreieck:  sin x / 2', SKY, T.dreieck],
-    ['Sektor:   x / 2', MINT, T.sektor],
-    ['Tangente: tan x / 2', LAV, T.gross],
+    ['triangle:  sin x / 2', SKY, T.dreieck],
+    ['sector:   x / 2', MINT, T.sektor],
+    ['tangent: tan x / 2', LAV, T.gross],
   ];
   leg.forEach(([s, c, at], i) => label(ctx, [96, 780 + 48 * i], s, {size: 28, color: c, alpha: a * prog(t, at, 0.5), weight: 800, mono: true, align: 'left'}));
-  chip(ctx, [1560, 960], 'in Grad: π/180 ≈ 0,017', KOR, {alpha: a * prog(t, T.grad, 0.5), size: 28});
+  chip(ctx, [1560, 960], 'in degrees: π/180 ≈ 0.017', KOR, {alpha: a * prog(t, T.grad, 0.5), size: 28});
 };
 
 /* ---------- Akt 3: die Lupe ---------- */
@@ -144,9 +144,9 @@ const phaseRace = (ctx: Ctx, t: number) => {
   // Überholen
   const aU = a * prog(t, T.ueberholt + 0.8, 0.5);
   point(ctx, gp(G4, XC, L10(XC)), {alpha: aU, r: 12, color: CHALK, glow: bump(t, T.ueberholt + 1.2, 1.8)});
-  label(ctx, [gp(G4, XC, 0)[0] - 70, gp(G4, XC, L10(XC))[1] - 45], 'x ≈ 35,8', {size: 28, color: CHALK, alpha: aU, weight: 800, mono: true});
+  label(ctx, [gp(G4, XC, 0)[0] - 70, gp(G4, XC, L10(XC))[1] - 45], 'x ≈ 35.8', {size: 28, color: CHALK, alpha: aU, weight: 800, mono: true});
   linePx(ctx, gp(G4, XC, 0), gp(G4, XC, L10(XC)), {color: MIST, alpha: aU * 0.6, width: 2, dash: [6, 6]});
-  chip(ctx, [1260, 230], 'wer früh führt, gewinnt nicht', YEL, {alpha: a * prog(t, T.frueh, 0.5), size: 28});
+  chip(ctx, [1260, 230], 'an early lead doesn’t win', YEL, {alpha: a * prog(t, T.frueh, 0.5), size: 28});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

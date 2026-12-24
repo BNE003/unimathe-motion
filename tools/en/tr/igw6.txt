@@ -1,0 +1,68 @@
+A function is called continuous at a point a if the limit there equals the function value. This contains three checks. Does the function value exist? At the hole it doesn't. Does the limit exist? At the jump it doesn't. Do the two agree? At the displaced point they don't. Only if all three are passed do the neighbourhood and the point fit together.
+
+You often hear that continuous means you can draw the graph without lifting the pen. One over x can't be drawn in one stroke, and still one over x is continuous. At every point of its domain, all three checks are passed. Zero doesn't belong to it at all. You check continuity point by point, not on the whole picture.
+
+Why is continuity so important? A puzzle. On Monday, a hiker climbs a mountain from six in the morning to six in the evening, with breaks and at any pace. On Tuesday, they walk down the same path, again from six to six. Is there a place where they were at the same time of day on both days? Draw both days in one picture. Monday's curve rises from the valley to the summit, Tuesday's curve falls from the summit to the valley. Two curves without a jump that swap places have to cross. This is exactly what the intermediate value theorem says: if a function is continuous on an interval and changes its sign, then it has a zero in between. Here, the function is the difference of the two curves.
+
+Both conditions are necessary. With a jump, a function can skip zero. And on the rational numbers, x squared minus two is negative at one and positive at two, but has no zero. The curve falls through the gap at root two. Only the completeness of the real numbers closes it.
+
+The theorem only says that there is a zero. Where it is, bisection finds out. x cubed plus x minus one is negative at zero and positive at one. In the middle, at zero point five, the value is negative, so the zero lies to the right of it. At zero point seven five it is positive, so to the left of it. Every step halves the interval. After ten steps, the zero is pinned down to one thousandth: zero point six eight two.
+
+A continuous function on an interval doesn't leave out any value. For this, it must have no jumps, and the numbers no gaps.
+===
+not on the whole picture. | of the two curves. | closes it. | A function is called | This contains | Does the function value | At the hole | Does the limit exist | At the jump | Do the two agree | At the displaced | Only if all | You often hear | One over x can't | At every point | Zero doesn't belong | You check continuity | Why is continuity | On Monday, a hiker | On Tuesday | Is there a place | Draw both days | Monday's curve | Two curves without | This is exactly | Here, the function | Both conditions | With a jump | And on the rational | The curve falls | Only the completeness | The theorem only says | Where it is, bisection | x cubed plus | In the middle | At zero point seven | Every step | After ten steps | A continuous function on
+===
+V0=Three checks
+V1=Without lifting the pen?
+V2=A puzzle
+V3=Both conditions
+V4=Bisection
+V5=f \text{ continuous at } a \;:\iff\; \lim_{x \to a} f(x) = f(a)
+V6=1. Does f(a) exist?
+V7=2. Does the limit exist?
+V8=3. Do the two agree?
+V9=Then
+V10=neighbourhood and point
+V11=fit together.
+V12=Can’t be drawn in one stroke, but continuous: at every point a ≠ 0, all three checks are passed.
+V13=You check continuity
+V14=point by point.
+V15=Up on Monday, down the same path on Tuesday, both times from 6 to 18:00.
+V16=Is there a place where they were at the same time on both days?
+V17=f \text{ continuous on } [a, b],\;\; f(a) < 0 < f(b)
+V18=\Longrightarrow\;\; f(\xi) = \cY{0} \text{ for some } \xi \in (a, b)
+V19=Here, f is the
+V20=difference of the two curves.
+V21=Without continuity: a jump skips 0.
+V22=Without the real numbers: x² − 2 has no zero in ℚ.
+V23=The
+V24=completeness
+V25=closes the gap at √2.
+V26=Every step halves the interval: ten steps,
+V27=three decimals.
+V28=A continuous function on an interval doesn’t leave out any value.
+V29=No jumps, no gaps.
+V30=Limits · Chapter 6
+V31=There must be a point
+V32=What continuity
+V33=guarantees.
+V34=Continuity
+s0=hole
+s1=jump
+s2=displaced point
+s3=continuous
+s4=x = 0 doesn’t belong to it
+s5=draw without lifting the pen
+s6=continuous: point by point
+s7=valley
+s8=summit
+s9=${Math.floor(h)}:${String(Math.floor((h % 1) * 60)).padStart(2, '0')}
+s10=Monday
+s11=Tuesday
+s14=h
+s15=${CLOCK}
+s17=Monday − Tuesday
+s18=skips 0
+s19=without continuity
+s20=without the real numbers
+s22=step ${nS}: width 1/${2 ** nS}

@@ -41,9 +41,9 @@ const phaseHole = (ctx: Ctx, t: number) => {
   });
   // Wertetabelle oben links
   const rows: [string, string, number][] = [
-    ['0,9', '1,9', T.setz + 2.6],
-    ['0,99', '1,99', T.setz + 4.6],
-    ['1,01', '2,01', T.rechts + 1.6],
+    ['0.9', '1.9', T.setz + 2.6],
+    ['0.99', '1.99', T.setz + 4.6],
+    ['1.01', '2.01', T.rechts + 1.6],
   ];
   const tx = 1170;
   const aT = a * prog(t, T.setz + 0.8, 0.5);
@@ -70,7 +70,7 @@ const GP = (i: number): GF => ({o: [PX[i] - 105, 800], ux: 105, uy: 72});
 const phaseThree = (ctx: Ctx, t: number) => {
   const a = prog(t, T.stopfen - 0.1, 0.6) * (1 - prog(t, T.naehe - 0.3, 0.5));
   if (a <= 0.005) return;
-  const titles = ['Loch', 'f(1) = 2', 'f(1) = 5'];
+  const titles = ['hole', 'f(1) = 2', 'f(1) = 5'];
   const cover = prog(t, T.zu + 0.2, 0.9);
   PX.forEach((cx, i) => {
     const G = GP(i);
@@ -101,8 +101,8 @@ const phaseThree = (ctx: Ctx, t: number) => {
       linePx(ctx, [q[0], p[1]], [q[0], p[1] + h], {color: LAV, alpha: a * 0.9, width: 2.5, dash: [6, 5]});
     }
   });
-  label(ctx, [1385, 960], 'die Stelle x = 1 zählt nicht', {size: 28, color: LAV, alpha: a * prog(t, T.zu + 0.9, 0.5), weight: 800});
-  chip(ctx, [1385, 200], 'nur die Nähe zählt', YEL, {alpha: a * prog(t, T.denn + 0.8, 0.5), size: 30});
+  label(ctx, [1385, 960], 'the point x = 1 doesn’t count', {size: 28, color: LAV, alpha: a * prog(t, T.zu + 0.9, 0.5), weight: 800});
+  chip(ctx, [1385, 200], 'only the neighbourhood counts', YEL, {alpha: a * prog(t, T.denn + 0.8, 0.5), size: 30});
 };
 
 /* ---------- Akt 3: jede Folge ---------- */
@@ -113,7 +113,7 @@ const phaseSeq = (ctx: Ctx, t: number) => {
   axes(ctx, GA, [-0.4, 2.85], [-0.3, 3.75], {alpha: a, xt: [{v: 1, s: '1'}, {v: 2, s: '2'}], yt: [{v: 1, s: '1'}, {v: 2, s: '2'}, {v: 3, s: '3'}]});
   fgraph(ctx, GA, f1, -0.4, 2.75, {alpha: a, skip: (x) => Math.abs(x - 1) < 0.003});
   const starts = [T.lauf + 0.8, T.lauf + 1.8, T.lauf + 3.0];
-  const names = ['von links', 'von rechts', 'springend'];
+  const names = ['from the left', 'from the right', 'jumping'];
   SEQ.forEach((s, j) => {
     const aj = a * prog(t, starts[j], 0.5);
     if (aj <= 0.005) return;
@@ -133,7 +133,7 @@ const phaseSeq = (ctx: Ctx, t: number) => {
   hole(ctx, gp(GA, 1, 2), {alpha: a, r: 12, glow: bump(t, T.wenn + 0.6, 1.8)});
   label(ctx, [gp(GA, 1, 2)[0] + 40, gp(GA, 1, 2)[1] - 120], 'f(xₙ) → 2', {size: 32, color: YEL, alpha: aH, weight: 800, mono: true, align: 'left'});
   linePx(ctx, [gp(GA, 1, 2)[0] + 34, gp(GA, 1, 2)[1] - 100], [gp(GA, 1, 2)[0] + 10, gp(GA, 1, 2)[1] - 18], {color: YEL, alpha: aH * 0.7, width: 2});
-  chip(ctx, [1420, 220], 'jede Folge, nie auf die 1 selbst', YEL, {alpha: a * prog(t, T.jedes, 0.5), size: 28});
+  chip(ctx, [1420, 220], 'every sequence, never onto 1 itself', YEL, {alpha: a * prog(t, T.jedes, 0.5), size: 28});
 };
 
 /* ---------- Akt 4: die Taschenrechner-Falle ---------- */
@@ -142,7 +142,7 @@ const g1s = (x: number) => Math.sin(Math.PI / x);
 const phaseTrap = (ctx: Ctx, t: number) => {
   const a = prog(t, T.warum - 0.1, 0.6) * (1 - prog(t, T.schluss + 0.6, 0.6) * 0.6);
   if (a <= 0.005) return;
-  axes(ctx, GD, [-0.02, 1.07], [-1.3, 1.45], {alpha: a, xt: [{v: 0.5, s: '0,5'}, {v: 1, s: '1'}], yt: [1, -1]});
+  axes(ctx, GD, [-0.02, 1.07], [-1.3, 1.45], {alpha: a, xt: [{v: 0.5, s: '0.5'}, {v: 1, s: '1'}], yt: [1, -1]});
   const dr = prog(t, T.warum + 0.6, 2.4);
   // dichte Schwingung nahe 0
   const xc = 0.04;
@@ -162,7 +162,7 @@ const phaseTrap = (ctx: Ctx, t: number) => {
     const k = prog(t, T.rechner + 0.3 + 0.15 * i, 0.4);
     point(ctx, gp(GD, x, 0), {alpha: aZ * k, r: x === 0.1 ? 11 : 8, color: YEL, glow: x === 0.1 ? bump(t, T.rechner + 1.2, 1.4) : 0});
   });
-  label(ctx, [gp(GD, 0.1, 0)[0], gp(GD, 0.1, 0)[1] + 40], '0,1', {size: 24, color: YEL, alpha: aZ, weight: 800, mono: true});
+  label(ctx, [gp(GD, 0.1, 0)[0], gp(GD, 0.1, 0)[1] + 40], '0.1', {size: 24, color: YEL, alpha: aZ, weight: 800, mono: true});
   // Stellen 2/5, 2/9, … mit Wert 1
   const aO = a * prog(t, T.stellen, 0.5);
   ONE.forEach((x, i) => {
@@ -175,8 +175,8 @@ const phaseTrap = (ctx: Ctx, t: number) => {
   const aW = a * prog(t, T.zweiWege, 0.5);
   arrowPx(ctx, gp(GD, 0.62, -0.17), gp(GD, 0.02, -0.17), {color: YEL, alpha: aW, width: 4.5, head: 18, draw: prog(t, T.zweiWege, 1.0)});
   arrowPx(ctx, gp(GD, 0.62, 1.32), gp(GD, 0.02, 1.32), {color: KOR, alpha: aW, width: 4.5, head: 18, draw: prog(t, T.zweiWege + 0.4, 1.0)});
-  label(ctx, gp(GD, 0.72, -0.17), 'Ziel 0', {size: 28, color: YEL, alpha: aW, weight: 800, align: 'left'});
-  label(ctx, gp(GD, 0.72, 1.32), 'Ziel 1', {size: 28, color: KOR, alpha: aW, weight: 800, align: 'left'});
+  label(ctx, gp(GD, 0.72, -0.17), 'target 0', {size: 28, color: YEL, alpha: aW, weight: 800, align: 'left'});
+  label(ctx, gp(GD, 0.72, 1.32), 'target 1', {size: 28, color: KOR, alpha: aW, weight: 800, align: 'left'});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

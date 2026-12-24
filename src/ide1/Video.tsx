@@ -42,42 +42,42 @@ export const VideoIDE1: React.FC = () => {
       {tex(String.raw`\cL{3 \to 15}`, mul(M, [-1.4, 0]), life(t, T.figur + 1.6, T.dreh, 0.5, 0.4), 40)}
       {tex(String.raw`\det = ${de(d)}`, centre, s34 * (Math.abs(d) > 0.5 ? 1 : 0.6), 42, 0, 0)}
 
-      <Kicker x={X} y={110} p={s12}>Flächenfaktor</Kicker>
-      <Kicker x={X} y={110} p={s34}>Vorzeichen</Kicker>
-      <Kicker x={X} y={110} p={s5}>Determinante null</Kicker>
+      <Kicker x={X} y={110} p={s12}>Area factor</Kicker>
+      <Kicker x={X} y={110} p={s34}>Sign</Kicker>
+      <Kicker x={X} y={110} p={s5}>Determinant zero</Kicker>
 
       <Tex tex={String.raw`A = \begin{pmatrix} \cS{3} & \cK{1} \\ \cS{1} & \cK{2} \end{pmatrix}`} x={X} y={260} size={56} opacity={s12 * prog(t, T.matrix, 0.6)} />
       <Tex tex={String.raw`\det A = 3 \cdot 2 - 1 \cdot 1 = 5`} x={X} y={390} size={52} opacity={s12 * prog(t, T.flaeche, 0.6)} />
       <Lead x={X} y={460} size={38} width={800} p={s12 * prog(t, T.kaestchen, 0.6)} color={TEXT.secondary}>
-        Jedes Kästchen: Fläche 1 wird zu Fläche 5.
+        Every cell: area 1 becomes area 5.
       </Lead>
       <Lead x={X} y={530} size={42} width={800} p={s12 * prog(t, T.faktor, 0.6)}>
-        <Marker p={prog(t, T.faktor + 0.6, 0.7)}>|det A| ist der Flächenfaktor.</Marker>
+        <Marker p={prog(t, T.faktor + 0.6, 0.7)}>|det A| is the area factor.</Marker>
       </Lead>
       <Tex tex={String.raw`\det(\cS{a},\, \cK{b}) = ${de(d)}`} x={X} y={260} size={60} opacity={s34} />
       <Lead x={X} y={360} size={38} width={800} p={s34 * prog(t, T.nullL, 0.6)} color={TEXT.secondary}>
-        Spalten auf einer Geraden: Fläche 0.
+        Columns on one line: area 0.
       </Lead>
       <Lead x={X} y={420} size={38} width={800} p={s34 * prog(t, T.weiter + 1.0, 0.6)} color={MATH.coral.base}>
-        Danach negativ.
+        After that, negative.
       </Lead>
       <Lead x={X} y={520} size={40} width={800} p={s34 * prog(t, T.jetzt, 0.6)}>
-        Minus heißt: <Marker p={prog(t, T.blatt, 0.7)}>Orientierung umgedreht.</Marker>
+        Minus means: <Marker p={prog(t, T.blatt, 0.7)}>orientation reversed.</Marker>
       </Lead>
       <Tex tex={String.raw`\det A = 0`} x={X} y={260} size={60} opacity={s5 * prog(t, T.nullDet, 0.6)} />
       <Lead x={X} y={360} size={38} width={800} p={s5 * prog(t, T.punkte, 0.6)} color={TEXT.secondary}>
-        Alles liegt auf einer Geraden, Punkte fallen zusammen.
+        Everything lies on one line, points fall together.
       </Lead>
       <Lead x={X} y={500} size={40} width={800} p={s5 * prog(t, T.umkehr, 0.6)}>
-        Nicht invertierbar.
+        Not invertible.
       </Lead>
 
       <Takeaway x={X} y={280} width={820} size={44} p={clamp((t - T.betrag) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        |det| ist der <Marker p={prog(t, T.betrag + 1.2, 0.7)}>Flächenfaktor</Marker>, das Vorzeichen die Orientierung, und det = 0 heißt nicht invertierbar.
+        |det| is the <Marker p={prog(t, T.betrag + 1.2, 0.7)}>area factor</Marker>, the sign is the orientation, and det = 0 means not invertible.
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={[W1.ox, W1.oy]} step={W1.u} kicker="Determinanten · Kapitel 1" title="Der Flächenfaktor" lead={<>Betrag, Vorzeichen und <Marker p={prog(t, T.mark, 0.7)}>die Null.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[W1.ox, W1.oy]} step={W1.u} title="Die Inverse aus der Determinante" />
+      <TitleLayer t={t} T={T} origin={[W1.ox, W1.oy]} step={W1.u} kicker="Determinants · Chapter 1" title="The area factor" lead={<>Absolute value, sign and <Marker p={prog(t, T.mark, 0.7)}>zero.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[W1.ox, W1.oy]} step={W1.u} title="The inverse from the determinant" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.faktor + 0.6} src="sfx/lock.wav" vol={0.1} />

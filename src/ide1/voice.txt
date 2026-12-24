@@ -1,11 +1,11 @@
-Die Matrix A hat die Spalten drei, eins und eins, zwei. Sie macht aus dem Einheitsquadrat ein Parallelogramm. Seine Fläche ist drei mal zwei minus eins mal eins, also fünf.
+The matrix A has the columns three, one and one, two. It turns the unit square into a parallelogram. Its area is three times two minus one times one, so five.
 
-Und nicht nur das Quadrat wird fünfmal so groß. Jedes Kästchen des Gitters wird zu einem Parallelogramm mit der Fläche fünf. Eine Figur aus vielen Kästchen wächst deshalb ebenfalls um den Faktor fünf, ganz egal, welche Form sie hat. Die Determinante ist der Flächenfaktor der Abbildung.
+And it's not just the square that becomes five times as large. Every cell of the grid becomes a parallelogram with area five. So a figure made of many cells also grows by the factor five, no matter what shape it has. The determinant is the area factor of the map.
 
-Jetzt drehen wir die zweite Spalte langsam um den Ursprung. Die Fläche wird kleiner, und wenn beide Spalten auf einer Geraden liegen, ist sie null. Dreht man weiter, wächst die Fläche wieder, aber die Determinante ist jetzt negativ.
+Now we slowly rotate the second column around the origin. The area gets smaller, and when both columns lie on one line, it is zero. If we keep rotating, the area grows again, but now the determinant is negative.
 
-Was bedeutet das Minus? Vorher führte der Weg von der ersten zur zweiten Spalte gegen den Uhrzeigersinn. Jetzt führt er im Uhrzeigersinn. Die Abbildung hat die Ebene umgedreht wie ein Blatt Papier.
+What does the minus sign mean? Before, the way from the first column to the second went counterclockwise. Now it goes clockwise. The map has flipped the plane over, like a sheet of paper.
 
-Bei Determinante null liegt alles auf einer Geraden. Jede Fläche wird null, verschiedene Punkte landen am selben Ort, und die Abbildung lässt sich nicht umkehren.
+When the determinant is zero, everything lies on one line. Every area becomes zero, different points land in the same place, and the map cannot be undone.
 
-Der Betrag der Determinante ist also der Flächenfaktor, ihr Vorzeichen die Orientierung. Und null heißt: nicht invertierbar.
+So the absolute value of the determinant is the area factor, and its sign is the orientation. And zero means: not invertible.

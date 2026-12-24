@@ -1,0 +1,33 @@
+The matrix A has the columns three, one and one, two. It turns the unit square into a parallelogram. Its area is three times two minus one times one, so five.
+
+And it's not just the square that becomes five times as large. Every cell of the grid becomes a parallelogram with area five. So a figure made of many cells also grows by the factor five, no matter what shape it has. The determinant is the area factor of the map.
+
+Now we slowly rotate the second column around the origin. The area gets smaller, and when both columns lie on one line, it is zero. If we keep rotating, the area grows again, but now the determinant is negative.
+
+What does the minus sign mean? Before, the way from the first column to the second went counterclockwise. Now it goes clockwise. The map has flipped the plane over, like a sheet of paper.
+
+When the determinant is zero, everything lies on one line. Every area becomes zero, different points land in the same place, and the map cannot be undone.
+
+So the absolute value of the determinant is the area factor, and its sign is the orientation. And zero means: not invertible.
+===
+the area factor of the map. | like a sheet of paper. | the map cannot be undone. | The matrix A has | It turns the unit | Its area is | And it's not just | Every cell of the grid | So a figure made of many | The determinant is the area factor | Now we slowly rotate | The area gets smaller | and when both columns | If we keep rotating | What does the minus | Before, the way from | Now it goes clockwise | The map has flipped the plane | When the determinant is zero | different points land | and the map cannot be undone | So the absolute value | And zero means
+===
+V0=Area factor
+V1=Sign
+V2=Determinant zero
+V3=Every cell: area 1 becomes area 5.
+V4=|det A| is the area factor.
+V5=Columns on one line: area 0.
+V6=After that, negative.
+V7=Minus means:
+V8=orientation reversed.
+V9=Everything lies on one line, points fall together.
+V10=Not invertible.
+V11=|det| is the
+V12=area factor
+V13=, the sign is the orientation, and det = 0 means not invertible.
+V14=Determinants · Chapter 1
+V15=The area factor
+V16=Absolute value, sign and
+V17=zero.
+V18=The inverse from the determinant

@@ -31,7 +31,7 @@ const F = {
   x: String.raw`\cW{x + 2 + 3 = 6} \;\Rightarrow\; x = 1`,
   sol: String.raw`(x,\,y,\,z) = (1,\,2,\,3)`,
   a: String.raw`\cK{\mathrm{III} = \mathrm{I} + \mathrm{II}}:\ \ (3\;\;2\;\;0 \mid 7) \;\leadsto\; (0\;\;0\;\;0 \mid 0)`,
-  b: String.raw`\cK{\text{rechte Seite} + 1}:\ \ (3\;\;2\;\;0 \mid 8) \;\leadsto\; (0\;\;0\;\;0 \mid 1)`,
+  b: String.raw`\cK{\text{right-hand side} + 1}:\ \ (3\;\;2\;\;0 \mid 8) \;\leadsto\; (0\;\;0\;\;0 \mid 1)`,
 };
 
 export const VideoIMA3: React.FC = () => {
@@ -82,26 +82,26 @@ export const VideoIMA3: React.FC = () => {
       {tex('z', P2s([0, 0, 5.9]), prog(t, T.reveal + 0.6, 0.6), 40)}
 
       {/* Kapitelzeile */}
-      <Kicker x={X} y={110} p={s1}>Drei Ebenen</Kicker>
-      <Kicker x={X} y={110} p={s24}>Umformen heißt drehen</Kicker>
-      <Kicker x={X} y={110} p={s56}>Ablesen</Kicker>
-      <Kicker x={X} y={110} p={s7}>Sonderfälle</Kicker>
+      <Kicker x={X} y={110} p={s1}>Three planes</Kicker>
+      <Kicker x={X} y={110} p={s24}>Row operations are rotations</Kicker>
+      <Kicker x={X} y={110} p={s56}>Reading off</Kicker>
+      <Kicker x={X} y={110} p={s7}>Special cases</Kicker>
 
       {matEl}
       <Tex tex={String.raw`\cL{\mathrm{II} - 2\cdot\mathrm{I}}`} x={X + 730} y={MY} size={44} opacity={life(t, T.zuerst, T.dritte, 0.5, 0.5)} />
       <Tex tex={String.raw`\cK{\mathrm{III} - \mathrm{I}}`} x={X + 730} y={MY + 70} size={44} opacity={life(t, T.dritte, T.zweiter, 0.5, 0.5)} />
       <Tex tex={String.raw`\cK{\mathrm{III} - 2\cdot\mathrm{II}}`} x={X + 730} y={MY + 70} size={44} opacity={life(t, T.zweiter, T.ablesen, 0.5, 0.5)} />
       <Lead x={X} y={500} size={38} width={820} p={s24 * life(t, T.dreht, T.keinX, 0.6, 0.5)} color={TEXT.secondary}>
-        Die Ebene dreht sich um ihre Schnittgerade mit Ebene I.
+        The plane rotates around its line of intersection with plane I.
       </Lead>
       <Lead x={X} y={500} size={38} width={820} p={s24 * life(t, T.keinX, T.nichtBewegt, 0.6, 0.5)} color={TEXT.secondary}>
-        Kein x mehr: Die Ebene ist parallel zur x-Achse.
+        No x left: the plane is parallel to the x-axis.
       </Lead>
       <Lead x={X} y={500} size={40} width={820} p={s24 * life(t, T.nichtBewegt, T.zweiter, 0.6, 0.5)}>
-        Der gemeinsame Punkt <Marker p={prog(t, T.nichtBewegt + 0.6, 0.7)}>bewegt sich nie.</Marker>
+        The common point <Marker p={prog(t, T.nichtBewegt + 0.6, 0.7)}>never moves.</Marker>
       </Lead>
       <Lead x={X} y={500} size={38} width={820} p={s24 * prog(t, T.sieben, 0.6)} color={TEXT.secondary}>
-        Kein x, kein y: Die Ebene liegt waagerecht.
+        No x, no y: the plane is horizontal.
       </Lead>
 
       {/* S5/S6 */}
@@ -110,23 +110,23 @@ export const VideoIMA3: React.FC = () => {
       <Tex tex={F.x} x={X} y={720} size={48} opacity={s56 * prog(t, T.x1 + 0.6, 0.6)} />
       <Tex tex={F.sol} x={X} y={830} size={54} opacity={s56 * prog(t, T.loesung, 0.6)} />
       <Lead x={X} y={900} size={36} width={820} p={s56 * prog(t, T.rueck, 0.6)} color={TEXT.secondary}>
-        Jeder Schritt ist umkehrbar: Es kommt keine Lösung hinzu.
+        Every step can be undone: no solution is added.
       </Lead>
 
       {/* S7 */}
       <Tex tex={F.a} x={X} y={300} size={44} opacity={s7 * prog(t, T.summe, 0.6)} />
       <Lead x={X} y={360} size={36} width={820} p={s7 * prog(t, T.wegfallen, 0.6)} color={TEXT.secondary}>
-        Die Ebene fällt weg, jeder Punkt der <span style={{color: MATH.mint.base}}>Geraden</span> ist eine Lösung.
+        The plane drops out, every point on the <span style={{color: MATH.mint.base}}>line</span> is a solution.
       </Lead>
       <Tex tex={F.b} x={X} y={520} size={44} opacity={s7 * prog(t, T.groesser, 0.6)} />
       <Lead x={X} y={580} size={36} width={820} p={s7 * prog(t, T.prisma, 0.6)} color={TEXT.secondary}>
-        Ein Prisma ohne gemeinsamen Punkt: keine Lösung.
+        A prism without a common point: no solution.
       </Lead>
 
       {/* S8 */}
       <Takeaway x={X} y={280} width={820} size={44} p={clamp((t - T.regel) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Eine Zeilenumformung dreht eine Ebene um eine Gerade, auf der alle Lösungen bleiben.{' '}
-        <Marker p={prog(t, T.bleibt, 0.7)}>Die Lösungsmenge ändert sich nicht.</Marker>
+        A row operation rotates a plane around a line on which all solutions stay.{' '}
+        <Marker p={prog(t, T.bleibt, 0.7)}>The solution set does not change.</Marker>
       </Takeaway>
 
       <TitleLayer
@@ -134,16 +134,16 @@ export const VideoIMA3: React.FC = () => {
         T={T}
         origin={[1370, 580]}
         step={84}
-        kicker="Matrizen · Kapitel 6"
-        title="Was Gauß mit den Ebenen macht"
+        kicker="Matrices · Chapter 6"
+        title="What Gauss does to the planes"
         size={112}
         lead={
           <>
-            Drei Gleichungen, drei Ebenen, <Marker p={prog(t, T.mark, 0.7)}>ein fester Punkt.</Marker>
+            Three equations, three planes, <Marker p={prog(t, T.mark, 0.7)}>one fixed point.</Marker>
           </>
         }
       />
-      <OutroLayer t={t} at={OUTRO} origin={[1370, 580]} step={84} title="Gauß selbst rechnen" />
+      <OutroLayer t={t} at={OUTRO} origin={[1370, 580]} step={84} title="Your turn: elimination" />
 
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />

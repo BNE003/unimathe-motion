@@ -1,0 +1,40 @@
+A system of equations with three unknowns: X plus Y plus Z equals six, two X plus Y minus Z equals one, and X minus Y plus two Z equals five. Each of these equations describes a plane in space. A solution must lie on all three planes at once. Here they meet in a single point.
+
+Gaussian elimination replaces one equation with a combination of equations. First, we subtract two times the first row from the second. What happens to the second plane? It rotates, around the line where it intersects the first plane. Every point on this line satisfies both old equations, so it satisfies the new one, too. The new equation no longer contains X. That's why its plane is parallel to the X-axis.
+
+Now the third row minus the first. The third plane, too, rotates around its line of intersection with the first, and ends up parallel to the X-axis. The common point has not moved. Every rotation was around a line through exactly this point.
+
+In the second step, we subtract two times the new second row from the third. The third plane rotates once more, until it is horizontal. Its equation is now seven Z equals twenty-one.
+
+From here, we read off the solution from bottom to top. The horizontal plane fixes the height: Z equals three. At this height, the second plane cuts out a line, and on it, Y equals two. The first plane meets this line in exactly one point, at X equals one. The solution is one, two, three.
+
+The equations have changed, and so have the planes. What stayed the same is the common point. And because every step can be undone, no new solution is added either.
+
+Three planes don't always meet in one point. If the third equation is the sum of the first two, then the third plane already contains the line where the first two intersect. Elimination turns it into the row zero equals zero. This plane drops out, and every point on the line is a solution. But if the right-hand side is larger by one, the third plane runs parallel to this line. The three planes form a prism without a common point, and elimination gives zero equals one. There is no solution.
+
+So adding a multiple of one row to another rotates a plane around a line on which all solutions stay. Swapping rows and multiplying them don't change the planes at all. The solution set always stays the same. Only its description gets simpler.
+===
+through exactly this point. | The solution is one, two, three. | There is no solution. | A system of equations with three | X plus Y plus Z equals six | two X plus Y minus Z | and X minus Y plus two Z | Each of these equations describes | A solution must lie on all | Here they meet | Gaussian elimination replaces | First, we subtract | What happens to | It rotates | Every point on this line | The new equation no longer | That's why its plane | Now the third row minus | The third plane, too | The common point has not | Every rotation was | In the second step, we | The third plane rotates once more | Its equation is now | From here, we read | The horizontal plane fixes | At this height, the second | The first plane meets | The solution is one, two, three | The equations have changed | What stayed the same | And because every step | Three planes don't always | If the third equation is the sum | Elimination turns it into the row zero | This plane drops out | But if the right-hand side | The three planes form a prism | and elimination gives zero | There is no solution | So adding a multiple | Swapping rows and | The solution set always | Only its description
+===
+V7=\cK{\text{right-hand side} + 1}:\ \ (3\;\;2\;\;0 \mid 8) \;\leadsto\; (0\;\;0\;\;0 \mid 1)
+V11=Three planes
+V12=Row operations are rotations
+V13=Reading off
+V14=Special cases
+V18=The plane rotates around its line of intersection with plane I.
+V19=No x left: the plane is parallel to the x-axis.
+V20=The common point
+V21=never moves.
+V22=No x, no y: the plane is horizontal.
+V23=Every step can be undone: no solution is added.
+V24=The plane drops out, every point on the
+V25=line
+V26=is a solution.
+V27=A prism without a common point: no solution.
+V28=A row operation rotates a plane around a line on which all solutions stay.
+V29=The solution set does not change.
+V30=Matrices · Chapter 6
+V31=What Gauss does to the planes
+V32=Three equations, three planes,
+V33=one fixed point.
+V34=Your turn: elimination

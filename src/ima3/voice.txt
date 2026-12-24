@@ -1,16 +1,15 @@
-Ein Gleichungssystem mit drei Unbekannten: X plus Y plus Z gleich sechs, zwei X plus Y minus Z gleich eins, und X minus Y plus zwei Z gleich fünf. Jede dieser Gleichungen beschreibt eine Ebene im Raum. Eine Lösung muss auf allen drei Ebenen zugleich liegen. Hier treffen sie sich in einem einzigen Punkt.
+A system of equations with three unknowns: X plus Y plus Z equals six, two X plus Y minus Z equals one, and X minus Y plus two Z equals five. Each of these equations describes a plane in space. A solution must lie on all three planes at once. Here they meet in a single point.
 
-Das Gauß-Verfahren ersetzt eine Gleichung durch eine Kombination von Gleichungen. Zuerst ziehen wir von der zweiten Zeile zweimal die erste ab. Was passiert dabei mit der zweiten Ebene? Sie dreht sich, und zwar um die Gerade, in der sie die erste Ebene schneidet. Jeder Punkt dieser Geraden erfüllt beide alten Gleichungen, also auch die neue. Die neue Gleichung enthält kein X mehr. Ihre Ebene verläuft deshalb parallel zur X-Achse.
+Gaussian elimination replaces one equation with a combination of equations. First, we subtract two times the first row from the second. What happens to the second plane? It rotates, around the line where it intersects the first plane. Every point on this line satisfies both old equations, so it satisfies the new one, too. The new equation no longer contains X. That's why its plane is parallel to the X-axis.
 
-Jetzt die dritte Zeile minus die erste. Auch die dritte Ebene dreht sich um ihre Schnittgerade mit der ersten und steht danach parallel zur X-Achse. Der gemeinsame Punkt hat sich nicht bewegt. Jede Drehung lief um eine Gerade durch genau diesen Punkt.
+Now the third row minus the first. The third plane, too, rotates around its line of intersection with the first, and ends up parallel to the X-axis. The common point has not moved. Every rotation was around a line through exactly this point.
 
-Im zweiten Schritt ziehen wir von der dritten Zeile zweimal die neue zweite ab. Die dritte Ebene dreht sich noch einmal, bis sie waagerecht liegt. Ihre Gleichung lautet jetzt sieben Z gleich einundzwanzig.
+In the second step, we subtract two times the new second row from the third. The third plane rotates once more, until it is horizontal. Its equation is now seven Z equals twenty-one.
 
-Ab hier liest man die Lösung von unten nach oben ab. Die waagerechte Ebene legt die Höhe fest: Z gleich drei. In dieser Höhe schneidet die zweite Ebene eine Gerade aus, und auf ihr ist Y gleich zwei. Die erste Ebene trifft diese Gerade in genau einem Punkt, bei X gleich eins. Die Lösung ist eins, zwei, drei.
+From here, we read off the solution from bottom to top. The horizontal plane fixes the height: Z equals three. At this height, the second plane cuts out a line, and on it, Y equals two. The first plane meets this line in exactly one point, at X equals one. The solution is one, two, three.
 
-Die Gleichungen haben sich verändert und die Ebenen auch. Gleich geblieben ist der gemeinsame Punkt. Und weil man jeden Schritt rückgängig machen kann, kommt auch keine neue Lösung hinzu.
+The equations have changed, and so have the planes. What stayed the same is the common point. And because every step can be undone, no new solution is added either.
 
-Nicht immer treffen sich drei Ebenen in einem Punkt. Ist die dritte Gleichung die Summe der ersten beiden, enthält die dritte Ebene schon die Schnittgerade der ersten beiden. Gauß macht aus ihr die Zeile null gleich null. Diese Ebene fällt weg, und jeder Punkt der Geraden ist eine Lösung. Ist die rechte Seite dagegen um eins größer, verläuft die dritte Ebene parallel zu dieser Geraden. Die drei Ebenen bilden ein Prisma ohne gemeinsamen Punkt, und Gauß liefert null gleich eins. Es gibt keine Lösung.
+Three planes don't always meet in one point. If the third equation is the sum of the first two, then the third plane already contains the line where the first two intersect. Elimination turns it into the row zero equals zero. This plane drops out, and every point on the line is a solution. But if the right-hand side is larger by one, the third plane runs parallel to this line. The three planes form a prism without a common point, and elimination gives zero equals one. There is no solution.
 
-Eine Zeile plus ein Vielfaches einer anderen dreht also eine Ebene um eine Gerade, auf der alle Lösungen bleiben. Vertauschen und Multiplizieren ändern die Ebenen gar nicht. Die Lösungsmenge bleibt immer gleich. Nur ihre Beschreibung wird einfacher.
-
+So adding a multiple of one row to another rotates a plane around a line on which all solutions stay. Swapping rows and multiplying them don't change the planes at all. The solution set always stays the same. Only its description gets simpler.

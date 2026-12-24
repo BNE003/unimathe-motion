@@ -1,5 +1,5 @@
 // Zeitplan zu „What actually is a determinant?“ (englische Fassung von „Was ist eigentlich eine Determinante?“.
-// Aufnahme db-en-take1.mp3 (Adam Spencer, xKhbyU7E3bC6T89Kn26c, eleven_v4), Schlusssatz mit „UniMathe“ aus db-en-cta.mp3,
+// Aufnahme db-en-take1.mp3 (Adam Spencer, xKhbyU7E3bC6T89Kn26c, eleven_v4), Schlusssatz mit „UniMath“ aus db-en-cta.mp3,
 // zusammen in db-en.wav (Atmen abgesenkt). Abschnitte an gemessenen Pausen, Wortmarken aus den Zeitstempeln der Aufnahme.
 // Zusätzliche Stille (GAP) nur am Satzende und nur in stillen Pausen ab MIN_PAUSE. Text: voice.txt
 
@@ -38,8 +38,8 @@ const S: [number, number, string][] = [
   [81.65, 85.38, 'So the absolute value of the determinant describes how areas change.'], // 28
   [85.81, 88.04, 'The sign tells you something about the orientation.'], // 29
   [88.46, 91.88, 'And in three-dimensional space, the same thing works with volume.'], // 30
-  [92.59, 95.17, 'UniMathe, on the App Store and Google Play.'], // 31
-  [95.67, 96.76, 'For your next math exam.'], // 32
+  [92.57, 95.12, 'UniMath, on the App Store and Google Play.'], // 31
+  [95.61, 96.77, 'For your next math exam.'], // 32
 ];
 // Wortanfänge je Abschnitt in Sekunden der Sprachdatei (Zeitstempel der Aufnahme)
 const WORDS: [string, number][][] = [
@@ -74,8 +74,8 @@ const WORDS: [string, number][][] = [
   [['So', 81.68], ['the', 81.84], ['absolute', 82.00], ['value', 82.48], ['of', 82.80], ['the', 82.92], ['determinant', 83.00], ['describes', 83.68], ['how', 84.16], ['areas', 84.40], ['change', 84.96]],
   [['The', 85.76], ['sign', 86.12], ['tells', 86.36], ['you', 86.56], ['something', 86.80], ['about', 87.08], ['the', 87.24], ['orientation', 87.36]],
   [['And', 88.56], ['in', 88.72], ['three-dimensional', 88.96], ['space', 89.60], ['the', 90.24], ['same', 90.44], ['thing', 90.64], ['works', 90.96], ['with', 91.28], ['volume', 91.52]],
-  [['UniMathe', 92.54], ['on', 93.58], ['the', 93.70], ['App', 93.82], ['Store', 94.06], ['and', 94.46], ['Google', 94.62], ['Play', 94.94]],
-  [['For', 95.66], ['your', 95.82], ['next', 96.02], ['math', 96.22], ['exam', 96.46]],
+  [['UniMath', 92.54], ['on', 93.50], ['the', 93.62], ['App', 93.74], ['Store', 93.98], ['and', 94.30], ['Google', 94.54], ['Play', 94.86]],
+  [['For', 95.58], ['your', 95.74], ['next', 96.02], ['math', 96.22], ['exam', 96.46]],
 ];
 
 // Stille nach einem Abschnitt im Video; ohne Eintrag bleibt die Pause der Aufnahme
@@ -95,8 +95,8 @@ const GAP: Record<number, number> = {
 };
 
 // Schnittpunkte: Mitte der stillen Stelle jeder Pause (gemessen)
-const CUT = [3.11, 5.815, 8.07, 12.37, 14.215, 16.375, 19.74, 23.825, 25.4, 27.355, 29.79, 32.675, 35.84, 39.81, 40.98, 43.24, 45.455, 48.135, 51.94, 54.47, 56.63, 61.485, 63.655, 67.7, 69.89, 73.905, 78.08, 81.39, 85.595, 88.25, 92.235, 95.42];
-const VOICE_END = 97.0250;
+const CUT = [3.11, 5.815, 8.07, 12.37, 14.215, 16.375, 19.74, 23.825, 25.4, 27.355, 29.79, 32.675, 35.84, 39.81, 40.98, 43.24, 45.455, 48.135, 51.94, 54.47, 56.63, 61.485, 63.655, 67.7, 69.89, 73.905, 78.08, 81.39, 85.595, 88.25, 92.225, 95.365];
+const VOICE_END = 97.1050;
 
 type Clip = {from: number; to: number; at: number; i: number; a0: number; a1: number};
 export const CLIPS: Clip[] = (() => {

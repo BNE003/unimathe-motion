@@ -36,4 +36,4 @@ So the absolute value of the determinant describes how areas change. The sign te
 
 And in three-dimensional space, the same thing works with volume.
 
-UniMathe, on the App Store and Google Play. For your next math exam.
+UniMath, on the App Store and Google Play. For your next math exam.

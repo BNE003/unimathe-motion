@@ -1,11 +1,11 @@
-Im Raum spannen drei Spalten einen Spat auf, einen schiefen Kasten. Die Matrix mit den Spalten zwei, eins, eins, dann eins, zwei, eins und eins, eins, zwei liefert diesen hier. Wie groß ist sein Volumen?
+In space, three columns span a parallelepiped, a slanted box. The matrix with the columns two, one, one, then one, two, one, and one, one, two gives us this one. How large is its volume?
 
-Wir benutzen dieselbe Regel wie in der Ebene: Eine Spalte um ein Vielfaches einer anderen zu verschieben, ändert das Volumen nicht. Der Kasten wird nur geschert.
+We use the same rule as in the plane: shifting a column by a multiple of another one does not change the volume. The box is only sheared.
 
-Zuerst ziehen wir von der zweiten und der dritten Spalte je die Hälfte der ersten ab. Beide liegen danach in der Ebene, in der X null ist. Dann ziehen wir von der dritten ein Drittel der zweiten ab. Jetzt zeigt sie gerade nach oben, mit der Höhe vier Drittel.
+First, we subtract half of the first column from the second and from the third. Both now lie in the plane where X is zero. Then we subtract one third of the second from the third. Now it points straight up, with height four thirds.
 
-Mit weiteren Scherungen schieben wir auch die anderen Spalten auf die Achsen: zwei, dann drei Halbe, dann vier Drittel. Aus dem schiefen Spat ist ein Quader geworden, mit demselben Volumen wie vorher.
+With further shears, we also move the other columns onto the axes: two, then three halves, then four thirds. The slanted box has become a rectangular one, with the same volume as before.
 
-Sein Volumen ist zwei mal drei Halbe mal vier Drittel, also vier. Die Determinante der Matrix ist vier.
+Its volume is two times three halves times four thirds, so four. The determinant of the matrix is four.
 
-Das ist das Gauß-Verfahren als Bild: Scherungen ändern das Volumen nicht, und bei einer Dreiecksmatrix liest man es als Produkt der Diagonale ab. Nur Vertauschungen kippen das Vorzeichen.
+This is Gaussian elimination as a picture: shears don't change the volume, and for a triangular matrix you read it off as the product of the diagonal. Only swaps flip the sign.

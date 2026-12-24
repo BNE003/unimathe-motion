@@ -1,0 +1,26 @@
+In space, three columns span a parallelepiped, a slanted box. The matrix with the columns two, one, one, then one, two, one, and one, one, two gives us this one. How large is its volume?
+
+We use the same rule as in the plane: shifting a column by a multiple of another one does not change the volume. The box is only sheared.
+
+First, we subtract half of the first column from the second and from the third. Both now lie in the plane where X is zero. Then we subtract one third of the second from the third. Now it points straight up, with height four thirds.
+
+With further shears, we also move the other columns onto the axes: two, then three halves, then four thirds. The slanted box has become a rectangular one, with the same volume as before.
+
+Its volume is two times three halves times four thirds, so four. The determinant of the matrix is four.
+
+This is Gaussian elimination as a picture: shears don't change the volume, and for a triangular matrix you read it off as the product of the diagonal. Only swaps flip the sign.
+===
+with height four thirds. | the same volume as before. | determinant of the matrix is four. | In space, three columns | The matrix with the columns | How large is its volume | We use the same rule | The box is only sheared | First, we subtract half | Both now lie | Then we subtract one third | Now it points straight | With further shears | The slanted box has become | Its volume is two times | The determinant of the matrix is four | This is Gaussian elimination | Only swaps flip
+===
+V0=Volume of a parallelepiped
+V1=Shearing
+V2=A column plus a multiple of another: the volume stays.
+V3=Further shears onto the axes.
+V6=Gauss as a picture: shearing does not change the volume.
+V7=Triangular matrix: product of the diagonal. Swapping: sign.
+V8=|det A| is the volume of the box spanned by the columns.
+V9=Determinants · Chapter 3
+V10=Parallelepiped becomes cuboid
+V11=Shearing does not change
+V12=the volume.
+V13=Gauss for determinants

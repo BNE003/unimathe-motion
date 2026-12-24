@@ -1,0 +1,39 @@
+You can probably calculate the determinant of a matrix. But do you actually know what that number means?
+
+Why five, of all numbers? To understand that, let's start by picturing a perfectly ordinary square.
+
+Both sides have length one. So the area is also one.
+
+You can think of a matrix as a transformation of space.
+
+The first column of the matrix tells us where our first basis vector lands.
+
+And the second column tells us where the second basis vector lands.
+
+Now take a look at what happened to our square.
+
+One unit of area has suddenly become five.
+
+So the area is exactly five times as large. And that's exactly what the absolute value of the determinant describes.
+
+But wait a second. A determinant can also be negative. How can an area become negative?
+
+The area itself stays positive, of course. The minus sign tells us that the orientation has been reversed.
+
+In this example, the area has doubled, and the shape was flipped at the same time.
+
+And now you can also see why a matrix with determinant zero has no inverse.
+
+Look at what happens with this matrix.
+
+All of two-dimensional space gets squashed onto a single line. An entire dimension is lost.
+
+As a result, different points can suddenly land on the same point.
+
+If you now want to go back, you can't tell which of the two points you started from. That's exactly why there is no inverse matrix.
+
+So the absolute value of the determinant describes how areas change. The sign tells you something about the orientation.
+
+And in three-dimensional space, the same thing works with volume.
+
+UniMathe, on the App Store and Google Play. For your next math exam.

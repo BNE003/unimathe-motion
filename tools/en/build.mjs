@@ -6,6 +6,17 @@ import {items, deSrc, autofix, FILES} from './lib.mjs';
 const PATCH = [
   ['ifr3', 'scene.ts', "['1,', '5']", "['1.', '5']"],
   ['ifr0', 'Video.tsx', "[p0[0], p0[1] - 22], 'finish line'", "[p1[0], p1[1] + 24], 'finish line'"],
+  ['iin1', 'scene.ts', "'w ⇒ f'", "'t ⇒ f'"],
+  ['igr2', 'scene.ts', "{k: 'oben',", "{k: 'top',"],
+  ['igr2', 'scene.ts', "{k: 'links',", "{k: 'left',"],
+  ['igr2', 'scene.ts', "{k: 'rechts',", "{k: 'right',"],
+  ['iri4', 'scene.ts', "'1331 : 11 = 121'", "'1331 ÷ 11 = 121'"],
+  ['iri4', 'scene.ts', '3x+1) : (x+1)', '3x+1) ÷ (x+1)'],
+  ['idr1', 'scene.ts', "'(−2 | −8)'", "'(−2, −8)'"],
+  ['iir5', 'scene.ts', "'(e | 1)'", "'(e, 1)'"],
+  ['idr3', 'scene.ts', "'H', {size: 28", "'max', {size: 28"],
+  ['idr3', 'scene.ts', "'T', {size: 28", "'min', {size: 28"],
+  ['idr3', 'Video.tsx', String.raw`\cY{H(-1 \mid 2)}, \quad \cY{T(1 \mid -2)}`, String.raw`\cY{\text{max }(-1, 2)}, \quad \cY{\text{min }(1, -2)}`],
 ];
 const args = process.argv.slice(2);
 const tts = args.includes('--tts');

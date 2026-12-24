@@ -92,7 +92,7 @@ const phaseRiemann = (ctx: Ctx, t: number) => {
   label(ctx, [1180, 255], '≥ ½ · harmonic', {size: 22, color: MIST, alpha: a * prog(t, T.pos + 2.0, 0.6), weight: 700});
   const aP = a * prog(t, T.waehle, 0.6);
   withClip(ctx, [900, 280, 1880, 1000], () => {
-    axesN(ctx, G3, 165, [0.9, 2.2], {alpha: aP, base: 0.9, name: 'terms', nt: [], yt: [{v: 1, s: '1'}, {v: 2, s: '2'}]});
+    axesN(ctx, G3, 165, [0.9, 2.2], {alpha: aP, base: 0.9, name: 'n', nt: [], yt: [{v: 1, s: '1'}, {v: 2, s: '2'}]});
     const eps = lerpN(0.25, 0.04, prog(t, T.weil, 4.0));
     tube(ctx, G3, TARGET, eps, 0, 163, {alpha: aP * prog(t, T.weil, 0.6)});
     hline(ctx, G3, TARGET, 0, 163, {alpha: aP, color: YEL, width: 3});

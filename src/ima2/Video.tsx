@@ -69,14 +69,14 @@ export const VideoIMA2: React.FC = () => {
       {tex(String.raw`e_2 \mapsto e_1`, at([0.5, 1.2]), life(t, T.nDef + 0.6, T.zweites, 0.5, 0.4), 34, 60, 0)}
       {tex(String.raw`e_1 \mapsto 0`, at([1, -0.3]), life(t, T.nDef + 2.0, T.zweites, 0.5, 0.4), 34, 40, 20)}
       <Lab x={W2.ox + 260} y={W2.oy - 3.2 * W2.u} a={life(t, T.dDanach + 1.4, T.nochEtwas, 0.5, 0.5)} size={26} color={MATH.lavender.base}>
-        RD zum Vergleich
+        RD for comparison
       </Lab>
 
       {/* Kapitelzeile */}
-      <Kicker x={X} y={110} p={s13}>Erst D, dann R</Kicker>
-      <Kicker x={X} y={110} p={s4}>Zeile mal Spalte</Kicker>
-      <Kicker x={X} y={110} p={s5}>Reihenfolge</Kicker>
-      <Kicker x={X} y={110} p={s6}>Zweimal zusammenklappen</Kicker>
+      <Kicker x={X} y={110} p={s13}>First D, then R</Kicker>
+      <Kicker x={X} y={110} p={s4}>Row times column</Kicker>
+      <Kicker x={X} y={110} p={s5}>Order</Kicker>
+      <Kicker x={X} y={110} p={s6}>Collapsing twice</Kicker>
 
       {/* S1–S3 */}
       <Tex tex={F.D} x={X} y={250} size={54} opacity={life(t, T.dStreckt, T.nochEtwas, 0.6, 0.5)} />
@@ -97,10 +97,10 @@ export const VideoIMA2: React.FC = () => {
       <FlyIn tex={String.raw`\cK{-1}`} from={[endE2[0] - 20, endE2[1] + 38]} to={anchors.at('rd', 'c')} p={fly2} size={36} toSize={56} />
       <FlyIn tex={String.raw`\cK{0}`} from={[endE2[0] + 20, endE2[1] + 38]} to={anchors.at('rd', 'd')} p={fly2} size={36} toSize={56} />
       <Lead x={X} y={560} size={36} width={820} p={life(t, T.kap3, T.probe, 0.6, 0.5)} color={TEXT.secondary}>
-        Spalten = Endlagen von <span style={{color: MATH.sky.base}}>e₁</span> und <span style={{color: MATH.coral.base}}>e₂</span>
+        Columns = final positions of <span style={{color: MATH.sky.base}}>e₁</span> and <span style={{color: MATH.coral.base}}>e₂</span>
       </Lead>
       <Lead x={X} y={560} size={36} width={820} p={life(t, T.probe, T.allgemein, 0.6, 0.5)} color={TEXT.secondary}>
-        Probe: zwei Schritte oder ein Schritt, derselbe Punkt.
+        Check: two steps or one step, the same point.
       </Lead>
 
       {/* S4 */}
@@ -116,30 +116,30 @@ export const VideoIMA2: React.FC = () => {
       />
       <Tex tex={F.calc} x={X} y={830} size={46} opacity={s4 * prog(t, T.untenLinks + 2.4, 0.6)} />
       <Lead x={X} y={890} size={40} width={860} p={s4 * prog(t, T.keine, 0.6)}>
-        <Marker p={prog(t, T.keine + 0.4, 0.7)}>Zeile mal Spalte</Marker> folgt aus dem Nacheinander.
+        <Marker p={prog(t, T.keine + 0.4, 0.7)}>Row times column</Marker> follows from doing one after the other.
       </Lead>
 
       {/* S5 */}
       <Lead x={X} y={420} size={40} width={860} p={s5 * prog(t, T.rechtsLinks, 0.6)}>
-        Von rechts nach links lesen: In <i>RD</i> wirkt zuerst <i>D</i>.
+        Read from right to left: in <i>RD</i>, the first to act is <i>D</i>.
       </Lead>
       <Tex tex={F.neq} x={X} y={600} size={48} opacity={s5 * prog(t, T.anders, 0.6)} />
 
       {/* S6 */}
       <Tex tex={F.N} x={X} y={250} size={54} opacity={s6 * prog(t, T.nDef, 0.6)} />
       <Lead x={X} y={400} size={38} width={820} p={s6 * prog(t, T.erstes, 0.6)} color={TEXT.secondary}>
-        Einmal: Die Ebene fällt auf die x-Achse.
+        Once: the plane collapses onto the x-axis.
       </Lead>
       <Lead x={X} y={460} size={38} width={820} p={s6 * prog(t, T.zweites, 0.6)} color={TEXT.secondary}>
-        Zweimal: Die Achse fällt in den Nullpunkt.
+        Twice: the axis collapses onto the origin.
       </Lead>
       <Tex tex={F.NN} x={X} y={600} size={52} opacity={s6 * prog(t, T.null, 0.6)} />
 
       {/* S7 */}
       <Takeaway x={X} y={230} width={840} size={44} p={clamp((t - T.also) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Matrizen multiplizieren heißt <Marker p={prog(t, T.also + 1.6, 0.7)}>Abbildungen nacheinander ausführen.</Marker>
+        Multiplying matrices means <Marker p={prog(t, T.also + 1.6, 0.7)}>carrying out maps one after the other.</Marker>
       </Takeaway>
-      {['Spalten von RD = Endlagen von e₁, e₂', 'Jeder Eintrag: Zeile mal Spalte', 'Von rechts nach links lesen'].map((txt, i) => {
+      {['Columns of RD = final positions of e₁, e₂', 'Every entry: row times column', 'Read from right to left'].map((txt, i) => {
         const p = life(t, T.daraus + i * 0.9, OUTRO, 0.6, 0.4);
         return (
           <div key={i} style={{position: 'absolute', left: X, top: 560 + i * 90, display: 'flex', alignItems: 'center', gap: 26, opacity: clamp(p * 2)}}>
@@ -154,16 +154,16 @@ export const VideoIMA2: React.FC = () => {
         T={T}
         origin={[W2.ox, W2.oy]}
         step={W2.u}
-        kicker="Matrizen · Kapitel 4"
-        title="Zwei Abbildungen, eine Matrix"
+        kicker="Matrices · Chapter 4"
+        title="Two maps, one matrix"
         size={118}
         lead={
           <>
-            Warum man Matrizen <Marker p={prog(t, T.mark, 0.7)}>genau so</Marker> multipliziert.
+            Why matrices are multiplied <Marker p={prog(t, T.mark, 0.7)}>exactly like this</Marker>.
           </>
         }
       />
-      <OutroLayer t={t} at={OUTRO} origin={[W2.ox, W2.oy]} step={W2.u} title="Zeile mal Spalte nachrechnen" />
+      <OutroLayer t={t} at={OUTRO} origin={[W2.ox, W2.oy]} step={W2.u} title="Work out row times column" />
 
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />

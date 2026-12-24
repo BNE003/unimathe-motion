@@ -1,0 +1,40 @@
+The matrix D stretches the plane to twice its size in the X-direction. The matrix R rotates it by ninety degrees counterclockwise. What happens if we first apply D and then R?
+
+We follow the two basis vectors E one and E two. E one is stretched by D to two, zero, and R rotates this arrow upwards, to zero, two. E two is left unchanged by D, and R rotates it to the left, to minus one, zero. The whole grid goes through both steps.
+
+From chapter three we know: the images of the basis vectors are the columns of the matrix. So the map “first D, then R” has the columns zero, two and minus one, zero. It is again a matrix, and we call it R times D. Let's test it with the point one, one: D turns it into two, one, and R rotates that to minus one, two. R times D sends it to exactly the same place in a single step.
+
+For any two matrices A and B, the same holds. The columns of B are the images of the basis vectors after the first step. A then maps each of these columns further. So each column of A times B is A times the matching column of B. And A times a column is calculated row by row, as in chapter three. That's why every entry of the product is a row of A times a column of B. In R times D, the entry at the bottom left is a two: the second row of R, one, zero, times the first column of D, two, zero. So the rule row times column is not a convention. It follows from the fact that the product carries out two maps one after the other.
+
+The product is read from right to left: in R times D, D acts first. If we swap the order, R rotates first, and D stretches afterwards. The square becomes a wide rectangle instead of a tall one. D times R is a different matrix from R times D.
+
+One more thing that never happens with numbers. The matrix N sends E two to E one, and E one to zero. The first time we apply it, the whole plane collapses onto the X-axis. The second time, the axis collapses onto the origin. N times N is the zero matrix, although N itself is not zero.
+
+So multiplying matrices means: carrying out maps one after the other. From this follow the rule row times column, reading from right to left, and the fact that the order matters.
+===
+we call it R times D. | two maps one after the other. | itself is not zero. | The matrix D stretches | The matrix R rotates | What happens if we | We follow the two | E one is stretched | and R rotates this arrow | E two is left | and R rotates it to the left | The whole grid goes | From chapter three we | has the columns | and we call it R times D | Let's test it with the point | D turns it into | and R rotates that | R times D sends it | For any two | The columns of B are | A then maps each | So each column of A times B | And A times a column is | That's why every entry | In R times D, the entry | So the rule row times column | It follows from | The product is read | If we swap the order | R rotates first | and D stretches afterwards | The square becomes | D times R is a different | One more thing | The matrix N sends | The first time we apply | The second time | N times N is the zero | So multiplying matrices | From this follow
+===
+V0=RD for comparison
+V1=First D, then R
+V2=Row times column
+V3=Order
+V4=Collapsing twice
+V10=Columns = final positions of
+V12=and
+V14=Check: two steps or one step, the same point.
+V16=follows from doing one after the other.
+V17=Read from right to left: in
+V19=, the first to act is
+V22=Once: the plane collapses onto the x-axis.
+V23=Twice: the axis collapses onto the origin.
+V24=Multiplying matrices means
+V25=carrying out maps one after the other.
+V26=Columns of RD = final positions of e₁, e₂
+V27=Every entry: row times column
+V28=Read from right to left
+V29=Matrices · Chapter 4
+V30=Two maps, one matrix
+V31=Why matrices are multiplied
+V32=exactly like this
+V33=.
+V34=Work out row times column

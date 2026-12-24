@@ -22,14 +22,14 @@ export const AppPill: React.FC = () => {
     <div style={{position: 'absolute', left: 540, top: PILL_Y, transform: 'translate(-50%, -50%)', opacity: a0}}>
       <div style={{display: 'flex', alignItems: 'center', gap: 14, padding: '11px 26px 11px 12px', borderRadius: 999, background: 'rgba(16,18,46,.62)', border: '1.5px solid rgba(255,255,255,.16)', boxShadow: '0 10px 40px rgba(0,0,0,.35)', whiteSpace: 'nowrap'}}>
         <Img src={staticFile('unimathe-logo.webp')} style={{width: 52, height: 52, borderRadius: 12, display: 'block', opacity: t >= T.cta - 0.4 ? 0 : 1}} />
-        <span style={{fontFamily: F.display, fontWeight: 800, fontSize: 34, letterSpacing: '-.02em', color: WH}}>UniMathe</span>
+        <span style={{fontFamily: F.display, fontWeight: 800, fontSize: 34, letterSpacing: '-.02em', color: WH}}>UniMath</span>
         <span style={{fontFamily: F.body, fontWeight: 500, fontSize: 27, color: 'rgba(243,244,251,.62)'}}>· App Store &amp; Google Play</span>
       </div>
     </div>
   );
 };
 
-const PILL_LOGO_X = 540 - 318 + 12 + 26; // Pille ≈ 636 px breit, Innenabstand 12, Logo 52
+const PILL_LOGO_X = 540 - 290 + 12 + 26; // Pille mit „UniMath“ ≈ 580 px breit (gemessen), Innenabstand 12, Logo 52
 const LOGO_AT = T.cta - 0.4;
 export const LogoCta: React.FC = () => {
   const t = useSec();
@@ -57,9 +57,9 @@ const Centered: React.FC<{y: number; at: number; size: number; color?: string; w
 };
 
 const FEATURES: [string, number][] = [
-  ['Probeklausuren', T.cta + 1.5],
-  ['Übungsaufgaben', T.cta + 1.9],
-  ['Erklärvideos', T.cta + 2.3],
+  ['Practice exams', T.cta + 1.5],
+  ['Practice problems', T.cta + 1.9],
+  ['Explainer videos', T.cta + 2.3],
 ];
 export const Cta: React.FC = () => {
   const t = useSec();
@@ -67,10 +67,10 @@ export const Cta: React.FC = () => {
   return (
     <AbsoluteFill>
       <Centered y={400} at={T.cta + 0.1} size={46} weight={700} color={C.txt2}>
-        Für deine nächste Matheklausur
+        For your next math exam
       </Centered>
       <Centered y={826} at={T.cta + 0.18} size={104}>
-        UniMathe
+        UniMath
       </Centered>
       <div style={{position: 'absolute', left: 0, right: 0, top: 970, display: 'flex', justifyContent: 'center', gap: 10}}>
         {FEATURES.map(([label, a0]) => {
@@ -85,7 +85,7 @@ export const Cta: React.FC = () => {
         })}
       </div>
       <Centered y={1090} at={T.stores - 0.15} size={44} weight={700} color={WH}>
-        Im <span style={{color: C.blue}}>App Store</span> &amp; bei <span style={{color: GN}}>Google Play</span>
+        On the <span style={{color: C.blue}}>App Store</span> &amp; <span style={{color: GN}}>Google Play</span>
       </Centered>
     </AbsoluteFill>
   );

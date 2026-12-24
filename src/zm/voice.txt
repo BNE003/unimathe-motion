@@ -1,29 +1,24 @@
-Für diese Mathe-zwei-Klausuraufgabe würdest du normalerweise ein ganzes Gleichungssystem lösen. Dabei reicht es, wenn du einfach einen Teil des Bruchs zuhältst.
-
-Als Erstes zerlegen wir den Nenner in seine Linearfaktoren.
-
-Dafür suchen wir zwei Zahlen, die miteinander multipliziert zwei und addiert drei ergeben. Das sind eins und zwei.
-
-Jetzt zerlegen wir den Bruch in zwei einfachere Brüche mit den unbekannten Koeffizienten A und B.
-
-Und genau diese beiden Zahlen bestimmen wir jetzt mit der sogenannten Zuhaltemethode.
-
-Um A zu bestimmen, halten wir im ursprünglichen Bruch einfach den Faktor X plus eins zu.
-
-Jetzt setzen wir genau den Wert ein, bei dem dieser Faktor null wird. Also minus eins.
-
-Damit erhalten wir minus drei plus fünf, geteilt durch minus eins plus zwei. Und das ergibt zwei.
-
-Für B machen wir genau das Gleiche. Diesmal halten wir X plus zwei zu.
-
-Die zugehörige Nullstelle ist minus zwei.
-
-Wir setzen ein und erhalten minus eins geteilt durch minus eins. Also eins.
-
-Aber warum funktioniert das überhaupt? Multiplizieren wir die Gleichung mit dem gemeinsamen Nenner, sehen wir sofort, dass beim Einsetzen der Nullstelle jeweils ein ganzer Term wegfällt.
-
-Jetzt müssen wir nur noch die beiden einfachen Brüche integrieren. Und dafür brauchen wir jeweils nur den natürlichen Logarithmus.
-
-Integrationskonstante ergänzen und fertig.
-
-UniMathe im App- und Play Store – für deine nächste Matheklausur.
+For this calculus exam problem, you'd normally have to solve a whole system of equations.
+But all you need to do is cover up one part of the fraction.
+First, we factor the denominator into its linear factors.
+To do that, we need two numbers that multiply to two and add up to three.
+Those are one and two.
+Now we split the fraction into two simpler fractions, with unknown coefficients A and B.
+And those are exactly the two numbers we'll now find with the so-called cover-up method.
+To find A, we take the original fraction and simply cover up the factor X plus one.
+Now we plug in exactly the value that makes this factor zero.
+So, negative one.
+That gives us negative three plus five, divided by negative one plus two.
+And that equals two.
+For B, we do exactly the same thing.
+This time, we cover up X plus two.
+The corresponding zero is negative two.
+We plug it in, and get negative one divided by negative one.
+So, one.
+But why does this even work?
+If we multiply the equation by the common denominator, we immediately see that plugging in each zero makes an entire term disappear.
+Now all that's left is to integrate the two simple fractions.
+And for that, we only need the natural logarithm each time.
+Add the constant of integration, and we're done.
+UniMath, on the App Store and Google Play.
+For your next math exam.

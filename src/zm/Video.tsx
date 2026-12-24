@@ -160,8 +160,8 @@ const Hook: React.FC = () => {
   const brace = show(t, 3.7, 0.4) * hide(t, T.zu0 - 0.35, 0.25);
   return (
     <>
-      <div style={{position: 'absolute', left: 0, width: 1040, top: 302, textAlign: 'center', fontFamily: F.mono, fontWeight: 600, fontSize: 34, letterSpacing: '.1em', color: WH, opacity: headO}}>MATHE 2 KLAUSURAUFGABE</div>
-      <div style={{position: 'absolute', left: 0, width: 1040, top: 353, textAlign: 'center', fontFamily: F.display, fontWeight: 700, fontSize: 48, letterSpacing: '-.02em', color: C.vec, opacity: headO}}>Partialbruchzerlegung</div>
+      <div style={{position: 'absolute', left: 0, width: 1040, top: 302, textAlign: 'center', fontFamily: F.mono, fontWeight: 600, fontSize: 34, letterSpacing: '.1em', color: WH, opacity: headO}}>CALCULUS EXAM PROBLEM</div>
+      <div style={{position: 'absolute', left: 0, width: 1040, top: 353, textAlign: 'center', fontFamily: F.display, fontWeight: 700, fontSize: 48, letterSpacing: '-.02em', color: C.vec, opacity: headO}}>Partial fraction decomposition</div>
       {brace > 0.01 ? (
         <svg width={W} height={H} style={{position: 'absolute', left: 0, top: 0, opacity: brace}}>
           <path d="M 352 1012 q -20 0 -20 24 v 32 q 0 24 -18 24 q 18 0 18 24 v 32 q 0 24 20 24" fill="none" stroke={WH} strokeWidth={4} strokeLinecap="round" />
@@ -399,18 +399,18 @@ const Why: React.FC = () => {
       <Morph t={t} states={WHY} cx={CX} cy={QY} size={QS} />
       <Centered y={800} o={nMul}>
         <Tex tex={`\\cdot\\;${col(BL, '(x+1)')}${col(YE, '(x+2)')}`} size={54} style={{color: WH}} />
-        <div style={{fontFamily: F.body, fontWeight: 500, fontSize: 32, color: C.vec, marginTop: 14}}>auf beiden Seiten</div>
+        <div style={{fontFamily: F.body, fontWeight: 500, fontSize: 32, color: C.vec, marginTop: 14}}>on both sides</div>
       </Centered>
       <Centered y={752} o={nVal}>
         <Tex tex={`x = ${col(TQ, '-1')}`} size={50} style={{color: WH}} />
       </Centered>
       <Morph t={t} states={WHY2} cx={CX} cy={NY} size={QS} />
       <Centered y={958} o={show(t, T.weg + 1.75, 0.45)}>
-        <div style={{fontFamily: F.body, fontWeight: 500, fontSize: 34, color: C.vec}}>genau wie beim Zuhalten</div>
+        <div style={{fontFamily: F.body, fontWeight: 500, fontSize: 34, color: C.vec}}>just like covering it up</div>
       </Centered>
       {hint > 0.01 ? (
-        <div style={{position: 'absolute', left: 130, width: 780, top: 1130, transform: `translateY(-50%) translateY(${(1 - hint) * 14}px)`, boxSizing: 'border-box', padding: '20px 30px', borderRadius: 24, border: '2px solid rgba(166,173,211,.45)', background: 'rgba(20,22,52,.78)', opacity: hint, textAlign: 'center', fontFamily: F.body, fontWeight: 600, fontSize: 36, lineHeight: 1.32, color: WH}}>
-          Direkt anwendbar bei verschiedenen einfachen Linearfaktoren.
+        <div style={{position: 'absolute', left: 130, width: 780, top: 1130, transform: `translateY(-50%) translateY(${(1 - hint) * 14}px)`, boxSizing: 'border-box', padding: '20px 30px', borderRadius: 24, border: '2px solid rgba(166,173,211,.45)', background: 'rgba(20,22,52,.78)', opacity: hint, textAlign: 'center', fontFamily: F.body, fontWeight: 600, fontSize: 36, lineHeight: 1.32, textWrap: 'balance', color: WH}}>
+          Works directly when all linear factors are distinct.
         </div>
       ) : null}
     </div>
@@ -482,9 +482,9 @@ const Title: React.FC = () => {
   const w = 720 * ease(t, T.titel - 0.1, 0.6);
   return (
     <>
-      <div style={{position: 'absolute', left: 0, width: 1040, top: 808, textAlign: 'center', fontFamily: F.display, fontWeight: 800, fontSize: 66, letterSpacing: '-.02em', color: WH, opacity: o, transform: `translateY(${(1 - o) * 16}px)`}}>DIE ZUHALTEMETHODE</div>
+      <div style={{position: 'absolute', left: 0, width: 1040, top: 808, textAlign: 'center', fontFamily: F.display, fontWeight: 800, fontSize: 66, letterSpacing: '-.02em', color: WH, opacity: o, transform: `translateY(${(1 - o) * 16}px)`}}>THE COVER-UP METHOD</div>
       <div style={{position: 'absolute', left: CX - w / 2, top: 900, width: w, height: 5, borderRadius: 3, background: `linear-gradient(90deg, ${BL}, ${YE})`, opacity: o}} />
-      <div style={{position: 'absolute', left: 0, width: 1040, top: 920, textAlign: 'center', fontFamily: F.body, fontWeight: 500, fontSize: 36, color: C.vec, opacity: s}}>Heaviside-Methode</div>
+      <div style={{position: 'absolute', left: 0, width: 1040, top: 920, textAlign: 'center', fontFamily: F.body, fontWeight: 500, fontSize: 36, color: C.vec, opacity: s}}>Heaviside method</div>
     </>
   );
 };

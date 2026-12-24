@@ -1,4 +1,4 @@
-// VR-V1 „Was ist ein Vektor?“ – In-App-Lernvideo (Designsystem „Blaupause“, 16:9, ohne Musik)
+// VR-V1 „What is a vector?“ (englische Fassung) – In-App-Lernvideo (Designsystem „Blaupause“, 16:9, ohne Musik)
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
 import {V3} from '../ds/canvas3d/camera';
@@ -30,7 +30,7 @@ const F = {
   fdef: String.raw`\cS{f(x) = 1 + \tfrac12 \sin(2\pi x)}`,
   gdef: String.raw`\cK{g(x) = x}`,
   fgdef: String.raw`\cM{(f+g)(x)} = \cS{f(x)} + \cK{g(x)}`,
-  quarter: String.raw`\cS{1{,}5} + \cK{0{,}25} = \cM{1{,}75}`,
+  quarter: String.raw`\cS{1.5} + \cK{0.25} = \cM{1.75}`,
 };
 
 /* ---------- Balken ---------- */
@@ -51,13 +51,13 @@ const TitleLayer: React.FC<{t: number}> = ({t}) => {
       <BrandSurface grid={{origin: ORIGIN0, step: UNIT}}>
         <div style={{opacity: 1 - out, transform: `translateY(${-24 * out}px)`}}>
           <Kicker x={X} y={330} p={prog(t, T.kick, 0.6)} onBrand>
-            Vektorräume · Kapitel 1
+            Vector Spaces · Chapter 1
           </Kicker>
           <Title x={X - 6} y={390} size={TYPE.hero} p={prog(t, T.title, 0.8)} color={TEXT.onBrand}>
-            Was ist ein Vektor?
+            What is a vector?
           </Title>
           <Lead x={X} y={600} size={46} p={prog(t, T.lead, 0.7)} color={TEXT.onBrand} width={1200} style={{fontWeight: 600}}>
-            Pfeile, Polynome, Funktionen: <Marker p={prog(t, T.mark, 0.7)}>dieselbe Rechnung.</Marker>
+            Arrows, polynomials, functions: <Marker p={prog(t, T.mark, 0.7)}>the same calculation.</Marker>
           </Lead>
         </div>
       </BrandSurface>
@@ -71,10 +71,10 @@ const OutroLayer: React.FC<{t: number}> = ({t}) => {
     <AbsoluteFill style={{clipPath: `circle(${r}px at ${ORIGIN0[0]}px ${ORIGIN0[1]}px)`}}>
       <BrandSurface grid={{origin: ORIGIN0, step: UNIT}}>
         <Kicker x={X} y={420} p={prog(t, OUTRO + 0.6, 0.6)} onBrand>
-          Weiter in der Lektion
+          Continue in the lesson
         </Kicker>
         <Title x={X - 4} y={480} size={TYPE.h1} p={prog(t, OUTRO + 0.8, 0.7)} color={TEXT.onBrand}>
-          Die Regeln
+          The rules
         </Title>
       </BrandSurface>
     </AbsoluteFill>
@@ -198,8 +198,8 @@ export const VideoIVR1: React.FC = () => {
   const s7 = life(t, T.verschieden, OUTRO + 0.4, 0.6, 0.4);
   const st7 = prog(t, T.muster + 0.3, 1.8);
   const rows = [
-    {name: 'Pfeile', y: 330, labels: ['1', '2']},
-    {name: 'Polynome', y: 560, labels: ['1', 'x']},
+    {name: 'Arrows', y: 330, labels: ['1', '2']},
+    {name: 'Polynomials', y: 560, labels: ['1', 'x']},
   ];
   const MU = 42;
   if (s7 > 0) {
@@ -257,8 +257,8 @@ export const VideoIVR1: React.FC = () => {
       {slotLabels(5, 1200, 1800, life(t, T.ab4 + 0.5, T.schon + 0.2, 0.4, 0.4))}
       {slotLabels(8, 1160, 1800, life(t, T.schon + 0.3, T.polynom, 0.4, 0.4))}
       {s5 > 0 && slotLabels(2, SX[0] - 90, SX[1] + 90, s5, ['1', 'x'])}
-      {lab('wie v₁', 1590, BASE_Y - 2 * UNIT - 40, life(t, T.genau, T.poly2, 0.5, 0.5), 32, MATH.sky.base)}
-      {lab('wie v₂', 1650, BASE_Y - 2 * UNIT - 40, life(t, T.poly2 + 0.6, T.wer, 0.5, 0.5), 32, MATH.coral.base)}
+      {lab('like v₁', 1590, BASE_Y - 2 * UNIT - 40, life(t, T.genau, T.poly2, 0.5, 0.5), 32, MATH.sky.base)}
+      {lab('like v₂', 1650, BASE_Y - 2 * UNIT - 40, life(t, T.poly2 + 0.6, T.wer, 0.5, 0.5), 32, MATH.coral.base)}
       {mA > 0 && slotLabels(4, 1300, 1800, mA, ['1,1', '1,2', '2,1', '2,2'])}
       {mA > 0 && mSlots.map((x, i) => <React.Fragment key={`mv${i}`}>{lab(String(M[i]), x, BASE_Y - M[i] * UNIT - 30, mA * (mFly[i] >= 1 ? 1 : 0), 34, TEXT.primary)}</React.Fragment>)}
       {s6 > 0 && (
@@ -274,18 +274,18 @@ export const VideoIVR1: React.FC = () => {
       {qHi > 0 && <Tex tex={F.quarter} x={gx(0.25) + 30} y={gy(1.75) - 70} size={48} opacity={qHi * prog(t, T.viertel + 0.6, 0.6)} />}
       {s7 > 0 && (
         <>
-          {lab('Pfeile', 1290, rows[0].y - 40, s7 * prog(t, T.verschieden, 0.6), 30, TEXT.primary)}
-          {lab('Polynome', 1290, rows[1].y - 40, s7 * prog(t, T.verschieden + 0.5, 0.6), 30, TEXT.primary)}
-          {lab('Funktionen', 1290, 800, s7 * prog(t, T.verschieden + 1.0, 0.6), 30, TEXT.primary)}
+          {lab('Arrows', 1290, rows[0].y - 40, s7 * prog(t, T.verschieden, 0.6), 30, TEXT.primary)}
+          {lab('Polynomials', 1290, rows[1].y - 40, s7 * prog(t, T.verschieden + 0.5, 0.6), 30, TEXT.primary)}
+          {lab('Functions', 1290, 800, s7 * prog(t, T.verschieden + 1.0, 0.6), 30, TEXT.primary)}
         </>
       )}
 
       {/* Kapitelzeile */}
-      <Kicker x={X} y={120} p={life(t, T.addiert, T.raum, 0.6, 0.5)}>Pfeile als Balken</Kicker>
-      <Kicker x={X} y={120} p={life(t, T.raum, T.polynom, 0.6, 0.5)}>Mehr Stellen</Kicker>
-      <Kicker x={X} y={120} p={life(t, T.polynom, T.funktion, 0.6, 0.5)}>Polynome und Matrizen</Kicker>
-      <Kicker x={X} y={120} p={life(t, T.funktion, T.verschieden, 0.6, 0.5)}>Funktionen</Kicker>
-      <Kicker x={X} y={120} p={life(t, T.verschieden, OUTRO + 0.4, 0.6, 0.4)}>Dasselbe Muster</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.addiert, T.raum, 0.6, 0.5)}>Arrows as bars</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.raum, T.polynom, 0.6, 0.5)}>More positions</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.polynom, T.funktion, 0.6, 0.5)}>Polynomials and matrices</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.funktion, T.verschieden, 0.6, 0.5)}>Functions</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.verschieden, OUTRO + 0.4, 0.6, 0.4)}>The same pattern</Kicker>
 
       {/* S1–S3 */}
       <Tex
@@ -302,7 +302,7 @@ export const VideoIVR1: React.FC = () => {
       {label3(P(R3.map((x) => x * 1.08) as V3), life(t, T.r213 + 0.6, T.ab4 + 0.3, 0.5, 0.6))}
       <Tex tex={F.rn} x={X} y={330} size={64} opacity={life(t, T.rn, T.polynom, 0.6, 0.6)} />
       <Lead x={X} y={420} size={40} width={760} p={life(t, T.stelle, T.polynom, 0.6, 0.6)}>
-        Gerechnet wird Stelle für Stelle.
+        We calculate position by position.
       </Lead>
 
       {/* S5 */}
@@ -315,30 +315,30 @@ export const VideoIVR1: React.FC = () => {
         keys={{p: {opacity: prog(t, T.polynom, 0.6)}, q: {opacity: prog(t, T.poly2, 0.6)}, s: {opacity: prog(t, T.erhaelt, 0.6)}}}
       />
       <TexMorph from={F.poly} to={F.tup} p={prog(t, T.wer + 0.3, 1.6, (x) => x)} x={X} y={420} size={62} opacity={life(t, T.wer, T.funktion, 0.6, 0.6) * prog(t, T.erhaelt, 0.01)} />
-      <Lead x={X} y={500} size={42} width={800} p={life(t, T.dieselbe, T.funktion, 0.6, 0.6)}>
-        <Marker p={prog(t, T.dieselbe + 0.2, 0.7)}>Dieselbe Rechnung</Marker> wie bei den Pfeilen.
+      <Lead x={X} y={500} size={42} width={960} p={life(t, T.dieselbe, T.funktion, 0.6, 0.6)}>
+        <Marker p={prog(t, T.dieselbe + 0.2, 0.7)}>The same calculation</Marker> as with the arrows.
       </Lead>
       <Tex tex={F.mat} x={X} y={720} size={64} opacity={life(t, T.matrix, T.funktion, 0.6, 0.6)} onRects={anchors.reg('mat')} keys={Object.fromEntries([1, 2, 3, 4].map((i) => [`m${i}`, {opacity: mFly[i - 1] > 0 ? 0.35 : 1}]))} />
       {mSlots.map((x, i) => (
         <FlyIn key={i} tex={String(M[i])} from={anchors.at('mat', `m${i + 1}`) ?? [0, 0]} to={[x, BASE_Y - M[i] * UNIT - 30]} p={mFly[i]} size={64} toSize={36} />
       ))}
       <Lead x={X} y={820} size={38} width={800} p={life(t, T.eintrag, T.funktion, 0.6, 0.6)}>
-        Auch Matrizen addiert man Eintrag für Eintrag.
+        Matrices, too, are added entry by entry.
       </Lead>
 
       {/* S6 */}
       <Tex tex={F.fdef} x={X} y={300} size={60} opacity={life(t, T.ordnet, T.verschieden, 0.6, 0.6)} />
       <Tex tex={F.gdef} x={X} y={400} size={60} opacity={life(t, T.gAdd, T.verschieden, 0.6, 0.6)} />
       <Lead x={X} y={480} size={38} width={780} p={life(t, T.reihe, T.gAdd, 0.6, 0.5)}>
-        Eine Funktion: ein Eintrag für jede Stelle <i>x</i>.
+        A function: one entry for every position <i>x</i>.
       </Lead>
       <Tex tex={F.fgdef} x={X} y={560} size={60} opacity={life(t, T.entsteht, T.verschieden, 0.6, 0.6)} />
 
       {/* S7 */}
       {[
-        [T.reihenfolge, 'Die Reihenfolge beim Addieren ist egal.'],
-        [T.ausklammern, 'Man darf ausklammern.'],
-        [T.null, 'Es gibt eine Null, die nichts verändert.'],
+        [T.reihenfolge, 'The order of addition doesn’t matter.'],
+        [T.ausklammern, 'You may factor out.'],
+        [T.null, 'There is a zero that changes nothing.'],
       ].map(([at, txt], i) => {
         const p = life(t, at as number, OUTRO, 0.6, 0.4);
         return (
@@ -348,9 +348,9 @@ export const VideoIVR1: React.FC = () => {
           </div>
         );
       })}
-      <Takeaway x={X} y={560} width={860} size={42} p={clamp((t - T.deshalb) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Ein Vektor ist ein Element einer Menge, in der man nach festen Regeln{' '}
-        <Marker p={prog(t, T.deshalb + 2.6, 0.7)}>addieren und skalieren</Marker> kann.
+      <Takeaway label="Key idea" x={X} y={560} width={860} size={42} p={clamp((t - T.deshalb) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
+        A vector is an element of a set in which you can{' '}
+        <Marker p={prog(t, T.deshalb + 2.6, 0.7)}>add and scale</Marker> according to fixed rules.
       </Takeaway>
 
       {t < T.reveal + 1.5 && <TitleLayer t={t} />}

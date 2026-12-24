@@ -1,16 +1,16 @@
-Im letzten Schritt hast du zwei Pfeile addiert: V eins mit den Einträgen zwei und eins, und V zwei mit den Einträgen eins und zwei. Zusammen ergeben sie den Pfeil drei, drei. Diese Rechnung sehen wir uns jetzt noch einmal an, diesmal ohne Pfeile.
+In the last step you added two arrows: V one, with the entries two and one, and V two, with the entries one and two. Together they give the arrow three, three. Now let's look at this calculation once more, this time without arrows.
 
-Ein Pfeil in der Ebene ist durch zwei Zahlen festgelegt: wie weit er nach rechts geht und wie weit nach oben. Diese beiden Zahlen stellen wir als Balken nebeneinander. Bei V eins ist der erste Balken zwei hoch und der zweite eins. Bei V zwei ist es umgekehrt: eins und zwei.
+An arrow in the plane is determined by two numbers: how far it goes to the right, and how far it goes up. We place these two numbers side by side as bars. For V one, the first bar is two high and the second is one high. For V two it's the other way round: one and two.
 
-Jetzt addieren wir. Links hängen wir die Pfeile aneinander. Rechts setzen wir an jeder Stelle den Balken von V zwei auf den Balken von V eins. An der ersten Stelle zwei plus eins, an der zweiten eins plus zwei. Beide Male drei, genau die Spitze des Summenpfeils.
-Beim Strecken mit zwei wird jeder Balken doppelt so hoch: vier und zwei. Das ist zwei mal V eins.
+Now we add. On the left, we join the arrows end to end. On the right, at each position, we place the bar of V two on top of the bar of V one. At the first position, two plus one. At the second, one plus two. Both times we get three, exactly the tip of the sum arrow.
+When we stretch by two, every bar becomes twice as high: four and two. That is two times V one.
 
-Im Raum hat ein Pfeil drei Einträge, zum Beispiel zwei, eins, drei. Das sind drei Balken. Ab vier Einträgen können wir keinen Pfeil mehr zeichnen, die Balken aber schon. Ein Vektor im R N ist eine Reihe aus N Zahlen, und gerechnet wird Stelle für Stelle.
+In space, an arrow has three entries, for example two, one, three. That makes three bars. From four entries on, we can no longer draw an arrow, but we can still draw the bars. A vector in R N is a row of N numbers, and we calculate position by position.
 
-Nun ein Polynom: zwei plus X. Seine Koeffizienten sind zwei und eins, also genau die Balken von V eins. Das Polynom eins plus zwei X hat die Balken von V zwei. Wer die beiden Polynome addiert, addiert ihre Koeffizienten und erhält drei plus drei X. Es ist dieselbe Rechnung wie bei den Pfeilen.
-Eine Zwei-mal-zwei-Matrix hat vier Einträge, also vier Balken. Auch Matrizen addiert man Eintrag für Eintrag.
+Now a polynomial: two plus X. Its coefficients are two and one, so exactly the bars of V one. The polynomial one plus two X has the bars of V two. To add the two polynomials, we add their coefficients, and we get three plus three X. It's the same calculation as with the arrows.
+A two-by-two matrix has four entries, so four bars. Matrices, too, are added entry by entry.
 
-Und eine Funktion? Die Funktion Eff ordnet jeder Stelle X zwischen null und eins einen Wert zu. Diese Werte stellen wir als Balken auf: an vier Stellen, an acht, an immer mehr. Aus den Balken wird der Graph. Eine Funktion ist eine Reihe von Zahlen mit einem Eintrag für jede Stelle X.
-Nun addieren wir G, die Funktion, die jedem X den Wert X zuordnet. An jeder Stelle setzt sich der Balken von G auf den von Eff. Bei X gleich ein Viertel: eins Komma fünf plus null Komma zwei fünf, also eins Komma sieben fünf. Stelle für Stelle entsteht der Graph von Eff plus G.
+And what about a function? The function F assigns a value to every position X between zero and one. We draw these values as bars: at four positions, at eight, at more and more. The bars turn into the graph. A function is a row of numbers, with one entry for every position X.
+Now we add G, the function that assigns to each X the value X itself. At every position, the bar of G is placed on top of the bar of F. At X equals one quarter: one point five plus zero point two five, which is one point seven five. Position by position, the graph of F plus G appears.
 
-Pfeile, Polynome, Matrizen und Funktionen sehen verschieden aus. Gerechnet wird aber in allen Beispielen nach demselben Muster, und überall gelten dieselben Regeln: Die Reihenfolge beim Addieren ist egal, man darf ausklammern, und es gibt eine Null, die nichts verändert. Auf diese Regeln kommt es an, nicht auf das Aussehen. Deshalb heißt jedes Element einer Menge, in der man so addieren und skalieren kann, ein Vektor. Welche Regeln das genau sind, schreiben wir als Nächstes auf.
+Arrows, polynomials, matrices and functions look different. But in all of these examples, the calculation follows the same pattern, and the same rules hold everywhere: the order of addition doesn't matter, you may factor out, and there is a zero that changes nothing. These rules are what matters, not the appearance. That's why every element of a set in which you can add and scale like this is called a vector. Exactly which rules these are, we'll write down next.

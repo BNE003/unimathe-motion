@@ -24,7 +24,7 @@ export const samples = (n: number = N0): number[] => {
 
 export const EXPONENTS = [5, 10, 25, 50, 100];
 export const STOPS = [0.4, 0.5, 0.6]; // Haltepunkte der Hilfslinie
-const de = (v: number, d: number) => v.toFixed(d).replace('.', '{,}');
+const de = (v: number, d: number) => v.toFixed(d);
 // gerundete Werte: 0,116 und 0,884, in der Mitte 0,5
 export const show3 = (v: number) => (Math.abs(v - 0.5) < 1e-9 ? de(v, 1) : de(v, 3));
 
@@ -62,5 +62,5 @@ EXPONENTS.forEach((n) => {
   for (let i = 1; i < m; i++) q += (i % 2 ? 4 : 2) * f(i / m, n);
   ok(near(q / (3 * m), 0.5, 1e-10), `Integral n = ${n}`);
 });
-ok(show3(f(0.4)) === '0{,}116' && show3(f(0.6)) === '0{,}884' && show3(f(0.5)) === '0{,}5', 'gerundete Werte');
+ok(show3(f(0.4)) === '0.116' && show3(f(0.6)) === '0.884' && show3(f(0.5)) === '0.5', 'gerundete Werte');
 ok(116 + 884 === 1000, 'gerundete Summe');

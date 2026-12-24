@@ -1,31 +1,31 @@
-Du sitzt in deiner Mathe-Klausur und hast noch dreißig Sekunden für dieses Integral. Welche Antwort kreuzt du an?
+You're sitting in your calculus exam, with thirty seconds left for this integral. Which answer do you pick?
 
-Das Integral sieht ziemlich unangenehm aus. Aber du brauchst dafür keine einzige Stammfunktion.
+The integral looks pretty nasty. But you don't need a single antiderivative.
 
-Schauen wir uns stattdessen einmal an, wie diese Funktion aussieht.
+Instead, let's take a look at the graph of this function.
 
-Diese blaue Fläche ist genau das Integral, das wir berechnen wollen.
+This blue area is exactly the integral we want to calculate.
 
-Und jetzt machen wir etwas Interessantes. Wir ersetzen jedes X durch eins minus X.
+And now we do something interesting. We replace every X with one minus X.
 
-Geometrisch bedeutet das, dass wir die Funktion an der Mitte des Intervalls spiegeln.
+Geometrically, this means that we reflect the function across the middle of the interval.
 
-Durch die Spiegelung verändert sich der Flächeninhalt natürlich nicht.
+Reflecting it doesn't change the area, of course.
 
-Aber schau mal, was passiert, wenn wir die beiden Funktionswerte an jeder Stelle addieren.
+But look at what happens when we add the two function values at every point.
 
-Egal, welchen Wert wir für X einsetzen, zusammen ergeben sie immer genau eins.
+No matter which value we plug in for X, together they always add up to exactly one.
 
-Und auch rechnerisch lässt sich das ganz einfach zeigen.
+And we can also show this quite easily with algebra.
 
-Wenn wir beide Brüche addieren, erhalten wir im Zähler exakt dasselbe wie im Nenner.
+When we add the two fractions, the numerator becomes exactly the same as the denominator.
 
-Und damit ist der gesamte Ausdruck gleich eins.
+And so the whole expression equals one.
 
-Wir haben also zweimal dieselbe Fläche. Und zusammen ergeben sie ein Quadrat mit dem Flächeninhalt eins.
+So we have the same area twice. And together, they form a square with an area of one.
 
-Eine einzelne Fläche muss deshalb genau ein Halb groß sein.
+So a single area must be exactly one half.
 
-Und das Verrückte ist, selbst wenn wir aus der Fünf eine Hundert machen, bleibt das Ergebnis genau dasselbe.
+And the crazy thing is, even if we turn the five into a hundred, the result stays exactly the same.
 
-UniMathe im App- und Play Store – für deine nächste Matheklausur.
+UniMathe, on the App Store and Google Play. For your next math exam.

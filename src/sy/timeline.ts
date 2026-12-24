@@ -1,47 +1,75 @@
-// Timeline des Klausurvideos „Integral durch Symmetrie“ (Mathe 2).
-// Aufnahme sy-take1.mp3 (76,4 s, Chris, eleven_v4, 650 Credits). Abschnitte aus tools/pauses.mjs, Wortmarken per
-// Abgleich mit einer Vergleichsstimme gemessen (DTW). Lückenloser Schnitt an den leisesten Pausenstellen (VOICE_PIECES).
-// Zusätzliche Stille (GAP) nur am Satzende (Satzzeichen im Text) und nur in Pausen ab MIN_PAUSE.
+// Zeitplan zu „Integral durch Symmetrie“ (englische Fassung, Calculus“.
+// Aufnahme sy-en-take1.mp3 (Adam Spencer, xKhbyU7E3bC6T89Kn26c, eleven_v4), Schlusssatz mit „UniMathe“ aus sy-en-cta.mp3,
+// zusammen in sy-en.wav (Atmen abgesenkt). Abschnitte an gemessenen Pausen, Wortmarken aus den Zeitstempeln der Aufnahme.
+// Zusätzliche Stille (GAP) nur am Satzende und nur in stillen Pausen ab MIN_PAUSE. Text: voice.txt
 
-export const VOICE = 'voice/sy-take1.mp3';
+export const VOICE = 'voice/sy-en.wav';
 export const MUSIC = 'music-sy.wav';
 
 const S: [number, number, string][] = [
-  [0, 4.22, 'Du sitzt in deiner Mathe-Klausur und hast noch dreißig Sekunden für dieses Integral.'], // 0
-  [4.84, 6.06, 'Welche Antwort kreuzt du an?'], // 1
-  [6.68, 9.06, 'Das Integral sieht ziemlich unangenehm aus.'], // 2
-  [9.54, 12.2, 'Aber du brauchst dafür keine einzige Stammfunktion.'], // 3
-  [12.74, 15.72, 'Schauen wir uns stattdessen einmal an, wie diese Funktion aussieht.'], // 4
-  [16.44, 19.82, 'Diese blaue Fläche ist genau das Integral, das wir berechnen wollen.'], // 5
-  [20.38, 22.22, 'Und jetzt machen wir etwas Interessantes.'], // 6
-  [22.8, 25.88, 'Wir ersetzen jedes X durch eins minus X.'], // 7
-  [26.56, 27.8, 'Geometrisch bedeutet das,'], // 8
-  [27.96, 30.82, 'dass wir die Funktion an der Mitte des Intervalls spiegeln.'], // 9
-  [31.32, 34.24, 'Durch die Spiegelung verändert sich der Flächeninhalt natürlich nicht.'], // 10
-  [34.8, 39.1, 'Aber schau mal, was passiert, wenn wir die beiden Funktionswerte an jeder Stelle addieren.'], // 11
-  [39.66, 41.82, 'Egal, welchen Wert wir für X einsetzen,'], // 12
-  [42.06, 44.46, 'zusammen ergeben sie immer genau eins.'], // 13
-  [45.04, 47.4, 'Und auch rechnerisch lässt sich das ganz einfach zeigen.'], // 14
-  [47.92, 52.1, 'Wenn wir beide Brüche addieren, erhalten wir im Zähler exakt dasselbe wie im Nenner.'], // 15
-  [52.6, 55.08, 'Und damit ist der gesamte Ausdruck gleich eins.'], // 16
-  [55.62, 57.86, 'Wir haben also zweimal dieselbe Fläche.'], // 17
-  [58.36, 61.66, 'Und zusammen ergeben sie ein Quadrat mit dem Flächeninhalt eins.'], // 18
-  [62.2, 65.36, 'Eine einzelne Fläche muss deshalb genau ein Halb groß sein.'], // 19
-  [65.84, 66.84, 'Und das Verrückte ist,'], // 20
-  [67.1, 69.44, 'selbst wenn wir aus der Fünf eine Hundert machen,'], // 21
-  [69.68, 71.54, 'bleibt das Ergebnis genau dasselbe.'], // 22
-  [72.26, 74.22, 'UniMathe im App- und Play Store'], // 23
-  [74.56, 76.4, 'für deine nächste Matheklausur.'], // 24
+  [0.00, 3.72, 'You\'re sitting in your calculus exam, with thirty seconds left for this integral.'], // 0
+  [4.33, 5.22, 'Which answer do you pick?'], // 1
+  [5.79, 7.39, 'The integral looks pretty nasty.'], // 2
+  [8.02, 10.05, 'But you don\'t need a single antiderivative.'], // 3
+  [10.62, 13.23, 'Instead, let\'s take a look at the graph of this function.'], // 4
+  [13.93, 17.06, 'This blue area is exactly the integral we want to calculate.'], // 5
+  [17.59, 19.00, 'And now we do something interesting.'], // 6
+  [19.47, 22.41, 'We replace every X with one minus X.'], // 7
+  [23.01, 24.42, 'Geometrically, this means'], // 8
+  [24.46, 27.24, 'that we reflect the function across the middle of the interval.'], // 9
+  [27.92, 29.99, 'Reflecting it doesn\'t change the area, of course.'], // 10
+  [30.32, 33.91, 'But look at what happens when we add the two function values at every point.'], // 11
+  [34.42, 36.66, 'No matter which value we plug in for X,'], // 12
+  [36.92, 39.71, 'together they always add up to exactly one.'], // 13
+  [40.26, 42.60, 'And we can also show this quite easily with algebra.'], // 14
+  [43.12, 47.80, 'When we add the two fractions, the numerator becomes exactly the same as the denominator.'], // 15
+  [48.18, 50.06, 'And so the whole expression equals one.'], // 16
+  [50.54, 52.63, 'So we have the same area twice.'], // 17
+  [52.98, 55.82, 'And together, they form a square with an area of one.'], // 18
+  [56.26, 59.43, 'So a single area must be exactly one half.'], // 19
+  [59.92, 60.96, 'And the crazy thing is,'], // 20
+  [61.13, 63.45, 'even if we turn the five into a hundred,'], // 21
+  [63.72, 65.59, 'the result stays exactly the same.'], // 22
+  [66.37, 68.95, 'UniMathe, on the App Store and Google Play.'], // 23
+  [69.45, 70.54, 'For your next math exam.'], // 24
+];
+// Wortanfänge je Abschnitt in Sekunden der Sprachdatei (Zeitstempel der Aufnahme)
+const WORDS: [string, number][][] = [
+  [['You\'re', 0.00], ['sitting', 0.20], ['in', 0.48], ['your', 0.56], ['calculus', 0.72], ['exam', 1.20], ['with', 1.88], ['thirty', 2.08], ['seconds', 2.48], ['left', 2.88], ['for', 3.08], ['this', 3.20], ['integral', 3.36]],
+  [['Which', 4.32], ['answer', 4.60], ['do', 4.76], ['you', 4.88], ['pick', 5.08]],
+  [['The', 5.76], ['integral', 6.04], ['looks', 6.36], ['pretty', 6.56], ['nasty', 6.96]],
+  [['But', 8.00], ['you', 8.16], ['don\'t', 8.40], ['need', 8.64], ['a', 8.80], ['single', 8.96], ['antiderivative', 9.36]],
+  [['Instead', 10.64], ['let\'s', 11.44], ['take', 11.68], ['a', 11.80], ['look', 11.92], ['at', 12.04], ['the', 12.12], ['graph', 12.24], ['of', 12.60], ['this', 12.72], ['function', 12.88]],
+  [['This', 13.92], ['blue', 14.16], ['area', 14.48], ['is', 14.88], ['exactly', 15.04], ['the', 15.68], ['integral', 15.92], ['we', 16.16], ['want', 16.32], ['to', 16.44], ['calculate', 16.56]],
+  [['And', 17.60], ['now', 17.76], ['we', 17.96], ['do', 18.08], ['something', 18.24], ['interesting', 18.56]],
+  [['We', 19.60], ['replace', 19.92], ['every', 20.24], ['X', 20.72], ['with', 21.20], ['one', 21.44], ['minus', 21.76], ['X', 22.16]],
+  [['Geometrically', 23.04], ['this', 24.00], ['means', 24.24]],
+  [['that', 24.48], ['we', 24.60], ['reflect', 24.72], ['the', 25.24], ['function', 25.36], ['across', 25.76], ['the', 26.32], ['middle', 26.52], ['of', 26.68], ['the', 26.80], ['interval', 26.88]],
+  [['Reflecting', 27.92], ['it', 28.40], ['doesn\'t', 28.56], ['change', 28.80], ['the', 29.04], ['area', 29.20], ['of', 29.56], ['course', 29.68]],
+  [['But', 30.48], ['look', 30.64], ['at', 30.80], ['what', 30.88], ['happens', 31.04], ['when', 31.48], ['we', 31.60], ['add', 31.84], ['the', 32.04], ['two', 32.16], ['function', 32.40], ['values', 32.80], ['at', 33.16], ['every', 33.28], ['point', 33.60]],
+  [['No', 34.56], ['matter', 34.72], ['which', 35.04], ['value', 35.28], ['we', 35.60], ['plug', 35.76], ['in', 35.96], ['for', 36.08], ['X', 36.32]],
+  [['together', 37.00], ['they', 37.60], ['always', 38.04], ['add', 38.32], ['up', 38.56], ['to', 38.72], ['exactly', 38.92], ['one', 39.44]],
+  [['And', 40.32], ['we', 40.44], ['can', 40.56], ['also', 40.76], ['show', 40.96], ['this', 41.20], ['quite', 41.36], ['easily', 41.68], ['with', 42.08], ['algebra', 42.24]],
+  [['When', 43.28], ['we', 43.44], ['add', 43.60], ['the', 43.80], ['two', 43.92], ['fractions', 44.08], ['the', 44.92], ['numerator', 45.04], ['becomes', 45.60], ['exactly', 46.00], ['the', 46.64], ['same', 46.84], ['as', 47.00], ['the', 47.12], ['denominator', 47.20]],
+  [['And', 48.16], ['so', 48.32], ['the', 48.48], ['whole', 48.64], ['expression', 48.80], ['equals', 49.44], ['one', 49.84]],
+  [['So', 50.72], ['we', 50.88], ['have', 51.04], ['the', 51.20], ['same', 51.36], ['area', 51.68], ['twice', 52.08]],
+  [['And', 52.96], ['together', 53.12], ['they', 53.80], ['form', 53.92], ['a', 54.19], ['square', 54.24], ['with', 54.80], ['an', 54.96], ['area', 55.20], ['of', 55.44], ['one', 55.60]],
+  [['So', 56.40], ['a', 56.64], ['single', 56.80], ['area', 57.12], ['must', 57.68], ['be', 58.00], ['exactly', 58.16], ['one', 58.80], ['half', 59.04]],
+  [['And', 59.92], ['the', 60.04], ['crazy', 60.12], ['thing', 60.60], ['is', 60.80]],
+  [['even', 61.36], ['if', 61.60], ['we', 61.72], ['turn', 61.84], ['the', 62.04], ['five', 62.24], ['into', 62.56], ['a', 62.88], ['hundred', 63.04]],
+  [['the', 63.72], ['result', 63.96], ['stays', 64.24], ['exactly', 64.56], ['the', 65.20], ['same', 65.36]],
+  [['UniMathe', 66.32], ['on', 67.36], ['the', 67.48], ['App', 67.60], ['Store', 67.84], ['and', 68.24], ['Google', 68.40], ['Play', 68.72]],
+  [['For', 69.44], ['your', 69.60], ['next', 69.80], ['math', 70.00], ['exam', 70.24]],
 ];
 
 // Stille nach einem Abschnitt im Video; ohne Eintrag bleibt die Pause der Aufnahme
 const GAP: Record<number, number> = {
-  1: 2.35, // Countdown
+  1: 2.65, // Countdown
   4: 1.3, // Kurve zeichnet sich
   7: 2.9, // 1−(1−x) = x
   9: 1.2, // Umklappen ausklingen lassen
-  10: 1.0, // beide Flächen gleich groß
-  11: 2.0, // erste Stelle: 0,116 + 0,884 = 1
+  10: 1.5, // beide Flächen gleich groß
+  11: 2.2, // erste Stelle: 0.116 + 0.884 = 1
   13: 4.3, // Streifen füllen das Quadrat
   15: 0.8,
   16: 1.0, // f(x) + f(1−x) = 1
@@ -50,9 +78,9 @@ const GAP: Record<number, number> = {
   22: 1.8, // Hinweis lesen
 };
 
-// Schnittpunkte: leiseste Stelle jeder Pause der Aufnahme (gemessen, 10-ms-Fenster)
-const CUT = [4.635, 6.63, 9.38, 12.405, 16.335, 20.07, 22.45, 26.425, 27.835, 31.245, 34.66, 39.61, 41.96, 44.945, 47.635, 52.47, 55.455, 58.3, 61.955, 65.785, 66.985, 69.65, 72.17, 74.4];
-const VOICE_END = 76.4;
+// Schnittpunkte: Mitte der stillen Stelle jeder Pause (gemessen)
+const CUT = [4.025, 5.505, 7.705, 10.335, 13.58, 17.325, 19.235, 22.71, 24.44, 27.58, 30.155, 34.165, 36.79, 39.985, 42.86, 47.99, 50.3, 52.805, 56.04, 59.675, 61.045, 63.585, 65.98, 69.2];
+const VOICE_END = 70.8000;
 
 type Clip = {from: number; to: number; at: number; i: number; a0: number; a1: number};
 export const CLIPS: Clip[] = (() => {
@@ -67,7 +95,7 @@ export const CLIPS: Clip[] = (() => {
   });
   return out;
 })();
-const MIN_PAUSE = 0.4;
+const MIN_PAUSE = 0.3;
 Object.keys(GAP).forEach((k) => {
   const i = Number(k);
   if (!/[.?]$/.test(S[i][2])) throw new Error(`Stille nach Abschnitt ${i} liegt nicht am Satzende`);
@@ -93,11 +121,11 @@ export const VOICE_PIECES: {start: number; a0: number; a1: number}[] = (() => {
 // lückenlos: jedes Stück der Aufnahme genau einmal
 if (Math.abs(VOICE_PIECES.reduce((s, p) => s + (p.a1 - p.a0), 0) - VOICE_END) > 1e-6) throw new Error('Stimmstücke nicht lückenlos');
 
-// Sekunde in der Sprachdatei → Sekunde im Video
-export const V = (s: number) => {
-  let c = CLIPS[0];
-  for (const x of CLIPS) if (x.from <= s + 1e-6) c = x;
-  return c.at + (s - c.from);
+// Wortanfang im Video: Abschnitt, Wort, wievieltes Vorkommen
+export const W = (i: number, word: string, nth = 0) => {
+  const hits = WORDS[i].filter(([w]) => w === word);
+  if (!hits[nth]) throw new Error(`Wort „${word}“ fehlt in Abschnitt ${i}`);
+  return CLIPS[i].at + Math.max(0, hits[nth][1] - CLIPS[i].from);
 };
 export const A = (i: number) => CLIPS[i].at;
 export const E = (i: number) => CLIPS[i].at + (CLIPS[i].to - CLIPS[i].from);
@@ -108,29 +136,29 @@ export const TOTAL = Math.round((LAST.at + (LAST.to - LAST.from) + 1.0) * 10) / 
 export const T = {
   // Hook
   cards: 0.9,
-  ring: V(4.95),
+  ring: A(1) + 0.11,
   zu: A(2) - 0.3, // Karten klappen zu
-  stamm: V(7.72),
-  keine: V(10.68),
+  stamm: W(2, 'nasty'),
+  keine: W(3, 'single'),
   // Funktion
   schau: A(4) - 0.1,
-  kurve: V(14.4),
-  blau: V(16.55),
-  labelI: V(18.0),
+  kurve: W(4, 'graph'),
+  blau: W(5, 'blue'),
+  labelI: W(5, 'integral'),
   // Ersetzen und Spiegeln
   ers: A(7) - 0.2,
-  neu: V(24.6),
+  neu: W(7, 'one'),
   auf1: E(7) + 0.75,
   auf2: E(7) + 1.7,
   geo: A(8),
-  kopie: V(28.2),
-  klapp: V(29.1),
+  kopie: W(9, 'reflect'),
+  klapp: W(9, 'across'),
   gleich: A(10) - 0.15,
   // Werte addieren
   zusammen: A(11) - 0.15,
-  linie: V(36.1),
-  s1: V(37.7),
-  s2: E(11) + 1.6,
+  linie: W(11, 'when'),
+  s1: W(11, 'values'),
+  s2: E(11) + 1.8,
   s3: A(12) + 1.7,
   lauf: A(12) + 3.1,
   streifen: E(13) + 0.25,
@@ -138,54 +166,53 @@ export const T = {
   voll: E(13) + 3.05,
   // Rechnung
   rech: A(14) - 0.15,
-  brueche: V(46.3),
+  brueche: W(14, 'this'),
   tausch: A(15) - 0.35,
-  plus: V(48.6),
-  zaehler: V(50.0),
-  nenner: V(51.75),
-  eins: V(54.35),
+  plus: W(15, 'two'),
+  zaehler: W(15, 'numerator'),
+  nenner: W(15, 'denominator'),
+  eins: W(16, 'one'),
   sub: A(17) - 0.1,
   // Auflösung
   quad: A(18) - 0.45,
-  ii: V(58.5),
-  int1: V(60.2),
-  eins2: V(61.2),
+  ii: A(18) + 0.14,
+  int1: W(18, 'square'),
+  eins2: W(18, 'one'),
   zwei: A(19) + 0.25,
-  halb: V(64.0),
+  halb: W(19, 'exactly'),
   erg: E(19) + 0.55,
   // Twist
   twist: A(20) - 0.35,
-  n10: V(66.6),
-  n25: V(67.3),
-  n50: V(68.0),
-  n100: V(68.65),
-  gilt: V(70.6),
+  n10: W(21, 'even'),
+  n25: W(21, 'turn'),
+  n50: W(21, 'five') + 0.15,
+  n100: W(21, 'hundred'),
+  gilt: W(22, 'stays'),
   // CTA
   cta: A(23),
-  stores: V(73.33),
+  stores: W(23, 'App'),
 };
 
-// Untertitel: [Start, Ende] in Sekunden der Sprachdatei. Im CTA keine.
-const SUB: [number, number, string][] = [
-  [0, 4.22, 'Du sitzt in deiner Mathe-Klausur und hast noch 30 Sekunden für dieses Integral.'],
-  [4.84, 6.06, 'Welche Antwort kreuzt du an?'],
-  [6.68, 9.06, 'Das Integral sieht ziemlich unangenehm aus.'],
-  [9.54, 12.2, 'Aber du brauchst dafür keine einzige Stammfunktion.'],
-  [12.74, 15.72, 'Schauen wir uns stattdessen einmal an, wie diese Funktion aussieht.'],
-  [16.44, 19.82, 'Diese blaue Fläche ist genau das Integral, das wir berechnen wollen.'],
-  [20.38, 22.22, 'Und jetzt machen wir etwas Interessantes.'],
-  [22.8, 25.88, 'Wir ersetzen jedes x durch 1 − x.'],
-  [26.56, 30.82, 'Geometrisch bedeutet das, dass wir die Funktion an der Mitte des Intervalls spiegeln.'],
-  [31.32, 34.24, 'Durch die Spiegelung verändert sich der Flächeninhalt natürlich nicht.'],
-  [34.8, 39.1, 'Aber schau mal, was passiert, wenn wir die beiden Funktionswerte an jeder Stelle addieren.'],
-  [39.66, 44.46, 'Egal, welchen Wert wir für x einsetzen, zusammen ergeben sie immer genau 1.'],
-  [45.04, 47.4, 'Und auch rechnerisch lässt sich das ganz einfach zeigen.'],
-  [47.92, 52.1, 'Wenn wir beide Brüche addieren, erhalten wir im Zähler exakt dasselbe wie im Nenner.'],
-  [52.6, 55.08, 'Und damit ist der gesamte Ausdruck gleich 1.'],
-  [55.62, 57.86, 'Wir haben also zweimal dieselbe Fläche.'],
-  [58.36, 61.66, 'Und zusammen ergeben sie ein Quadrat mit dem Flächeninhalt 1.'],
-  [62.2, 65.36, 'Eine einzelne Fläche muss deshalb genau 1/2 groß sein.'],
-  [65.84, 69.6, 'Und das Verrückte ist, selbst wenn wir aus der 5 eine 100 machen,'],
-  [69.68, 71.54, 'bleibt das Ergebnis genau dasselbe.'],
+// Untertitel: [Start, Ende] im Video. Im CTA keine.
+export const SUBTITLES: [number, number, string][] = [
+  [A(0), E(0), "You're sitting in your calculus exam, with 30 seconds left for this integral."],
+  [A(1), E(1), 'Which answer do you pick?'],
+  [A(2), E(2), 'The integral looks pretty nasty.'],
+  [A(3), E(3), "But you don't need a single antiderivative."],
+  [A(4), E(4), "Instead, let's take a look at the graph of this function."],
+  [A(5), E(5), 'This blue area is exactly the integral we want to calculate.'],
+  [A(6), E(6), 'And now we do something interesting.'],
+  [A(7), E(7), 'We replace every x with 1 − x.'],
+  [A(8), E(9), 'Geometrically, this means that we reflect the function across the middle of the interval.'],
+  [A(10), E(10), "Reflecting it doesn't change the area, of course."],
+  [A(11), E(11), 'But look at what happens when we add the two function values at every point.'],
+  [A(12), E(13), 'No matter which value we plug in for x, together they always add up to exactly 1.'],
+  [A(14), E(14), 'And we can also show this quite easily with algebra.'],
+  [A(15), E(15), 'When we add the two fractions, the numerator becomes exactly the same as the denominator.'],
+  [A(16), E(16), 'And so the whole expression equals 1.'],
+  [A(17), E(17), 'So we have the same area twice.'],
+  [A(18), E(18), 'And together, they form a square with an area of 1.'],
+  [A(19), E(19), 'So a single area must be exactly 1/2.'],
+  [A(20), E(21), 'And the crazy thing is, even if we turn the 5 into a 100,'],
+  [A(22), E(22), 'the result stays exactly the same.'],
 ];
-export const SUBTITLES: [number, number, string][] = SUB.map(([a, b, s]) => [V(a), V(b), s]);

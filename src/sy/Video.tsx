@@ -10,7 +10,7 @@ import {C, H, W} from '../theme';
 import {F, useTexFonts} from '../fonts';
 import {bump, clamp, easeInOutCubic, easeOutCubic, lerp, sec, springOS} from '../math';
 import {Backdrop, Grain, Tex, useSec} from '../ui';
-import {A as SA, E as SE, MUSIC, T, V, VOICE, VOICE_PIECES} from './timeline';
+import {A as SA, E as SE, MUSIC, T, W as SW, VOICE, VOICE_PIECES} from './timeline';
 import {Atom, atomAt, frac, hide, layoutState, MAX_W, mix, MState, Morph, Node, rgba, Row, shadow, show, useTexReady} from './kit';
 import {ease} from './common';
 import {AppPill, Cta, GridBg, LogoCta, Subtitles} from './shell';
@@ -384,7 +384,7 @@ const Sweep: React.FC = () => {
       <Chip x={px + 102} y={Math.min(y0 - 36 - up * fb * b.s, yb - hy / 2)} o={lab(1)} />
       <Num x={px - 100} y={Math.min(y0 - 36, y0 - hb / 2)} tex={show3(f(Lx))} size={48} color={BL} o={lab(0)} />
       <Num x={px + 102} y={Math.min(y0 - 36 - up * fb * b.s, yb - hy / 2)} tex={show3(f(1 - Lx))} size={48} color={YE} o={lab(1)} />
-      <Num x={px} y={y0 + 46} tex={live || Math.abs(x - Lx) > 1e-3 ? 'x' : `x=${`${Lx}`.replace('.', '{,}')}`} size={46} color={TQ} />
+      <Num x={px} y={y0 + 46} tex={live || Math.abs(x - Lx) > 1e-3 ? 'x' : `x=${`${Lx}`}`} size={46} color={TQ} />
     </div>
   );
 };
@@ -415,7 +415,7 @@ const HY1 = 346;
 const HY2 = 436;
 const HS1 = 52;
 const HS2 = 68;
-const dec = (v: number) => `${v}`.replace('.', '{,}');
+const dec = (v: number) => `${v}`;
 const headA = (i: number): Node[] => [a('fb', `f(${dec(STOPS[i])})`, BL), a('p', '+'), a('fy', `f(${dec(+(1 - STOPS[i]).toFixed(1))})`, YE)];
 const headB = (i: number): Node[] => [a('q', i === 1 ? '=' : '\\approx', WH, {pad: 0.2}), a('vb', show3(f(STOPS[i])), BL), a('p', '+'), a('vy', show3(f(1 - STOPS[i])), YE), a('e', '='), a('one', '1')];
 const Heads: React.FC = () => {
@@ -490,11 +490,11 @@ const Formula: React.FC = () => {
   const stO = show(t, T.stamm, 0.45) * hide(t, T.schau - 0.15, 0.3);
   return (
     <>
-      <div style={{position: 'absolute', left: 0, width: 1040, top: 312, textAlign: 'center', fontFamily: F.mono, fontWeight: 600, fontSize: 36, letterSpacing: '.1em', color: WH, opacity: 1 - ease(t, T.schau - 0.15, 0.35)}}>MATHE 2 KLAUSURAUFGABE</div>
+      <div style={{position: 'absolute', left: 0, width: 1040, top: 312, textAlign: 'center', fontFamily: F.mono, fontWeight: 600, fontSize: 36, letterSpacing: '.1em', color: WH, opacity: 1 - ease(t, T.schau - 0.15, 0.35)}}>CALCULUS EXAM PROBLEM</div>
       <Morph t={t} states={FQ} cx={CX} cy={IY} size={IS} o={hide(t, T.zusammen - 0.05, 0.35)} />
       {sh > 0 && sh < 1 ? <div style={{position: 'absolute', left: 100, top: 420, width: 840, height: 250, opacity: Math.sin(Math.PI * sh) * 0.8, maskImage: 'linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent)', background: `radial-gradient(130px 150px at ${easeInOutCubic(sh) * 840}px 50%, rgba(255,255,255,.2), rgba(255,255,255,0))`}} /> : null}
       <Line y={820} o={stO} size={40}>
-        Stammfunktion
+        Antiderivative
       </Line>
       <Num x={CX} y={915} tex="F(x)=\;?" size={96} o={stO * (1 - 0.45 * so)} />
       <Svg o={stO}>
@@ -645,7 +645,7 @@ const Subst: React.FC = () => {
       <Lim id="i2" swap={sw} o={show(t, s2, 0.45)} color={mix(WH, TQ, act)} />
       <Num x={CX} y={1165} tex={`u=1-x,\\qquad du=-dx`} size={54} color={TQ} o={show(t, S0 + 0.75, 0.45) * hide(t, s4 + 0.05, 0.35)} />
       <Line y={1165} o={show(t, s4 + 0.35, 0.4)} size={42} color={WH} weight={600}>
-        Beide Flächen sind gleich groß.
+        Both areas are equal.
       </Line>
     </div>
   );
@@ -703,7 +703,7 @@ const Result: React.FC = () => {
       <Morph t={t} states={GQ} cx={CX} cy={GY} size={GS} />
       <Options y={1018} from={OPT_AT} step={0.14} out={T.twist - 0.15} solve={SOLVE} />
       <Line y={1284} o={show(t, T.gilt - 0.2, 0.45)} size={40} color={WH} weight={600}>
-        Gilt für jeden positiven Exponenten.
+        Works for every positive exponent.
       </Line>
     </div>
   );

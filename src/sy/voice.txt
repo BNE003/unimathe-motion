@@ -28,4 +28,4 @@ So a single area must be exactly one half.
 
 And the crazy thing is, even if we turn the five into a hundred, the result stays exactly the same.
 
-UniMathe, on the App Store and Google Play. For your next math exam.
+UniMath, on the App Store and Google Play. For your next math exam.

@@ -1,5 +1,5 @@
 // Zeitplan zu „Integral durch Symmetrie“ (englische Fassung, Calculus“.
-// Aufnahme sy-en-take1.mp3 (Adam Spencer, xKhbyU7E3bC6T89Kn26c, eleven_v4), Schlusssatz mit „UniMathe“ aus sy-en-cta.mp3,
+// Aufnahme sy-en-take1.mp3 (Adam Spencer, xKhbyU7E3bC6T89Kn26c, eleven_v4), Schlusssatz mit „UniMath“ aus sy-en-cta.mp3,
 // zusammen in sy-en.wav (Atmen abgesenkt). Abschnitte an gemessenen Pausen, Wortmarken aus den Zeitstempeln der Aufnahme.
 // Zusätzliche Stille (GAP) nur am Satzende und nur in stillen Pausen ab MIN_PAUSE. Text: voice.txt
 
@@ -30,8 +30,8 @@ const S: [number, number, string][] = [
   [59.92, 60.96, 'And the crazy thing is,'], // 20
   [61.13, 63.45, 'even if we turn the five into a hundred,'], // 21
   [63.72, 65.59, 'the result stays exactly the same.'], // 22
-  [66.37, 68.95, 'UniMathe, on the App Store and Google Play.'], // 23
-  [69.45, 70.54, 'For your next math exam.'], // 24
+  [66.34, 68.89, 'UniMath, on the App Store and Google Play.'], // 23
+  [69.38, 70.54, 'For your next math exam.'], // 24
 ];
 // Wortanfänge je Abschnitt in Sekunden der Sprachdatei (Zeitstempel der Aufnahme)
 const WORDS: [string, number][][] = [
@@ -58,8 +58,8 @@ const WORDS: [string, number][][] = [
   [['And', 59.92], ['the', 60.04], ['crazy', 60.12], ['thing', 60.60], ['is', 60.80]],
   [['even', 61.36], ['if', 61.60], ['we', 61.72], ['turn', 61.84], ['the', 62.04], ['five', 62.24], ['into', 62.56], ['a', 62.88], ['hundred', 63.04]],
   [['the', 63.72], ['result', 63.96], ['stays', 64.24], ['exactly', 64.56], ['the', 65.20], ['same', 65.36]],
-  [['UniMathe', 66.32], ['on', 67.36], ['the', 67.48], ['App', 67.60], ['Store', 67.84], ['and', 68.24], ['Google', 68.40], ['Play', 68.72]],
-  [['For', 69.44], ['your', 69.60], ['next', 69.80], ['math', 70.00], ['exam', 70.24]],
+  [['UniMath', 66.32], ['on', 67.28], ['the', 67.40], ['App', 67.52], ['Store', 67.76], ['and', 68.08], ['Google', 68.32], ['Play', 68.64]],
+  [['For', 69.36], ['your', 69.52], ['next', 69.80], ['math', 70.00], ['exam', 70.24]],
 ];
 
 // Stille nach einem Abschnitt im Video; ohne Eintrag bleibt die Pause der Aufnahme
@@ -79,8 +79,8 @@ const GAP: Record<number, number> = {
 };
 
 // Schnittpunkte: Mitte der stillen Stelle jeder Pause (gemessen)
-const CUT = [4.025, 5.505, 7.705, 10.335, 13.58, 17.325, 19.235, 22.71, 24.44, 27.58, 30.155, 34.165, 36.79, 39.985, 42.86, 47.99, 50.3, 52.805, 56.04, 59.675, 61.045, 63.585, 65.98, 69.2];
-const VOICE_END = 70.8000;
+const CUT = [4.025, 5.505, 7.705, 10.335, 13.58, 17.325, 19.235, 22.71, 24.44, 27.58, 30.155, 34.165, 36.79, 39.985, 42.86, 47.99, 50.3, 52.805, 56.04, 59.675, 61.045, 63.585, 65.965, 69.135];
+const VOICE_END = 70.8800;
 
 type Clip = {from: number; to: number; at: number; i: number; a0: number; a1: number};
 export const CLIPS: Clip[] = (() => {

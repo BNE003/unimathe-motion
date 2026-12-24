@@ -1,17 +1,17 @@
-Die Ebene E kennst du bisher nur als Gleichung: Z gleich X plus Y. Jetzt bauen wir sie im Raum auf, und zwar auf zwei verschiedene Arten. Der Boden ist die X-Y-Ebene, die Z-Achse zeigt nach oben.
+So far you know the plane E only as an equation: Z equals X plus Y. Now we build it in space, in two different ways. The floor is the X-Y plane, and the Z-axis points upwards.
 
-Die Gleichung ist eine Regel für die Höhe. Über jedem Punkt X, Y des Bodens liegt der Punkt von E in der Höhe X plus Y. Über eins, zwei also in Höhe drei. Über eins, minus eins in Höhe null: Dort berührt die Ebene den Boden. Und wo X plus Y negativ ist, liegt sie unter dem Boden.
-Die Spitzen aller Säulen bilden eine schräge Ebene. Sie geht durch den Ursprung, denn über null, null ist die Höhe null.
+The equation is a rule for the height. Above every point X, Y of the floor lies the point of E at height X plus Y. So above one, two at height three. Above one, minus one at height zero: there the plane touches the floor. And where X plus Y is negative, it lies below the floor.
+The tips of all the columns form a slanted plane. It passes through the origin, because above zero, zero the height is zero.
 
-Jetzt die zweite Beschreibung. Wir nehmen nur zwei Pfeile: B eins mit den Einträgen eins, null, eins und B zwei mit null, eins, eins. Und wir bauen damit, wie in Kapitel vier: skalieren und addieren.
-Mit ganzzahligen Koeffizienten entsteht ein Gitter aus Knoten. Lassen wir alle reellen Zahlen zu, schließt sich das Gitter zu einer Fläche. Das ist der Spann von B eins und B zwei.
-Und diese Fläche liegt genau auf der Ebene aus den Säulen.
+Now the second description. We take just two arrows: B one with the entries one, zero, one, and B two with zero, one, one. And we build with them, as in chapter four: scaling and adding.
+With integer coefficients we get a grid of nodes. If we allow all real numbers, the grid closes up into a surface. That is the span of B one and B two.
+And this surface lies exactly on the plane made of columns.
 
-Warum passt das so genau? Schau auf den Schatten am Boden. Ein Schritt mit B eins schiebt den Schatten um eins in X-Richtung und hebt den Punkt um eins. Ein Schritt mit B zwei schiebt den Schatten um eins in Y-Richtung und hebt ihn ebenfalls um eins.
-Für einmal B eins plus zweimal B zwei liegt der Schatten bei eins, zwei, und die Höhe ist eins plus zwei, also drei. Die Koeffizienten sind genau die Bodenkoordinaten, und die Höhe ist automatisch ihre Summe. Genau das verlangt die Gleichung.
+Why does it fit so perfectly? Look at the shadow on the floor. One step with B one moves the shadow by one in the X-direction and lifts the point by one. One step with B two moves the shadow by one in the Y-direction and lifts it by one as well.
+For one times B one plus two times B two, the shadow is at one, two, and the height is one plus two, so three. The coefficients are exactly the floor coordinates, and the height is automatically their sum. That is just what the equation demands.
 
-Den Punkt eins, eins, eins erreicht man dagegen nicht. Sein Schatten liegt bei eins, eins, also müssten beide Koeffizienten eins sein. Die liefern aber die Höhe zwei. Der Punkt liegt eine Einheit unter der Ebene, und ein anderes Koeffizientenpaar gibt es nicht, weil der Schatten die Koeffizienten schon festlegt.
+The point one, one, one, however, cannot be reached. Its shadow is at one, one, so both coefficients would have to be one. But they give height two. The point lies one unit below the plane, and there is no other pair of coefficients, because the shadow already fixes them.
 
-Senken wir die ganze Ebene um eins ab, entsteht G aus Kapitel drei. Der Punkt eins, eins, eins liegt jetzt darauf, aber der Ursprung nicht mehr. Und G lässt sich aus keinen Pfeilen weben: Null mal jeder Pfeil ergibt den Ursprung, also enthält jeder Spann den Ursprung.
+If we lower the whole plane by one, we get G from chapter three. The point one, one, one now lies on it, but the origin no longer does. And G cannot be woven from any arrows: zero times every arrow gives the origin, so every span contains the origin.
 
-Eine Ebene, zwei Beschreibungen. Die Gleichung prüft, ob ein Punkt dazugehört. Der Spann sagt, wie man jeden Punkt baut. Dass beide wirklich dieselbe Menge sind, schreiben wir im nächsten Schritt als Beweis in zwei Richtungen auf.
+One plane, two descriptions. The equation checks whether a point belongs. The span tells you how to build every point. That both really are the same set, we'll write down in the next step as a proof in two directions.

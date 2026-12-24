@@ -1,0 +1,45 @@
+So far you know the plane E only as an equation: Z equals X plus Y. Now we build it in space, in two different ways. The floor is the X-Y plane, and the Z-axis points upwards.
+
+The equation is a rule for the height. Above every point X, Y of the floor lies the point of E at height X plus Y. So above one, two at height three. Above one, minus one at height zero: there the plane touches the floor. And where X plus Y is negative, it lies below the floor.
+The tips of all the columns form a slanted plane. It passes through the origin, because above zero, zero the height is zero.
+
+Now the second description. We take just two arrows: B one with the entries one, zero, one, and B two with zero, one, one. And we build with them, as in chapter four: scaling and adding.
+With integer coefficients we get a grid of nodes. If we allow all real numbers, the grid closes up into a surface. That is the span of B one and B two.
+And this surface lies exactly on the plane made of columns.
+
+Why does it fit so perfectly? Look at the shadow on the floor. One step with B one moves the shadow by one in the X-direction and lifts the point by one. One step with B two moves the shadow by one in the Y-direction and lifts it by one as well.
+For one times B one plus two times B two, the shadow is at one, two, and the height is one plus two, so three. The coefficients are exactly the floor coordinates, and the height is automatically their sum. That is just what the equation demands.
+
+The point one, one, one, however, cannot be reached. Its shadow is at one, one, so both coefficients would have to be one. But they give height two. The point lies one unit below the plane, and there is no other pair of coefficients, because the shadow already fixes them.
+
+If we lower the whole plane by one, we get G from chapter three. The point one, one, one now lies on it, but the origin no longer does. And G cannot be woven from any arrows: zero times every arrow gives the origin, so every span contains the origin.
+
+One plane, two descriptions. The equation checks whether a point belongs. The span tells you how to build every point. That both really are the same set, we'll write down in the next step as a proof in two directions.
+===
+the height is zero. | made of columns. | the equation demands. | as an equation | Z equals X plus Y | The floor is | and the Z-axis | The equation is a rule | Above every point | So above one, two | at height three | Above one, minus one | at height zero | there the plane touches | And where X plus Y is negative | below the floor. | The tips of all | It passes through the origin | because above zero, zero | the height is zero. | Now the second description | We take just two | B one with the | one, zero, one | and B two with | zero, one, one | And we build with them | scaling and adding | With integer | grid of nodes | If we allow all real | into a surface | That is the span | And this surface lies | exactly on the plane | Why does it fit | Look at the shadow | One step with B one | in the X-direction | and lifts the point | One step with B two | in the Y-direction | and lifts it by one | For one times B one | two times B two | the shadow is at one, two | and the height is one plus two | so three | The coefficients are exactly | the floor coordinates | and the height is automatically | That is just what | The point one, one, one, however | cannot be reached | Its shadow is at one, one | so both coefficients | But they give height | The point lies one unit | and there is no other pair | If we lower the whole | we get G | The point one, one, one now | but the origin no longer | And G cannot | zero times every arrow | so every span | every span contains the origin. | One plane, two descriptions | The equation checks | The span tells | That both really | as a proof
+===
+V2=Vector Spaces · Chapter 5
+V3=One plane,
+V4=two descriptions
+V5=Equation and span,
+V6=seen in space.
+V7=Continue in the lesson
+V8=The proof in two directions
+V9=Description 1 · Equation
+V10=Description 2 · Span
+V11=Why the same surface?
+V12=Two test cases
+V13=Two descriptions
+V14=Above
+V16=the height is 0: E passes through the origin.
+V17=The surface lies exactly on
+V21=: shadow 1 in the x-direction, height + 1
+V23=: shadow 1 in the y-direction, height + 1
+V25=height
+V35=The shadow fixes the coefficients.
+V36=Every span contains the origin.
+V37=Equation
+V38=checks
+V39=Span
+V41=builds
+V42=The equation checks, the span builds. Both describe the same plane.

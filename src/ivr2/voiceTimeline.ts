@@ -1,6 +1,6 @@
 // Gemeinsame Zeitachse der In-App-Vektorraum-Videos: Cues hängen an Wörtern der Sprachaufnahme.
 // alignment: Zeichen mit Start-/Endzeit (tools/eleven.mjs). Denkpausen (gaps) werden als Stille nach einer Textstelle eingefügt.
-export type Alignment = {characters: string[]; character_start_times_seconds: number[]; character_end_times_seconds: number[]; estimated?: boolean};
+export type Alignment = {characters: string[]; character_start_times_seconds: number[]; character_end_times_seconds: number[]; estimated?: boolean; cuts?: Record<string, number>};
 
 export const makeVoiceTimeline = (AL: Alignment, intro: number, gaps: [string, number, number?][], name: string) => {
   const TEXT = AL.characters.join('');
@@ -27,10 +27,12 @@ export const makeVoiceTimeline = (AL: Alignment, intro: number, gaps: [string, n
       let j = i;
       while (j < AL.characters.length && !/[A-Za-zÄÖÜäöüß0-9]/.test(AL.characters[j])) j++;
       const next = j < S0.length ? S0[j] : end + 0.4; // Beginn des nächsten gesprochenen Wortes
-      return {at: (end + next) / 2, gap: g}; // Schnitt mitten in der natürlichen Pause
+      const mid = (end + next) / 2; // Schnitt mitten in der natürlichen Pause
+      const at = AL.cuts?.[p] ?? mid; // gemessene leiseste Stelle, falls die Zeitstempel ungenau sind
+      return {at, thr: Math.min(at, mid), gap: g};
     })
     .sort((a, b) => a.at - b.at);
-  const V = (s: number) => intro + s + cuts.reduce((sum, c) => (c.at <= s ? sum + c.gap : sum), 0);
+  const V = (s: number) => intro + s + cuts.reduce((sum, c) => (c.thr <= s ? sum + c.gap : sum), 0);
   const clips = (() => {
     const b = [0, ...cuts.map((c) => c.at), voiceEnd + 0.4];
     return b.slice(0, -1).map((from, i) => ({from, to: b[i + 1], at: V(from), i}));

@@ -47,15 +47,15 @@ const TitleLayer: React.FC<{t: number}> = ({t}) => {
       <BrandSurface grid={{origin: ORIGIN, step: U_TOP}}>
         <div style={{opacity: 1 - out, transform: `translateY(${-24 * out}px)`}}>
           <Kicker x={X} y={300} p={prog(t, T.kick, 0.6)} onBrand>
-            Vektorräume · Kapitel 5
+            Vector Spaces · Chapter 5
           </Kicker>
           <Title x={X - 6} y={360} size={120} p={prog(t, T.title, 0.8)} color={TEXT.onBrand}>
-            Eine Ebene,
+            One plane,
             <br />
-            zwei Beschreibungen
+            two descriptions
           </Title>
           <Lead x={X} y={640} size={46} p={prog(t, T.lead, 0.7)} color={TEXT.onBrand} width={1100} style={{fontWeight: 600}}>
-            Gleichung und Spann, <Marker p={prog(t, T.mark, 0.7)}>im Raum gesehen.</Marker>
+            Equation and span, <Marker p={prog(t, T.mark, 0.7)}>seen in space.</Marker>
           </Lead>
         </div>
       </BrandSurface>
@@ -70,10 +70,10 @@ const OutroLayer: React.FC<{t: number}> = ({t}) => {
     <AbsoluteFill style={{clipPath: `circle(${r}px at ${ORIGIN[0]}px ${ORIGIN[1]}px)`}}>
       <BrandSurface grid={{origin: ORIGIN, step: U_TOP}}>
         <Kicker x={X} y={420} p={prog(t, OUTRO + 0.6, 0.6)} onBrand>
-          Weiter in der Lektion
+          Continue in the lesson
         </Kicker>
         <Title x={X - 4} y={480} size={TYPE.h1} p={prog(t, OUTRO + 0.8, 0.7)} color={TEXT.onBrand}>
-          Der Beweis in zwei Richtungen
+          The proof in two directions
         </Title>
       </BrandSurface>
     </AbsoluteFill>
@@ -124,11 +124,11 @@ export const VideoIVR2: React.FC = () => {
       {label('z', P(tips.z), zA, 44)}
 
       {/* Kapitelzeile */}
-      <Kicker x={X} y={120} p={s12}>Beschreibung 1 · Gleichung</Kicker>
-      <Kicker x={X} y={120} p={life(t, T.zweite, T.warum, 0.6, 0.5)}>Beschreibung 2 · Spann</Kicker>
-      <Kicker x={X} y={120} p={life(t, T.warum, T.p111 - 0.3, 0.6, 0.5)}>Warum dieselbe Fläche?</Kicker>
-      <Kicker x={X} y={120} p={life(t, T.p111, T.s7 - 0.2, 0.6, 0.5)}>Zwei Prüfsteine</Kicker>
-      <Kicker x={X} y={120} p={s7}>Zwei Beschreibungen</Kicker>
+      <Kicker x={X} y={120} p={s12}>Description 1 · Equation</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.zweite, T.warum, 0.6, 0.5)}>Description 2 · Span</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.warum, T.p111 - 0.3, 0.6, 0.5)}>Why the same surface?</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.p111, T.s7 - 0.2, 0.6, 0.5)}>Two test cases</Kicker>
+      <Kicker x={X} y={120} p={s7}>Two descriptions</Kicker>
 
       {/* E: z = x + y bleibt oben stehen (S1–S6) */}
       <Tex
@@ -145,7 +145,7 @@ export const VideoIVR2: React.FC = () => {
       <Tex tex={F.c1m} x={X} y={480} size={60} opacity={s12 * prog(t, T.c1mh, 0.6)} />
       <Tex tex={F.neg} x={X} y={590} size={60} opacity={s12 * prog(t, T.neg + 0.4, 0.6)} />
       <Lead x={X} y={690} size={38} width={760} p={s12 * prog(t, T.ursprung, 0.7)}>
-        Über <span style={{fontFamily: FONT.mono}}>(0, 0)</span> ist die Höhe 0: E geht durch den Ursprung.
+        Above <span style={{fontFamily: FONT.mono}}>(0, 0)</span> the height is 0: E passes through the origin.
       </Lead>
       {label(String.raw`(1,\,2)`, P([1, 2, 0]), life(t, T.c12, T.neg, 0.5, 0.5), 38, 0, 34)}
       {label('3', P([1, 2, 3]), life(t, T.c12h, T.spitzen, 0.5, 0.5), 50, 36, -18)}
@@ -159,17 +159,17 @@ export const VideoIVR2: React.FC = () => {
       <Tex tex={F.R} x={X + 470} y={250 + 360} size={54} color={TEXT.secondary} opacity={s3 * prog(t, T.reell + 0.3, 0.5)} />
       <Tex tex={F.span} x={X} y={250 + 480} size={64} opacity={s3 * prog(t, T.spann, 0.6)} />
       <Lead x={X} y={250 + 570} size={38} width={760} p={s3 * prog(t, T.deckungJetzt, 0.7)}>
-        Die Fläche liegt genau auf <span style={{fontFamily: 'KaTeX_Math', fontStyle: 'italic'}}>E</span>.
+        The surface lies exactly on <span style={{fontFamily: 'KaTeX_Math', fontStyle: 'italic'}}>E</span>.
       </Lead>
       {label(String.raw`\cS{b_1}`, P([1.15, -0.15, 1.25]), life(t, T.b1 + 0.6, T.schatten, 0.5, 0.6), 48, 18, 0)}
       {label(String.raw`\cK{b_2}`, P([-0.15, 1.15, 1.25]), life(t, T.b2 + 0.6, T.schatten, 0.5, 0.6), 48, -18, 0)}
 
       {/* S4: Schatten, Weg und Formel */}
       <Lead x={X} y={330} size={38} width={780} p={s4 * prog(t, T.step1x, 0.6)}>
-        <span style={{color: MATH.sky.base, fontWeight: 700}}>+ b₁</span>: Schatten 1 in x-Richtung, Höhe + 1
+        <span style={{color: MATH.sky.base, fontWeight: 700}}>+ b₁</span>: shadow 1 in the x-direction, height + 1
       </Lead>
       <Lead x={X} y={400} size={38} width={780} p={s4 * prog(t, T.step2y, 0.6)}>
-        <span style={{color: MATH.coral.base, fontWeight: 700}}>+ b₂</span>: Schatten 1 in y-Richtung, Höhe + 1
+        <span style={{color: MATH.coral.base, fontWeight: 700}}>+ b₂</span>: shadow 1 in the y-direction, height + 1
       </Lead>
       <Tex tex={F.walk} x={X} y={530} size={60} opacity={s4 * prog(t, T.hoehe3, 0.6)} />
       <Tex
@@ -195,7 +195,7 @@ export const VideoIVR2: React.FC = () => {
             whiteSpace: 'nowrap',
           }}
         >
-          Höhe {Math.round(height * 10) / 10 === Math.round(height) ? Math.round(height) : height.toFixed(1)}
+          height {Math.round(height * 10) / 10 === Math.round(height) ? Math.round(height) : height.toFixed(1)}
         </div>
       )}
       {label(String.raw`(1,\,2)`, shadowLab, lab12 * (1 - toAB), 40, 0, 40)}
@@ -222,7 +222,7 @@ export const VideoIVR2: React.FC = () => {
         keys={{ab: {opacity: prog(t, T.beide1, 0.6)}, imp: {opacity: prog(t, T.hoehe2, 0.6)}, ne: {opacity: prog(t, T.einheit, 0.6)}}}
       />
       <Lead x={X} y={460} size={38} width={780} p={life(t, T.anderes, T.senken, 0.7, 0.5)}>
-        Der Schatten legt die Koeffizienten fest.
+        The shadow fixes the coefficients.
       </Lead>
       {label(String.raw`(1,\,1,\,1)`, P(OFF), life(t, T.p111, T.s7, 0.5, 0.6), 40, 118, 26)}
       {label(String.raw`(1,\,1)`, P([OFF[0], OFF[1], 0]), life(t, T.sch11, T.senken, 0.5, 0.5), 38, 0, 38)}
@@ -233,17 +233,17 @@ export const VideoIVR2: React.FC = () => {
       <Tex tex={F.G} x={X} y={600} size={60} opacity={s56 * prog(t, T.gEntsteht, 0.6)} />
       <Tex tex={F.zero} x={X} y={720} size={60} opacity={s56 * prog(t, T.nullMal, 0.6)} />
       <Lead x={X} y={810} size={38} width={780} p={s56 * prog(t, T.jederSpann, 0.7)}>
-        Jeder Spann enthält den Ursprung.
+        Every span contains the origin.
       </Lead>
       {label(String.raw`\cN{G}`, P([2, -2, -1]), life(t, T.gEntsteht, T.s7, 0.5, 0.6), 50, 34, 0)}
       {label(String.raw`0`, P([0, 0, 0]), life(t, T.ursprungNicht, T.s7, 0.5, 0.6), 44, -40, -26)}
 
       {/* S7: Zusammenfassung */}
-      <SummaryRow t={t} at={T.prueft} y={300} name="Gleichung" tex={String.raw`z = x + y`} verb="prüft" fade={s7} />
-      <SummaryRow t={t} at={T.baut} y={420} name="Spann" tex={String.raw`\operatorname{span}(\cS{b_1},\,\cK{b_2})`} verb="baut" fade={s7} />
+      <SummaryRow t={t} at={T.prueft} y={300} name="Equation" tex={String.raw`z = x + y`} verb="checks" fade={s7} />
+      <SummaryRow t={t} at={T.baut} y={420} name="Span" tex={String.raw`\operatorname{span}(\cS{b_1},\,\cK{b_2})`} verb="builds" fade={s7} />
       <Tex tex={F.final} x={X} y={580} size={56} opacity={s7 * prog(t, T.dieselbe, 0.7)} marks={{eq: prog(t, T.beweis - 0.3, 0.7)}} />
       <Takeaway x={X} y={680} width={800} size={42} p={clamp((t - TAKE) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Die Gleichung prüft, der Spann baut. Beide beschreiben dieselbe Ebene.
+        The equation checks, the span builds. Both describe the same plane.
       </Takeaway>
 
       {t < T.reveal + 1.5 && <TitleLayer t={t} />}

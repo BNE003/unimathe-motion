@@ -2,6 +2,11 @@
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {items, deSrc, autofix, FILES} from './lib.mjs';
+// Kleine Stellen, die nur die englische Fassung braucht (Komma über zwei Teile, längeres Wort)
+const PATCH = [
+  ['ifr3', 'scene.ts', "['1,', '5']", "['1.', '5']"],
+  ['ifr0', 'Video.tsx', "[p0[0], p0[1] - 22], 'finish line'", "[p1[0], p1[1] + 24], 'finish line'"],
+];
 const args = process.argv.slice(2);
 const tts = args.includes('--tts');
 let bad = false;
@@ -83,6 +88,7 @@ for (const d of args.filter((a) => !a.startsWith('--'))) {
     }
     src = splice(src, fix);
     if (fix.length) console.log(`  Dezimalpunkt ${d}/${f}: ${fix.map((x) => x.t.slice(0, 60)).join(' ¦ ')}`);
+    for (const [pd, pf, von, nach] of PATCH) if (pd === d && pf === f) { if (!src.includes(von)) err('Patch passt nicht: ' + von); src = src.replace(von, nach); }
     fs.writeFileSync(`src/${d}/${f}`, src);
     const l = [...left].filter((t) => !/^[a-z]+$/.test(t) || /^(oder|und|ist|gerade|ungerade|wahr|falsch|nicht|kein|keine|mal|ja|nein|von|nach|mit|aus)$/.test(t));
     if (l.length) console.log(`  unverändert ${d}/${f}: ${l.join(' ¦ ')}`);

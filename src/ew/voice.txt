@@ -32,4 +32,4 @@ Exactly. One and three.
 
 And with that, we've found all three eigenvalues, without ever having to set up the characteristic polynomial.
 
-UniMathe, on the App Store and Google Play. For your next math exam.
+UniMath, on the App Store and Google Play. For your next math exam.

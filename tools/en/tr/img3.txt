@@ -1,0 +1,50 @@
+A mapping from A to B assigns exactly one element of B to every element of A. In the arrow diagram, this means: exactly one arrow starts at every element on the left.
+
+If an element has no arrow, it is not a mapping. If two arrows start at one element, it isn't either. On the right, however, anything is allowed. Two is hit twice, one and three not at all.
+
+Now we turn B upwards. A lies horizontally, B vertically, and between them the grid of all pairs appears, the Cartesian product. Every arrow becomes a point. The arrow from one to two becomes the point one, two. The rule for a mapping now reads: in every column there is exactly one point.
+
+This also works with infinitely many columns. The points of X squared form the standard parabola, and every vertical line hits it exactly once. For one over X, the column above zero stays empty. It only becomes a mapping if you take zero out of the domain. And for the parabola lying on its side, there are two points above four, plus two and minus two. Only the upper half on its own is a mapping: the square root function.
+
+The grid also shows image and preimage. For the image, you choose columns and look at which rows their points lie in. For the preimage, you go the other way: you choose rows and collect the columns. The preimage of four under X squared consists of minus two and two. The preimage of minus one is empty. So a preimage always exists, even if the mapping cannot be inverted.
+
+So the columns tell you whether you have a mapping at all. What the rows reveal, you'll see in the next video.
+===
+one and three not at all. | in every column there is exactly one point. | the square root function. | A mapping from A to B | In the arrow diagram | If an element has no arrow | If two arrows start | On the right, however | Two is hit twice | Now we turn B upwards | and between them | Every arrow becomes a point | The arrow from one to two | The rule for a mapping | This also works with | The points of X squared | For one over X | It only becomes a mapping | And for the parabola lying | Only the upper half | The grid also shows image | For the image, you choose | For the preimage, you go | The preimage of four | The preimage of minus one | So a preimage always | So the columns tell | What the rows reveal
+===
+V0=Mapping
+V1=The grid A × B
+V2=Infinitely many columns
+V3=Image
+V4=Preimage
+V5=Columns
+V6=Every
+V7=element of A
+V8=gets exactly one
+V9=element of B.
+V10=Exactly one arrow starts at every element on the left.
+V11=An arrow is missing: not a mapping.
+V12=Two arrows from one element: not a mapping.
+V13=On the right, anything is allowed.
+V14=Between A and B: the grid of all pairs.
+V15=In every column
+V16=exactly one point.
+V17=\cM{\text{every column: one point}}
+V18=\cK{\text{column above } 0 \text{ is empty}}
+V19=\text{a mapping only on } \mathbb{R} \setminus \{0\}
+V20=\cK{\text{above } 4\text{: two points}}
+V21=\cM{\text{only } y \ge 0\text{: } \sqrt{x}}
+V22=Choose columns,
+V23=read off rows.
+V24=Choose rows,
+V25=collect columns.
+V26=A preimage always exists,
+V27=even without an inverse.
+V28=Mapping means: in every column of the grid
+V30=What the rows reveal: next video.
+V31=Sets and Mappings · Chapter 5
+V32=Arrows become points
+V33=A mapping
+V34=in the grid.
+V35=Arrow diagram and graph
+s4=no point

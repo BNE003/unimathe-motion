@@ -1,13 +1,13 @@
-Eine Menge ist eine Sammlung von Dingen, ihren Elementen. Hier ist die Menge A mit den Elementen eins, zwei und drei. An einer Menge interessiert uns nur eine einzige Frage: Gehört ein Ding dazu oder nicht?
+A set is a collection of things, its elements. Here is the set A with the elements one, two and three. About a set, we care about only one single question: does a thing belong to it or not?
 
-Die Zwei gehört dazu. Man schreibt: zwei ist Element von A. Die Fünf gehört nicht dazu.
+Two belongs to it. We write: two is an element of A. Five does not belong to it.
 
-Daraus folgt schon viel. Die Reihenfolge, in der wir die Elemente aufschreiben, ändert an der Antwort nichts. Und wenn wir eine Zahl doppelt aufschreiben, auch nicht. Die Eins gehört dazu, egal wie oft sie auf dem Papier steht. Diese Menge hat also drei Elemente, nicht fünf.
+A lot already follows from this. The order in which we write down the elements doesn't change the answer. And writing a number down twice doesn't either. One belongs to the set, no matter how often it appears on paper. So this set has three elements, not five.
 
-Oft beschreibt man eine Menge durch eine Eigenschaft. Stell dir ein Sieb vor. Die natürlichen Zahlen laufen hindurch, und nur die geraden Zahlen unter zehn bleiben übrig: zwei, vier, sechs und acht. Man kann auch sagen, wie die Elemente entstehen: Aus jeder natürlichen Zahl N wird N Quadrat.
+Often a set is described by a property. Imagine a sieve. The natural numbers run through it, and only the even numbers below ten are left: two, four, six and eight. You can also say how the elements are produced: every natural number N becomes N squared.
 
-Und wenn nichts durch das Sieb kommt? Keine reelle Zahl hat das Quadrat minus eins. Übrig bleibt die leere Menge, die Menge ohne jedes Element.
+And what if nothing gets through the sieve? No real number has the square minus one. What is left is the empty set, the set without any elements.
 
-Vorsicht bei dieser Menge hier. Sie enthält die leere Menge als Element. Gehört etwas dazu? Ja, genau ein Ding. Sie hat also ein Element und ist nicht leer.
+Be careful with this set here. It contains the empty set as an element. Does anything belong to it? Yes, exactly one thing. So it has one element and is not empty.
 
-Zwei Mengen sind gleich, wenn sie auf die eine Frage immer dieselbe Antwort geben. Mehr steckt nicht dahinter.
+Two sets are equal if they always give the same answer to that one question. There is nothing more behind it.

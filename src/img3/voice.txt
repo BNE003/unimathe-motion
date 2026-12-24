@@ -1,11 +1,11 @@
-Eine Abbildung von A nach B ordnet jedem Element von A genau ein Element von B zu. Im Pfeildiagramm heißt das: Von jedem Element links geht genau ein Pfeil aus.
+A mapping from A to B assigns exactly one element of B to every element of A. In the arrow diagram, this means: exactly one arrow starts at every element on the left.
 
-Fehlt bei einem Element der Pfeil, ist das keine Abbildung. Gehen von einem Element zwei Pfeile aus, auch nicht. Rechts dagegen ist alles erlaubt. Die Zwei wird zweimal getroffen, die Eins und die Drei gar nicht.
+If an element has no arrow, it is not a mapping. If two arrows start at one element, it isn't either. On the right, however, anything is allowed. Two is hit twice, one and three not at all.
 
-Jetzt drehen wir B nach oben. A liegt waagerecht, B senkrecht, und dazwischen entsteht das Gitter aller Paare, das kartesische Produkt. Jeder Pfeil wird zu einem Punkt. Der Pfeil von eins nach zwei wird zum Punkt eins, zwei. Die Regel der Abbildung lautet jetzt: In jeder Spalte liegt genau ein Punkt.
+Now we turn B upwards. A lies horizontally, B vertically, and between them the grid of all pairs appears, the Cartesian product. Every arrow becomes a point. The arrow from one to two becomes the point one, two. The rule for a mapping now reads: in every column there is exactly one point.
 
-Das funktioniert auch mit unendlich vielen Spalten. Die Punkte von X Quadrat bilden die Normalparabel, und jede senkrechte Linie trifft sie genau einmal. Bei eins durch X bleibt die Spalte über der Null leer. Eine Abbildung wird daraus erst, wenn man die Null aus der Definitionsmenge nimmt. Und bei der liegenden Parabel liegen über der Vier zwei Punkte, plus zwei und minus zwei. Erst die obere Hälfte allein ist eine Abbildung: die Wurzelfunktion.
+This also works with infinitely many columns. The points of X squared form the standard parabola, and every vertical line hits it exactly once. For one over X, the column above zero stays empty. It only becomes a mapping if you take zero out of the domain. And for the parabola lying on its side, there are two points above four, plus two and minus two. Only the upper half on its own is a mapping: the square root function.
 
-Das Gitter zeigt auch Bild und Urbild. Für das Bild wählt man Spalten und schaut, in welchen Zeilen ihre Punkte liegen. Für das Urbild geht man umgekehrt vor: Man wählt Zeilen und sammelt die Spalten ein. Das Urbild der Vier unter X Quadrat besteht aus minus zwei und zwei. Das Urbild von minus eins ist leer. Ein Urbild gibt es also immer, auch wenn sich die Abbildung nicht umkehren lässt.
+The grid also shows image and preimage. For the image, you choose columns and look at which rows their points lie in. For the preimage, you go the other way: you choose rows and collect the columns. The preimage of four under X squared consists of minus two and two. The preimage of minus one is empty. So a preimage always exists, even if the mapping cannot be inverted.
 
-Die Spalten sagen also, ob überhaupt eine Abbildung vorliegt. Was die Zeilen verraten, siehst du im nächsten Video.
+So the columns tell you whether you have a mapping at all. What the rows reveal, you'll see in the next video.

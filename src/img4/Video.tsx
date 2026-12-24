@@ -37,29 +37,29 @@ export const VideoIMG4: React.FC = () => {
       <Stage grid={false} light={[1360, 580]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>Zeilen zählen</Kicker>
-      <Kicker x={X} y={110} p={s2}>Dieselbe Formel, drei Fenster</Kicker>
-      <Kicker x={X} y={110} p={s3}>Beweise im Gitter</Kicker>
-      <Kicker x={X} y={110} p={s4}>Umkehren</Kicker>
+      <Kicker x={X} y={110} p={s1}>Counting rows</Kicker>
+      <Kicker x={X} y={110} p={s2}>The same formula, three windows</Kicker>
+      <Kicker x={X} y={110} p={s3}>Proofs in the grid</Kicker>
+      <Kicker x={X} y={110} p={s4}>Inverting</Kicker>
 
       <Lead x={X} y={210} size={38} width={740} p={s1 * prog(t, T.spalte, 0.6)} color={TEXT.secondary}>
-        Spalten: genau ein Punkt. Jetzt zählen wir die Zeilen.
+        Columns: exactly one point. Now we count the rows.
       </Lead>
       <Lead x={X} y={320} size={38} width={740} p={s1 * prog(t, T.zwei + 0.4, 0.6)} color={MATH.coral.base}>
-        Zwei Punkte in einer Zeile: zwei Elemente, ein Ziel.
+        Two points in one row: two elements, one target.
       </Lead>
       <Lead x={X} y={460} size={36} width={780} p={s1 * prog(t, T.inj, 0.6)}>
-        <Marker p={prog(t, T.inj + 2.4, 0.6)}>injektiv:</Marker> höchstens ein Punkt pro Zeile
+        <Marker p={prog(t, T.inj + 2.4, 0.6)}>injective:</Marker> at most one point per row
       </Lead>
       <Lead x={X} y={550} size={36} width={780} p={s1 * prog(t, T.surj, 0.6)}>
-        <Marker p={prog(t, T.surj + 2.6, 0.6)}>surjektiv:</Marker> mindestens ein Punkt pro Zeile
+        <Marker p={prog(t, T.surj + 2.6, 0.6)}>surjective:</Marker> at least one point per row
       </Lead>
       <Lead x={X} y={640} size={36} width={780} p={s1 * prog(t, T.bij, 0.6)}>
-        <Marker p={prog(t, T.bij + 2.0, 0.6)}>bijektiv:</Marker> genau ein Punkt pro Zeile
+        <Marker p={prog(t, T.bij + 2.0, 0.6)}>bijective:</Marker> exactly one point per row
       </Lead>
 
-      <Tex tex={String.raw`\text{injektiv}`} x={X + 500} y={230} size={30} align={0.5} color={TEXT.secondary} opacity={s2 * prog(t, T.parabel + 0.4, 0.6)} />
-      <Tex tex={String.raw`\text{surjektiv}`} x={X + 660} y={230} size={30} align={0.5} color={TEXT.secondary} opacity={s2 * prog(t, T.parabel + 0.4, 0.6)} />
+      <Tex tex={String.raw`\text{injective}`} x={X + 500} y={230} size={30} align={0.5} color={TEXT.secondary} opacity={s2 * prog(t, T.parabel + 0.4, 0.6)} />
+      <Tex tex={String.raw`\text{surjective}`} x={X + 660} y={230} size={30} align={0.5} color={TEXT.secondary} opacity={s2 * prog(t, T.parabel + 0.4, 0.6)} />
       {rows.map(([f, at, [i, s]], k) => (
         <React.Fragment key={k}>
           <Tex tex={f} x={X} y={310 + k * 90} size={40} opacity={s2 * prog(t, k === 0 ? T.parabel + 0.6 : k === 1 ? T.ziel : T.defi, 0.6)} />
@@ -68,41 +68,41 @@ export const VideoIMG4: React.FC = () => {
         </React.Fragment>
       ))}
       <Lead x={X} y={590} size={36} width={740} p={s2 * life(t, T.hoehe1, T.fenster, 0.6, 0.4)} color={TEXT.secondary}>
-        Höhe 1: zwei Punkte. Höhe −1: keiner.
+        Height 1: two points. Height −1: none.
       </Lead>
       <Lead x={X} y={590} size={36} width={740} p={s2 * life(t, T.fenster, T.formel, 0.6, 0.4)} color={TEXT.secondary}>
-        Nur das Fenster ändert sich, die Formel bleibt x².
+        Only the window changes, the formula stays x².
       </Lead>
       <Lead x={X} y={590} size={40} width={740} p={s2 * prog(t, T.formel, 0.6)}>
-        Dieselbe Formel, aber <Marker p={prog(t, T.formel + 1.2, 0.6)}>eine andere Abbildung.</Marker>
+        The same formula, but <Marker p={prog(t, T.formel + 1.2, 0.6)}>a different mapping.</Marker>
       </Lead>
 
       <Lead x={X} y={210} size={40} width={760} p={s3 * prog(t, T.beweis + 0.6, 0.6)}>
-        Injektiv: gleiche Zeile ⇒ <Marker p={prog(t, T.injz + 2.6, 0.6)}>gleiche Spalte.</Marker>
+        Injective: same row ⇒ <Marker p={prog(t, T.injz + 2.6, 0.6)}>same column.</Marker>
       </Lead>
       <Tex tex={String.raw`f(x_1) = f(x_2) \;\Longrightarrow\; x_1 = x_2`} x={X} y={340} size={50} opacity={s3 * prog(t, T.aus, 0.6)} />
       <Lead x={X} y={460} size={40} width={760} p={s3 * prog(t, T.surjz, 0.6)}>
-        Surjektiv: zu jeder Zeile <Marker p={prog(t, T.surjz + 2.0, 0.6)}>einen Punkt finden.</Marker>
+        Surjective: for every row <Marker p={prog(t, T.surjz + 2.0, 0.6)}>find a point.</Marker>
       </Lead>
       <Tex tex={String.raw`2x + 3 = y \iff x = \frac{y - 3}{2}`} x={X} y={620} size={50} opacity={s3 * prog(t, T.zweix + 0.6, 0.6)} />
       <Tex tex={String.raw`\cL{y = 1}: \quad x = \frac{1 - 3}{2} = \cY{-1}`} x={X} y={740} size={42} opacity={s3 * prog(t, T.zweix + 2.2, 0.6)} />
 
       <Lead x={X} y={210} size={40} width={760} p={s4 * prog(t, T.spiegel, 0.6)}>
-        Spiegeln an der Diagonalen: <Marker p={prog(t, T.werden, 0.6)}>Zeilen werden Spalten.</Marker>
+        Reflecting across the diagonal: <Marker p={prog(t, T.werden, 0.6)}>rows become columns.</Marker>
       </Lead>
       <Lead x={X} y={350} size={36} width={740} p={s4 * prog(t, T.nur, 0.6)} color={TEXT.secondary}>
-        Eine Abbildung entsteht nur, wenn vorher jede Zeile genau einen Punkt hatte.
+        This only gives a mapping if every row had exactly one point before.
       </Lead>
       <Lead x={X} y={460} size={34} width={740} p={s4 * life(t, T.nur + 2.6, T.umkehr + 0.6, 0.6, 0.5)} color={MATH.coral.base}>
-        Ganze Parabel gespiegelt: über 1 zwei Punkte.
+        The whole parabola reflected: two points above 1.
       </Lead>
       <Takeaway x={X} y={560} width={740} size={48} p={clamp((t - T.umkehr) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Umkehrbar <Marker p={prog(t, T.umkehr + 1.0, 0.7)}>⇔ bijektiv.</Marker>
+        Invertible <Marker p={prog(t, T.umkehr + 1.0, 0.7)}>⇔ bijective.</Marker>
       </Takeaway>
       <Tex tex={String.raw`f_3^{-1}(y) = \cY{\sqrt{y}}`} x={X} y={800} size={50} opacity={s4 * prog(t, T.wurzel, 0.6)} />
 
-      <TitleLayer t={t} T={T} origin={ORIGIN} step={60} kicker="Mengen und Abbildungen · Kapitel 6" title="Zeilen zählen" size={130} lead={<>Injektiv, surjektiv, <Marker p={prog(t, T.mark, 0.7)}>bijektiv.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={ORIGIN} step={60} title="Injektiv, surjektiv, bijektiv" />
+      <TitleLayer t={t} T={T} origin={ORIGIN} step={60} kicker="Sets and Mappings · Chapter 6" title="Counting rows" size={130} lead={<>Injective, surjective, <Marker p={prog(t, T.mark, 0.7)}>bijective.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={ORIGIN} step={60} title="Injective, surjective, bijective" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.zwei + 0.4} src="sfx/tick.wav" vol={0.1} />

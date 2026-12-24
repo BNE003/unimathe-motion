@@ -1,0 +1,55 @@
+A set A is a subset of B if every element of A also lies in B. We check this element by element. With two, four, everything goes well. With two, six, the six fails, and a single such element is enough.
+
+And the empty set? It has no element that could fail. That's why it is a subset of every set.
+
+How many subsets does the set one, two, three have? Imagine a switch for every element: in or out. Every setting of the three switches gives exactly one subset. All off, that is the empty set. One and three on, that is the set one, three.
+
+Now we turn every switch into a direction in space. One to the right, two to the back, three upwards. Every subset becomes a corner of a cube. There are two times two times two, so eight corners. With N elements, there are two to the N subsets.
+
+Every edge of the cube adds exactly one element. Let's rotate the cube until the empty set is at the bottom and the whole set is at the top. Then the corners are arranged by size: one empty, three with one element, three with two, one with all three.
+
+If a path leads from one corner to another going only upwards, then the lower one is a subset of the upper one. The set of all subsets is called the power set. And some of its elements cannot be compared at all: the set one and the set two are at the same height, and neither is contained in the other.
+===
+a subset of every set. | two to the N subsets. | one with all three. | A set A is a subset | We check this element | With two, four | With two, six | and a single such | And the empty set? | It has no element | That's why it is a subset | How many subsets does | Imagine a switch for every | Every setting of the three | All off, that is | One and three on | Now we turn every | One to the right | two to the back | three upwards | Every subset becomes a corner | There are two times two | With N elements | Every edge of the cube | Let's rotate the cube | Then the corners are arranged | If a path leads | The set of all subsets | And some of its elements | the set one and the set two
+===
+V0=Subset
+V1=In or out
+V2=Switches become directions
+V3=The cube, rotated
+V4=Power set
+V5=Not comparable
+V6=Every element of A
+V7=also lies in B.
+V8=A single counterexample is enough.
+V9=There is nothing that could fail.
+V10=A switch for every element:
+V11=in or out.
+V12=Every setting gives exactly one subset.
+V13=Every switch becomes a direction in space.
+V14=Every subset is a
+V15=corner of the cube.
+V16=|A| = n \;\Longrightarrow\; \cY{2^n} \text{ subsets}
+V17=Every edge adds
+V18=one element
+V19=.
+V20=Rotated: ∅ at the bottom, the whole set at the top.
+V21=The corners are arranged
+V22=by size.
+V23=A path going only upwards means: subset.
+V24=Some subsets
+V25=cannot be compared.
+V26=\cK{\{1\} \not\subseteq \{2\}} \quad\text{and}\quad \cK{\{2\} \not\subseteq \{1\}}
+V27=Same height, no path going only upwards.
+V28=n elements, n switches:
+V29=2ⁿ subsets.
+V30=Sets and Mappings · Chapter 2
+V31=Eight corners
+V32=The subsets of
+V34=as a cube.
+V35=The power set
+s0=in
+s1=out
+s2=empty
+s3=1 element
+s4=2 elements
+s5=3 elements

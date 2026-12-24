@@ -78,7 +78,7 @@ const phaseB = (ctx: Ctx, t: number) => {
   if (a <= 0.005) return;
   const sv = prog(t, T.sieb + 0.4, 0.8);
   for (const [y, s, d] of [
-    [S1, 'gerade', 0],
+    [S1, 'even', 0],
     [S2, '< 10', 0.3],
   ] as [number, string, number][]) {
     const k = sv * prog(t, T.sieb + 0.4 + d, 0.8);
@@ -163,8 +163,8 @@ const phaseD = (ctx: Ctx, t: number) => {
   hull(ctx, BIG, [110, 80], {color: inner > 0.5 ? MATH.mint.base : MATH.mist.base, alpha: a * prog(t, T.enthaelt, 0.7), fill: 0.08 + 0.1 * inner, glow: bump(t, T.etwas + 0.8, 1.6)});
   label(ctx, [BIG[0], BIG[1] + 260], '{∅}', {size: 46, alpha: b, color: MATH.sky.base, weight: 500});
   check(ctx, [BIG[0] + 160, BIG[1] - 110], 40, MATH.mint.base, a * prog(t, T.genau, 0.4), prog(t, T.genau, 0.6));
-  label(ctx, [SMALL[0], SMALL[1] + 205], '0 Elemente', {size: 30, alpha: a * prog(t, T.hat, 0.6), color: MATH.mist.base, weight: 500});
-  label(ctx, [BIG[0], BIG[1] + 315], '1 Element', {size: 30, alpha: a * prog(t, T.hat, 0.6), color: MATH.mint.base, weight: 600});
+  label(ctx, [SMALL[0], SMALL[1] + 205], '0 elements', {size: 30, alpha: a * prog(t, T.hat, 0.6), color: MATH.mist.base, weight: 500});
+  label(ctx, [BIG[0], BIG[1] + 315], '1 element', {size: 30, alpha: a * prog(t, T.hat, 0.6), color: MATH.mint.base, weight: 600});
 };
 
 // Gleichheit: dieselben Antworten

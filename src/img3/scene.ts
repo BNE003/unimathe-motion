@@ -250,7 +250,7 @@ const phaseReal = (ctx: Ctx, t: number) => {
       const rm = life(t, T.minus, T.fazit, 0.5, 0.5);
       const pm = px(W3, [0, -1]);
       band(ctx, 880, pm[1] - 16, 1850, pm[1] + 16, MATH.lavender.base, 0.2 * ub * rm);
-      label(ctx, [1800, pm[1] - 40], 'kein Punkt', {size: 28, alpha: ub * rm * prog(t, T.minus + 1.0, 0.5), color: MATH.lavender.base, align: 'right', weight: 600});
+      label(ctx, [1800, pm[1] - 40], 'no point', {size: 28, alpha: ub * rm * prog(t, T.minus + 1.0, 0.5), color: MATH.lavender.base, align: 'right', weight: 600});
     }
   });
   // Achsenbeschriftung

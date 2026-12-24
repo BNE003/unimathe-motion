@@ -1,7 +1,7 @@
-Fast jeder Satz der Mathematik ist aus zwei Bausteinen gebaut. Der erste ist das Sammeln: Man fasst Dinge zu einer Menge zusammen. Der zweite ist das Zuordnen: Eine Abbildung schickt jedes Element einer Menge an genau eine Stelle einer anderen.
+Almost every theorem in mathematics is made from two building blocks. The first is collecting: you gather things into a set. The second is assigning: a mapping sends every element of one set to exactly one place in another.
 
-Mehr braucht es nicht. Vektorräume, Funktionen, Wahrscheinlichkeiten, alles ist daraus gebaut.
+That is all it takes. Vector spaces, functions, probabilities, everything is built from this.
 
-In dieser Lektion siehst du, warum bei einer Menge nur eine einzige Frage zählt. Warum die Teilmengen von drei Dingen die Ecken eines Würfels sind. Wie aus Pfeilen Punkte in einem Gitter werden, an denen man injektiv und surjektiv einfach abzählt. Und wie Streifen in diesem Gitter die ganzen Zahlen in drei Klassen zerlegen.
+In this lesson, you'll see why only one single question matters for a set. Why the subsets of three things are the corners of a cube. How arrows become points in a grid, where you can simply count to find injective and surjective. And how stripes in this grid divide the integers into three classes.
 
-Fangen wir an.
+Let's begin.

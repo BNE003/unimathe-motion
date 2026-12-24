@@ -1,0 +1,49 @@
+In the grid of a mapping, there is exactly one point in every column. Now we count the points in every row.
+
+If there are two points in one row, two different elements have the same target. If this never happens, so if there is at most one point in every row, the mapping is called injective. If, on the other hand, no row is empty, every target is hit, and the mapping is called surjective. If there is exactly one point in every row, it is both: bijective.
+
+For the standard parabola on the real numbers, we move a horizontal line across the picture. At height one it hits two points, at height minus one none. So this mapping is neither injective nor surjective.
+
+Now we change only the window. If we take only the numbers from zero upwards as the codomain, the empty rows disappear, and the mapping becomes surjective. If we also take only the numbers from zero upwards as the domain, the left half disappears. Now there is exactly one point in every row. The same formula, but a different mapping, and this one is bijective.
+
+You can read proofs in the grid, too. Proving injective means: if two points lie in the same row, then they also lie in the same column. From F of X one equals F of X two, it follows that X one equals X two. Proving surjective means: finding a point for every row. For two X plus three, you solve for X and get Y minus three, divided by two.
+
+Finally, we reflect the grid across the diagonal. Rows become columns. This only gives a mapping if there was exactly one point in every row before. So invertible means bijective. The reflected half parabola is the square root function.
+===
+it is both: bijective. | and this one is bijective. | divided by two. | In the grid of a mapping | Now we count the points | If there are two points | If this never happens | If, on the other hand | If there is exactly one point | For the standard parabola | At height one | at height minus one | So this mapping is neither | Now we change only the window | If we take only the numbers | the empty rows disappear | If we also take only | the left half disappears | Now there is exactly one | The same formula | You can read proofs | Proving injective means | From F of X one | Proving surjective means | For two X plus three | Finally, we reflect | Rows become columns | This only gives a mapping | So invertible means bijective | The reflected half parabola
+===
+V0=Counting rows
+V1=The same formula, three windows
+V2=Proofs in the grid
+V3=Inverting
+V4=Columns: exactly one point. Now we count the rows.
+V5=Two points in one row: two elements, one target.
+V6=injective:
+V7=at most one point per row
+V8=surjective:
+V9=at least one point per row
+V10=bijective:
+V11=exactly one point per row
+V12=\text{injective}
+V13=\text{surjective}
+V14=Height 1: two points. Height −1: none.
+V15=Only the window changes, the formula stays x².
+V16=The same formula, but
+V17=a different mapping.
+V18=Injective: same row ⇒
+V19=same column.
+V20=Surjective: for every row
+V21=find a point.
+V22=Reflecting across the diagonal:
+V23=rows become columns.
+V24=This only gives a mapping if every row had exactly one point before.
+V25=The whole parabola reflected: two points above 1.
+V26=Invertible
+V27=⇔ bijective.
+V28=Sets and Mappings · Chapter 6
+V30=Injective, surjective,
+V31=bijective.
+V32=Injective, surjective, bijective
+s0=per row
+s1=collision
+s2=not hit

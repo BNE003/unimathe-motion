@@ -75,11 +75,11 @@ const drawMain = (ctx: Ctx, t: number) => {
 };
 
 const PREVIEWS = [
-  {at: () => T.lektion, end: () => T.p2, src: () => T1.zwei - 0.6, speed: 1.2, draw: draw1, box: [880, 150, 1860, 1000], title: 'Eine einzige Frage'},
-  {at: () => T.p2, end: () => T.p3, src: () => T2.drehen - 0.4, speed: 1.3, draw: draw2, box: [880, 120, 1860, 1000], title: 'Acht Ecken'},
-  {at: () => T.p3, end: () => T.p3 + 3.2, src: () => T3.drehen + 0.2, speed: 1.9, draw: draw3, box: [880, 150, 1860, 1010], title: 'Pfeile werden Punkte'},
-  {at: () => T.p3 + 3.2, end: () => T.p5, src: () => T4.parabel + 1.4, speed: 1.4, draw: draw4, box: [880, 150, 1860, 1010], title: 'Zeilen zählen'},
-  {at: () => T.p5, end: () => T.an + 0.3, src: () => T5.drei + 0.6, speed: 1.6, draw: draw5, box: [960, 150, 1780, 1010], title: 'Streifen im Gitter'},
+  {at: () => T.lektion, end: () => T.p2, src: () => T1.zwei - 0.6, speed: 1.2, draw: draw1, box: [880, 150, 1860, 1000], title: 'A single question'},
+  {at: () => T.p2, end: () => T.p3, src: () => T2.drehen - 0.4, speed: 1.3, draw: draw2, box: [880, 120, 1860, 1000], title: 'Eight corners'},
+  {at: () => T.p3, end: () => T.p3 + 3.2, src: () => T3.drehen + 0.2, speed: 1.9, draw: draw3, box: [880, 150, 1860, 1010], title: 'Arrows become points'},
+  {at: () => T.p3 + 3.2, end: () => T.p5, src: () => T4.parabel + 1.4, speed: 1.4, draw: draw4, box: [880, 150, 1860, 1010], title: 'Counting rows'},
+  {at: () => T.p5, end: () => T.an + 0.3, src: () => T5.drei + 0.6, speed: 1.6, draw: draw5, box: [960, 150, 1780, 1010], title: 'Stripes in the grid'},
 ];
 
 export const VideoIMG0: React.FC = () => {
@@ -109,19 +109,19 @@ export const VideoIMG0: React.FC = () => {
           );
         })}
 
-      <Kicker x={X} y={110} p={s1}>Zwei Bausteine</Kicker>
-      <Kicker x={X} y={110} p={s4}>In dieser Lektion</Kicker>
+      <Kicker x={X} y={110} p={s1}>Two building blocks</Kicker>
+      <Kicker x={X} y={110} p={s4}>In this lesson</Kicker>
       <Lead x={X} y={230} size={42} width={720} p={s1 * prog(t, T.sammeln, 0.6)}>
-        <Marker p={prog(t, T.sammeln + 0.8, 0.6)}>Sammeln:</Marker> Dinge zu einer Menge zusammenfassen.
+        <Marker p={prog(t, T.sammeln + 0.8, 0.6)}>Collecting:</Marker> gathering things into a set.
       </Lead>
       <Lead x={X} y={400} size={42} width={720} p={s1 * prog(t, T.zuordnen, 0.6)}>
-        <Marker p={prog(t, T.zuordnen + 0.8, 0.6)}>Zuordnen:</Marker> jedem Element genau eine Stelle.
+        <Marker p={prog(t, T.zuordnen + 0.8, 0.6)}>Assigning:</Marker> exactly one place for every element.
       </Lead>
       <Lead x={X} y={590} size={38} width={720} p={s1 * prog(t, T.mehr, 0.6)} color={TEXT.secondary}>
-        Mehr braucht es nicht.
+        That is all it takes.
       </Lead>
       <Lead x={X} y={660} size={36} width={720} p={s1 * prog(t, T.vektor, 0.6)} color={TEXT.secondary}>
-        Vektorräume, Funktionen, Wahrscheinlichkeiten: alles ist daraus gebaut.
+        Vector spaces, functions, probabilities: everything is built from this.
       </Lead>
       {PREVIEWS.map((p, i) => {
         const a = s4 * prog(t, (i === 0 ? T.lektion : p.at()) - 0.2, 0.5);
@@ -134,11 +134,11 @@ export const VideoIMG0: React.FC = () => {
         );
       })}
       <Lab x={FX} y={FY - 26} a={s4 * prog(t, T.lektion - 0.2, 0.5)} align={0} size={24}>
-        Videos dieser Lektion
+        Videos in this lesson
       </Lab>
 
-      <TitleLayer t={t} T={T} origin={[1390, 560]} step={60} kicker="Mengen und Abbildungen · Einstieg" title="Sammeln und zuordnen" size={120} lead={<>Die Sprache, in der die Mathematik <Marker p={prog(t, T.mark, 0.7)}>geschrieben ist.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[1390, 560]} step={60} kicker="Mengen und Abbildungen" title="Los geht’s" />
+      <TitleLayer t={t} T={T} origin={[1390, 560]} step={60} kicker="Sets and Mappings · Introduction" title="Collecting and assigning" size={120} lead={<>The language in which mathematics <Marker p={prog(t, T.mark, 0.7)}>is written.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[1390, 560]} step={60} kicker="Sets and Mappings" title="Let’s go" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.sammeln + 1.2} src="sfx/accent_small.wav" vol={0.1} />

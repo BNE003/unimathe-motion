@@ -9,7 +9,7 @@ export const SQUARES = [1, 2, 3, 4].map((n) => n * n);
 export const card = (xs: unknown[]) => new Set(xs).size;
 // Probe für x² = −1: keine reelle Zahl besteht
 export const REALS = [-2.5, -1, 0, 0.5, Math.SQRT2, Math.PI];
-export const REAL_LABELS = ['−2,5', '−1', '0', '½', '√2', 'π'];
+export const REAL_LABELS = ['−2.5', '−1', '0', '½', '√2', 'π'];
 
 ok(SIEVED.join() === '2,4,6,8', 'Sieb ergibt 2, 4, 6, 8');
 ok(SQUARES.join() === '1,4,9,16', 'Quadrate');

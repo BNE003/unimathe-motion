@@ -1,0 +1,30 @@
+Almost every theorem in mathematics is made from two building blocks. The first is collecting: you gather things into a set. The second is assigning: a mapping sends every element of one set to exactly one place in another.
+
+That is all it takes. Vector spaces, functions, probabilities, everything is built from this.
+
+In this lesson, you'll see why only one single question matters for a set. Why the subsets of three things are the corners of a cube. How arrows become points in a grid, where you can simply count to find injective and surjective. And how stripes in this grid divide the integers into three classes.
+
+Let's begin.
+===
+everything is built from this. | Almost every theorem | The first is collecting | The second is assigning | That is all it takes | Vector spaces, functions | In this lesson, you'll see | Why the subsets | How arrows become points | And how stripes | Let's begin
+===
+V0=A single question
+V1=Eight corners
+V2=Arrows become points
+V3=Counting rows
+V4=Stripes in the grid
+V5=Two building blocks
+V6=In this lesson
+V7=Collecting:
+V8=gathering things into a set.
+V9=Assigning:
+V10=exactly one place for every element.
+V11=That is all it takes.
+V12=Vector spaces, functions, probabilities: everything is built from this.
+V13=Videos in this lesson
+V14=Sets and Mappings · Introduction
+V15=Collecting and assigning
+V16=The language in which mathematics
+V17=is written.
+V18=Sets and Mappings
+V19=Let’s go

@@ -1,11 +1,11 @@
-Eine Relation sagt, welche Elemente zueinander in Beziehung stehen. Wie eine Abbildung lässt sie sich als Punktmenge im Gitter zeichnen, nur darf eine Spalte jetzt beliebig viele Punkte haben. Die Gleichheit auf den ganzen Zahlen ist die Diagonale. Kleiner gleich ist alles auf und über der Diagonalen.
+A relation says which elements are related to each other. Like a mapping, it can be drawn as a set of points in the grid, only now a column may have any number of points. Equality on the integers is the diagonal. Less than or equal is everything on and above the diagonal.
 
-Jetzt nehmen wir diese Relation: A steht in Beziehung zu B, wenn A minus B durch drei teilbar ist. Im Gitter entstehen Streifen, parallel zur Diagonalen, im Abstand drei.
+Now we take this relation: A is related to B if A minus B is divisible by three. In the grid, stripes appear, parallel to the diagonal, spaced three apart.
 
-Drei Eigenschaften machen diese Relation besonders. Reflexiv: Die ganze Diagonale gehört dazu, jede Zahl steht zu sich selbst in Beziehung. Symmetrisch: Das Bild ist spiegelsymmetrisch zur Diagonalen. Bei kleiner gleich ist das nicht so. Transitiv: Wer von A nach B und von B nach C springen darf, darf auch direkt von A nach C. Alle drei zusammen ergeben eine Äquivalenzrelation.
+Three properties make this relation special. Reflexive: the whole diagonal belongs to it, every number is related to itself. Symmetric: the picture is a mirror image of itself across the diagonal. For less than or equal, this is not the case. Transitive: if you may jump from A to B and from B to C, you may also go directly from A to C. All three together give an equivalence relation.
 
-Lies jetzt eine Spalte ab. Die Spalte über der Null enthält alle Vielfachen von drei. Die Spalte über der Drei enthält genau dieselben Zahlen. Es gibt nur drei verschiedene Spalten, und jede Zahl liegt in genau einer davon. Das sind die drei Äquivalenzklassen. Sie zerlegen die ganzen Zahlen, ohne Lücke und ohne Überlappung.
+Now read off a column. The column above zero contains all multiples of three. The column above three contains exactly the same numbers. There are only three different columns, and every number lies in exactly one of them. These are the three equivalence classes. They partition the integers, without gaps and without overlaps.
 
-Wie wichtig dabei die Transitivität ist, zeigt ein Gegenbeispiel. Nennen wir zwei Zahlen benachbart, wenn sie sich höchstens um eins unterscheiden. Die Null ist mit der Eins benachbart, die Eins mit der Zwei, aber die Null nicht mit der Zwei. Die Gruppen überlappen sich, und eine saubere Zerlegung gibt es nicht.
+How important transitivity is here is shown by a counterexample. Let's call two numbers neighbours if they differ by at most one. Zero is a neighbour of one, one is a neighbour of two, but zero is not a neighbour of two. The groups overlap, and there is no clean partition.
 
-Zum Schluss wickeln wir die Zahlengerade auf einen Kreis mit dem Umfang drei. Jede Klasse fällt auf einen einzigen Punkt. Aus unendlich vielen Zahlen werden drei neue Objekte, mit denen man sogar rechnen kann.
+Finally, we wind the number line around a circle with circumference three. Every class falls onto a single point. Infinitely many numbers become three new objects, and you can even calculate with them.

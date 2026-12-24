@@ -1,0 +1,49 @@
+A relation says which elements are related to each other. Like a mapping, it can be drawn as a set of points in the grid, only now a column may have any number of points. Equality on the integers is the diagonal. Less than or equal is everything on and above the diagonal.
+
+Now we take this relation: A is related to B if A minus B is divisible by three. In the grid, stripes appear, parallel to the diagonal, spaced three apart.
+
+Three properties make this relation special. Reflexive: the whole diagonal belongs to it, every number is related to itself. Symmetric: the picture is a mirror image of itself across the diagonal. For less than or equal, this is not the case. Transitive: if you may jump from A to B and from B to C, you may also go directly from A to C. All three together give an equivalence relation.
+
+Now read off a column. The column above zero contains all multiples of three. The column above three contains exactly the same numbers. There are only three different columns, and every number lies in exactly one of them. These are the three equivalence classes. They partition the integers, without gaps and without overlaps.
+
+How important transitivity is here is shown by a counterexample. Let's call two numbers neighbours if they differ by at most one. Zero is a neighbour of one, one is a neighbour of two, but zero is not a neighbour of two. The groups overlap, and there is no clean partition.
+
+Finally, we wind the number line around a circle with circumference three. Every class falls onto a single point. Infinitely many numbers become three new objects, and you can even calculate with them.
+===
+spaced three apart. | give an equivalence relation. | without gaps and without overlaps. | A relation says | Like a mapping, it can | Equality on the integers | Less than or equal is everything | Now we take this relation | In the grid, stripes | Three properties make | Reflexive: | Symmetric: | For less than or equal, this is not | Transitive: | All three together | Now read off a column | The column above zero | The column above three | There are only three different | These are the three equivalence | They partition the integers | How important transitivity | Let's call two numbers neighbours | Zero is a neighbour | The groups overlap | Finally, we wind | Every class falls onto | Infinitely many numbers
+===
+V0=Relations
+V1=Congruence modulo 3
+V2=Equivalence classes
+V3=Counterexample
+V4=Three new objects
+V5=Which elements are
+V6=related?
+V7=A set of points in the grid. A column may have any number of points.
+V8=\cL{a = b}\text{: the diagonal}
+V9=\cL{a \le b}\text{: on and above the diagonal}
+V10=Stripes parallel to the diagonal, spaced 3 apart.
+V11=reflexive:
+V12=the whole diagonal belongs to it
+V13=symmetric:
+V14=mirrored in the diagonal
+V15=transitive:
+V16=two jumps, also directly
+V17=All three:
+V18=equivalence relation.
+V19=Every number in exactly one class:
+V20=no gaps, no overlaps.
+V21=Why do we need
+V22=transitivity?
+V23=\cM{0 \sim 1},\ \ \cM{1 \sim 2},\ \ \text{but}\ \ \cK{0 \not\sim 2}
+V24=Reflexive and symmetric, but not transitive.
+V25=The groups overlap: no partition.
+V26=The number line wound around a circle with circumference 3.
+V27=An equivalence relation
+V28=partitions
+V29=the set into classes.
+V30=Sets and Mappings · Chapter 8
+V31=Stripes in the grid
+V32=Equivalence relations
+V33=as a picture.
+V34=Classes and partitions

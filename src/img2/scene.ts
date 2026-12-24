@@ -97,7 +97,7 @@ const phaseSwitch = (ctx: Ctx, t: number) => {
     ctx.fill();
     ctx.globalAlpha = 1;
     token(ctx, [x, SW_Y + 140], String(j + 1), {alpha: al, color: MATH.sky.base, r: 30});
-    label(ctx, [x, SW_Y - 110], on > 0.5 ? 'rein' : 'raus', {size: 26, mono: true, weight: 500, alpha: al * sw, color: on > 0.5 ? MATH.mint.base : MATH.mist.base});
+    label(ctx, [x, SW_Y - 110], on > 0.5 ? 'in' : 'out', {size: 26, mono: true, weight: 500, alpha: al * sw, color: on > 0.5 ? MATH.mint.base : MATH.mist.base});
   });
   const r = a * prog(t, T.schalter + 0.8, 0.6);
   hull(ctx, RES, [200, 160], {color: MATH.mint.base, alpha: r, fill: 0.07});
@@ -145,7 +145,7 @@ const phaseCube = (ctx: Ctx, t: number) => {
       const q = cam.p([0, 0, h / Math.sqrt(3)]);
       const al = lv * prog(t, T.ordnen + 0.5 + h * 1.5, 0.6);
       linePx(ctx, [q[0] - 330, q[1]], [q[0] + 330, q[1]], {color: MATH.mist.base, alpha: 0.5 * al, width: 2, dash: [8, 10]});
-      label(ctx, [q[0] - 350, q[1]], ['leer', '1 Element', '2 Elemente', '3 Elemente'][h], {size: 28, align: 'right', alpha: al, color: MATH.mist.base, weight: 500});
+      label(ctx, [q[0] - 350, q[1]], ['empty', '1 element', '2 elements', '3 elements'][h], {size: 28, align: 'right', alpha: al, color: MATH.mist.base, weight: 500});
       token(ctx, [q[0] + 380, q[1]], String([1, 3, 3, 1][h]), {alpha: al, r: 26, color: MATH.yellow.base});
     }
   }

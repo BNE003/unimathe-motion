@@ -30,38 +30,38 @@ export const VideoIMG5: React.FC = () => {
       <Stage grid={false} light={[OX, OY]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>Relationen</Kicker>
-      <Kicker x={X} y={110} p={s2}>Kongruenz modulo 3</Kicker>
-      <Kicker x={X} y={110} p={s3}>Äquivalenzklassen</Kicker>
-      <Kicker x={X} y={110} p={s4}>Gegenbeispiel</Kicker>
-      <Kicker x={X} y={110} p={s5}>Drei neue Objekte</Kicker>
+      <Kicker x={X} y={110} p={s1}>Relations</Kicker>
+      <Kicker x={X} y={110} p={s2}>Congruence modulo 3</Kicker>
+      <Kicker x={X} y={110} p={s3}>Equivalence classes</Kicker>
+      <Kicker x={X} y={110} p={s4}>Counterexample</Kicker>
+      <Kicker x={X} y={110} p={s5}>Three new objects</Kicker>
 
       <Lead x={X} y={210} size={40} width={740} p={s1 * prog(t, T.rel, 0.6)}>
-        Welche Elemente stehen <Marker p={prog(t, T.rel + 1.6, 0.6)}>in Beziehung?</Marker>
+        Which elements are <Marker p={prog(t, T.rel + 1.6, 0.6)}>related?</Marker>
       </Lead>
       <Tex tex={String.raw`R \subseteq A \times A`} x={X} y={360} size={58} opacity={s1 * prog(t, T.punkte, 0.6)} />
       <Lead x={X} y={420} size={36} width={740} p={s1 * prog(t, T.punkte + 2.0, 0.6)} color={TEXT.secondary}>
-        Eine Punktmenge im Gitter. Eine Spalte darf beliebig viele Punkte haben.
+        A set of points in the grid. A column may have any number of points.
       </Lead>
-      <Tex tex={String.raw`\cL{a = b}\text{: die Diagonale}`} x={X} y={600} size={44} opacity={s1 * prog(t, T.gleich, 0.6)} />
-      <Tex tex={String.raw`\cL{a \le b}\text{: auf und über der Diagonalen}`} x={X} y={690} size={44} opacity={s1 * prog(t, T.kleiner, 0.6)} />
+      <Tex tex={String.raw`\cL{a = b}\text{: the diagonal}`} x={X} y={600} size={44} opacity={s1 * prog(t, T.gleich, 0.6)} />
+      <Tex tex={String.raw`\cL{a \le b}\text{: on and above the diagonal}`} x={X} y={690} size={44} opacity={s1 * prog(t, T.kleiner, 0.6)} />
 
       <Tex tex={String.raw`a \sim b \iff 3 \mid a - b`} x={X} y={240} size={56} opacity={s2 * prog(t, T.drei, 0.6)} />
       <Lead x={X} y={300} size={36} width={740} p={s2 * prog(t, T.streifen, 0.6)} color={TEXT.secondary}>
-        Streifen parallel zur Diagonalen, im Abstand 3.
+        Stripes parallel to the diagonal, spaced 3 apart.
       </Lead>
       <Lead x={X} y={420} size={36} width={760} p={s2 * prog(t, T.reflexiv, 0.6)}>
-        <Marker p={prog(t, T.reflexiv + 0.6, 0.6)}>reflexiv:</Marker> die ganze Diagonale gehört dazu
+        <Marker p={prog(t, T.reflexiv + 0.6, 0.6)}>reflexive:</Marker> the whole diagonal belongs to it
       </Lead>
       <Lead x={X} y={500} size={36} width={760} p={s2 * prog(t, T.symm, 0.6)}>
-        <Marker p={prog(t, T.symm + 0.6, 0.6)}>symmetrisch:</Marker> spiegelbildlich zur Diagonalen
+        <Marker p={prog(t, T.symm + 0.6, 0.6)}>symmetric:</Marker> mirrored in the diagonal
       </Lead>
       <Lead x={X} y={580} size={36} width={760} p={s2 * prog(t, T.trans, 0.6)}>
-        <Marker p={prog(t, T.trans + 0.6, 0.6)}>transitiv:</Marker> zwei Sprünge, auch direkt
+        <Marker p={prog(t, T.trans + 0.6, 0.6)}>transitive:</Marker> two jumps, also directly
       </Lead>
       <Tex tex={String.raw`\cM{-5 \sim -2},\ \ \cM{-2 \sim 4} \;\Rightarrow\; \cY{-5 \sim 4}`} x={X} y={690} size={40} opacity={s2 * prog(t, T.trans + 4.2, 0.6)} />
       <Lead x={X} y={780} size={40} width={760} p={s2 * prog(t, T.aequiv, 0.6)}>
-        Alle drei: <Marker p={prog(t, T.aequiv + 1.0, 0.6)}>Äquivalenzrelation.</Marker>
+        All three: <Marker p={prog(t, T.aequiv + 1.0, 0.6)}>equivalence relation.</Marker>
       </Lead>
 
       <Tex tex={String.raw`\cS{[0] = \{\dots,\ -3,\ 0,\ 3,\ 6,\ \dots\}}`} x={X} y={250} size={46} opacity={s3 * prog(t, T.null, 0.6)} />
@@ -69,31 +69,31 @@ export const VideoIMG5: React.FC = () => {
       <Tex tex={String.raw`\cM{[1] = \{\dots,\ -2,\ 1,\ 4,\ \dots\}}`} x={X} y={430} size={46} opacity={s3 * prog(t, T.nurdrei + 0.8, 0.6)} />
       <Tex tex={String.raw`\cL{[2] = \{\dots,\ -1,\ 2,\ 5,\ \dots\}}`} x={X} y={520} size={46} opacity={s3 * prog(t, T.nurdrei + 1.4, 0.6)} />
       <Lead x={X} y={610} size={40} width={760} p={s3 * prog(t, T.zerlegen, 0.6)}>
-        Jede Zahl in genau einer Klasse: <Marker p={prog(t, T.zerlegen + 1.4, 0.6)}>ohne Lücke, ohne Überlappung.</Marker>
+        Every number in exactly one class: <Marker p={prog(t, T.zerlegen + 1.4, 0.6)}>no gaps, no overlaps.</Marker>
       </Lead>
 
       <Lead x={X} y={210} size={40} width={740} p={s4 * prog(t, T.gegen, 0.6)}>
-        Wozu braucht man die <Marker p={prog(t, T.gegen + 1.4, 0.6)}>Transitivität?</Marker>
+        Why do we need <Marker p={prog(t, T.gegen + 1.4, 0.6)}>transitivity?</Marker>
       </Lead>
       <Tex tex={String.raw`a \sim b \iff |a - b| \le 1`} x={X} y={360} size={52} opacity={s4 * prog(t, T.nachbar, 0.6)} />
-      <Tex tex={String.raw`\cM{0 \sim 1},\ \ \cM{1 \sim 2},\ \ \text{aber}\ \ \cK{0 \not\sim 2}`} x={X} y={460} size={44} opacity={s4 * prog(t, T.nulleins + 3.0, 0.6)} />
+      <Tex tex={String.raw`\cM{0 \sim 1},\ \ \cM{1 \sim 2},\ \ \text{but}\ \ \cK{0 \not\sim 2}`} x={X} y={460} size={44} opacity={s4 * prog(t, T.nulleins + 3.0, 0.6)} />
       <Lead x={X} y={520} size={36} width={740} p={s4 * prog(t, T.nulleins + 4.0, 0.6)} color={TEXT.secondary}>
-        Reflexiv und symmetrisch, aber nicht transitiv.
+        Reflexive and symmetric, but not transitive.
       </Lead>
       <Lead x={X} y={640} size={40} width={760} p={s4 * prog(t, T.ueber, 0.6)} color={MATH.coral.base}>
-        Die Gruppen überlappen: keine Zerlegung.
+        The groups overlap: no partition.
       </Lead>
 
       <Lead x={X} y={210} size={38} width={740} p={s5 * prog(t, T.wickeln, 0.6)}>
-        Die Zahlengerade auf einen Kreis mit Umfang 3 gewickelt.
+        The number line wound around a circle with circumference 3.
       </Lead>
       <Tex tex={String.raw`\mathbb{Z}/3\mathbb{Z} = \{\cS{[0]},\ \cM{[1]},\ \cL{[2]}\}`} x={X} y={390} size={52} opacity={s5 * prog(t, T.objekte, 0.6)} />
       <Takeaway x={X} y={500} width={740} size={42} p={clamp((t - T.objekte - 1.4) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Eine Äquivalenzrelation <Marker p={prog(t, T.objekte + 2.6, 0.7)}>zerlegt</Marker> die Menge in Klassen.
+        An equivalence relation <Marker p={prog(t, T.objekte + 2.6, 0.7)}>partitions</Marker> the set into classes.
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={[OX, OY]} step={58} kicker="Mengen und Abbildungen · Kapitel 8" title="Streifen im Gitter" size={120} lead={<>Äquivalenzrelationen <Marker p={prog(t, T.mark, 0.7)}>im Bild.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[OX, OY]} step={58} title="Klassen und Zerlegungen" />
+      <TitleLayer t={t} T={T} origin={[OX, OY]} step={58} kicker="Sets and Mappings · Chapter 8" title="Stripes in the grid" size={120} lead={<>Equivalence relations <Marker p={prog(t, T.mark, 0.7)}>as a picture.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[OX, OY]} step={58} title="Classes and partitions" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.drei + 1.0} src="sfx/rise.wav" vol={0.08} />

@@ -24,9 +24,9 @@ const phaseFinite = (ctx: Ctx, t: number) => {
     const col = n === 2 ? MATH.coral.base : n === 0 ? MATH.mist.base : MATH.mint.base;
     token(ctx, [1760, gy(b)], String(n), {alpha: a * prog(t, T.zeilen + 0.6 + i * 0.35, 0.4), r: 24, size: 24, color: col, glow: n === 2 ? bump(t, T.zwei + 0.4, 1.4) : n === 0 ? bump(t, T.surj + 0.4, 1.4) : 0});
   });
-  label(ctx, [1760, 230], 'pro Zeile', {size: 24, alpha: a * prog(t, T.zeilen + 0.4, 0.5), color: MATH.mist.base, mono: true, weight: 500});
-  label(ctx, [1590, gy(2) - 52], 'Kollision', {size: 28, alpha: a * coll, color: MATH.coral.base, weight: 600});
-  label(ctx, [1590, gy(3) - 52], 'nicht getroffen', {size: 28, alpha: a * empty, color: MATH.mist.base, weight: 600});
+  label(ctx, [1760, 230], 'per row', {size: 24, alpha: a * prog(t, T.zeilen + 0.4, 0.5), color: MATH.mist.base, mono: true, weight: 500});
+  label(ctx, [1590, gy(2) - 52], 'collision', {size: 28, alpha: a * coll, color: MATH.coral.base, weight: 600});
+  label(ctx, [1590, gy(3) - 52], 'not hit', {size: 28, alpha: a * empty, color: MATH.mist.base, weight: 600});
 };
 
 /* ---------- x² mit drei Fenstern ---------- */

@@ -1,0 +1,50 @@
+A set is a collection of things, its elements. Here is the set A with the elements one, two and three. About a set, we care about only one single question: does a thing belong to it or not?
+
+Two belongs to it. We write: two is an element of A. Five does not belong to it.
+
+A lot already follows from this. The order in which we write down the elements doesn't change the answer. And writing a number down twice doesn't either. One belongs to the set, no matter how often it appears on paper. So this set has three elements, not five.
+
+Often a set is described by a property. Imagine a sieve. The natural numbers run through it, and only the even numbers below ten are left: two, four, six and eight. You can also say how the elements are produced: every natural number N becomes N squared.
+
+And what if nothing gets through the sieve? No real number has the square minus one. What is left is the empty set, the set without any elements.
+
+Be careful with this set here. It contains the empty set as an element. Does anything belong to it? Yes, exactly one thing. So it has one element and is not empty.
+
+Two sets are equal if they always give the same answer to that one question. There is nothing more behind it.
+===
+Five does not belong to it. | not five. | without any elements. | A set is a collection | Here is the set A | About a set, we care | does a thing belong | Two belongs to it | We write | Five does not belong | A lot already follows | The order in which | And writing a number down twice | One belongs to the set | So this set has three | Often a set is described | Imagine a sieve | The natural numbers run | and only the even numbers | You can also say | every natural number | And what if nothing | No real number | What is left is the empty | Be careful with this set | It contains the empty set | Does anything belong | Yes, exactly one thing | So it has one element | Two sets are equal | There is nothing more behind it
+===
+V0=A set
+V1=Order and repetition
+V2=By a property
+V3=The empty set
+V4=Careful
+V5=Equality
+V6=A collection of things, its
+V7=elements.
+V8=The only question:
+V9=Does x belong to it?
+V10=“2 is an element of A”
+V11=The answer to the question doesn’t change, so it is the same set.
+V12=Cardinality: the number of elements
+V13=\{\, x \in \mathbb{N} \mid x \text{ even},\ x < 10 \,\}
+V14=All x in ℕ that are even and less than 10.
+V15=This says how the elements are produced.
+V16=The set
+V17=without any elements.
+V18=Its only element is the empty set.
+V19=Does anything belong to it?
+V20=Yes, exactly one thing.
+V21=Two sets are equal if they always give the
+V22=same answer
+V23=to the question “Does x belong to it?”.
+V24=\iff\ \big(\, x \in A \Leftrightarrow x \in B \ \text{for all } x \,\big)
+V25=Sets and Mappings · Chapter 1
+V26=A single question
+V27=Does it belong or
+V28=not?
+V29=Notation and number systems
+s0=even
+s1=0 elements
+s2=1 element
+m0=−2.5

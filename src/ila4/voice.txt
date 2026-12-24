@@ -1,13 +1,13 @@
-Hier ist die Abbildung mit der Matrix zwei, eins, eins, zwei. Im gewohnten Gitter sieht sie unübersichtlich aus: Das Quadrat wird schief, und E eins und E zwei kippen zur Seite.
+Here is the map with the matrix two, one, one, two. In the usual grid it looks confusing: the square gets slanted, and E one and E two tilt to the side.
 
-Schauen wir durch eine andere Brille, das Gitter aus B eins gleich eins, eins und B zwei gleich eins, minus eins. Jetzt passiert etwas Erstaunliches. Linien in Richtung B eins bleiben auf sich selbst und werden nur dreimal so lang. Linien in Richtung B zwei bleiben genau, wie sie sind.
+Let's look through a different pair of glasses, the grid made from B one equals one, one and B two equals one, minus one. Now something surprising happens. Lines in the direction of B one stay on themselves and only become three times as long. Lines in the direction of B two stay exactly as they are.
 
-In diesen Koordinaten ist dieselbe Abbildung eine reine Streckung: Die erste Koordinate wird verdreifacht, die zweite bleibt. Ihre Matrix ist drei, null, null, eins.
+In these coordinates, the same map is a pure stretch: the first coordinate is tripled, the second one stays. Its matrix is three, zero, zero, one.
 
-Wie rechnet man zwischen den Brillen um? Die Matrix T mit den Spalten B eins und B zwei übersetzt B-Koordinaten in gewöhnliche Koordinaten. Dann wirkt A. Danach übersetzt T hoch minus eins zurück. Zusammen ist das T hoch minus eins mal A mal T.
+How do we convert between the two pairs of glasses? The matrix T, with the columns B one and B two, translates B-coordinates into ordinary coordinates. Then A acts. After that, T to the minus one translates back. Together, this is T to the minus one times A times T.
 
-Ein Beispiel. Der Punkt mit den B-Koordinaten zwei, eins liegt bei drei, eins. A schickt ihn nach sieben, fünf. In B-Koordinaten ist das sechs, eins: Die erste Koordinate wurde verdreifacht, die zweite blieb.
+An example. The point with B-coordinates two, one is at three, one. A sends it to seven, five. In B-coordinates, that is six, one: the first coordinate was tripled, the second one stayed.
 
-Die Abbildung hat sich nicht geändert, nur ihre Beschreibung. Matrizen, die so zusammenhängen, heißen ähnlich. Und Richtungen, die nur gestreckt werden, heißen Eigenvektoren. Um sie geht es in einer eigenen Lektion.
+The map has not changed, only its description. Matrices that are related like this are called similar. And directions that are only stretched are called eigenvectors. They have a lesson of their own.
 
-Eine gut gewählte Basis kann eine Abbildung also ganz einfach machen.
+So a well-chosen basis can make a map very simple.

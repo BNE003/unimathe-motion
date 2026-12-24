@@ -44,9 +44,9 @@ export const VideoILA4: React.FC = () => {
       {tex(String.raw`(3,\,1)`, [3, 1], life(t, T.liegt, T.schickt + 0.4, 0.5, 0.4), 34, 50, 10)}
       {tex(String.raw`\cM{(7,\,5)}`, [7, 5], life(t, T.schickt + 2.0, Infinity, 0.5), 36, 50, -10)}
 
-      <Kicker x={X} y={110} p={s12}>Zwei Brillen</Kicker>
-      <Kicker x={X} y={110} p={s4}>Umrechnen</Kicker>
-      <Kicker x={X} y={110} p={s6}>Ähnliche Matrizen</Kicker>
+      <Kicker x={X} y={110} p={s12}>Two pairs of glasses</Kicker>
+      <Kicker x={X} y={110} p={s4}>Converting</Kicker>
+      <Kicker x={X} y={110} p={s6}>Similar matrices</Kicker>
 
       <Tex tex={F.A} x={X} y={250} size={56} opacity={s12 * prog(t, T.hier, 0.6)} />
       <Tex tex={F.B} x={X} y={380} size={48} opacity={s12 * prog(t, T.brille, 0.6)} />
@@ -54,18 +54,18 @@ export const VideoILA4: React.FC = () => {
       <Tex tex={F.b2} x={X} y={540} size={48} opacity={s12 * prog(t, T.lb2, 0.6)} />
       <Tex tex={F.D} x={X} y={670} size={56} opacity={s12 * prog(t, T.diag, 0.6)} marks={{}} />
       <Lead x={X + 380} y={640} size={34} width={440} p={s12 * prog(t, T.koord, 0.6)} color={TEXT.secondary}>
-        in B-Koordinaten: <Marker p={prog(t, T.koord + 1.2, 0.7)}>reine Streckung</Marker>
+        in B-coordinates: <Marker p={prog(t, T.koord + 1.2, 0.7)}>a pure stretch</Marker>
       </Lead>
 
       <Tex tex={F.sim} x={X} y={260} size={64} opacity={s4 * prog(t, T.umrechnen, 0.6)} />
       <Lead x={X} y={350} size={36} width={820} p={s4 * prog(t, T.tm, 0.6)} color={TEXT.secondary}>
-        T: B-Koordinaten → gewöhnliche Koordinaten
+        T: B-coordinates → ordinary coordinates
       </Lead>
       <Lead x={X} y={405} size={36} width={820} p={s4 * prog(t, T.wirkt, 0.6)} color={TEXT.secondary}>
-        A: die Abbildung
+        A: the map
       </Lead>
       <Lead x={X} y={460} size={36} width={820} p={s4 * prog(t, T.zurueck, 0.6)} color={TEXT.secondary}>
-        T⁻¹: zurück in B-Koordinaten
+        T⁻¹: back to B-coordinates
       </Lead>
       <Tex tex={F.T} x={X} y={580} size={46} opacity={s4 * prog(t, T.tm, 0.6)} />
       <Tex
@@ -78,21 +78,21 @@ export const VideoILA4: React.FC = () => {
       />
 
       <Lead x={X} y={260} size={40} width={820} p={s6 * prog(t, T.nicht, 0.6)}>
-        Dieselbe Abbildung, nur eine andere Beschreibung.
+        The same map, only a different description.
       </Lead>
       <Lead x={X} y={400} size={36} width={820} p={s6 * prog(t, T.aehnlich, 0.6)} color={TEXT.secondary}>
-        A und A′ = T⁻¹AT heißen ähnlich.
+        A and A′ = T⁻¹AT are called similar.
       </Lead>
       <Lead x={X} y={460} size={36} width={820} p={s6 * prog(t, T.eigen, 0.6)} color={TEXT.secondary}>
-        Nur gestreckte Richtungen: Eigenvektoren.
+        Directions that are only stretched: eigenvectors.
       </Lead>
 
       <Takeaway x={X} y={300} width={820} size={44} p={clamp((t - T.gut) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Eine gut gewählte Basis macht eine Abbildung <Marker p={prog(t, T.gut + 1.2, 0.7)}>einfach.</Marker>
+        A well-chosen basis makes a map <Marker p={prog(t, T.gut + 1.2, 0.7)}>simple.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={[W4.ox, W4.oy]} step={W4.u} kicker="Lineare Abbildungen · Kapitel 7" title="Eine Abbildung, zwei Brillen" size={118} lead={<>Basiswechsel: <Marker p={prog(t, T.mark, 0.7)}>A′ = T⁻¹AT.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[W4.ox, W4.oy]} step={W4.u} title="Der Basiswechsel im Detail" />
+      <TitleLayer t={t} T={T} origin={[W4.ox, W4.oy]} step={W4.u} kicker="Linear Maps · Chapter 7" title="One map, two pairs of glasses" size={118} lead={<>Change of basis: <Marker p={prog(t, T.mark, 0.7)}>A′ = T⁻¹AT.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[W4.ox, W4.oy]} step={W4.u} title="Change of basis in detail" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.koord + 1.2} src="sfx/lock.wav" vol={0.1} />

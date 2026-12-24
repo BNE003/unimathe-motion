@@ -1,0 +1,45 @@
+Two planes through the origin: our plane E and the floor W, that is, all vectors with Z equal to zero.
+
+Where do they meet? On the floor, Z is zero, and in E, Z is X plus Y. Both hold at once when X plus Y is zero. That is the line through the point one, minus one, zero. The intersection of E and W is a line, a subspace of dimension one.
+
+Can we reach every point in space by combining vectors from E and from W? Take V equal to one, two, five. In E we can get to any height, for example to the point one, four, five. From there, only a horizontal piece is missing, zero, minus two, zero, and horizontal vectors lie in W. So V is a vector from E plus a vector from W. This works for every point: E plus W is all of space.
+
+But this decomposition is not unique. We can slide the point in E along this line, and the horizontal piece adjusts. The line runs parallel to the yellow line of intersection. Whatever lies in both planes can be shifted back and forth between the two parts.
+
+Let's count directions. E contributes two, and W also two. That would make four, but space has only three. We counted the direction of the intersection line twice, because it lies in both. So: two plus two minus one equals three. This is the dimension formula.
+
+The formula tells us even more. Two different planes through the origin together span more than one plane, so all of space. Then their intersection has dimension two plus two minus three, which is one. However you turn the plane, it always meets the floor in a line.
+
+Now let's replace the floor with the Z-axis. It pierces E only at the origin, so the intersection is just the zero vector.
+We decompose V once more. From V we go straight down until we hit E: at the point one, two, three, the tip of the column above one, two. The rest, zero, zero, two, lies on the Z-axis. This time there is nothing to shift, because the vertical line hits E exactly once. The decomposition is unique.
+Because the intersection is only the zero vector, this sum is called direct. R three is the direct sum of E and Z, and the formula gives two plus one minus zero, so three again.
+
+So the intersection decides two things: how much is counted twice, and whether the decomposition is unique.
+===
+of dimension one. | This is the dimension formula. | The decomposition is unique. | Two planes through | our plane E | and the floor W | that is, all vectors | Where do they meet | On the floor, Z | and in E, Z is | Both hold at once | That is the line | through the point one, minus one | The intersection of E and W | a subspace of dimension one | Can we reach every point | Take V equal | In E we can get to | to the point one, four, five | From there, only | zero, minus two, zero | and horizontal vectors lie in W | So V is a vector | This works for every | E plus W is all of space | But this decomposition | We can slide the point | and the horizontal piece adjusts | The line runs parallel | to the yellow line | Whatever lies in both | shifted back and forth between the two parts. | Let's count directions | E contributes two | and W also two | That would make four | but space has only three | We counted the direction | because it lies in both | So: two plus two | minus one equals three | This is the dimension formula | The formula tells us | Two different planes | Then their intersection | However you turn | it always meets the floor | in a line.#0 | Now let's replace | It pierces E | so the intersection is just | We decompose V once | From V we go straight | at the point one, two, three | the tip of the column | The rest, zero, zero, two | This time there is nothing | because the vertical | The decomposition is unique | Because the intersection is only | R three is the direct sum | and the formula gives | So the intersection decides | two things
+===
+V2=Vector Spaces · Chapter 9
+V3=Where planes meet
+V4=Intersection, sum and
+V5=direct sum.
+V6=Continue in the lesson
+V7=The formulas behind it
+V8=Intersection
+V9=Sum
+V10=Not unique
+V11=Counting directions
+V12=Every plane through 0
+V13=Direct sum
+V14=The intersection decides
+V15=A line: a subspace of dimension 1.
+V16=For every
+V18=the sum is again
+V21=The line is parallel to the
+V22=line of intersection
+V26=The dimension formula: what is counted twice gets subtracted.
+V30=Every other plane through 0 meets the floor in a
+V31=line
+V33=The vertical line hits
+V35=exactly once: unique.
+V36=The intersection decides:
+V37=what is counted twice, and whether the decomposition is unique.

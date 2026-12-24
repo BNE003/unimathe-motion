@@ -47,13 +47,13 @@ const TitleLayer: React.FC<{t: number}> = ({t}) => {
       <BrandSurface grid={{origin: ORIGIN, step: U_TOP}}>
         <div style={{opacity: 1 - out, transform: `translateY(${-24 * out}px)`}}>
           <Kicker x={X} y={330} p={prog(t, T.kick, 0.6)} onBrand>
-            Vektorräume · Kapitel 9
+            Vector Spaces · Chapter 9
           </Kicker>
           <Title x={X - 6} y={390} size={130} p={prog(t, T.title, 0.8)} color={TEXT.onBrand}>
-            Wo sich Ebenen treffen
+            Where planes meet
           </Title>
           <Lead x={X} y={560} size={46} p={prog(t, T.lead, 0.7)} color={TEXT.onBrand} width={1200} style={{fontWeight: 600}}>
-            Schnitt, Summe und <Marker p={prog(t, T.mark, 0.7)}>direkte Summe.</Marker>
+            Intersection, sum and <Marker p={prog(t, T.mark, 0.7)}>direct sum.</Marker>
           </Lead>
         </div>
       </BrandSurface>
@@ -67,10 +67,10 @@ const OutroLayer: React.FC<{t: number}> = ({t}) => {
     <AbsoluteFill style={{clipPath: `circle(${r}px at ${ORIGIN[0]}px ${ORIGIN[1]}px)`}}>
       <BrandSurface grid={{origin: ORIGIN, step: U_TOP}}>
         <Kicker x={X} y={420} p={prog(t, OUTRO + 0.6, 0.6)} onBrand>
-          Weiter in der Lektion
+          Continue in the lesson
         </Kicker>
         <Title x={X - 4} y={480} size={TYPE.h1} p={prog(t, OUTRO + 0.8, 0.7)} color={TEXT.onBrand}>
-          Die Formeln dazu
+          The formulas behind it
         </Title>
       </BrandSurface>
     </AbsoluteFill>
@@ -115,13 +115,13 @@ export const VideoIVR4: React.FC = () => {
       {label(String.raw`\cL{Z}`, P([0, 0, 6.3]), life(t, T.ersetzen + 0.4, T.s8 + 2, 0.5, 0.6), 50)}
 
       {/* Kapitelzeile */}
-      <Kicker x={X} y={120} p={s12}>Schnitt</Kicker>
-      <Kicker x={X} y={120} p={s3}>Summe</Kicker>
-      <Kicker x={X} y={120} p={s4}>Nicht eindeutig</Kicker>
-      <Kicker x={X} y={120} p={s5}>Richtungen zählen</Kicker>
-      <Kicker x={X} y={120} p={s6}>Jede Ebene durch 0</Kicker>
-      <Kicker x={X} y={120} p={s7}>Direkte Summe</Kicker>
-      <Kicker x={X} y={120} p={life(t, T.s8, OUTRO + 0.4, 0.6, 0.4)}>Der Schnitt entscheidet</Kicker>
+      <Kicker x={X} y={120} p={s12}>Intersection</Kicker>
+      <Kicker x={X} y={120} p={s3}>Sum</Kicker>
+      <Kicker x={X} y={120} p={s4}>Not unique</Kicker>
+      <Kicker x={X} y={120} p={s5}>Counting directions</Kicker>
+      <Kicker x={X} y={120} p={s6}>Every plane through 0</Kicker>
+      <Kicker x={X} y={120} p={s7}>Direct sum</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.s8, OUTRO + 0.4, 0.6, 0.4)}>The intersection decides</Kicker>
 
       {/* Objekte oben */}
       <Tex tex={F.E} x={X} y={225} size={60} opacity={top * prog(t, T.unsereE, 0.6)} />
@@ -135,7 +135,7 @@ export const VideoIVR4: React.FC = () => {
       <Tex tex={F.both} x={X} y={360} size={60} opacity={s12 * prog(t, T.beides, 0.7)} />
       <Tex tex={F.cap} x={X} y={480} size={60} opacity={s12 * prog(t, T.schnitt, 0.7)} />
       <Lead x={X} y={560} size={38} width={780} p={s12 * prog(t, T.dim1, 0.7)}>
-        Eine Gerade: Untervektorraum der Dimension 1.
+        A line: a subspace of dimension 1.
       </Lead>
       {label(String.raw`\cY{(1,\,-1,\,0)}`, P([1, -1, 0]), life(t, T.punkt, T.erreicht, 0.5, 0.6), 40, 70, 30)}
 
@@ -152,10 +152,10 @@ export const VideoIVR4: React.FC = () => {
       <Tex tex={F.eT} x={X} y={360} size={60} opacity={s4 * prog(t, T.verschieben, 0.6)} />
       <Tex tex={F.wT} x={X} y={470} size={60} opacity={s4 * prog(t, T.passt, 0.6)} />
       <Lead x={X} y={550} size={38} width={780} p={s4 * prog(t, T.passt + 0.6, 0.7)}>
-        Die Summe ist für jedes <i>t</i> wieder <span style={{color: MATH.mint.base}}>v</span>.
+        For every <i>t</i> the sum is again <span style={{color: MATH.mint.base}}>v</span>.
       </Lead>
       <Lead x={X} y={620} size={38} width={780} p={s4 * prog(t, T.gelben, 0.7)}>
-        Die Linie ist parallel zur <span style={{color: MATH.yellow.base}}>Schnittgeraden</span>.
+        The line is parallel to the <span style={{color: MATH.yellow.base}}>line of intersection</span>.
       </Lead>
       {s4 > 0 && label(String.raw`t = ${glideT(t).toFixed(1).replace('-0.0', '0.0')}`, P(e), s4 * prog(t, T.verschieben + 0.4, 0.5), 36, -70, -36)}
 
@@ -172,7 +172,7 @@ export const VideoIVR4: React.FC = () => {
         onRects={anchors.reg('dim')}
       />
       <Lead x={X} y={720} size={38} width={780} p={s5 * prog(t, T.formel, 0.7)}>
-        Die Dimensionsformel: Doppelt Gezähltes wird abgezogen.
+        The dimension formula: what is counted twice gets subtracted.
       </Lead>
       {label(String.raw`\cS{2}`, labE, s5 * prog(t, T.eZwei + 0.5, 0.5) * (fa > 0 ? 0.35 : 1), 48)}
       {label(String.raw`\cW{2}`, labW, s5 * prog(t, T.wZwei + 0.5, 0.5) * (fb > 0 ? 0.35 : 1), 48)}
@@ -189,14 +189,14 @@ export const VideoIVR4: React.FC = () => {
       <Tex tex={F.dimU} x={X} y={360} size={60} opacity={s6 * prog(t, T.verschiedene, 0.6)} />
       <Tex tex={F.capU} x={X} y={470} size={60} opacity={s6 * prog(t, T.schnittDim, 0.6)} />
       <Lead x={X} y={550} size={38} width={780} p={s6 * prog(t, T.trifft, 0.7)}>
-        Jede andere Ebene durch 0 trifft den Boden in einer <span style={{color: MATH.yellow.base}}>Geraden</span>.
+        Every other plane through 0 meets the floor in a <span style={{color: MATH.yellow.base}}>line</span>.
       </Lead>
 
       {/* S7 */}
       <Tex tex={F.capZ} x={X} y={360} size={60} opacity={s7 * prog(t, T.nullvektor, 0.6)} />
       <Tex tex={F.decZ} x={X} y={470} size={60} opacity={s7 * prog(t, T.rest + 0.6, 0.6)} />
       <Lead x={X} y={550} size={38} width={780} p={s7 * prog(t, T.eindeutigJa, 0.7)}>
-        Die Senkrechte trifft <i>E</i> genau einmal: eindeutig.
+        The vertical line hits <i>E</i> exactly once: unique.
       </Lead>
       <Tex tex={F.direct} x={X} y={730} size={64} opacity={s7 * prog(t, T.r3, 0.6)} />
       <Tex tex={F.dimZ} x={X} y={840} size={60} opacity={s7 * prog(t, T.formel2, 0.6)} />
@@ -206,7 +206,7 @@ export const VideoIVR4: React.FC = () => {
 
       {/* S8 */}
       <Takeaway x={X} y={360} width={820} size={46} p={clamp((t - TAKE) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        <Marker p={prog(t, T.zweierlei, 0.7)}>Der Schnitt entscheidet:</Marker> was beim Zählen doppelt ist und ob die Zerlegung eindeutig ist.
+        <Marker p={prog(t, T.zweierlei, 0.7)}>The intersection decides:</Marker> what is counted twice, and whether the decomposition is unique.
       </Takeaway>
 
       {t < T.reveal + 1.5 && <TitleLayer t={t} />}

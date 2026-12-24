@@ -1,0 +1,31 @@
+Suppose we know only two things about a linear map. The arrow B one, with the entries one, one, lands at two, zero. And the arrow B two, with the entries one, minus one, lands at zero, two. Where does any other point go?
+
+Let's take V equal to three, one. We can build it from B one and B two: two times B one plus one times B two. In the slanted grid made from B one and B two, that is two steps in one direction and one in the other.
+
+Because the map is linear, these steps are preserved. Two times B one becomes two times the image of B one, and one times B two becomes one times the image of B two. So V lands at two times two, zero plus zero, two, which is four, two.
+
+And this works for every point. The whole slanted grid moves along: its lines land on the lines of a new grid, and every point keeps its grid coordinates. Two arrows determine the entire map.
+
+This also gives us the matrix. All we need are the images of E one and E two. E one is one half B one plus one half B two, so it lands at one, one. E two is one half B one minus one half B two, and it lands at one, minus one. These are the columns of the matrix.
+
+By the way, you may choose the images of a basis freely. For every choice there is exactly one linear map, because every point has exactly one building plan from the basis.
+
+So a linear map only remembers where its basis goes. Everything else follows from linearity.
+===
+which is four, two. | determine the entire map. | building plan from the basis. | Suppose we know only | The arrow B one | And the arrow B two | Where does any other | Let's take V equal | We can build it from | In the slanted grid | Because the map is linear | Two times B one becomes | So V lands at | And this works for every | The whole slanted grid moves | Two arrows determine | This also gives us | E one is one half | E two is one half | These are the columns | By the way, you may | For every choice there is | So a linear map only
+===
+V0=Only two images known
+V1=The matrix
+V2=Every point keeps its grid coordinates.
+V3=Two arrows
+V4=determine the entire map.
+V5=Choose the images of a basis freely, and the map is unique.
+V6=A linear map is determined by the
+V7=images of a basis
+V8=.
+V9=Linear Maps · Chapter 2
+V10=Two arrows are enough
+V11=Images of a basis determine
+V12=everything
+V13=.
+V14=The theorem behind it

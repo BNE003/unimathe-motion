@@ -49,32 +49,32 @@ export const VideoILA2: React.FC = () => {
       {tex(String.raw`(1,\,1)`, [1, 1], life(t, T.e1 + 2.2, T.frei + 0.5, 0.5, 0.5), 36, 46, -16)}
       {tex(String.raw`(1,\,-1)`, [1, -1], life(t, T.e2 + 2.2, T.frei + 0.5, 0.5, 0.5), 36, 56, 16)}
 
-      <Kicker x={X} y={110} p={s13}>Nur zwei Bilder bekannt</Kicker>
-      <Kicker x={X} y={110} p={s5}>Die Matrix</Kicker>
+      <Kicker x={X} y={110} p={s13}>Only two images known</Kicker>
+      <Kicker x={X} y={110} p={s5}>The matrix</Kicker>
 
       <Tex tex={F.b1} x={X} y={250} size={50} opacity={s13 * prog(t, T.b1, 0.6)} />
       <Tex tex={F.b2} x={X} y={330} size={50} opacity={s13 * prog(t, T.b2, 0.6)} />
       <Tex tex={F.v} x={X} y={440} size={50} opacity={s13 * prog(t, T.bauen, 0.6)} />
       <Tex tex={F.fv} x={X} y={530} size={46} opacity={s13 * prog(t, T.zweimal, 0.6)} />
       <Lead x={X} y={610} size={38} width={800} p={s13 * prog(t, T.wandert, 0.6)} color={TEXT.secondary}>
-        Jeder Punkt behält seine Gitterkoordinaten.
+        Every point keeps its grid coordinates.
       </Lead>
       <Lead x={X} y={680} size={42} width={800} p={s13 * prog(t, T.zwei, 0.6)}>
-        <Marker p={prog(t, T.zwei + 0.4, 0.7)}>Zwei Pfeile</Marker> legen die ganze Abbildung fest.
+        <Marker p={prog(t, T.zwei + 0.4, 0.7)}>Two arrows</Marker> determine the entire map.
       </Lead>
       <Tex tex={F.e1} x={X} y={250} size={46} opacity={s5 * prog(t, T.e1, 0.6)} />
       <Tex tex={F.e2} x={X} y={340} size={46} opacity={s5 * prog(t, T.e2, 0.6)} />
       <Tex tex={F.mat} x={X} y={470} size={56} opacity={s5 * prog(t, T.spalten, 0.6)} />
       <Lead x={X} y={580} size={38} width={800} p={s5 * prog(t, T.frei, 0.6)} color={TEXT.secondary}>
-        Basisbilder frei wählbar, die Abbildung ist dann eindeutig.
+        Choose the images of a basis freely, and the map is unique.
       </Lead>
 
       <Takeaway x={X} y={260} width={820} size={44} p={clamp((t - T.merkt) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Eine lineare Abbildung ist durch die <Marker p={prog(t, T.merkt + 1.4, 0.7)}>Bilder einer Basis</Marker> festgelegt.
+        A linear map is determined by the <Marker p={prog(t, T.merkt + 1.4, 0.7)}>images of a basis</Marker>.
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={[W2.ox, W2.oy]} step={W2.u} kicker="Lineare Abbildungen · Kapitel 2" title="Zwei Pfeile genügen" lead={<>Basisbilder legen <Marker p={prog(t, T.mark, 0.7)}>alles</Marker> fest.</>} />
-      <OutroLayer t={t} at={OUTRO} origin={[W2.ox, W2.oy]} step={W2.u} title="Der Satz dazu" />
+      <TitleLayer t={t} T={T} origin={[W2.ox, W2.oy]} step={W2.u} kicker="Linear Maps · Chapter 2" title="Two arrows are enough" lead={<>Images of a basis determine <Marker p={prog(t, T.mark, 0.7)}>everything</Marker>.</>} />
+      <OutroLayer t={t} at={OUTRO} origin={[W2.ox, W2.oy]} step={W2.u} title="The theorem behind it" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.landet + 1.0} src="sfx/accent_small.wav" vol={0.1} />

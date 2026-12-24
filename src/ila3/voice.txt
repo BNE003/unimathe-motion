@@ -1,13 +1,13 @@
-Diese Abbildung schickt Punkte aus dem Raum in die Ebene: X, Y, Z wird zu X plus zwei Y und Y minus Z. Drei Zahlen gehen hinein, zwei kommen heraus. Die Ebene zeigen wir als Boden unter dem Raum.
+This map sends points from space to the plane: X, Y, Z becomes X plus two Y and Y minus Z. Three numbers go in, two come out. We show the plane as a floor below the space.
 
-Bilden wir alle Punkte gleichzeitig ab. Die Punktwolke sinkt auf den Boden und ordnet sich dort neu. Dabei fällt etwas auf: Ganze Geraden schrumpfen auf einen einzigen Punkt.
+Let's map all points at the same time. The cloud of points sinks to the floor and rearranges itself there. And you notice something: entire lines shrink to a single point.
 
-Besonders die Gerade durch minus zwei, eins, eins. Jeder ihrer Punkte landet im Nullpunkt. Rechne nach: Minus zwei plus zwei ist null, und eins minus eins ist null. Diese Gerade ist der Kern, also alles, was verschwindet.
+Look at the line through minus two, one, one. Every one of its points lands at the origin. Check it: minus two plus two is zero, and one minus one is zero. This line is the kernel, that is, everything that disappears.
 
-Jede Parallele zum Kern landet ebenfalls in einem einzigen Punkt, nur nicht in der Null. Zwei Punkte haben genau dann dasselbe Bild, wenn ihre Differenz im Kern liegt.
+Every parallel to the kernel also lands at a single point, just not at zero. Two points have the same image exactly when their difference lies in the kernel.
 
-Und was kommt an? Die Bilder der drei Einheitsvektoren sind eins, null, dann zwei, eins und null, minus eins. Schon das erste und das letzte zeigen in verschiedene Richtungen. Sie spannen den ganzen Boden auf. Das Bild ist die ganze Ebene.
+And what arrives? The images of the three unit vectors are one, zero, then two, one, and zero, minus one. The first and the last alone already point in different directions. They span the whole floor. The image is the whole plane.
 
-Zählen wir Richtungen. Der Raum hat drei. Eine verschwindet im Kern, zwei kommen im Bild an. Eins plus zwei ist drei. Das ist der Dimensionssatz, und er gilt für jede lineare Abbildung.
+Let's count directions. Space has three. One disappears in the kernel, two arrive in the image. One plus two is three. This is the rank-nullity theorem, and it holds for every linear map.
 
-Darum kann eine lineare Abbildung vom Raum in die Ebene nie injektiv sein: Mindestens eine Richtung muss verschwinden. Injektiv ist eine lineare Abbildung genau dann, wenn nur der Nullvektor verschwindet.
+That's why a linear map from space to the plane can never be injective: at least one direction must disappear. A linear map is injective exactly when only the zero vector disappears.

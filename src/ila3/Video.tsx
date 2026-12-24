@@ -47,39 +47,39 @@ export const VideoILA3: React.FC = () => {
       {tex('(0,\\,0)', P([0, 0, Z0]), life(t, T.null + 2.0, T.parallele, 0.5, 0.5), 34, 40, 26)}
       {tex('(1,\\,0)', P([1, 0, Z0]), life(t, T.parallele + 3.0, T.ankommt, 0.5, 0.5), 34, 40, 26)}
 
-      <Kicker x={X} y={110} p={s12}>Vom Raum in die Ebene</Kicker>
-      <Kicker x={X} y={110} p={s34}>Der Kern</Kicker>
-      <Kicker x={X} y={110} p={s5}>Das Bild</Kicker>
-      <Kicker x={X} y={110} p={s67}>Dimensionssatz</Kicker>
+      <Kicker x={X} y={110} p={s12}>From space to the plane</Kicker>
+      <Kicker x={X} y={110} p={s34}>The kernel</Kicker>
+      <Kicker x={X} y={110} p={s5}>The image</Kicker>
+      <Kicker x={X} y={110} p={s67}>Rank–nullity theorem</Kicker>
 
       <Tex tex={F.f} x={X} y={250} size={50} opacity={s12 * prog(t, T.abb, 0.6)} />
       <Tex tex={F.dims} x={X} y={340} size={50} opacity={s12 * prog(t, T.drei, 0.6)} />
       <Lead x={X} y={420} size={38} width={800} p={s12 * prog(t, T.schrumpfen, 0.6)} color={TEXT.secondary}>
-        Ganze Geraden schrumpfen auf einen Punkt.
+        Entire lines shrink to a point.
       </Lead>
       <Tex tex={F.ker} x={X} y={250} size={46} opacity={s34 * prog(t, T.rechne, 0.6)} />
       <Tex tex={F.kerDef} x={X} y={350} size={50} opacity={s34 * prog(t, T.istKern, 0.6)} />
       <Lead x={X} y={430} size={40} width={800} p={s34 * prog(t, T.istKern + 0.6, 0.6)}>
-        Kern = <Marker p={prog(t, T.istKern + 1.0, 0.7)}>alles, was verschwindet.</Marker>
+        Kernel = <Marker p={prog(t, T.istKern + 1.0, 0.7)}>everything that disappears.</Marker>
       </Lead>
       <Tex tex={F.fib} x={X} y={560} size={48} opacity={s34 * prog(t, T.differenz, 0.6)} />
       <Tex tex={F.img} x={X} y={250} size={38} opacity={s5 * prog(t, T.bilder, 0.6)} />
       <Tex tex={F.imDef} x={X} y={350} size={54} opacity={s5 * prog(t, T.ganze, 0.6)} />
       <Lead x={X} y={430} size={38} width={800} p={s5 * prog(t, T.spannen, 0.6)} color={TEXT.secondary}>
-        f(e₁) und f(e₃) spannen den ganzen Boden auf.
+        f(e₁) and f(e₃) span the whole floor.
       </Lead>
       <Tex tex={F.dim} x={X} y={250} size={46} opacity={s67 * prog(t, T.satz, 0.6)} />
       <Tex tex={F.dimN} x={X} y={350} size={60} opacity={s67 * prog(t, T.summe, 0.6)} />
       <Lead x={X} y={450} size={38} width={800} p={s67 * prog(t, T.darum, 0.6)} color={TEXT.secondary}>
-        Vom Raum in die Ebene: nie injektiv.
+        From space to the plane: never injective.
       </Lead>
 
       <Takeaway x={X} y={560} width={820} size={40} p={clamp((t - T.injektiv) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Injektiv heißt: <Marker p={prog(t, T.injektiv + 1.4, 0.7)}>nur der Nullvektor verschwindet.</Marker>
+        Injective means: <Marker p={prog(t, T.injektiv + 1.4, 0.7)}>only the zero vector disappears.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={[1380, 560]} step={86} kicker="Lineare Abbildungen · Kapitel 4" title="Was verschwindet, was ankommt" size={112} lead={<>Kern, Bild und <Marker p={prog(t, T.mark, 0.7)}>der Dimensionssatz.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[1380, 560]} step={86} title="Kern und Bild berechnen" />
+      <TitleLayer t={t} T={T} origin={[1380, 560]} step={86} kicker="Linear Maps · Chapter 4" title="What disappears, what arrives" size={112} lead={<>Kernel, image and <Marker p={prog(t, T.mark, 0.7)}>the rank–nullity theorem.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[1380, 560]} step={86} title="Calculating kernel and image" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.null + 2.0} src="sfx/accent_small.wav" vol={0.1} />

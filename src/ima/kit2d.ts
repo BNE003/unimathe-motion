@@ -242,5 +242,5 @@ export const pathM = (A: M2, B: M2, k: number, rotate = false): M2 => {
 // Zahl mit deutschem Komma
 export const de = (x: number, d = 1) => {
   const s = (Math.round(x * 10 ** d) / 10 ** d).toFixed(d);
-  return (s === '-0.0' ? '0.0' : s).replace('.', '{,}');
+  return (s === '-0.0' ? '0.0' : s);
 };

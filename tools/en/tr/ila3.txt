@@ -1,0 +1,32 @@
+This map sends points from space to the plane: X, Y, Z becomes X plus two Y and Y minus Z. Three numbers go in, two come out. We show the plane as a floor below the space.
+
+Let's map all points at the same time. The cloud of points sinks to the floor and rearranges itself there. And you notice something: entire lines shrink to a single point.
+
+Look at the line through minus two, one, one. Every one of its points lands at the origin. Check it: minus two plus two is zero, and one minus one is zero. This line is the kernel, that is, everything that disappears.
+
+Every parallel to the kernel also lands at a single point, just not at zero. Two points have the same image exactly when their difference lies in the kernel.
+
+And what arrives? The images of the three unit vectors are one, zero, then two, one, and zero, minus one. The first and the last alone already point in different directions. They span the whole floor. The image is the whole plane.
+
+Let's count directions. Space has three. One disappears in the kernel, two arrive in the image. One plus two is three. This is the rank-nullity theorem, and it holds for every linear map.
+
+That's why a linear map from space to the plane can never be injective: at least one direction must disappear. A linear map is injective exactly when only the zero vector disappears.
+===
+everything that disappears. | The image is the whole plane. | it holds for every linear map. | This map sends | Three numbers go | We show the plane | Let's map all points | The cloud of points | And you notice something | Look at the line | Every one of its points | Check it | This line is the kernel | Every parallel to the kernel | Two points have the same | And what arrives? | The images of the three | The first and the last | They span the whole | The image is the whole | Let's count directions | Space has three | One disappears in the kernel | One plus two is three | This is the rank-nullity | That's why a linear | A linear map is injective
+===
+V3=From space to the plane
+V4=The kernel
+V5=The image
+V6=Rank–nullity theorem
+V7=Entire lines shrink to a point.
+V8=Kernel =
+V9=everything that disappears.
+V10=f(e₁) and f(e₃) span the whole floor.
+V11=From space to the plane: never injective.
+V12=Injective means:
+V13=only the zero vector disappears.
+V14=Linear Maps · Chapter 4
+V15=What disappears, what arrives
+V16=Kernel, image and
+V17=the rank–nullity theorem.
+V18=Calculating kernel and image

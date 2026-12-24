@@ -1,0 +1,31 @@
+Taylor polynomials on your calculus exam.
+Looks like you need four derivatives, right?
+Actually, you can solve this problem without taking a single derivative.
+You already know the Taylor series of E to the X and cosine, and the derivatives are already built in.
+But the exponent here is X squared.
+So we replace every X with X squared.
+X squared, all squared, over two factorial becomes X to the fourth over two.
+We only need degree four.
+Everything from X to the sixth on becomes big O of X to the sixth.
+Those are terms that are tiny when X is small.
+And for cosine, we get one minus X squared over two, plus X to the fourth over twenty-four.
+Now we multiply out, and sort directly by powers.
+Without X, one times one, so one.
+X squared shows up twice.
+X squared times one, and one times negative X squared over two.
+Together, X squared over two.
+X to the fourth shows up three times.
+X to the fourth over twenty-four, minus X to the fourth over two, and plus X to the fourth over two.
+The last two cancel each other out.
+That leaves X to the fourth over twenty-four.
+X to the fourth over two, times negative X squared over two, would already be X to the sixth.
+We don't need that.
+So T four of X equals one plus X squared over two plus X to the fourth over twenty-four.
+And now you can see why the second part of the problem suddenly becomes so easy.
+We plug in our result, this time with the remainder.
+The ones cancel out, and so do the X squared over two terms.
+We cancel X to the fourth.
+What's left is one over twenty-four plus big O of X squared, and that goes to zero.
+The limit is one over twenty-four.
+UniMath, on the App Store and Google Play.
+For your next math exam.

@@ -73,7 +73,7 @@ const TaskCard: React.FC = () => {
         opacity: 1 - gone,
       }}
     >
-      <div style={{position: 'absolute', left: 34, top: 24, fontFamily: F.mono, fontWeight: 600, fontSize: 24, letterSpacing: '.1em', color: YE}}>MATHE 2 – KLAUSURAUFGABE</div>
+      <div style={{position: 'absolute', left: 34, top: 24, fontFamily: F.mono, fontWeight: 600, fontSize: 24, letterSpacing: '.1em', color: YE}}>CALCULUS EXAM PROBLEM</div>
       <div
         style={{
           position: 'absolute',
@@ -92,19 +92,19 @@ const TaskCard: React.FC = () => {
           transform: `scale(${1 + 0.08 * pts})`,
         }}
       >
-        8 PUNKTE
+        8 POINTS
       </div>
       {big > 0.01 ? (
         <div style={{opacity: big}}>
-          <div style={{position: 'absolute', left: 34, top: 92, fontFamily: F.body, fontWeight: 500, fontSize: 32, color: C.txt2}}>Gegeben sei die Funktion</div>
+          <div style={{position: 'absolute', left: 34, top: 92, fontFamily: F.body, fontWeight: 500, fontSize: 32, color: C.txt2}}>Consider the function</div>
           <div style={{position: 'absolute', left: 0, right: 0, top: 200, display: 'flex', justifyContent: 'center', transform: 'translateY(-50%)'}}>
             <Tex tex={F_TEX} size={62} style={{color: WH}} />
           </div>
           <div style={{position: 'absolute', left: 34, right: 34, top: 280, fontFamily: F.body, fontWeight: 500, fontSize: 33, lineHeight: 1.32, color: WH}}>
-            {label('a)')}Bestimmen Sie das Taylorpolynom 4.&nbsp;Grades um x₀&nbsp;=&nbsp;0.
+            {label('a)')}Find the 4th-degree Taylor polynomial at&nbsp;x₀&nbsp;=&nbsp;0.
           </div>
           <div style={{position: 'absolute', left: 34, right: 34, top: 400, fontFamily: F.body, fontWeight: 500, fontSize: 33, color: WH}}>
-            {label('b)')}Berechnen Sie damit den Grenzwert
+            {label('b)')}Use it to compute the limit
           </div>
           <div style={{position: 'absolute', left: 0, right: 0, top: 560, display: 'flex', justifyContent: 'center', transform: 'translateY(-50%)'}}>
             <Tex tex={LIM_TEX()} size={52} style={{color: WH}} />
@@ -115,7 +115,7 @@ const TaskCard: React.FC = () => {
         <>
           <div style={{position: 'absolute', left: 30, top: ROW_A, display: 'flex', alignItems: 'center', transform: 'translateY(-50%)', opacity: small, whiteSpace: 'nowrap', textShadow: aGlow > 0.02 ? `0 0 ${20 * aGlow}px ${YE}` : undefined}}>
             {label('a)')}
-            <Tex tex={`T_4 \\text{ von } ${F_TEX.replace('\\cos(x)', '\\cos x')} \\text{ um } x_0 = 0`} size={33} style={{color: WH}} />
+            <Tex tex={`T_4 \\text{ of } ${F_TEX.replace('\\cos(x)', '\\cos x')} \\text{ at } x_0 = 0`} size={33} style={{color: WH}} />
             <Check o={okA} />
           </div>
           <div
@@ -267,7 +267,7 @@ const ARCS = [...MULTS, M6];
 const colEntry = (id: string, tex: string, col: number, row: number, extra: Partial<Atom> = {}): Row => ({dy: DY_1 + DROW * row, scale: COL, align: [id, XC[col]], nodes: [a(id, tex, WH, extra)]});
 const heads = (g: G = {}, o = 1): Row[] =>
   [
-    ['h0', '\\text{ohne } x'],
+    ['h0', '\\text{without } x'],
     ['h2', 'x^2'],
     ['h4', 'x^4'],
   ].map(([id, tex], i) => ({dy: DY_H, scale: 0.72, align: [id, XC[i]] as [string, number], nodes: [a(id, tex, g[id] ? YE : C.txt2, {glow: g[id] ?? 0, o})]}));
@@ -353,7 +353,7 @@ const STATES: MState[] = (() => {
   // Beispiel 6. Grad
   push(T.m6 - 0.05, [P({e2: 0.9, ma: 0.9, c2: 0.9}), ...heads(), ...entries(x4list()), noteRow(M6, true)], {dur: 0.7});
   push(T.m6r - 0.1, [P(), ...heads(), ...entries(x4list()), {...noteRow(M6, false), nodes: [...noteRow(M6, false).nodes, a('r6', `-${DF('x^6', '4')}`, GR, {glow: 0.6})]}], {dur: 0.4});
-  push(T.rest - 0.05, [P(), ...heads(), ...entries(x4list()), {dy: DY_REST, scale: 0.7, nodes: [a('rO', `\\text{Rest } O(x^6)`, GR)]}], {dur: 0.8, into: {r6: 'rO'}});
+  push(T.rest - 0.05, [P(), ...heads(), ...entries(x4list()), {dy: DY_REST, scale: 0.7, nodes: [a('rO', `\\text{Remainder } O(x^6)`, GR)]}], {dur: 0.8, into: {r6: 'rO'}});
 
   // T₄
   const T4 = (g: G = {}, dy = 40, scale = 1.1): Row => ({dy, scale, nodes: style([a('Tl', 'T_4(x)'), a('Tq', '='), a('k0', '1'), a('Tp1', '+'), a('k2', DF('x^2', '2')), a('Tp2', '+'), a('k4', DF('x^4', '24'))], g)});
@@ -539,7 +539,7 @@ const Notes: React.FC = () => {
     <>
       {/* Szene 2 */}
       <Text y={MY + 360} from={T.drin + 0.1} to={T.expo - 0.2} color={YE} size={34}>
-        Ableiten steckt schon drin – nur noch einsetzen
+        Derivatives are built in – just substitute
       </Text>
       {/* Szene 3: Rechnungen unter den Termen */}
       <NoteTex x={xIn(T.zumQ + 0.5, 'e2')} y={yE + 112} tex="(x^2)^2 = x^4" from={T.zumQ} to={T.x4h + 0.8} color={YE} />
@@ -549,20 +549,20 @@ const Notes: React.FC = () => {
       {lineO > 0.01 ? (
         <>
           <div style={{position: 'absolute', left: lx - 2, top: yE - 70, width: 4, height: 140 * lk, borderRadius: 2, background: `repeating-linear-gradient(180deg, ${YE} 0 12px, transparent 12px 22px)`, opacity: lineO, boxShadow: `0 0 10px rgba(255,194,71,.5)`}} />
-          <div style={{position: 'absolute', left: lx - 14, top: yE - 92, transform: 'translate(-100%, -50%)', opacity: lineO, fontFamily: F.display, fontWeight: 700, fontSize: 28, color: YE, whiteSpace: 'nowrap', textShadow: shadow}}>bis Grad 4</div>
+          <div style={{position: 'absolute', left: lx - 14, top: yE - 92, transform: 'translate(-100%, -50%)', opacity: lineO, fontFamily: F.display, fontWeight: 700, fontSize: 28, color: YE, whiteSpace: 'nowrap', textShadow: shadow}}>up to degree 4</div>
         </>
       ) : null}
-      <NoteTex x={540} y={yE + 112} tex={`O(x^6):\\ \\text{nur Terme mit } x^6, x^8, \\dots`} from={T.winzig - 0.05} to={T.kos - 0.1} color={C.txt} size={32} />
-      <NoteTex x={540} y={yE + 168} tex={`x = 0{,}1 \\;\\Rightarrow\\; x^6 = 0{,}000001`} from={T.winzig + 0.7} to={T.kos - 0.1} color={YE} size={32} />
+      <NoteTex x={540} y={yE + 112} tex={`O(x^6):\\ \\text{only terms with } x^6, x^8, \\dots`} from={T.winzig - 0.05} to={T.kos - 0.1} color={C.txt} size={32} />
+      <NoteTex x={540} y={yE + 168} tex={`x = 0.1 \\;\\Rightarrow\\; x^6 = 0.000001`} from={T.winzig + 0.7} to={T.kos - 0.1} color={YE} size={32} />
       <NoteTex x={xIn(T.kq + 0.8, 'c2')} y={yC + 108} tex="2! = 2" from={T.kq} to={T.mult - 0.1} color={YE} />
       <NoteTex x={xIn(T.k24 + 0.8, 'c4')} y={yC + 108} tex="4! = 24" from={T.k24} to={T.mult - 0.1} color={YE} />
       {/* Szene 4 */}
       <Text y={MY + DY_N} from={T.mult + 0.9} to={T.sort + 0.6} color={C.txt2} size={30}>
-        jeder Term links · jeder Term rechts
+        each term on the left · each term on the right
       </Text>
       <Arcs t={t} />
       <Text y={MY + DY_1 + DROW * 1.4} from={T.m6r} to={T.rest - 0.1} color={GR} size={30}>
-        Grad 6 &gt; 4 → brauchen wir nicht
+        degree 6 &gt; 4 → not needed
       </Text>
       <Burst t={t} />
       {/* Szene 5 */}
@@ -662,7 +662,7 @@ const AppPill: React.FC = () => {
         }}
       >
         <Img src={staticFile('unimathe-logo.webp')} style={{width: 52, height: 52, borderRadius: 12, display: 'block', opacity: t >= T.cta - 0.1 ? 0 : 1}} />
-        <span style={{fontFamily: F.display, fontWeight: 800, fontSize: 34, letterSpacing: '-.02em', color: WH}}>UniMathe</span>
+        <span style={{fontFamily: F.display, fontWeight: 800, fontSize: 34, letterSpacing: '-.02em', color: WH}}>UniMath</span>
         <span style={{fontFamily: F.body, fontWeight: 500, fontSize: 27, color: 'rgba(243,244,251,.62)'}}>· App Store &amp; Google Play</span>
       </div>
     </div>
@@ -670,7 +670,7 @@ const AppPill: React.FC = () => {
 };
 
 // Logo der Pille (links in der Pille) wächst im CTA zur Mitte
-const PILL_LOGO_X = 540 - 318 + 12 + 26; // Pille ≈ 636 px breit, Innenabstand 12, Logo 52
+const PILL_LOGO_X = 540 - 290 + 12 + 26; // Pille mit „UniMath“ ≈ 580 px breit (gemessen), Innenabstand 12, Logo 52
 const LogoCta: React.FC = () => {
   const t = useSec();
   if (t < T.cta - 0.1) return null;
@@ -698,9 +698,9 @@ const Centered: React.FC<{y: number; at: number; size: number; color?: string; w
 
 const OK = '#7BEA9C';
 const FEATURES: [string, number][] = [
-  ['Probeklausuren', T.cta + 1.5],
-  ['Übungsaufgaben', T.cta + 1.9],
-  ['Erklärvideos', T.cta + 2.3],
+  ['Practice exams', T.cta + 1.5],
+  ['Practice problems', T.cta + 1.9],
+  ['Explainer videos', T.cta + 2.3],
 ];
 const Cta: React.FC = () => {
   const t = useSec();
@@ -708,10 +708,10 @@ const Cta: React.FC = () => {
   return (
     <AbsoluteFill>
       <Centered y={400} at={T.cta + 0.25} size={46} weight={700} color={C.txt2}>
-        Für deine nächste Matheklausur
+        For your next math exam
       </Centered>
       <Centered y={826} at={T.cta + 0.6} size={104}>
-        UniMathe
+        UniMath
       </Centered>
       <div style={{position: 'absolute', left: 0, right: 0, top: 970, display: 'flex', justifyContent: 'center', gap: 10}}>
         {FEATURES.map(([label, a0]) => {
@@ -726,7 +726,7 @@ const Cta: React.FC = () => {
         })}
       </div>
       <Centered y={1090} at={T.stores - 0.15} size={44} weight={700} color={WH}>
-        Im <span style={{color: C.blue}}>App Store</span> &amp; bei <span style={{color: OK}}>Google Play</span>
+        On the <span style={{color: C.blue}}>App Store</span> &amp; <span style={{color: OK}}>Google Play</span>
       </Centered>
     </AbsoluteFill>
   );
@@ -745,7 +745,7 @@ const Subtitles: React.FC = () => {
   const o = clamp((t - c.from) / 0.12) * clamp((c.to - t) / 0.12);
   return (
     <div style={{position: 'absolute', left: 0, right: 0, top: 1392, transform: 'translateY(-100%)', display: 'flex', justifyContent: 'center', opacity: o}}>
-      <div style={{maxWidth: 840, padding: '7px 18px', borderRadius: 12, background: 'rgba(7,8,26,.62)', fontFamily: F.body, fontWeight: 500, fontSize: 29, lineHeight: 1.3, color: 'rgba(243,244,251,.88)', textAlign: 'center'}}>{c.text}</div>
+      <div style={{maxWidth: 840, padding: '7px 18px', borderRadius: 12, background: 'rgba(7,8,26,.62)', fontFamily: F.body, fontWeight: 500, fontSize: 29, lineHeight: 1.3, color: 'rgba(243,244,251,.88)', textAlign: 'center', textWrap: 'balance'}}>{c.text}</div>
     </div>
   );
 };

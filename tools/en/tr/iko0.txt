@@ -1,0 +1,32 @@
+Plus, minus and times work in every ring. Dividing is harder. In the integers, two times X equals one has no solution. Only the fractions take the stretching back.
+
+A ring in which you can divide by everything except zero is called a field. The rational, the real and the complex numbers are fields. But so is the clock with seven hours: there, every hour except zero finds a partner with which it gives one.
+
+In this lesson, you'll see why every typing error in an ISBN is noticed. Why A to the six is always one on the clock with seven hours. Where one ends up when you keep adding it. How to simply invent a missing number. And why there is a field with four elements, but none with six.
+
+Let's begin.
+===
+take the stretching back. | Plus, minus and times | Dividing is harder | In the integers, two | Only the fractions | A ring in which you | The rational, the real | But so is the clock | there, every hour | In this lesson, you'll see | Why A to the six | Where one ends up | How to simply invent | And why there is a field | Let's begin
+===
+V0=times 2: stretch
+V1=divide = take back stretching
+V2=Field
+V3=Every typing error is noticed
+V4=Shuffling and multiplying
+V5=The trail of the 1
+V6=Inventing a number
+V7=Four yes, six never
+V8=The fourth operation
+V10=In this lesson
+V11=Plus, minus, times and
+V12=divided by.
+V13=In ℤ, 2x = 1 has no solution. Only the fractions take the stretching back.
+V14=A ring in which you can divide by everything except 0: a
+V15=field.
+V16=The clock with seven hours, too: every hour except 0 has a partner.
+V17=Videos in this lesson
+V18=Fields · Introduction
+V19=Division allowed
+V20=Where you can divide by everything
+V21=except 0.
+V23=Let’s go

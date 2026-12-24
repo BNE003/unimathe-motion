@@ -17,7 +17,7 @@ const YB = 590;
 const phaseCards = (ctx: Ctx, t: number) => {
   const a = prog(t, T.auf - 0.2, 0.6) * (1 - prog(t, T.klappt - 0.4, 0.5));
   if (a <= 0.005) return;
-  label(ctx, [1330, 190], 'Uhr mit 7 Stunden, alle außer 0', {size: 28, color: MIST, alpha: a * (1 - prog(t, T.prod - 0.4, 0.4)), weight: 700});
+  label(ctx, [1330, 190], 'clock with 7 hours, all except 0', {size: 28, color: MIST, alpha: a * (1 - prog(t, T.prod - 0.4, 0.4)), weight: 700});
   CARDS.forEach((k, i) => card(ctx, [cx(i), YT], String(k), {alpha: a * prog(t, T.auf + i * 0.15, 0.4)}));
   // sortieren und zurück
   const sort = sm(prog(t, T.amende, 1.0, (x) => x)) * (1 - sm(prog(t, T.kennst + 2.0, 1.0, (x) => x)));
@@ -31,11 +31,11 @@ const phaseCards = (ctx: Ctx, t: number) => {
     card(ctx, p, String(v), {alpha: a * show, color: sort > 0.5 ? MINT : CHALK, glow: bump(t, T.amende + 1.0, 1.4) * 0.6});
     label(ctx, [p[0], YB - 92], `3·${CARDS[i]}`, {size: 24, color: LAV, alpha: a * prog(t, T.aber + i * 0.15, 0.4), weight: 700, mono: true});
   });
-  chip(ctx, [1330, 450], 'dieselben Karten', MINT, {alpha: a * sort, size: 26});
-  chip(ctx, [1330, 760], 'mal 3 mischt nur', LAV, {alpha: a * prog(t, T.mischt, 0.5) * (1 - prog(t, T.daraus, 0.5)), size: 30});
+  chip(ctx, [1330, 450], 'the same cards', MINT, {alpha: a * sort, size: 26});
+  chip(ctx, [1330, 760], 'times 3 only shuffles', LAV, {alpha: a * prog(t, T.mischt, 0.5) * (1 - prog(t, T.daraus, 0.5)), size: 30});
   // Produkt
   label(ctx, [1330, 190], '1 · 2 · 3 · 4 · 5 · 6 = 720 = 6', {size: 34, color: CHALK, alpha: a * prog(t, T.prod, 0.5), weight: 800, mono: true});
-  label(ctx, [1330, 720], 'Produkt ebenfalls 6', {size: 30, color: MINT, alpha: a * prog(t, T.gemischt, 0.5) * (1 - prog(t, T.zusammen - 0.3, 0.4)), weight: 700});
+  label(ctx, [1330, 720], 'product is 6 as well', {size: 30, color: MINT, alpha: a * prog(t, T.gemischt, 0.5) * (1 - prog(t, T.zusammen - 0.3, 0.4)), weight: 700});
   label(ctx, [1330, 720], '(3·1)(3·2)···(3·6) = 3⁶ · 720', {size: 34, color: LAV, alpha: a * prog(t, T.zusammen, 0.5), weight: 800, mono: true});
   const div = prog(t, T.teilen, 0.6);
   label(ctx, [1330, 800], '3⁶ · 6 = 6', {size: 40, color: CHALK, alpha: a * prog(t, T.d6m6, 0.5) * (1 - div), weight: 800, mono: true});
@@ -69,13 +69,13 @@ const phaseClock = (ctx: Ctx, t: number) => {
   const fade3 = 1 - 0.65 * prog(t, T.mal2, 0.5);
   clockPath(ctx, C2, R, 7, [1, 3, 2, 6, 4, 5, 1], {alpha: a * fade3, color: LAV, draw: walk3, width: 5});
   const n3 = Math.min(6, Math.floor(walk3 * 6 + 0.001));
-  label(ctx, [C2[0] + R + 170, C2[1] - 150], `mal 3: ${n3} Schritte`, {size: 28, color: LAV, alpha: a * prog(t, T.mal3, 0.4), weight: 700, mono: true});
-  label(ctx, clockPos(C2, R + 95, 7, 5), 'Inverses', {size: 24, color: YEL, alpha: a * prog(t, T.nach6 + 0.8, 0.5) * (1 - prog(t, T.mal2, 0.5)), weight: 700});
+  label(ctx, [C2[0] + R + 170, C2[1] - 150], `times 3: ${n3} steps`, {size: 28, color: LAV, alpha: a * prog(t, T.mal3, 0.4), weight: 700, mono: true});
+  label(ctx, clockPos(C2, R + 95, 7, 5), 'inverse', {size: 24, color: YEL, alpha: a * prog(t, T.nach6 + 0.8, 0.5) * (1 - prog(t, T.mal2, 0.5)), weight: 700});
   clockPath(ctx, C2, R, 7, [1, 2, 4, 1], {alpha: a, color: SKY, draw: w2, width: 5, fill: 0.08 * w2});
-  label(ctx, [C2[0] + R + 170, C2[1] - 90], 'mal 2: 3 Schritte', {size: 28, color: SKY, alpha: a * prog(t, T.mal2, 0.4), weight: 700, mono: true});
+  label(ctx, [C2[0] + R + 170, C2[1] - 90], 'times 2: 3 steps', {size: 28, color: SKY, alpha: a * prog(t, T.mal2, 0.4), weight: 700, mono: true});
   clockPath(ctx, C2, R, 7, [1, 6, 1], {alpha: a, color: MINT, draw: w6, width: 6});
-  label(ctx, [C2[0] + R + 170, C2[1] - 30], 'mal 6: 2 Schritte', {size: 28, color: MINT, alpha: a * prog(t, T.mal6, 0.4), weight: 700, mono: true});
-  chip(ctx, [C2[0] + R + 170, C2[1] + 60], '6, 3, 2 teilen 6', YEL, {alpha: a * prog(t, T.laengen + 0.8, 0.5), size: 28});
+  label(ctx, [C2[0] + R + 170, C2[1] - 30], 'times 6: 2 steps', {size: 28, color: MINT, alpha: a * prog(t, T.mal6, 0.4), weight: 700, mono: true});
+  chip(ctx, [C2[0] + R + 170, C2[1] + 60], '6, 3, 2 divide 6', YEL, {alpha: a * prog(t, T.laengen + 0.8, 0.5), size: 28});
 };
 
 /* ---------- Akt 5: Primzahltest ---------- */
@@ -87,7 +87,7 @@ const phaseTest = (ctx: Ctx, t: number) => {
   label(ctx, C2, '2¹⁴ = ?', {size: 40, color: CHALK, alpha: a * prog(t, T.uhr15, 0.5) * (1 - prog(t, T.uhr15 + 1.6, 0.4)), weight: 800, mono: true});
   label(ctx, C2, '2¹⁴ = 4', {size: 40, color: KOR, alpha: a * prog(t, T.uhr15 + 1.6, 0.4), weight: 800, mono: true});
   label(ctx, [C2[0], C2[1] + R + 110], '16 384 = 1092 · 15 + 4', {size: 32, color: MIST, alpha: a * prog(t, T.uhr15 + 2.2, 0.5), weight: 700, mono: true});
-  label(ctx, [C2[0], 200], '≠ 1  ⇒  15 ist keine Primzahl', {size: 34, color: KOR, alpha: a * prog(t, T.keine, 0.5), weight: 800});
+  label(ctx, [C2[0], 200], '≠ 1  ⇒  15 is not a prime number', {size: 34, color: KOR, alpha: a * prog(t, T.keine, 0.5), weight: 800});
   void clamp;
 };
 

@@ -1,0 +1,54 @@
+The equation X squared equals two has no solution in the rational numbers. You proved this in the lesson on logic. What can you do? You invent a solution. Call it root two and demand only one thing: root two times root two is two.
+
+With the new number, expressions A plus B root two appear, with rational A and B. You can draw them as points in a plane, with one axis for one and one for root two. Addition is done separately in each direction. When multiplying, you calculate as usual and replace root two times root two by two. The square of one plus root two is three plus two root two. Times root two is a movement of the plane: one becomes root two, root two becomes two.
+
+Dividing is where it gets exciting. What is one divided by one plus root two? Multiply by one minus root two. That gives one minus two, so minus one. The root has disappeared. So one divided by one plus root two equals root two minus one. As a check: two point four one four times zero point four one four is approximately one.
+
+In general, A plus B root two times A minus B root two gives the rational number A squared minus two B squared. Could it be zero? Only if A over B, squared, were two. But that is exactly what is impossible in the rational numbers. Because the equation had no solution, you can now divide by everything except zero. The new numbers form a field.
+
+The same recipe turns the real numbers into the complex ones. X squared equals minus one has no real solution, so you invent I with I squared equal to minus one. That is the topic of the next lesson.
+
+But be careful. On the clock with five hours, two times two equals four, and four is minus one there. So the equation X squared equals minus one already has a solution. If you invent an I anyway, then I minus two times I plus two gives exactly I squared minus four, so minus five, so zero. Two non-zero factors with product zero. This is not a field. On the clock with three hours, however, minus one is not a square, and there the recipe works.
+
+If an equation has no solution, you invent one. This gives a field precisely because there was no solution before.
+===
+root two becomes two. | form a field. | This is not a field. | The equation X squared equals two | You proved this in | What can you do | You invent a solution | Call it root two | With the new number | You can draw them | Addition is done | When multiplying, you | The square of one plus | Times root two is a movement | Dividing is where | What is one divided | Multiply by one minus | That gives one minus two | The root has disappeared | So one divided by | As a check | In general, A plus B | Could it be zero | Only if A over B | But that is exactly | Because the equation had | The new numbers form | The same recipe turns | so you invent I | That is the topic | But be careful | On the clock with five hours, two times | already has a solution | If you invent an I | Two non-zero factors | This is not a field | On the clock with three | If an equation has no solution
+===
+V0=A gap
+V1=Calculating with √2
+V2=Dividing
+V3=The same recipe
+V4=Where it fails
+V5=x² = 2 has no solution in ℚ.
+V6=You
+V7=invent
+V8=one: √2 · √2 = 2.
+V9=Every number is a grid point (a, b) of the plane.
+V10=Multiply as usual, replace √2 · √2 by 2.
+V11=Expand with the
+V12=conjugate
+V13=.
+V14=a^2 - 2b^2 \neq 0 \text{ for } (a, b) \neq (0, 0)
+V15=Because x² = 2 had no solution, you can now divide.
+V16=If a solution is missing, you invent it.
+V17=In 𝔽₅, there already is
+V19=If an equation has no solution, you invent one. This gives a field
+V20=because there was no solution before.
+V21=Fields · Chapter 5
+V22=Inventing a number
+V23=Field extensions
+V24=such as ℚ(√2).
+V25=Field extensions
+s0=area 2
+s1=between 1.4 and 1.5
+s2=no solution in ℚ
+s3=times √2:  (a, b) ↦ (2b, a)
+s4=2.414 · 0.414 ≈ 1
+s5=ℚ(√2) is a field
+s7=ℂ: next lesson
+s8=clock with 5 hours
+s9=squares
+s10=zero divisors: not a field
+s11=clock with 3 hours
+s12=squares ${[...new Set(SQ3)].join(', ')}
+s13=field with 9 elements

@@ -1,0 +1,64 @@
+On the back of many older books there is an ISBN with ten digits, for example this one. The X at the end is odd. It is a check digit, and it protects against typing errors. How it does so, a look at the clock with eleven hours shows.
+
+You multiply the first digit by one, the second by two and so on, up to the ninth by nine. Here, the sum is two hundred and thirty. On the clock with eleven hours, it lands on ten. The check digit is exactly this remainder.
+
+Now a typing error. Instead of the eight in second place, there is a three. The digit is smaller by five, and with weight two, the sum drops by ten. On the clock with eleven hours, it now lands on zero instead of ten. The check digit doesn't match, the error is noticed.
+
+On a clock with ten hours, this would go wrong. Ten is the same as zero there, and the sum lands on the same hour before and after the error. The reason is an old acquaintance. Times two folds the clock with ten hours, three and eight both fall onto six. Two is a zero divisor there.
+
+On the clock with eleven hours, nothing folds. Eleven is a prime number, and every number except zero can be reversed. Such a ring is called a field. In a field, a product is zero only if one of its factors is zero. So weight times error is never zero, and every single typing error is noticed.
+
+The same property also helps the other way round. Suppose the fourth digit is smudged. The remaining digits give two hundred and two, on the clock that is four. So four times X plus four has to land on ten, and four times X on six. Times four can be taken back, because four times three is twelve, and that is one. So X equals three times six, eighteen, and that is seven. The smudged digit was a seven, and no other one fits.
+
+These are two sides of the same thing. Times A lets nothing fall together, so every error is noticed. And times A hits every element, so every equation A times X equals B has exactly one solution. The X shows what this costs. The clock with eleven hours has eleven remainders, but there are only ten digits. The remainder ten is written as X.
+
+In a field, every multiplication except times zero can be reversed. That's why every typing error is noticed, and every equation A times X equals B has exactly one solution.
+===
+the error is noticed. | a zero divisor there. | no other one fits. | On the back of many | The X at the end | It is a check digit | How it does so | You multiply the first | Here, the sum is | it lands on ten | The check digit is exactly | Now a typing error | Instead of the eight | The digit is smaller | it now lands on zero | The check digit doesn't | On a clock with ten hours | Ten is the same | The reason is an old | Times two folds the clock | Two is a zero divisor | On the clock with eleven hours, nothing | Eleven is a prime | Such a ring is | In a field, a product | So weight times error | The same property also | Suppose the fourth | The remaining digits | So four times X | Times four can be | So X equals three times six | The smudged digit was | These are two sides | Times A lets nothing | And times A hits | The X shows what | The clock with eleven hours has | The remainder ten is | In a field, every multiplication
+===
+V0=The check digit
+V1=Ten versus eleven hours
+V2=The smudged digit
+V3=Two sides
+V4=The X
+V5=Digit times position, all added up,
+V6=remainder modulo 11.
+V7=A typing error changes the sum by weight times error.
+V8=Modulo 10, the error goes
+V9=unnoticed.
+V10=Times 2 folds the clock with ten hours: 2 is a zero divisor.
+V11=11 is prime, the clock with eleven hours is a field.
+V12=A smudge covers the fourth digit.
+V13=ax = b has exactly one solution: x = a⁻¹ · b.
+V14=For a ≠ 0, times a is
+V15=bijective.
+V16=Injective: every error is noticed. Surjective: every equation can be solved.
+V17=Eleven remainders, but only ten digits.
+V18=The remainder 10 is written X.
+V19=In a field, every multiplication except times 0 can be reversed. That’s why
+V20=every typing error is noticed.
+V21=Fields · Chapter 2
+V22=Every typing error is noticed
+V23=Check digits and
+V24=the clock with eleven hours.
+V25=Fields
+s1=Sum
+s3=remainder 10 → check digit X
+s4=doesn’t match
+s5=clock with 10 hours
+s6=error missed
+s7=2 is a zero divisor
+s8=clock with 11 hours
+s9=times 2 only shuffles
+s10=field
+s11=rest: 202 = 18 · 11 + 4
+s12=exactly one solution
+s13=times 4, back with times 3
+s14=nothing falls together
+s15=every error is noticed
+s16=everything is hit
+s17=ax = b has a solution
+s18=injective
+s19=surjective
+s20=eleven remainders
+s21=ten digits

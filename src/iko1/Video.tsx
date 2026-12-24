@@ -29,59 +29,59 @@ export const VideoIKO1: React.FC = () => {
       <Stage grid={false} light={[1330, 540]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>Die Prüfziffer</Kicker>
-      <Kicker x={X} y={110} p={s2}>Zehn gegen elf Stunden</Kicker>
-      <Kicker x={X} y={110} p={s3}>Die verschmierte Ziffer</Kicker>
-      <Kicker x={X} y={110} p={s4}>Zwei Seiten</Kicker>
-      <Kicker x={X} y={110} p={s5}>Das X</Kicker>
+      <Kicker x={X} y={110} p={s1}>The check digit</Kicker>
+      <Kicker x={X} y={110} p={s2}>Ten versus eleven hours</Kicker>
+      <Kicker x={X} y={110} p={s3}>The smudged digit</Kicker>
+      <Kicker x={X} y={110} p={s4}>Two sides</Kicker>
+      <Kicker x={X} y={110} p={s5}>The X</Kicker>
 
       <Lead x={X} y={210} size={40} width={560} p={s1 * prog(t, T.man, 0.6)}>
-        Ziffer mal Stelle, alles addiert, <Marker p={prog(t, T.landet, 0.6)}>Rest modulo 11.</Marker>
+        Digit times position, all added up, <Marker p={prog(t, T.landet, 0.6)}>remainder modulo 11.</Marker>
       </Lead>
       <Lead x={X} y={400} size={32} width={540} p={s1 * prog(t, T.tipp, 0.6)} color={TEXT.secondary}>
-        Ein Tippfehler ändert die Summe um Gewicht mal Fehler.
+        A typing error changes the sum by weight times error.
       </Lead>
       <Tex tex={String.raw`2 \cdot (3 - 8) = -10 \not\equiv 0`} x={X} y={540} size={36} opacity={s1 * prog(t, T.kleiner + 0.6, 0.6)} />
 
       <Lead x={X} y={210} size={40} width={560} p={s2 * prog(t, T.zehn, 0.6)}>
-        Modulo 10 bleibt der Fehler <Marker p={prog(t, T.dort + 1.2, 0.6)} color={MATH.coral.base}>unbemerkt.</Marker>
+        Modulo 10, the error goes <Marker p={prog(t, T.dort + 1.2, 0.6)} color={MATH.coral.base}>unnoticed.</Marker>
       </Lead>
       <Lead x={X} y={360} size={32} width={540} p={s2 * prog(t, T.faltet, 0.6)} color={TEXT.secondary}>
-        Mal 2 faltet die Uhr mit zehn Stunden: 2 ist ein Nullteiler.
+        Times 2 folds the clock with ten hours: 2 is a zero divisor.
       </Lead>
       <Lead x={X} y={490} size={32} width={540} p={s2 * prog(t, T.prim, 0.6)} color={TEXT.secondary}>
-        11 ist prim, die Uhr mit elf Stunden ist ein Körper.
+        11 is prime, the clock with eleven hours is a field.
       </Lead>
       <Tex tex={String.raw`a \neq 0,\; b \neq 0 \;\Rightarrow\; \cY{ab \neq 0}`} x={X} y={630} size={38} opacity={s2 * prog(t, T.produkt, 0.6)} />
 
       <Lead x={X} y={210} size={40} width={560} p={s3 * prog(t, T.fleck, 0.6)}>
-        Ein Fleck verdeckt die vierte Ziffer.
+        A smudge covers the fourth digit.
       </Lead>
       <Tex tex={String.raw`4 \cdot 3 = 12 \equiv 1 \;\Rightarrow\; 4^{-1} = 3`} x={X} y={380} size={36} opacity={s3 * prog(t, T.zurueck + 0.6, 0.6)} />
       <Tex tex={String.raw`x = 4^{-1} \cdot 6 = \cY{7}`} x={X} y={470} size={40} opacity={s3 * prog(t, T.x + 0.6, 0.6)} />
       <Lead x={X} y={560} size={32} width={540} p={s3 * prog(t, T.war, 0.6)} color={TEXT.secondary}>
-        ax = b hat genau eine Lösung: x = a⁻¹ · b.
+        ax = b has exactly one solution: x = a⁻¹ · b.
       </Lead>
 
       <Lead x={X} y={210} size={40} width={560} p={s4 * prog(t, T.zwei, 0.6)}>
-        Für a ≠ 0 ist mal a <Marker p={prog(t, T.trifft + 1.0, 0.6)}>bijektiv.</Marker>
+        For a ≠ 0, times a is <Marker p={prog(t, T.trifft + 1.0, 0.6)}>bijective.</Marker>
       </Lead>
       <Lead x={X} y={360} size={32} width={540} p={s4 * prog(t, T.nichts, 0.6)} color={TEXT.secondary}>
-        Injektiv: Jeder Fehler fällt auf. Surjektiv: Jede Gleichung ist lösbar.
+        Injective: every error is noticed. Surjective: every equation can be solved.
       </Lead>
 
       <Lead x={X} y={210} size={40} width={560} p={s5 * prog(t, T.preis, 0.6)}>
-        Elf Reste, aber nur zehn Ziffern.
+        Eleven remainders, but only ten digits.
       </Lead>
       <Lead x={X} y={330} size={32} width={540} p={s5 * prog(t, T.rest10, 0.6)} color={MATH.yellow.base}>
-        Der Rest 10 heißt X.
+        The remainder 10 is written X.
       </Lead>
       <Takeaway x={X} y={440} width={600} size={38} p={clamp((t - T.schluss) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        In einem Körper lässt sich jede Multiplikation außer mal 0 umkehren. Darum <Marker p={prog(t, T.schluss + 2.6, 0.7)}>fällt jeder Tippfehler auf.</Marker>
+        In a field, every multiplication except times 0 can be reversed. That’s why <Marker p={prog(t, T.schluss + 2.6, 0.7)}>every typing error is noticed.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C1} step={60} kicker="Körper · Kapitel 2" title="Jeder Tippfehler fällt auf" size={112} lead={<>Prüfziffern und <Marker p={prog(t, T.mark, 0.7)}>die Uhr mit elf Stunden.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C1} step={60} title="Körper" />
+      <TitleLayer t={t} T={T} origin={C1} step={60} kicker="Fields · Chapter 2" title="Every typing error is noticed" size={112} lead={<>Check digits and <Marker p={prog(t, T.mark, 0.7)}>the clock with eleven hours.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C1} step={60} title="Fields" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.landet + 0.3} src="sfx/tick.wav" vol={0.08} />

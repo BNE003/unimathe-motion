@@ -42,8 +42,8 @@ const phaseTrace = (ctx: Ctx, t: number) => {
       dotPx(ctx, [NL3.ox + v * NL3.u, NL3.y], 6, YEL, k);
       label(ctx, [NL3.ox + v * NL3.u, NL3.y - 40 - (i % 2) * 30], s, {size: 22, color: YEL, alpha: k, weight: 700, mono: true});
     });
-    chip(ctx, [1330, 620], 'eine Kopie von ℚ', YEL, {alpha: aL * prog(t, T.kopie, 0.5), size: 30});
-    label(ctx, [1330, 250], 'man kommt nie zurück', {size: 30, color: MIST, alpha: aL * prog(t, T.rat + 1.6, 0.5), weight: 700});
+    chip(ctx, [1330, 620], 'a copy of ℚ', YEL, {alpha: aL * prog(t, T.kopie, 0.5), size: 30});
+    label(ctx, [1330, 250], 'you never come back', {size: 30, color: MIST, alpha: aL * prog(t, T.rat + 1.6, 0.5), weight: 700});
   }
   // Uhr mit fünf Stunden
   const aC = a * prog(t, T.fuenf - 0.2, 0.6);
@@ -53,8 +53,8 @@ const phaseTrace = (ctx: Ctx, t: number) => {
     clockRing(ctx, C3, 210, 5, {alpha: aC, dot: 13, size: 34, col: (k) => (k === 0 ? MINT : k <= n ? SKY : MIST), glow: (k) => (k === 0 && n === 5 ? bump(t, T.fuenf + 4.4, 1.4) : 0)});
     for (let k = 0; k < 5; k++) clockArc(ctx, C3, 210, 5, k, 1, {alpha: aC, color: SKY, draw: Math.min(1, Math.max(0, d * 5 - k)), off: 44, width: 4});
     label(ctx, C3, String(n), {size: 80, color: SKY, alpha: aC * (n > 0 ? 1 : 0), weight: 800, mono: true});
-    label(ctx, [C3[0], C3[1] + 330], 'Charakteristik 5', {size: 34, color: YEL, alpha: aC * prog(t, T.heisst, 0.5), weight: 800});
-    chip(ctx, [C3[0] + 410, C3[1] - 120], 'Ordnung der 1 in (K, +)', SKY, {alpha: aC * prog(t, T.gruppen + 0.6, 0.5), size: 24});
+    label(ctx, [C3[0], C3[1] + 330], 'characteristic 5', {size: 34, color: YEL, alpha: aC * prog(t, T.heisst, 0.5), weight: 800});
+    chip(ctx, [C3[0] + 410, C3[1] - 120], 'order of 1 in (K, +)', SKY, {alpha: aC * prog(t, T.gruppen + 0.6, 0.5), size: 24});
   }
 };
 
@@ -67,7 +67,7 @@ const phaseSix = (ctx: Ctx, t: number) => {
   const d = prog(t, T.ergaeben, 2.4, (x) => x);
   clockRing(ctx, C6, 180, 6, {alpha: a, dot: 11, size: 30, rim: KOR, col: (k) => (k === 0 ? MINT : MIST)});
   for (let k = 0; k < 6; k++) clockArc(ctx, C6, 180, 6, k, 1, {alpha: a * 0.8, color: SKY, draw: Math.min(1, Math.max(0, d * 6 - k)), off: 40, width: 4});
-  label(ctx, [C6[0], C6[1] - 290], 'gedacht: sechs Einsen ergeben 0', {size: 28, color: KOR, alpha: a, weight: 700});
+  label(ctx, [C6[0], C6[1] - 290], 'imagined: six ones give 0', {size: 28, color: KOR, alpha: a, weight: 700});
   // die sechs Einsen wandern ins Rechteck
   const m = sm(prog(t, T.lege, 1.4, (x) => x));
   for (let i = 0; i < 6; i++) {
@@ -79,10 +79,10 @@ const phaseSix = (ctx: Ctx, t: number) => {
   boxPx(ctx, 1515, 425, 1785, 605, SKY, r * 0.8, 0.05, 14);
   label(ctx, [1650, 380], '1 + 1 + 1', {size: 28, color: SKY, alpha: r, weight: 800, mono: true});
   label(ctx, [1440, 515], '1 + 1', {size: 28, color: SKY, alpha: r, weight: 800, mono: true});
-  label(ctx, [1650, 680], 'keiner der Faktoren ist 0', {size: 26, color: CHALK, alpha: a * prog(t, T.keiner, 0.5), weight: 700});
+  label(ctx, [1650, 680], 'neither factor is 0', {size: 26, color: CHALK, alpha: a * prog(t, T.keiner, 0.5), weight: 700});
   label(ctx, [1650, 740], '(1 + 1)(1 + 1 + 1) = 0', {size: 32, color: KOR, alpha: a * prog(t, T.produkt, 0.5), weight: 800, mono: true});
-  chip(ctx, [1650, 810], 'Nullteiler', KOR, {alpha: a * prog(t, T.waeren, 0.5), size: 28});
-  label(ctx, [1330, 920], 'Charakteristik: 0 oder eine Primzahl', {size: 34, color: YEL, alpha: a * prog(t, T.deshalb, 0.5), weight: 800});
+  chip(ctx, [1650, 810], 'zero divisors', KOR, {alpha: a * prog(t, T.waeren, 0.5), size: 28});
+  label(ctx, [1330, 920], 'characteristic: 0 or a prime number', {size: 34, color: YEL, alpha: a * prog(t, T.deshalb, 0.5), weight: 800});
 };
 
 /* ---------- Akt 3: Pascal ---------- */
@@ -117,9 +117,9 @@ const phasePascal = (ctx: Ctx, t: number) => {
   // Bruch über der 10
   const fa = a * prog(t, T.innen, 0.5) * (1 - m5);
   label(ctx, [PX, 870], '10 = (5 · 4) / (1 · 2)', {size: 28, color: YEL, alpha: fa, weight: 800, mono: true});
-  label(ctx, [PX, 930], 'oben 5, unten nicht', {size: 24, color: MIST, alpha: fa * prog(t, T.innen + 1.6, 0.5), weight: 700});
+  label(ctx, [PX, 930], '5 on top, not below', {size: 24, color: MIST, alpha: fa * prog(t, T.innen + 1.6, 0.5), weight: 700});
   label(ctx, [PX, 870], '(a + b)⁵ = a⁵ + b⁵', {size: 44, color: YEL, alpha: a * prog(t, T.rechnet + 1.0, 0.5), weight: 800, mono: true});
-  label(ctx, [PX, 930], 'in Charakteristik 5', {size: 26, color: MIST, alpha: a * prog(t, T.rechnet + 1.6, 0.5), weight: 700});
+  label(ctx, [PX, 930], 'in characteristic 5', {size: 26, color: MIST, alpha: a * prog(t, T.rechnet + 1.6, 0.5), weight: 700});
 };
 
 /* ---------- Akt 4: Frobenius und Fermat ---------- */
@@ -130,7 +130,7 @@ const phaseFrob = (ctx: Ctx, t: number) => {
   L(230, '(a + b)ᵖ = aᵖ + bᵖ', T.hochp + 0.2, CHALK);
   L(300, '(ab)ᵖ = aᵖ · bᵖ', T.hochp + 1.6, CHALK);
   L(370, '1ᵖ = 1', T.hochp + 3.0, CHALK);
-  chip(ctx, [PX, 460], 'hoch p ist ein Ringhomomorphismus', YEL, {alpha: a * prog(t, T.homo + 0.8, 0.5), size: 30});
+  chip(ctx, [PX, 460], 'to the p is a ring homomorphism', YEL, {alpha: a * prog(t, T.homo + 0.8, 0.5), size: 30});
   L(590, '2 = 1 + 1', T.summe, SKY, 36);
   L(660, '2⁵ = 1⁵ + 1⁵ = 2', T.jedeEins + 0.6, SKY, 36);
   L(730, '32 = 6 · 5 + 2', T.zweih5 + 0.8, MIST, 30);

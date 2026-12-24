@@ -21,7 +21,7 @@ const phaseZ4 = (ctx: Ctx, t: number) => {
   for (let k = 0; k < 4; k++) mulArrow(ctx, C5, 200, 4, k, 2, {alpha: a * f, color: LAV, width: 4, draw: prog(t, T.faltet + k * 0.2, 0.6)});
   [0, 2].forEach((j) => pulse(ctx, clockPos(C5, 200, 4, j), KOR, a * f * (0.5 + 0.5 * bump(t, T.faltet + 1.4, 1.2)), 26));
   label(ctx, [C5[0], C5[1] + 330], '2 · 2 = 0', {size: 40, color: KOR, alpha: a * prog(t, T.faltet + 0.8, 0.5), weight: 800, mono: true});
-  label(ctx, [C5[0], 200], 'ein Körper mit 4 Elementen?', {size: 34, color: YEL, alpha: a * prog(t, T.gibt, 0.5), weight: 800});
+  label(ctx, [C5[0], 200], 'a field with 4 elements?', {size: 34, color: YEL, alpha: a * prog(t, T.gibt, 0.5), weight: 800});
 };
 
 /* ---------- Akt 2: Zutaten ---------- */
@@ -62,7 +62,7 @@ const phaseF4 = (ctx: Ctx, t: number) => {
     const k = a * prog(t, at, 0.5) * (1 - prog(t, T.drehen, 0.5));
     arrowPx(ctx, triPos(i, 0), triPos(j, 0), {color: LAV, alpha: k, width: 5, bend: -50, draw: prog(t, at + 0.2, 0.8)});
   });
-  label(ctx, [CT[0], CT[1] + 300], 'mal α', {size: 30, color: LAV, alpha: a * prog(t, T.m1, 0.5), weight: 800});
+  label(ctx, [CT[0], CT[1] + 300], 'times α', {size: 30, color: LAV, alpha: a * prog(t, T.m1, 0.5), weight: 800});
   label(ctx, [CT[0], 200], 'α · α = α + 1,   α · (α + 1) = 1', {size: 28, color: LAV, alpha: a * prog(t, T.m3 + 1.0, 0.5), weight: 700, mono: true});
   NAME.forEach((s, e) => {
     const p = e === 0 ? grid[0] : lerp2(grid[e], triPos(e - 1, rot), move);
@@ -74,9 +74,9 @@ const phaseF4 = (ctx: Ctx, t: number) => {
   arrowPx(ctx, grid[2], grid[0], {color: SKY, alpha: ad, width: 4, bend: -60, draw: prog(t, T.addiert + 0.6, 0.7)});
   label(ctx, [P5.o[0] - 130, (grid[0][1] + grid[2][1]) / 2], '+ α', {size: 28, color: SKY, alpha: ad, weight: 800, mono: true});
   label(ctx, [1500, 420], 'α + α = 0', {size: 34, color: SKY, alpha: ad, weight: 800, mono: true});
-  label(ctx, [1500, 480], 'bitweise addieren', {size: 26, color: MIST, alpha: ad, weight: 700});
-  chip(ctx, [CT[0], CT[1] + 360], 'nichts fällt aufeinander', YEL, {alpha: a * prog(t, T.nichts, 0.5), size: 28});
-  label(ctx, [CT[0], 140], '𝔽₄ ist ein Körper', {size: 36, color: YEL, alpha: a * prog(t, T.koerper, 0.5), weight: 800});
+  label(ctx, [1500, 480], 'add bit by bit', {size: 26, color: MIST, alpha: ad, weight: 700});
+  chip(ctx, [CT[0], CT[1] + 360], 'nothing falls together', YEL, {alpha: a * prog(t, T.nichts, 0.5), size: 28});
+  label(ctx, [CT[0], 140], '𝔽₄ is a field', {size: 36, color: YEL, alpha: a * prog(t, T.koerper, 0.5), weight: 800});
 };
 
 /* ---------- Akt 4: nicht ℤ/4 ---------- */
@@ -87,15 +87,15 @@ const phaseCompare = (ctx: Ctx, t: number) => {
   const d = prog(t, T.dort, 2.4, (x) => x);
   clockRing(ctx, L, 160, 4, {alpha: a, dot: 12, size: 30, rim: KOR, col: (k) => (k === 0 ? MINT : CHALK)});
   for (let k = 0; k < 4; k++) clockArc(ctx, L, 160, 4, k, 1, {alpha: a, color: KOR, draw: Math.min(1, Math.max(0, d * 4 - k)), off: 40, width: 4});
-  label(ctx, [L[0], L[1] - 280], 'ℤ/4: vier Einsen bis 0', {size: 30, color: KOR, alpha: a, weight: 800});
+  label(ctx, [L[0], L[1] - 280], 'ℤ/4: four ones until 0', {size: 30, color: KOR, alpha: a, weight: 800});
   const R0: XY = [1600, 640];
   const R1: XY = [1600, 420];
   token(ctx, R0, '0', {alpha: a, color: MINT, r: 40});
   token(ctx, R1, '1', {alpha: a, color: CHALK, r: 40});
   arrowPx(ctx, [R0[0] + 30, R0[1] - 50], [R1[0] + 30, R1[1] + 50], {color: SKY, alpha: a, width: 4, bend: -40, draw: prog(t, T.dort + 0.3, 0.6)});
   arrowPx(ctx, [R1[0] - 30, R1[1] + 50], [R0[0] - 30, R0[1] - 50], {color: SKY, alpha: a, width: 4, bend: -40, draw: prog(t, T.dort + 1.0, 0.6)});
-  label(ctx, [1600, 280], '𝔽₄: zwei Einsen bis 0', {size: 30, color: MINT, alpha: a, weight: 800});
-  label(ctx, [1330, 900], 'Charakteristik 4 gibt es nicht', {size: 32, color: KOR, alpha: a * prog(t, T.char4, 0.5), weight: 800});
+  label(ctx, [1600, 280], '𝔽₄: two ones until 0', {size: 30, color: MINT, alpha: a, weight: 800});
+  label(ctx, [1330, 900], 'characteristic 4 does not exist', {size: 32, color: KOR, alpha: a * prog(t, T.char4, 0.5), weight: 800});
 };
 
 /* ---------- Akt 5: pⁿ ---------- */
@@ -115,7 +115,7 @@ const phaseCount = (ctx: Ctx, t: number) => {
   label(ctx, [q(0, 1)[0] - 50, q(0, 1)[1]], 'α', {size: 32, color: YEL, alpha: al, weight: 800});
   for (let x = 0; x < 3; x++)
     for (let y = 1; y < 3; y++) if (!(x === 0 && y === 1)) dotPx(ctx, q(x, y), 14, SKY, a * prog(t, T.dann + (x + y) * 0.2, 0.4));
-  label(ctx, [1330, 300], 'x + y·α:  p · p verschiedene', {size: 30, color: SKY, alpha: a * g, weight: 800, mono: true});
+  label(ctx, [1330, 300], 'x + y·α:  p · p different ones', {size: 30, color: SKY, alpha: a * g, weight: 800, mono: true});
   label(ctx, [1330, 960], '|K| = pⁿ', {size: 44, color: YEL, alpha: a * prog(t, T.koord + 1.0, 0.5), weight: 800, mono: true});
 };
 
@@ -125,8 +125,8 @@ const phaseSix = (ctx: Ctx, t: number) => {
   const a = prog(t, T.sechs - 0.2, 0.6) * (1 - prog(t, T.d256 - 0.4, 0.5));
   if (a <= 0.005) return;
   for (let i = 0; i < 6; i++) boxPx(ctx, sx(i) - 45, 330, sx(i) + 45, 420, CHALK, a, 0.05, 12);
-  label(ctx, [1270, 270], '6 Elemente', {size: 30, color: CHALK, alpha: a, weight: 800});
-  label(ctx, [1270, 500], 'Charakteristik 2 oder 3', {size: 30, color: MIST, alpha: a * prog(t, T.muesste, 0.5), weight: 700});
+  label(ctx, [1270, 270], '6 elements', {size: 30, color: CHALK, alpha: a, weight: 800});
+  label(ctx, [1270, 500], 'characteristic 2 or 3', {size: 30, color: MIST, alpha: a * prog(t, T.muesste, 0.5), weight: 700});
   const a3 = a * prog(t, T.bei3, 0.5) * (1 - prog(t, T.bei2 - 0.3, 0.4));
   for (let i = 0; i < 9; i++) dotPx(ctx, [sx(i), 375], 16, i < 6 ? SKY : KOR, a3 * prog(t, T.bei3 + i * 0.12, 0.3));
   label(ctx, [sx(7), 470], '9 > 6', {size: 34, color: KOR, alpha: a3, weight: 800, mono: true});
@@ -135,8 +135,8 @@ const phaseSix = (ctx: Ctx, t: number) => {
   boxPx(ctx, sx(0) - 55, 320, sx(3) + 55, 430, SKY, a2 * prog(t, T.bei2 + 1.0, 0.5), 0.08, 16);
   boxPx(ctx, sx(4) - 55, 320, sx(7) + 55, 430, KOR, a2 * prog(t, T.lagrange, 0.5), 0.08, 16);
   label(ctx, [sx(7) + 120, 375], '?', {size: 40, color: KOR, alpha: a2 * prog(t, T.lagrange, 0.5), weight: 800});
-  label(ctx, [1270, 600], 'Untergruppe mit 4 Elementen: 4 teilt nicht 6', {size: 30, color: KOR, alpha: a2 * prog(t, T.lagrange, 0.5), weight: 800});
-  label(ctx, [1270, 720], 'kein Körper mit 6 Elementen', {size: 40, color: KOR, alpha: a * prog(t, T.keinen, 0.5), weight: 800});
+  label(ctx, [1270, 600], 'subgroup with 4 elements: 4 does not divide 6', {size: 30, color: KOR, alpha: a2 * prog(t, T.lagrange, 0.5), weight: 800});
+  label(ctx, [1270, 720], 'no field with 6 elements', {size: 40, color: KOR, alpha: a * prog(t, T.keinen, 0.5), weight: 800});
 };
 
 /* ---------- Akt 7: die Liste ---------- */
@@ -151,7 +151,7 @@ const phaseList = (ctx: Ctx, t: number) => {
     label(ctx, p, String(n), {size: 34, color: yes ? YEL : KOR, alpha: k, weight: 800, mono: true});
     if (!yes) linePx(ctx, [p[0] - 24, p[1] + 14], [p[0] + 24, p[1] - 14], {color: KOR, alpha: k, width: 3});
   });
-  chip(ctx, [1330, 560], '256 = 2⁸: Verschlüsselung im Internet', SKY, {alpha: a * prog(t, T.d256, 0.5), size: 30});
+  chip(ctx, [1330, 560], '256 = 2⁸: encryption on the internet', SKY, {alpha: a * prog(t, T.d256, 0.5), size: 30});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

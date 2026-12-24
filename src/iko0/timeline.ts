@@ -2,12 +2,12 @@
 import AL from './alignment.json';
 import {Alignment, makeVoiceTimeline} from '../ivr2/voiceTimeline';
 
-export const VOICE = 'voice/iko0-take1-clean.wav';
+export const VOICE = 'voice/iko0-en-take1-clean.wav';
 const TL = makeVoiceTimeline(
   AL as Alignment,
   4.2,
   [
-    ['das Strecken zurück.', 1.2],
+    ['take the stretching back.', 1.2],
   ],
   'Körper-Intro',
 );
@@ -20,20 +20,20 @@ export const T = {
   lead: 1.5,
   mark: 2.3,
   reveal: 3.1,
-  plus: W('Plus, minus und mal'),
-  teilen: W('Mit dem Teilen ist es'),
-  ganzen: W('In den ganzen Zahlen hat'),
-  brueche: W('Erst die Brüche nehmen'),
-  ring: W('Ein Ring, in dem man'),
-  rat: W('Die rationalen, die reellen'),
-  uhr: W('Aber auch die Uhr mit sieben'),
-  dort: W('Dort findet jede Stunde'),
-  lektion: W('In dieser Lektion siehst'),
-  p2: W('Warum A hoch sechs'),
-  p3: W('Wohin die Eins läuft'),
-  p4: W('Wie man eine fehlende'),
-  p5: W('Und warum es einen Körper'),
-  an: W('Fangen wir an'),
+  plus: W('Plus, minus and times'),
+  teilen: W('Dividing is harder'),
+  ganzen: W('In the integers, two'),
+  brueche: W('Only the fractions'),
+  ring: W('A ring in which you'),
+  rat: W('The rational, the real'),
+  uhr: W('But so is the clock'),
+  dort: W('there, every hour'),
+  lektion: W("In this lesson, you'll see"),
+  p2: W('Why A to the six'),
+  p3: W('Where one ends up'),
+  p4: W('How to simply invent'),
+  p5: W('And why there is a field'),
+  an: W("Let's begin"),
   voiceEnd: TL.voiceEnd,
 };
 export const OUTRO = T.voiceEnd + 0.8;

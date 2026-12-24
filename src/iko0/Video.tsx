@@ -42,14 +42,14 @@ const drawMain = (ctx: Ctx, t: number) => {
     axis(ctx, NL0, -6, 6, {alpha: aL, size: 22, labelA: (v) => (st > 0.5 && v % 2 !== 0 && hit < 0.5 ? 0.3 : 0.8)});
     for (let v = -3; v <= 3; v++) bead(ctx, NL0, v * (1 + st), {alpha: aL, color: v === 0 ? MINT : CHALK, r: 10});
     for (let v = -3; v < 3; v++) bead(ctx, NL0, (v + 0.5) * (1 + st), {alpha: aL * hit, color: YEL, r: 8, glow: v === 0 ? bump(t, T.brueche + 0.8, 1.4) : 0, name: v === 0 ? '1/2' : undefined});
-    label(ctx, [1340, 380], 'mal 2: strecken', {size: 32, color: '#B9A8FF', alpha: aL * life(t, T.ganzen, T.brueche, 0.4, 0.4), weight: 800});
+    label(ctx, [1340, 380], 'times 2: stretch', {size: 32, color: '#B9A8FF', alpha: aL * life(t, T.ganzen, T.brueche, 0.4, 0.4), weight: 800});
     label(ctx, [1340, 700], '2 · x = 1 ?', {size: 36, color: KOR, alpha: aL * life(t, T.ganzen + 1.0, T.brueche + 0.4, 0.4, 0.4), weight: 800, mono: true});
-    label(ctx, [1340, 380], 'teilen = Strecken zurücknehmen', {size: 32, color: YEL, alpha: aL * prog(t, T.brueche + 1.6, 0.5), weight: 800});
+    label(ctx, [1340, 380], 'divide = take back stretching', {size: 32, color: YEL, alpha: aL * prog(t, T.brueche + 1.6, 0.5), weight: 800});
   }
   // Körper: ℚ, ℝ, ℂ und die Uhr mit sieben Stunden
   const aR = a * prog(t, T.ring, 0.6);
   if (aR > 0.005) {
-    label(ctx, [1340, 230], 'Körper', {size: 80, color: YEL, alpha: aR, weight: 800});
+    label(ctx, [1340, 230], 'Field', {size: 80, color: YEL, alpha: aR, weight: 800});
     ['ℚ', 'ℝ', 'ℂ'].forEach((s, i) => chip(ctx, [1160 + i * 180, 340], s, CHALK, {alpha: a * prog(t, T.rat + i * 0.5, 0.4), size: 34}));
     const u = a * prog(t, T.uhr, 0.6);
     clockRing(ctx, C7, 170, 7, {alpha: u, dot: 11, size: 28, col: (k) => (k === 0 ? MIST : CHALK)});
@@ -65,11 +65,11 @@ const drawMain = (ctx: Ctx, t: number) => {
 };
 
 const PREVIEWS = [
-  {at: () => T.lektion, end: () => T.p2, src: () => T1.landet - 0.6, speed: 1.0, draw: draw1, box: [840, 140, 1820, 940], title: 'Jeder Tippfehler fällt auf'},
-  {at: () => T.p2, end: () => T.p3, src: () => T2.amende - 0.2, speed: 1.2, draw: draw2, box: [880, 150, 1780, 900], title: 'Mischen und multiplizieren'},
-  {at: () => T.p3, end: () => T.p4, src: () => T3.fuenf + 1.0, speed: 1.4, draw: draw3, box: [960, 250, 1800, 920], title: 'Die Spur der Eins'},
-  {at: () => T.p4, end: () => T.p5, src: () => T4.quadrat - 0.2, speed: 1.3, draw: draw4, box: [1000, 180, 1700, 960], title: 'Eine Zahl dazuerfinden'},
-  {at: () => T.p5, end: () => T.an + 0.6, src: () => T5.m1 - 0.4, speed: 2.4, draw: draw5, box: [880, 120, 1900, 900], title: 'Vier ja, sechs nie'},
+  {at: () => T.lektion, end: () => T.p2, src: () => T1.landet - 0.6, speed: 1.0, draw: draw1, box: [840, 140, 1820, 940], title: 'Every typing error is noticed'},
+  {at: () => T.p2, end: () => T.p3, src: () => T2.amende - 0.2, speed: 1.2, draw: draw2, box: [880, 150, 1780, 900], title: 'Shuffling and multiplying'},
+  {at: () => T.p3, end: () => T.p4, src: () => T3.fuenf + 1.0, speed: 1.4, draw: draw3, box: [960, 250, 1800, 920], title: 'The trail of the 1'},
+  {at: () => T.p4, end: () => T.p5, src: () => T4.quadrat - 0.2, speed: 1.3, draw: draw4, box: [1000, 180, 1700, 960], title: 'Inventing a number'},
+  {at: () => T.p5, end: () => T.an + 0.6, src: () => T5.m1 - 0.4, speed: 2.4, draw: draw5, box: [880, 120, 1900, 900], title: 'Four yes, six never'},
 ];
 
 export const VideoIKO0: React.FC = () => {
@@ -100,20 +100,20 @@ export const VideoIKO0: React.FC = () => {
           );
         })}
 
-      <Kicker x={X} y={110} p={s1}>Die vierte Rechenart</Kicker>
-      <Kicker x={X} y={110} p={s2}>Körper</Kicker>
-      <Kicker x={X} y={110} p={s4}>In dieser Lektion</Kicker>
+      <Kicker x={X} y={110} p={s1}>The fourth operation</Kicker>
+      <Kicker x={X} y={110} p={s2}>Field</Kicker>
+      <Kicker x={X} y={110} p={s4}>In this lesson</Kicker>
       <Lead x={X} y={230} size={42} width={620} p={s1 * prog(t, T.teilen, 0.6)}>
-        Plus, minus, mal und <Marker p={prog(t, T.teilen + 0.8, 0.6)}>geteilt.</Marker>
+        Plus, minus, times and <Marker p={prog(t, T.teilen + 0.8, 0.6)}>divided by.</Marker>
       </Lead>
       <Lead x={X} y={380} size={34} width={620} p={s1 * prog(t, T.ganzen, 0.6)} color={TEXT.secondary}>
-        In ℤ hat 2x = 1 keine Lösung. Erst die Brüche nehmen das Strecken zurück.
+        In ℤ, 2x = 1 has no solution. Only the fractions take the stretching back.
       </Lead>
       <Lead x={X} y={260} size={42} width={620} p={s2 * prog(t, T.ring, 0.6)}>
-        Ein Ring, in dem man durch alles außer 0 teilen kann: ein <Marker p={prog(t, T.ring + 2.4, 0.6)}>Körper.</Marker>
+        A ring in which you can divide by everything except 0: a <Marker p={prog(t, T.ring + 2.4, 0.6)}>field.</Marker>
       </Lead>
       <Lead x={X} y={470} size={34} width={620} p={s2 * prog(t, T.uhr, 0.6)} color={TEXT.secondary}>
-        Auch die Uhr mit sieben Stunden: Jede Stunde außer 0 hat einen Partner.
+        The clock with seven hours, too: every hour except 0 has a partner.
       </Lead>
       {PREVIEWS.map((p, i) => {
         const a = s4 * prog(t, (i === 0 ? T.lektion : p.at()) - 0.2, 0.5);
@@ -126,11 +126,11 @@ export const VideoIKO0: React.FC = () => {
         );
       })}
       <Lab x={FX} y={FY - 26} a={s4 * prog(t, T.lektion - 0.2, 0.5)} align={0} size={24}>
-        Videos dieser Lektion
+        Videos in this lesson
       </Lab>
 
-      <TitleLayer t={t} T={T} origin={[1340, 540]} step={60} kicker="Körper · Einstieg" title="Teilen erlaubt" size={120} lead={<>Wo man durch alles <Marker p={prog(t, T.mark, 0.7)}>außer 0 teilen kann.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[1340, 540]} step={60} kicker="Körper" title="Los geht’s" />
+      <TitleLayer t={t} T={T} origin={[1340, 540]} step={60} kicker="Fields · Introduction" title="Division allowed" size={120} lead={<>Where you can divide by everything <Marker p={prog(t, T.mark, 0.7)}>except 0.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[1340, 540]} step={60} kicker="Field" title="Let’s go" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.ganzen} src="sfx/tick.wav" vol={0.08} />

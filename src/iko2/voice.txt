@@ -1,13 +1,13 @@
-Auf der Uhr mit sieben Stunden liegen sechs Karten, eins bis sechs, alle außer der Null. Multipliziere jede mit drei. Aus eins wird drei, aus zwei wird sechs, aus drei wird neun, also zwei. Am Ende liegen dieselben sechs Karten da, nur in anderer Reihenfolge. Das kennst du aus dem letzten Video. In einem Körper lässt mal drei nichts aufeinanderfallen und trifft jede Stunde. Mal drei mischt nur.
+On the clock with seven hours there are six cards, one to six, all except zero. Multiply each one by three. One becomes three, two becomes six, three becomes nine, so two. In the end, the same six cards are there, only in a different order. You know this from the last video. In a field, times three lets nothing fall together and hits every hour. Times three only shuffles.
 
-Daraus folgt etwas Überraschendes. Multipliziere alle sechs Karten miteinander. Das Produkt ist siebenhundertzwanzig, auf der Uhr die Sechs. Die gemischten Karten sind dieselben, ihr Produkt ist also auch sechs. Aber jede gemischte Karte trägt einen Faktor drei. Zusammen sind das sechs Faktoren drei, also drei hoch sechs mal das alte Produkt. Drei hoch sechs mal sechs ist sechs. Im Körper darf man durch sechs teilen, und es bleibt: Drei hoch sechs ist eins. Tatsächlich ist drei hoch sechs gleich siebenhundertneunundzwanzig, das sind hundertvier Runden und eins.
+Something surprising follows from this. Multiply all six cards together. The product is seven hundred and twenty, on the clock that is six. The shuffled cards are the same ones, so their product is six as well. But every shuffled card carries a factor of three. Altogether, that makes six factors of three, so three to the six times the old product. Three to the six times six is six. In a field, you may divide by six, and what remains is: three to the six is one. Indeed, three to the six equals seven hundred and twenty-nine, which is a hundred and four laps and one.
 
-Das klappt mit jeder Zahl außer null, auf jeder Uhr, deren Stundenzahl P eine Primzahl ist. A hoch P minus eins ist eins. Das ist der kleine Satz von Fermat.
+This works with every number except zero, on every clock whose number of hours P is a prime number. A to the P minus one is one. This is Fermat's little theorem.
 
-Er liefert sofort das Inverse. A mal A hoch P minus zwei ist A hoch P minus eins, also eins. Das Inverse von drei ist drei hoch fünf. Das sind zweihundertdreiundvierzig, auf der Uhr die Fünf. Und wirklich: Drei mal fünf ist fünfzehn, also eins.
+It immediately gives you the inverse. A times A to the P minus two is A to the P minus one, so one. The inverse of three is three to the five. That is two hundred and forty-three, on the clock it is five. And indeed: three times five is fifteen, so one.
 
-Man kann die Potenzen auch ablaufen. Mal drei, immer wieder: drei, zwei, sechs, vier, fünf, eins. Nach sechs Schritten ist man zurück bei der Eins, und die Station davor ist das Inverse. Mal zwei ist schneller zurück: zwei, vier, eins. Mal sechs braucht nur zwei Schritte. Die Weglängen sechs, drei und zwei teilen alle die Sechs, wie beim Satz von Lagrange in der Lektion Gruppen.
+You can also walk along the powers. Times three, again and again: three, two, six, four, five, one. After six steps you are back at one, and the stop before it is the inverse. Times two is back sooner: two, four, one. Times six needs only two steps. The path lengths six, three and two all divide six, as in Lagrange's theorem from the lesson on groups.
 
-Fermat taugt auch als Test. Ist fünfzehn eine Primzahl? Auf der Uhr mit fünfzehn Stunden ist zwei hoch vierzehn gleich vier und nicht eins. Also ist fünfzehn keine Primzahl, ohne dass man einen Teiler kennt. Computer prüfen so Zahlen mit Hunderten von Stellen.
+Fermat also works as a test. Is fifteen a prime number? On the clock with fifteen hours, two to the fourteen equals four and not one. So fifteen is not a prime number, and we didn't need to know a divisor. This is how computers test numbers with hundreds of digits.
 
-Mal A mischt die Zahlen nur. Darum ist A hoch P minus eins gleich eins.
+Times A only shuffles the numbers. That's why A to the P minus one equals one.

@@ -1,0 +1,54 @@
+The clock with four hours is not a field. Times two folds it, because two times two is zero. Is there nevertheless a field with exactly four elements?
+
+We build it with the recipe from the last video. The starting point is the smallest field, zero and one, the bits. We need an equation without a solution. X squared plus X plus one gives one at zero, and also one at one, because one plus one is zero here. So we invent a solution and call it alpha. Alpha squared is alpha plus one.
+
+The new numbers are A plus B alpha, where A and B are bits. There are exactly four of them: zero, one, alpha and alpha plus one. Addition is done bit by bit, alpha plus alpha is zero. And multiplication? Times alpha turns one into alpha. Alpha becomes alpha squared, so alpha plus one. And alpha plus one becomes alpha squared plus alpha, and that is one. The three elements other than zero rotate in a circle like the corners of a triangle. Nothing falls together, every element has an inverse. This is the field with four elements.
+
+It has only its size in common with the clock with four hours. There, one plus one equals two, and only four ones give zero. A field cannot have characteristic four.
+
+How many elements can a finite field have? Its characteristic is a prime number P, and it contains the clock with P hours. Take an extra element alpha that does not lie on this clock. Then the expressions X plus Y alpha are all different, and there are P times P of them. As with coordinates, this continues, and in the end the field has P to the N elements.
+
+And six? The characteristic would have to be two or three, because the order of one divides six. With three, there would be nine different expressions X plus Y alpha, more than six. With two, there would be four, and they form a subgroup of addition. But four does not divide six, Lagrange forbids this. A field with six elements does not exist, nor does one with ten or twelve. One with two hundred and fifty-six elements does, and it is where the encryption that protects your data on the internet does its calculations.
+
+A finite field has P to the N elements. The one with four elements is built from two bits and an invented solution.
+===
+Alpha squared is alpha plus one. | the field with four elements. | P to the N elements. | The clock with four hours is not | Times two folds it | Is there nevertheless | We build it | The starting point is | We need an equation | X squared plus X plus one gives | So we invent a solution | Alpha squared is alpha plus one | The new numbers are A plus B alpha | There are exactly four | Addition is done bit | And multiplication | Times alpha turns one | Alpha becomes alpha squared | And alpha plus one becomes | The three elements other | Nothing falls together | This is the field with | It has only its size | There, one plus one | A field cannot have | How many elements can | Its characteristic is a | Take an extra element | Then the expressions | As with coordinates | And six? | The characteristic would | With three, there would | With two, there would | But four does not | A field with six elements | One with two hundred | A finite field has P to the N
+===
+V0=ℤ/4 folds
+V1=The ingredients
+V2=The field with four elements
+V3=Not ℤ/4
+V4=How many elements
+V5=And six?
+V6=2 · 2 = 0: ℤ/4 is
+V7=not a field.
+V8=Is there nevertheless a field with four elements?
+V9=Bits and an equation without a solution.
+V11=Times α rotates the three elements other than 0 like the corners of a triangle.
+V12=Same size, different arithmetic.
+V13=In 𝔽₄, 1 + 1 = 0; in ℤ/4 only 1 + 1 + 1 + 1 = 0.
+V14=A finite field contains 𝔽ₚ.
+V15=With α added: p · p different expressions x + yα.
+V16=Characteristic 2 or 3.
+V17=With 3: nine elements. With 2: four, and 4 does not divide 6.
+V18=A finite field has pⁿ elements. The one with four is built from
+V19=bits and an invented solution.
+V20=Fields · Chapter 6
+V21=Four yes, six never
+V22=Finite
+V23=fields.
+V24=Finite fields
+s0=a field with 4 elements?
+s1=times α
+s2=add bit by bit
+s3=nothing falls together
+s4=𝔽₄ is a field
+s5=ℤ/4: four ones until 0
+s6=𝔽₄: two ones until 0
+s7=characteristic 4 does not exist
+s8=x + y·α:  p · p different ones
+s9=6 elements
+s10=characteristic 2 or 3
+s11=subgroup with 4 elements: 4 does not divide 6
+s12=no field with 6 elements
+s13=256 = 2⁸: encryption on the internet

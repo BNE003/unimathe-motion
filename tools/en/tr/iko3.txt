@@ -1,0 +1,45 @@
+Every field contains a zero and a one. Start at zero and keep adding one. In the rational numbers, this goes on forever: one, two, three, and you never come back. Because you can divide in a field, all the fractions join these numbers as well. Every such field contains a copy of the rational numbers.
+
+On the clock with five hours, the path is short: one, two, three, four, zero. After five steps, you are back at the start. The number of these steps is called the characteristic of the field. If you never come back, you say characteristic zero. In the language of the lesson on groups, the characteristic is the order of one.
+
+Can the characteristic be six? Then six ones would add up to zero. Lay out the six ones as a rectangle, two rows of three. That is one plus one, times one plus one plus one. Neither of the two factors is zero, because the path had not come back before. But their product is zero. They would be zero divisors, and a field has none. That's why the characteristic is zero or a prime number.
+
+In characteristic P, something strange happens. Look at Pascal's triangle. The row that begins with one, five reads one, five, ten, ten, five, one. Every number in the interior is divisible by five, because five is in the numerator of the fraction and not in the denominator. In characteristic five, these numbers are all zero. If you expand A plus B to the five, only A to the five plus B to the five is left. A popular student mistake becomes a theorem here. This only works for prime numbers. In the row with the four, there is a six, and it is not divisible by four.
+
+So to the P takes addition along, multiplication anyway, and one stays one. In the words of the lesson on rings: to the P is a ring homomorphism.
+
+On the clock with P hours, every number is a sum of ones. To the P lets every one stay a one, and so the sum stays, too. There, every number is its own P-th power. Two to the five is thirty-two, and on the clock with five hours that is two again. If you divide by A, you have Fermat's theorem, reached in a completely new way.
+
+The characteristic counts how many ones add up to zero. It is zero or a prime number.
+===
+the order of one. | zero or a prime number. | a ring homomorphism. | Every field contains | Start at zero | In the rational numbers, this | Because you can divide | Every such field contains | On the clock with five hours, the path | After five steps | The number of these | If you never come back | In the language of the lesson on groups | Can the characteristic | Then six ones | Lay out the six | That is one plus one | Neither of the two | But their product is | They would be zero | That's why the characteristic | In characteristic P | Look at Pascal's | The row that begins | Every number in the interior | In characteristic five | If you expand | A popular student | This only works for | In the row with the four | So to the P takes | In the words of the lesson on rings | On the clock with P hours | To the P lets every one | There, every number is | Two to the five is | If you divide by A | The characteristic counts
+===
+V0=The trail of the 1
+V1=Why never 6
+V2=Pascal modulo p
+V3=To the p calculates along
+V4=Keep adding 1.
+V5=Characteristic: the number of ones until 0, or 0 if you never come back.
+V7=Six ones as a 2 × 3 rectangle.
+V8=The characteristic is 0 or
+V9=a prime number.
+V10=In characteristic 5, the interior of the row is 0.
+V11=Only for prime numbers: 6 is not divisible by 4.
+V12=To the p is a
+V13=ring homomorphism.
+V15=The characteristic counts how many ones add up to 0. It is 0 or
+V17=Fields · Chapter 4
+V19=The
+V20=characteristic.
+V21=Characteristic
+s0=a copy of ℚ
+s1=you never come back
+s2=characteristic 5
+s3=order of 1 in (K, +)
+s4=imagined: six ones give 0
+s5=neither factor is 0
+s6=zero divisors
+s7=characteristic: 0 or a prime number
+s11=5 on top, not below
+s12=in characteristic 5
+s14=to the p is a ring homomorphism

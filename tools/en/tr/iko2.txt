@@ -1,0 +1,48 @@
+On the clock with seven hours there are six cards, one to six, all except zero. Multiply each one by three. One becomes three, two becomes six, three becomes nine, so two. In the end, the same six cards are there, only in a different order. You know this from the last video. In a field, times three lets nothing fall together and hits every hour. Times three only shuffles.
+
+Something surprising follows from this. Multiply all six cards together. The product is seven hundred and twenty, on the clock that is six. The shuffled cards are the same ones, so their product is six as well. But every shuffled card carries a factor of three. Altogether, that makes six factors of three, so three to the six times the old product. Three to the six times six is six. In a field, you may divide by six, and what remains is: three to the six is one. Indeed, three to the six equals seven hundred and twenty-nine, which is a hundred and four laps and one.
+
+This works with every number except zero, on every clock whose number of hours P is a prime number. A to the P minus one is one. This is Fermat's little theorem.
+
+It immediately gives you the inverse. A times A to the P minus two is A to the P minus one, so one. The inverse of three is three to the five. That is two hundred and forty-three, on the clock it is five. And indeed: three times five is fifteen, so one.
+
+You can also walk along the powers. Times three, again and again: three, two, six, four, five, one. After six steps you are back at one, and the stop before it is the inverse. Times two is back sooner: two, four, one. Times six needs only two steps. The path lengths six, three and two all divide six, as in Lagrange's theorem from the lesson on groups.
+
+Fermat also works as a test. Is fifteen a prime number? On the clock with fifteen hours, two to the fourteen equals four and not one. So fifteen is not a prime number, and we didn't need to know a divisor. This is how computers test numbers with hundreds of digits.
+
+Times A only shuffles the numbers. That's why A to the P minus one equals one.
+===
+Times three only shuffles. | This is Fermat's little theorem. | from the lesson on groups. | On the clock with seven hours there | Multiply each one | One becomes three | In the end, the same | You know this from | Times three only shuffles | Something surprising | Multiply all six cards | The product is seven | The shuffled cards are | But every shuffled card | Altogether, that makes | Three to the six times six is six | In a field, you may | Indeed, three to the six | This works with every | A to the P minus one is one | This is Fermat's | It immediately gives | A times A to the P minus two | The inverse of three is | That is two hundred | And indeed | You can also walk | Times three, again | After six steps | Times two is back | Times six needs only | The path lengths six | Fermat also works | Is fifteen a prime | On the clock with fifteen | So fifteen is not | This is how computers | Times A only shuffles the numbers
+===
+V0=Shuffling
+V1=The product of all the cards
+V2=Fermat’s little theorem
+V3=Paths of the powers
+V4=Fermat as a test
+V5=Times 3 only puts 1 to 6 into a
+V6=different order.
+V7=In a field, times 3 folds nothing and hits every hour.
+V8=Divide by the product:
+V10=The proof needs the field twice: for shuffling and for dividing.
+V11=\cY{a^{p-1} = 1} \quad \text{for } a \neq 0 \text{ in } \mathbb{F}_p
+V12=The stop before 1 is
+V13=the inverse.
+V14=Every path length divides 6, as in Lagrange’s theorem.
+V15=15 is not a prime number, without knowing a divisor.
+V16=Times a only shuffles the numbers. That’s why
+V17=a to the p − 1 equals 1.
+V18=Fields · Chapter 3
+V19=Shuffling and multiplying
+V20=Fermat’s
+V21=little theorem.
+V22=Fermat’s theorem
+s0=clock with 7 hours, all except 0
+s1=the same cards
+s2=times 3 only shuffles
+s3=product is 6 as well
+s4=times 3: ${n3} steps
+s5=inverse
+s6=times 2: 3 steps
+s7=times 6: 2 steps
+s8=6, 3, 2 divide 6
+s9=≠ 1  ⇒  15 is not a prime number

@@ -1,7 +1,7 @@
-Plus, minus und mal funktionieren in jedem Ring. Mit dem Teilen ist es schwieriger. In den ganzen Zahlen hat zwei mal X gleich eins keine Lösung. Erst die Brüche nehmen das Strecken zurück.
+Plus, minus and times work in every ring. Dividing is harder. In the integers, two times X equals one has no solution. Only the fractions take the stretching back.
 
-Ein Ring, in dem man durch alles außer null teilen kann, heißt Körper. Die rationalen, die reellen und die komplexen Zahlen sind Körper. Aber auch die Uhr mit sieben Stunden: Dort findet jede Stunde außer der Null einen Partner, mit dem sie eins ergibt.
+A ring in which you can divide by everything except zero is called a field. The rational, the real and the complex numbers are fields. But so is the clock with seven hours: there, every hour except zero finds a partner with which it gives one.
 
-In dieser Lektion siehst du, warum jeder Tippfehler in einer ISBN auffällt. Warum A hoch sechs auf der Uhr mit sieben Stunden immer eins ist. Wohin die Eins läuft, wenn man sie immer wieder addiert. Wie man eine fehlende Zahl einfach dazuerfindet. Und warum es einen Körper mit vier Elementen gibt, aber keinen mit sechs.
+In this lesson, you'll see why every typing error in an ISBN is noticed. Why A to the six is always one on the clock with seven hours. Where one ends up when you keep adding it. How to simply invent a missing number. And why there is a field with four elements, but none with six.
 
-Fangen wir an.
+Let's begin.

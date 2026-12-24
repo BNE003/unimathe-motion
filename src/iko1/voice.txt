@@ -1,15 +1,15 @@
-Auf der Rückseite vieler älterer Bücher steht eine ISBN mit zehn Stellen, zum Beispiel diese hier. Merkwürdig ist das X am Ende. Es ist eine Prüfziffer, und sie schützt vor Tippfehlern. Wie, zeigt ein Blick auf die Uhr mit elf Stunden.
+On the back of many older books there is an ISBN with ten digits, for example this one. The X at the end is odd. It is a check digit, and it protects against typing errors. How it does so, a look at the clock with eleven hours shows.
 
-Man multipliziert die erste Ziffer mit eins, die zweite mit zwei und so weiter bis zur neunten mit neun. Die Summe ist hier zweihundertdreißig. Auf der Uhr mit elf Stunden landet sie auf der Zehn. Die Prüfziffer ist genau dieser Rest.
+You multiply the first digit by one, the second by two and so on, up to the ninth by nine. Here, the sum is two hundred and thirty. On the clock with eleven hours, it lands on ten. The check digit is exactly this remainder.
 
-Jetzt ein Tippfehler. Statt der Acht an zweiter Stelle steht eine Drei. Die Ziffer ist um fünf kleiner, mit dem Gewicht zwei sinkt die Summe um zehn. Auf der Uhr mit elf Stunden landet sie jetzt auf der Null statt auf der Zehn. Die Prüfziffer passt nicht, der Fehler fällt auf.
+Now a typing error. Instead of the eight in second place, there is a three. The digit is smaller by five, and with weight two, the sum drops by ten. On the clock with eleven hours, it now lands on zero instead of ten. The check digit doesn't match, the error is noticed.
 
-Auf einer Uhr mit zehn Stunden ginge das schief. Zehn ist dort dasselbe wie null, und die Summe landet vor und nach dem Fehler auf derselben Stunde. Der Grund ist ein alter Bekannter. Mal zwei faltet die Uhr mit zehn Stunden, die Drei und die Acht fallen beide auf die Sechs. Zwei ist dort ein Nullteiler.
+On a clock with ten hours, this would go wrong. Ten is the same as zero there, and the sum lands on the same hour before and after the error. The reason is an old acquaintance. Times two folds the clock with ten hours, three and eight both fall onto six. Two is a zero divisor there.
 
-Auf der Uhr mit elf Stunden faltet nichts. Elf ist eine Primzahl, und jede Zahl außer der Null lässt sich umkehren. So ein Ring heißt Körper. In einem Körper ist ein Produkt nur dann null, wenn ein Faktor null ist. Gewicht mal Fehler ist also nie null, und jeder einzelne Tippfehler fällt auf.
+On the clock with eleven hours, nothing folds. Eleven is a prime number, and every number except zero can be reversed. Such a ring is called a field. In a field, a product is zero only if one of its factors is zero. So weight times error is never zero, and every single typing error is noticed.
 
-Dieselbe Eigenschaft hilft auch umgekehrt. Angenommen, die vierte Ziffer ist verschmiert. Die übrigen Ziffern ergeben zweihundertzwei, auf der Uhr die Vier. Also muss vier mal X plus vier auf der Zehn landen, und vier mal X auf der Sechs. Mal vier lässt sich zurücknehmen, denn vier mal drei ist zwölf, und das ist eins. Also ist X gleich drei mal sechs, achtzehn, und das ist sieben. Die verschmierte Ziffer war eine Sieben, und keine andere passt.
+The same property also helps the other way round. Suppose the fourth digit is smudged. The remaining digits give two hundred and two, on the clock that is four. So four times X plus four has to land on ten, and four times X on six. Times four can be taken back, because four times three is twelve, and that is one. So X equals three times six, eighteen, and that is seven. The smudged digit was a seven, and no other one fits.
 
-Das sind zwei Seiten derselben Sache. Mal A lässt nichts aufeinanderfallen, deshalb fällt jeder Fehler auf. Und mal A trifft jedes Element, deshalb hat jede Gleichung A mal X gleich B genau eine Lösung. Den Preis sieht man am X. Die Uhr mit elf Stunden hat elf Reste, aber es gibt nur zehn Ziffern. Der Rest zehn wird als X geschrieben.
+These are two sides of the same thing. Times A lets nothing fall together, so every error is noticed. And times A hits every element, so every equation A times X equals B has exactly one solution. The X shows what this costs. The clock with eleven hours has eleven remainders, but there are only ten digits. The remainder ten is written as X.
 
-In einem Körper lässt sich jede Multiplikation außer mal null umkehren. Darum fällt jeder Tippfehler auf, und jede Gleichung A mal X gleich B hat genau eine Lösung.
+In a field, every multiplication except times zero can be reversed. That's why every typing error is noticed, and every equation A times X equals B has exactly one solution.

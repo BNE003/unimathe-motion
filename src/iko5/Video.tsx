@@ -30,59 +30,59 @@ export const VideoIKO5: React.FC = () => {
       <Stage grid={false} light={[1330, 540]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>ℤ/4 faltet</Kicker>
-      <Kicker x={X} y={110} p={s2}>Die Zutaten</Kicker>
-      <Kicker x={X} y={110} p={s3}>Der Körper mit vier Elementen</Kicker>
-      <Kicker x={X} y={110} p={s4}>Nicht ℤ/4</Kicker>
-      <Kicker x={X} y={110} p={s5}>Wie viele Elemente</Kicker>
-      <Kicker x={X} y={110} p={s6}>Und sechs?</Kicker>
+      <Kicker x={X} y={110} p={s1}>ℤ/4 folds</Kicker>
+      <Kicker x={X} y={110} p={s2}>The ingredients</Kicker>
+      <Kicker x={X} y={110} p={s3}>The field with four elements</Kicker>
+      <Kicker x={X} y={110} p={s4}>Not ℤ/4</Kicker>
+      <Kicker x={X} y={110} p={s5}>How many elements</Kicker>
+      <Kicker x={X} y={110} p={s6}>And six?</Kicker>
 
       <Lead x={X} y={210} size={40} width={560} p={s1 * prog(t, T.faltet, 0.6)}>
-        2 · 2 = 0: ℤ/4 ist <Marker p={prog(t, T.faltet + 1.2, 0.6)} color={MATH.coral.base}>kein Körper.</Marker>
+        2 · 2 = 0: ℤ/4 is <Marker p={prog(t, T.faltet + 1.2, 0.6)} color={MATH.coral.base}>not a field.</Marker>
       </Lead>
       <Lead x={X} y={360} size={32} width={540} p={s1 * prog(t, T.gibt, 0.6)} color={TEXT.secondary}>
-        Gibt es trotzdem einen Körper mit vier Elementen?
+        Is there nevertheless a field with four elements?
       </Lead>
 
       <Lead x={X} y={210} size={40} width={560} p={s2 * prog(t, T.bits, 0.6)}>
-        Bits und eine Gleichung ohne Lösung.
+        Bits and an equation without a solution.
       </Lead>
       <Tex tex={String.raw`x^2 + x + 1 \neq 0 \text{ in } \mathbb{F}_2`} x={X} y={360} size={34} opacity={s2 * prog(t, T.poly + 2.8, 0.6)} />
       <Tex tex={String.raw`\cY{\alpha^2 = \alpha + 1}`} x={X} y={460} size={42} opacity={s2 * prog(t, T.regel, 0.6)} />
 
       <Tex tex={String.raw`\mathbb{F}_4 = \{0,\ 1,\ \alpha,\ \alpha + 1\}`} x={X} y={230} size={38} opacity={s3 * prog(t, T.vier, 0.6)} />
       <Lead x={X} y={330} size={32} width={540} p={s3 * prog(t, T.drehen, 0.6)} color={TEXT.secondary}>
-        Mal α dreht die drei Elemente außer 0 wie die Ecken eines Dreiecks.
+        Times α rotates the three elements other than 0 like the corners of a triangle.
       </Lead>
       <Tex tex={String.raw`\alpha \cdot (\alpha + 1) = 1`} x={X} y={480} size={38} opacity={s3 * prog(t, T.nichts, 0.6)} />
 
       <Lead x={X} y={210} size={40} width={560} p={s4 * prog(t, T.groesse, 0.6)}>
-        Gleiche Größe, andere Rechnung.
+        Same size, different arithmetic.
       </Lead>
       <Lead x={X} y={330} size={32} width={540} p={s4 * prog(t, T.dort, 0.6)} color={TEXT.secondary}>
-        In 𝔽₄ ist 1 + 1 = 0, in ℤ/4 erst 1 + 1 + 1 + 1 = 0.
+        In 𝔽₄, 1 + 1 = 0; in ℤ/4 only 1 + 1 + 1 + 1 = 0.
       </Lead>
 
       <Lead x={X} y={210} size={40} width={560} p={s5 * prog(t, T.seine, 0.6)}>
-        Ein endlicher Körper enthält 𝔽ₚ.
+        A finite field contains 𝔽ₚ.
       </Lead>
       <Lead x={X} y={330} size={32} width={540} p={s5 * prog(t, T.dann, 0.6)} color={TEXT.secondary}>
-        Mit α dazu: p · p verschiedene Ausdrücke x + yα.
+        With α added: p · p different expressions x + yα.
       </Lead>
       <Tex tex={String.raw`\cY{|K| = p^n}`} x={X} y={480} size={44} opacity={s5 * prog(t, T.koord + 1.0, 0.6)} />
 
       <Lead x={X} y={210} size={40} width={560} p={s6 * prog(t, T.muesste, 0.6)}>
-        Charakteristik 2 oder 3.
+        Characteristic 2 or 3.
       </Lead>
       <Lead x={X} y={320} size={32} width={540} p={s6 * prog(t, T.bei3, 0.6)} color={TEXT.secondary}>
-        Bei 3: neun Elemente. Bei 2: vier, und 4 teilt nicht 6.
+        With 3: nine elements. With 2: four, and 4 does not divide 6.
       </Lead>
       <Takeaway x={X} y={460} width={600} size={36} p={clamp((t - T.schluss) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Ein endlicher Körper hat pⁿ Elemente. Den mit vier baut man aus <Marker p={prog(t, T.schluss + 2.6, 0.7)}>Bits und einer erfundenen Lösung.</Marker>
+        A finite field has pⁿ elements. The one with four is built from <Marker p={prog(t, T.schluss + 2.6, 0.7)}>bits and an invented solution.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C5} step={60} kicker="Körper · Kapitel 6" title="Vier ja, sechs nie" size={120} lead={<>Endliche <Marker p={prog(t, T.mark, 0.7)}>Körper.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C5} step={60} title="Endliche Körper" />
+      <TitleLayer t={t} T={T} origin={C5} step={60} kicker="Fields · Chapter 6" title="Four yes, six never" size={120} lead={<>Finite <Marker p={prog(t, T.mark, 0.7)}>fields.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C5} step={60} title="Finite fields" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.faltet + 0.8} src="sfx/accent_small.wav" vol={0.1} />

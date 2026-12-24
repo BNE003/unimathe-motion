@@ -1,0 +1,14 @@
+How does your calculator actually compute the sine of a number?
+Surprisingly, you can rebuild a sine curve using nothing but simple powers of X.
+Let's start with the function F of X equals X.
+Near zero, it already looks surprisingly similar to sine.
+But the further we move away from zero, the bigger the difference gets.
+If we now subtract X cubed over three factorial, our line starts to bend.
+If we add X to the fifth over five factorial, it gets even closer to sine.
+With every additional term, the region where the two functions are nearly identical keeps getting bigger.
+If we keep this process going forever, we get exactly the sine function.
+This is called a Taylor series.
+And here's the fascinating part.
+With simple powers, we can also rebuild functions like the exponential function, or cosine.
+Suddenly, complicated math can be described with simple arithmetic.
+If you really want to understand higher math, you'll find more explanations like this in UniMath, for iOS and Android.

@@ -57,7 +57,7 @@ export const zoneBlend = (f: Fn, d0: number, d1: number, s: number, tol = TOL) =
 };
 
 // Dezimaldarstellung mit Komma, 10 Nachkommastellen wie auf dem Rechner
-export const digits10 = (v: number) => v.toFixed(10).replace('.', ',');
+export const digits10 = (v: number) => v.toFixed(10);
 export const SIN1 = digits10(Math.sin(1));
 // Anzahl übereinstimmender Zeichen von links (inkl. „0,“)
 export const matchLen = (a: string, b: string) => {
@@ -70,11 +70,11 @@ export const matchLen = (a: string, b: string) => {
 const check = (ok: boolean, msg: string) => {
   if (!ok) throw new Error(`Taylor: ${msg}`);
 };
-check(SIN1 === '0,8414709848', `sin(1) = ${SIN1}`);
+check(SIN1 === '0.8414709848', `sin(1) = ${SIN1}`);
 check(fact(3) === 6 && fact(5) === 120 && fact(7) === 5040, 'Fakultäten');
 // Teilsummen bei x = 1 (Werte, die der Zähler zeigt)
 const P1 = [1, 3, 5, 7, 9, 11, 13].map((d) => digits10(partial('sin', d, 1)));
-check(P1.join(' ') === '1,0000000000 0,8333333333 0,8416666667 0,8414682540 0,8414710097 0,8414709846 0,8414709848', P1.join(' '));
+check(P1.join(' ') === '1.0000000000 0.8333333333 0.8416666667 0.8414682540 0.8414710097 0.8414709846 0.8414709848', P1.join(' '));
 check(matchLen(P1[5], SIN1) < 12 && P1[6] === SIN1, 'erst Grad 13 trifft alle 10 Stellen');
 // Teilsummen stimmen mit der Reihe überein und konvergieren
 for (const f of ['sin', 'cos', 'exp'] as Fn[]) for (const x of [-3, -1, 0.5, 2]) check(Math.abs(partial(f, 40, x) - exact(f, x)) < 1e-9, `${f}(${x})`);

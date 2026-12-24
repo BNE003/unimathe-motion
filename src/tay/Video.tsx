@@ -269,7 +269,7 @@ const ZoneLabels: React.FC = () => {
   const xs = [clamp(v.ox - R * v.ux, 150, 540), clamp(v.ox + R * v.ux, 540, 820)];
   const word = show(t, T.naehe + 0.9, 0.6) * (1 - ease(t, T.fuehren, 0.5));
   const tol = show(t, T.bereich, 0.5) * (1 - ease(t, T.fuehren, 0.5));
-  const num = (x: number) => x.toFixed(2).replace('.', ',');
+  const num = (x: number) => x.toFixed(2).toString();
   return (
     <>
       {!big
@@ -282,8 +282,8 @@ const ZoneLabels: React.FC = () => {
         : null}
       {word > 0.01 ? (
         <div style={{position: 'absolute', left: 0, right: 0, top: 1196, textAlign: 'center', opacity: word * o, fontFamily: F.display, fontWeight: 700, fontSize: 30, color: OK, textShadow: shadow}}>
-          nahezu identisch
-          {tol > 0.01 ? <span style={{fontFamily: F.mono, fontWeight: 500, fontSize: 22, color: C.txt2, marginLeft: 16, opacity: tol}}>Abweichung &lt; 0,01</span> : null}
+          nearly identical
+          {tol > 0.01 ? <span style={{fontFamily: F.mono, fontWeight: 500, fontSize: 22, color: C.txt2, marginLeft: 16, opacity: tol}}>error &lt; 0.01</span> : null}
         </div>
       ) : null}
     </>
@@ -292,7 +292,7 @@ const ZoneLabels: React.FC = () => {
 
 /* ---------- Rechner (Hook) ---------- */
 
-const KEYS = ['sin', 'cos', 'tan', '÷', '7', '8', '9', '×', '4', '5', '6', '−', '1', '2', '3', '+', '0', ',', '( )', '='];
+const KEYS = ['sin', 'cos', 'tan', '÷', '7', '8', '9', '×', '4', '5', '6', '−', '1', '2', '3', '+', '0', '.', '( )', '='];
 const PRESS: [string, number][] = [
   ['sin', 0.0],
   ['1', 0.42],
@@ -404,7 +404,7 @@ const SumLine: React.FC = () => {
       <div style={{position: 'absolute', left: 540, top: 590, transform: `translate(-50%, -50%) translateY(${(1 - o) * 14}px)`, opacity: o, whiteSpace: 'nowrap', textShadow: shadow}}>
         <Tex tex={`= \\displaystyle\\sum_{k=0}^{\\infty} \\frac{(-1)^k\\, x^{2k+1}}{(2k+1)!}`} size={44} style={{color: SB}} />
       </div>
-      <div style={{position: 'absolute', left: 0, right: 0, top: 316, textAlign: 'center', opacity: o, fontFamily: F.display, fontWeight: 800, fontSize: 46, letterSpacing: '-.02em', color: C.txt, textShadow: `0 0 26px ${rgba(SB, 0.7)}, ${shadow}`}}>Taylorreihe</div>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 316, textAlign: 'center', opacity: o, fontFamily: F.display, fontWeight: 800, fontSize: 46, letterSpacing: '-.02em', color: C.txt, textShadow: `0 0 26px ${rgba(SB, 0.7)}, ${shadow}`}}>Taylor series</div>
     </>
   );
 };
@@ -461,7 +461,7 @@ const Readout: React.FC = () => {
     <>
       {row('sin(1)', SB, <span style={{color: SB}}>{SIN1}</span>, 1300, 1)}
       {row(
-        t >= T.exakt + 0.2 ? 'Reihe' : 'f(1)',
+        t >= T.exakt + 0.2 ? 'series' : 'f(1)',
         CO,
         <>
           <span style={{color: OK, textShadow: fl > 0 ? `0 0 ${20 * fl}px ${OK}` : undefined}}>{ps.slice(0, m)}</span>
@@ -513,13 +513,13 @@ const Outro: React.FC = () => {
   return (
     <AbsoluteFill>
       <Centered y={420} at={T.cta + 0.1} size={46} weight={700} color={C.txt2}>
-        Höhere Mathematik verstehen
+        Understand higher math
       </Centered>
       <Centered y={846} at={T.unimathe - 0.3} size={104}>
-        UniMathe
+        UniMath
       </Centered>
       <Centered y={980} at={T.ios - 0.15} size={44} weight={700} color={C.txt}>
-        Für <span style={{color: SB}}>iOS</span> &amp; <span style={{color: EX}}>Android</span>
+        For <span style={{color: SB}}>iOS</span> &amp; <span style={{color: EX}}>Android</span>
       </Centered>
     </AbsoluteFill>
   );
@@ -538,7 +538,7 @@ const Subtitles: React.FC = () => {
   const o = clamp((t - c.from) / 0.12) * clamp((c.to - t) / 0.12);
   return (
     <div style={{position: 'absolute', left: 0, right: 0, top: 1450, display: 'flex', justifyContent: 'center', opacity: o}}>
-      <div style={{maxWidth: 820, padding: '8px 18px', borderRadius: 12, background: 'rgba(7,8,26,.62)', fontFamily: F.body, fontWeight: 500, fontSize: 30, lineHeight: 1.3, color: 'rgba(243,244,251,.88)', textAlign: 'center'}}>{c.text}</div>
+      <div style={{maxWidth: 820, padding: '8px 18px', borderRadius: 12, background: 'rgba(7,8,26,.62)', fontFamily: F.body, fontWeight: 500, fontSize: 30, lineHeight: 1.3, color: 'rgba(243,244,251,.88)', textAlign: 'center', textWrap: 'balance'}}>{c.text}</div>
     </div>
   );
 };

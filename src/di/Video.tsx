@@ -71,8 +71,8 @@ const Hook: React.FC = () => {
   if (k >= 1) return null;
   return (
     <>
-      <div style={{position: 'absolute', left: 0, width: 1040, top: 318, textAlign: 'center', fontFamily: F.mono, fontWeight: 600, fontSize: 34, letterSpacing: '.1em', color: WH, opacity: 1 - clamp(k * 2.5)}}>MATHE 1 KLAUSURAUFGABE</div>
-      <div style={{position: 'absolute', left: 0, width: 1040, top: 372, textAlign: 'center', fontFamily: F.display, fontWeight: 700, fontSize: 48, letterSpacing: '-.02em', color: C.vec, opacity: 1 - clamp(k * 2.5)}}>Partielle Integration</div>
+      <div style={{position: 'absolute', left: 0, width: 1040, top: 318, textAlign: 'center', fontFamily: F.mono, fontWeight: 600, fontSize: 34, letterSpacing: '.1em', color: WH, opacity: 1 - clamp(k * 2.5)}}>CALCULUS EXAM PROBLEM</div>
+      <div style={{position: 'absolute', left: 0, width: 1040, top: 372, textAlign: 'center', fontFamily: F.display, fontWeight: 700, fontSize: 48, letterSpacing: '-.02em', color: C.vec, opacity: 1 - clamp(k * 2.5)}}>Integration by parts</div>
       {HOOK.map((h, i) => {
         const p = easeInOutCubic(clamp((t - h.at) / 0.75));
         if (p <= 0) return null;
@@ -142,8 +142,8 @@ const TableFrame: React.FC<{t: number}> = ({t}) => {
       </svg>
       {head(XD, T.di - 0.05, 'D', BL)}
       {head(XI, T.di + 0.2, 'I', YE)}
-      {word(XD, T.diff - 0.1, T.poly - 0.35, 'Differenzieren', BL)}
-      {word(XI, T.integ - 0.1, T.poly - 0.2, 'Integrieren', YE)}
+      {word(XD, T.diff - 0.1, T.poly - 0.35, 'Differentiate', BL)}
+      {word(XI, T.integ - 0.1, T.poly - 0.2, 'Integrate', YE)}
     </>
   );
 };
@@ -544,11 +544,11 @@ const Solution: React.FC = () => {
     <>
       {cL && cp > 0.01 ? <div style={{position: 'absolute', left: cL.x - 44, top: cL.y - 44, width: 88, height: 88, boxSizing: 'border-box', borderRadius: 44, border: '4px solid #fff', boxShadow: '0 0 26px rgba(255,255,255,.55)', opacity: Math.min(1, cp * 1.3) * o, transform: `scale(${1.5 - 0.5 * clamp((t - T_C) / 0.5)})`}} /> : null}
       <Morph t={t} states={WORK} cx={520} cy={SY} size={WORK_S} o={work} />
-      <Text y={SY + 78} from={T.halb + 0.75} to={FLY1 + 1.0} size={29}>In der Tabelle lassen wir das C weg.</Text>
+      <Text y={SY + 78} from={T.halb + 0.75} to={FLY1 + 1.0} size={29}>We leave out the C in the table.</Text>
       <Morph t={t} states={SOL} cx={520} cy={SY} size={SS} o={o} />
-      <TexAt y={1140} from={T.kuerz + 0.65} to={T.aus - 0.05} size={46} tex={`\\dfrac{6:2}{8:2}=\\dfrac{3}{4}\\qquad\\dfrac{6:2}{16:2}=\\dfrac{3}{8}`} />
+      <TexAt y={1140} from={T.kuerz + 0.65} to={T.aus - 0.05} size={46} tex={`\\dfrac{6\\div 2}{8\\div 2}=\\dfrac{3}{4}\\qquad\\dfrac{6\\div 2}{16\\div 2}=\\dfrac{3}{8}`} />
       <Text y={1062} from={T.box + 0.9} to={T.cta - 0.5} size={33}>
-        Besonders hilfreich bei Polynomen × Exponential- oder trigonometrischen Funktionen
+        Especially useful for polynomials × exponential or trigonometric functions
       </Text>
       <TexAt y={1205} from={T.formel - 0.35} to={T.cta - 0.5} size={44} color={C.txt2} tex={HOOK[0].tex} />
       {strike > 0 ? <div style={{position: 'absolute', left: 520 - 300, top: 1203, width: 600 * strike, height: 5, borderRadius: 3, background: WH, opacity: 0.85 * hide(t, T.cta - 0.5, 0.3)}} /> : null}
@@ -567,14 +567,14 @@ const AppPill: React.FC = () => {
     <div style={{position: 'absolute', left: 540, top: PILL_Y, transform: 'translate(-50%, -50%)', opacity: a0}}>
       <div style={{display: 'flex', alignItems: 'center', gap: 14, padding: '11px 26px 11px 12px', borderRadius: 999, background: 'rgba(16,18,46,.62)', border: '1.5px solid rgba(255,255,255,.16)', boxShadow: '0 10px 40px rgba(0,0,0,.35)', whiteSpace: 'nowrap'}}>
         <Img src={staticFile('unimathe-logo.webp')} style={{width: 52, height: 52, borderRadius: 12, display: 'block', opacity: t >= T.cta - 0.4 ? 0 : 1}} />
-        <span style={{fontFamily: F.display, fontWeight: 800, fontSize: 34, letterSpacing: '-.02em', color: WH}}>UniMathe</span>
+        <span style={{fontFamily: F.display, fontWeight: 800, fontSize: 34, letterSpacing: '-.02em', color: WH}}>UniMath</span>
         <span style={{fontFamily: F.body, fontWeight: 500, fontSize: 27, color: 'rgba(243,244,251,.62)'}}>· App Store &amp; Google Play</span>
       </div>
     </div>
   );
 };
 
-const PILL_LOGO_X = 540 - 318 + 12 + 26; // Pille ≈ 636 px breit, Innenabstand 12, Logo 52
+const PILL_LOGO_X = 540 - 290 + 12 + 26; // Pille mit „UniMath“ ≈ 580 px breit (gemessen), Innenabstand 12, Logo 52
 const LOGO_AT = T.cta - 0.4;
 const LogoCta: React.FC = () => {
   const t = useSec();
@@ -602,9 +602,9 @@ const Centered: React.FC<{y: number; at: number; size: number; color?: string; w
 };
 
 const FEATURES: [string, number][] = [
-  ['Probeklausuren', T.cta + 1.5],
-  ['Übungsaufgaben', T.cta + 1.9],
-  ['Erklärvideos', T.cta + 2.3],
+  ['Practice exams', T.cta + 1.5],
+  ['Practice problems', T.cta + 1.9],
+  ['Explainer videos', T.cta + 2.3],
 ];
 const Cta: React.FC = () => {
   const t = useSec();
@@ -612,10 +612,10 @@ const Cta: React.FC = () => {
   return (
     <AbsoluteFill>
       <Centered y={400} at={T.cta + 0.1} size={46} weight={700} color={C.txt2}>
-        Für deine nächste Matheklausur
+        For your next math exam
       </Centered>
       <Centered y={826} at={T.cta + 0.18} size={104}>
-        UniMathe
+        UniMath
       </Centered>
       <div style={{position: 'absolute', left: 0, right: 0, top: 970, display: 'flex', justifyContent: 'center', gap: 10}}>
         {FEATURES.map(([label, a0]) => {
@@ -630,7 +630,7 @@ const Cta: React.FC = () => {
         })}
       </div>
       <Centered y={1090} at={T.stores - 0.15} size={44} weight={700} color={WH}>
-        Im <span style={{color: C.blue}}>App Store</span> &amp; bei <span style={{color: GN}}>Google Play</span>
+        On the <span style={{color: C.blue}}>App Store</span> &amp; <span style={{color: GN}}>Google Play</span>
       </Centered>
     </AbsoluteFill>
   );
@@ -661,7 +661,7 @@ const Subtitles: React.FC = () => {
   const o = clamp((t - c.from) / 0.12) * clamp((c.to - t) / 0.12);
   return (
     <div style={{position: 'absolute', left: 0, right: 0, top: 1396, transform: 'translateY(-100%)', display: 'flex', justifyContent: 'center', opacity: o}}>
-      <div style={{maxWidth: 820, padding: '6px 18px', borderRadius: 12, background: 'rgba(7,8,26,.62)', fontFamily: F.body, fontWeight: 500, fontSize: 29, lineHeight: 1.28, color: 'rgba(243,244,251,.88)', textAlign: 'center'}}>{withSup(c.text)}</div>
+      <div style={{maxWidth: 820, padding: '6px 18px', borderRadius: 12, background: 'rgba(7,8,26,.62)', fontFamily: F.body, fontWeight: 500, fontSize: 29, lineHeight: 1.28, color: 'rgba(243,244,251,.88)', textAlign: 'center', textWrap: 'balance'}}>{withSup(c.text)}</div>
     </div>
   );
 };

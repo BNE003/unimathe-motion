@@ -1,33 +1,22 @@
-Für diese Mathe-eins-Klausuraufgabe müsstest du normalerweise dreimal partiell integrieren. Mit diesem Trick reicht eine einzige Tabelle.
-
-Das Ganze nennt sich D-I-Methode. D steht für Differenzieren und I für Integrieren.
-
-Das Polynom schreiben wir nach links und die Exponentialfunktion nach rechts.
-
-Auf der linken Seite leiten wir jetzt einfach so lange ab, bis wir bei null angekommen sind.
-
-Aus X hoch drei wird drei X Quadrat, dann sechs X, dann sechs und schließlich null.
-
-Auf der rechten Seite machen wir genau das Gegenteil. Wir integrieren immer wieder.
-
-Die Stammfunktion von E hoch zwei X ist ein Halb E hoch zwei X.
-
-Und weil wir bei jeder weiteren Integration wieder durch zwei teilen, entstehen ein Viertel, ein Achtel und schließlich ein Sechzehntel.
-
-Jetzt starten wir links mit einem Plus und wechseln in jeder Zeile das Vorzeichen.
-
-Und jetzt kommt der eigentliche Trick. Wir multiplizieren einfach diagonal nach rechts unten und übernehmen das jeweilige Vorzeichen.
-
-Also X hoch drei mal ein Halb E hoch zwei X.
-
-Minus drei X Quadrat mal ein Viertel E hoch zwei X.
-
-Plus sechs X mal ein Achtel E hoch zwei X.
-
-Und minus sechs mal ein Sechzehntel E hoch zwei X.
-
-Jetzt nur noch kürzen, E hoch zwei X ausklammern und die Integrationskonstante ergänzen.
-
-Und schon haben wir dreimal partiell integriert, ohne einmal die lange Formel hinschreiben zu müssen.
-
-UniMathe im App- und Play Store – für deine nächste Matheklausur.
+For this calculus exam problem, you'd normally have to integrate by parts three times.
+With this trick, a single table is all you need.
+It's called the D-I method.
+D stands for differentiate, and I stands for integrate.
+We write the polynomial on the left, and the exponential function on the right.
+On the left side, we simply keep differentiating until we reach zero.
+X cubed becomes three X squared, then six X, then six, and finally zero.
+On the right side, we do exactly the opposite.
+We keep integrating.
+The antiderivative of E to the two X is one half E to the two X.
+And since every further integration divides by two again, we get one fourth, one eighth, and finally one sixteenth.
+Now we start on the left with a plus, and switch the sign in every row.
+And now comes the real trick.
+We simply multiply diagonally, down to the right, and keep the sign of that row.
+So, X cubed times one half E to the two X.
+Minus three X squared times one fourth E to the two X.
+Plus six X times one eighth E to the two X.
+And minus six times one sixteenth E to the two X.
+Now we just simplify, factor out E to the two X, and add the constant of integration.
+And just like that, we've integrated by parts three times, without ever writing out the long formula.
+UniMath, on the App Store and Google Play.
+For your next math exam.

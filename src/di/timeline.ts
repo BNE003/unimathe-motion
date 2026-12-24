@@ -1,40 +1,71 @@
-// Timeline des Klausurvideos „DI-Methode: ∫ x³·e^{2x} dx“ (Mathe 1).
-// Aufnahme di-take1.mp3 (92,48 s, Chris, eleven_v4, 721 Credits). Abschnitte aus tools/pauses.mjs (Mindestpause 0,25 s),
-// Wortmarken aus den kürzeren Pausen (0,06 s). Lückenloser Schnitt an den leisesten Pausenstellen (VOICE_PIECES).
+// Zeitplan zu „DI-Methode: ∫ x³·e^{2x} dx“, englische Fassung.
+// Aufnahme di-en-take1.mp3 (Adam Spencer, xKhbyU7E3bC6T89Kn26c, eleven_v4), Atmen abgesenkt in di-en.wav. Text: voice.txt
+// Abschnitte an gemessenen Pausen, Wortmarken aus den Zeitstempeln der Aufnahme.
+// Zusätzliche Stille (GAP) nur in stillen Pausen ab MIN_PAUSE.
 
-export const VOICE = 'voice/di-take1.mp3';
+export const VOICE = 'voice/di-en.wav';
 export const MUSIC = 'music-di.wav';
 
-const S: [number, number][] = [
-  [0, 5.02], // 0 Für diese Mathe-eins-Klausuraufgabe müsstest du normalerweise dreimal partiell integrieren.
-  [5.48, 7.88], // 1 Mit diesem Trick (5.85) reicht eine einzige Tabelle.
-  [8.42, 10.52], // 2 Das Ganze nennt sich D-I-Methode (9.54).
-  [11.08, 14.08], // 3 D steht für Differenzieren (11.75) und I (12.98) für Integrieren (13.3).
-  [14.64, 18.62], // 4 Das Polynom (14.8) schreiben wir nach links und die Exponentialfunktion (16.7) nach rechts.
-  [19.18, 23.62], // 5 Auf der linken Seite leiten wir jetzt einfach so lange ab, bis wir bei null angekommen sind.
-  [24.16, 26.62], // 6 Aus X hoch drei wird drei X Quadrat (25.6),
-  [26.98, 27.92], // 7 dann sechs X,
-  [28.28, 28.92], // 8 dann sechs
-  [29.28, 30.12], // 9 und schließlich null.
-  [30.8, 33.3], // 10 Auf der rechten Seite machen wir genau das Gegenteil.
-  [33.74, 35.0], // 11 Wir integrieren immer wieder.
-  [35.56, 39.68], // 12 Die Stammfunktion von E hoch zwei X (36.54) ist ein Halb (38.14) E hoch zwei X.
-  [40.1, 44.66], // 13 Und weil wir bei jeder weiteren Integration wieder durch zwei teilen (42.0), entstehen ein Viertel (43.9),
-  [44.92, 45.58], // 14 ein Achtel
-  [45.86, 47.2], // 15 und schließlich ein Sechzehntel (46.45).
-  [47.76, 52.0], // 16 Jetzt starten wir links mit einem Plus (49.28) und wechseln in jeder Zeile (50.6) das Vorzeichen.
-  [52.54, 54.24], // 17 Und jetzt kommt der eigentliche Trick.
-  [54.74, 59.76], // 18 Wir multiplizieren einfach diagonal (56.12) nach rechts unten und übernehmen (57.8) das jeweilige Vorzeichen (59.18).
-  [60.24, 60.62], // 19 Also
-  [60.94, 63.92], // 20 X hoch drei mal ein Halb (62.2) E hoch zwei X.
-  [64.54, 68.22], // 21 Minus drei X Quadrat (65.08) mal ein Viertel (66.6) E hoch zwei X.
-  [68.86, 72.26], // 22 Plus sechs X (69.4) mal ein Achtel (70.3) E hoch zwei X.
-  [72.78, 76.36], // 23 Und minus sechs (73.26) mal ein Sechzehntel (74.2) E hoch zwei X.
-  [76.96, 78.02], // 24 Jetzt nur noch kürzen,
-  [78.38, 82.02], // 25 E hoch zwei X ausklammern (79.2) und die Integrationskonstante (80.4) ergänzen.
-  [82.5, 87.76], // 26 Und schon haben wir dreimal partiell integriert, ohne einmal die lange Formel (85.9) hinschreiben zu müssen.
-  [88.4, 90.32], // 27 UniMathe im App- und Play Store –
-  [90.68, 92.48], // 28 für deine nächste Matheklausur.
+const S: [number, number, string][] = [
+  [0.00, 4.57, 'For this calculus exam problem, you\'d normally have to integrate by parts three times.'], // 0
+  [5.01, 7.70, 'With this trick, a single table is all you need.'], // 1
+  [8.16, 9.67, 'It\'s called the D-I method.'], // 2
+  [10.18, 13.42, 'D stands for differentiate, and I stands for integrate.'], // 3
+  [14.10, 17.62, 'We write the polynomial on the left, and the exponential function on the right.'], // 4
+  [18.28, 21.78, 'On the left side, we simply keep differentiating until we reach zero.'], // 5
+  [22.34, 24.33, 'X cubed becomes three X squared,'], // 6
+  [24.71, 25.54, 'then six X,'], // 7
+  [25.83, 26.42, 'then six,'], // 8
+  [26.76, 27.83, 'and finally zero.'], // 9
+  [28.38, 30.88, 'On the right side, we do exactly the opposite.'], // 10
+  [31.23, 32.31, 'We keep integrating.'], // 11
+  [32.78, 36.87, 'The antiderivative of E to the two X is one half E to the two X.'], // 12
+  [37.18, 41.45, 'And since every further integration divides by two again, we get one fourth,'], // 13
+  [41.76, 42.36, 'one eighth,'], // 14
+  [42.63, 44.02, 'and finally one sixteenth.'], // 15
+  [44.74, 48.71, 'Now we start on the left with a plus, and switch the sign in every row.'], // 16
+  [49.35, 50.82, 'And now comes the real trick.'], // 17
+  [51.33, 55.80, 'We simply multiply diagonally, down to the right, and keep the sign of that row.'], // 18
+  [56.32, 59.78, 'So, X cubed times one half E to the two X.'], // 19
+  [60.32, 63.77, 'Minus three X squared times one fourth E to the two X.'], // 20
+  [64.31, 67.37, 'Plus six X times one eighth E to the two X.'], // 21
+  [67.79, 70.99, 'And minus six times one sixteenth E to the two X.'], // 22
+  [71.50, 72.81, 'Now we just simplify,'], // 23
+  [73.06, 76.23, 'factor out E to the two X, and add the constant of integration.'], // 24
+  [76.87, 82.41, 'And just like that, we\'ve integrated by parts three times, without ever writing out the long formula.'], // 25
+  [83.05, 85.57, 'UniMath, on the App Store and Google Play.'], // 26
+  [86.04, 87.18, 'For your next math exam.'], // 27
+];
+// Wortanfänge je Abschnitt in Sekunden der Sprachdatei (Zeitstempel der Aufnahme)
+const WORDS: [string, number][][] = [
+  [['For', 0.00], ['this', 0.24], ['calculus', 0.40], ['exam', 0.96], ['problem', 1.20], ['you\'d', 1.80], ['normally', 2.16], ['have', 2.40], ['to', 2.60], ['integrate', 2.72], ['by', 3.12], ['parts', 3.28], ['three', 3.76], ['times', 4.08]],
+  [['With', 4.96], ['this', 5.20], ['trick', 5.36], ['a', 5.92], ['single', 6.16], ['table', 6.48], ['is', 6.88], ['all', 7.12], ['you', 7.36], ['need', 7.56]],
+  [['It\'s', 8.16], ['called', 8.44], ['the', 8.64], ['D-I', 8.80], ['method', 9.36]],
+  [['D', 10.24], ['stands', 10.56], ['for', 10.88], ['differentiate', 10.96], ['and', 12.00], ['I', 12.24], ['stands', 12.56], ['for', 12.88], ['integrate', 12.96]],
+  [['We', 14.00], ['write', 14.24], ['the', 14.40], ['polynomial', 14.56], ['on', 15.12], ['the', 15.24], ['left', 15.36], ['and', 15.88], ['the', 16.00], ['exponential', 16.08], ['function', 16.72], ['on', 17.12], ['the', 17.24], ['right', 17.36]],
+  [['On', 18.24], ['the', 18.40], ['left', 18.48], ['side', 18.72], ['we', 19.20], ['simply', 19.36], ['keep', 19.68], ['differentiating', 20.08], ['until', 20.72], ['we', 21.04], ['reach', 21.24], ['zero', 21.44]],
+  [['X', 22.40], ['cubed', 22.64], ['becomes', 23.04], ['three', 23.52], ['X', 23.76], ['squared', 23.92]],
+  [['then', 24.72], ['six', 24.96], ['X', 25.36]],
+  [['then', 25.84], ['six', 26.08]],
+  [['and', 26.76], ['finally', 26.96], ['zero', 27.52]],
+  [['On', 28.56], ['the', 28.72], ['right', 28.80], ['side', 29.04], ['we', 29.48], ['do', 29.60], ['exactly', 29.80], ['the', 30.32], ['opposite', 30.48]],
+  [['We', 31.20], ['keep', 31.44], ['integrating', 31.76]],
+  [['The', 32.96], ['antiderivative', 33.12], ['of', 33.88], ['E', 34.08], ['to', 34.24], ['the', 34.36], ['two', 34.48], ['X', 34.72], ['is', 35.12], ['one', 35.36], ['half', 35.60], ['E', 36.00], ['to', 36.12], ['the', 36.24], ['two', 36.40], ['X', 36.56]],
+  [['And', 37.28], ['since', 37.56], ['every', 37.76], ['further', 38.16], ['integration', 38.68], ['divides', 39.04], ['by', 39.40], ['two', 39.60], ['again', 39.92], ['we', 40.44], ['get', 40.56], ['one', 40.80], ['fourth', 41.04]],
+  [['one', 41.84], ['eighth', 42.00]],
+  [['and', 42.64], ['finally', 42.80], ['one', 43.44], ['sixteenth', 43.60]],
+  [['Now', 44.96], ['we', 45.20], ['start', 45.40], ['on', 45.56], ['the', 45.68], ['left', 45.84], ['with', 46.16], ['a', 46.28], ['plus', 46.40], ['and', 47.00], ['switch', 47.20], ['the', 47.48], ['sign', 47.60], ['in', 47.92], ['every', 48.16], ['row', 48.48]],
+  [['And', 49.36], ['now', 49.52], ['comes', 49.84], ['the', 50.12], ['real', 50.32], ['trick', 50.56]],
+  [['We', 51.28], ['simply', 51.52], ['multiply', 51.92], ['diagonally', 52.48], ['down', 53.48], ['to', 53.64], ['the', 53.76], ['right', 53.84], ['and', 54.40], ['keep', 54.56], ['the', 54.84], ['sign', 54.96], ['of', 55.24], ['that', 55.36], ['row', 55.60]],
+  [['So', 56.40], ['X', 57.20], ['cubed', 57.44], ['times', 57.92], ['one', 58.32], ['half', 58.48], ['E', 58.88], ['to', 59.04], ['the', 59.16], ['two', 59.28], ['X', 59.52]],
+  [['Minus', 60.40], ['three', 61.04], ['X', 61.28], ['squared', 61.48], ['times', 61.92], ['one', 62.24], ['fourth', 62.56], ['E', 62.88], ['to', 63.04], ['the', 63.20], ['two', 63.32], ['X', 63.52]],
+  [['Plus', 64.32], ['six', 64.96], ['X', 65.28], ['times', 65.52], ['one', 65.92], ['eighth', 66.16], ['E', 66.48], ['to', 66.64], ['the', 66.76], ['two', 66.88], ['X', 67.12]],
+  [['And', 67.76], ['minus', 68.00], ['six', 68.64], ['times', 68.96], ['one', 69.28], ['sixteenth', 69.44], ['E', 70.16], ['to', 70.28], ['the', 70.40], ['two', 70.56], ['X', 70.72]],
+  [['Now', 71.68], ['we', 71.92], ['just', 72.08], ['simplify', 72.24]],
+  [['factor', 73.12], ['out', 73.52], ['E', 73.68], ['to', 73.84], ['the', 73.96], ['two', 74.08], ['X', 74.32], ['and', 74.76], ['add', 74.96], ['the', 75.16], ['constant', 75.28], ['of', 75.68], ['integration', 75.76]],
+  [['And', 76.88], ['just', 77.12], ['like', 77.36], ['that', 77.64], ['we\'ve', 78.04], ['integrated', 78.32], ['by', 78.80], ['parts', 78.96], ['three', 79.44], ['times', 79.76], ['without', 80.56], ['ever', 80.80], ['writing', 81.12], ['out', 81.44], ['the', 81.60], ['long', 81.80], ['formula', 82.00]],
+  [['UniMath', 83.12], ['on', 84.04], ['the', 84.16], ['App', 84.32], ['Store', 84.48], ['and', 84.84], ['Google', 85.04], ['Play', 85.28]],
+  [['For', 86.00], ['your', 86.16], ['next', 86.40], ['math', 86.64], ['exam', 86.88]],
 ];
 
 // Stille nach einem Abschnitt im Video; ohne Eintrag bleibt die Pause der Aufnahme
@@ -50,18 +81,18 @@ const GAP: Record<number, number> = {
   15: 0.9, // I-Spalte fertig
   16: 0.8, // Tabelle vollständig
   18: 0.7,
-  20: 1.0, // Term 1
-  21: 1.0, // Term 2
-  22: 1.0, // Term 3
-  23: 2.3, // Term 4, dann alle Pfeile: Bild zum Abspeichern
-  24: 1.7, // Brüche kürzen
-  25: 1.2, // Rahmen
-  26: 0.9,
+  19: 1.0, // Term 1
+  20: 1.0, // Term 2
+  21: 1.0, // Term 3
+  22: 2.3, // Term 4, dann alle Pfeile: Bild zum Abspeichern
+  23: 1.7, // Brüche kürzen
+  24: 1.2, // Rahmen
+  25: 1.3, // Formel wird durchgestrichen
 };
 
-// Schnittpunkte: leiseste Stelle jeder Pause der Aufnahme (gemessen, 10-ms-Fenster)
-const CUT = [5.37, 8.345, 11.015, 14.57, 18.985, 24.005, 26.82, 28.145, 29.205, 30.73, 33.575, 35.34, 40.03, 44.835, 45.795, 47.69, 52.315, 54.62, 60.045, 60.845, 64.305, 68.365, 72.635, 76.855, 78.28, 82.305, 88.335, 90.54];
-const VOICE_END = 92.48;
+// Schnittpunkte: Mitte der stillen Stelle jeder Pause (gemessen)
+const CUT = [4.79, 7.93, 9.925, 13.76, 17.95, 22.06, 24.52, 25.685, 26.59, 28.105, 31.055, 32.545, 37.025, 41.605, 42.495, 44.38, 49.03, 51.075, 56.06, 60.05, 64.04, 67.58, 71.245, 72.935, 76.55, 82.73, 85.805];
+const VOICE_END = 87.4400;
 
 type Clip = {from: number; to: number; at: number; i: number; a0: number; a1: number};
 export const CLIPS: Clip[] = (() => {
@@ -76,6 +107,11 @@ export const CLIPS: Clip[] = (() => {
   });
   return out;
 })();
+const MIN_PAUSE = 0.24;
+Object.keys(GAP).forEach((k) => {
+  const i = Number(k);
+  if (S[i + 1][0] - S[i][1] < MIN_PAUSE) throw new Error(`Stille nach Abschnitt ${i} liegt nicht in einer Satzpause`);
+});
 if (CUT.length !== S.length - 1) throw new Error('CUT passt nicht zu S');
 S.forEach(([a, b], i) => {
   if (i > 0 && !(CUT[i - 1] > S[i - 1][1] && CUT[i - 1] < a)) throw new Error(`Schnitt ${i - 1} liegt nicht in der Pause`);
@@ -96,11 +132,11 @@ export const VOICE_PIECES: {start: number; a0: number; a1: number}[] = (() => {
 // lückenlos: jedes Stück der Aufnahme genau einmal
 if (Math.abs(VOICE_PIECES.reduce((s, p) => s + (p.a1 - p.a0), 0) - VOICE_END) > 1e-6) throw new Error('Stimmstücke nicht lückenlos');
 
-// Sekunde in der Sprachdatei → Sekunde im Video
-export const V = (s: number) => {
-  let c = CLIPS[0];
-  for (const x of CLIPS) if (x.from <= s + 1e-6) c = x;
-  return c.at + (s - c.from);
+// Wortanfang im Video: Abschnitt, Wort, wievieltes Vorkommen
+export const W = (i: number, word: string, nth = 0) => {
+  const hits = WORDS[i].filter(([w]) => w === word);
+  if (!hits[nth]) throw new Error(`Wort „${word}“ fehlt in Abschnitt ${i}`);
+  return CLIPS[i].at + Math.max(0, hits[nth][1] - CLIPS[i].from);
 };
 export const A = (i: number) => CLIPS[i].at;
 export const E = (i: number) => CLIPS[i].at + (CLIPS[i].to - CLIPS[i].from);
@@ -110,82 +146,81 @@ export const TOTAL = Math.round((LAST.at + (LAST.to - LAST.from) + 1.0) * 10) / 
 
 export const T = {
   // Hook
-  dreimal: V(3.4),
-  trick: V(5.85),
+  dreimal: W(0, 'integrate'),
+  trick: W(1, 'trick'),
   // DI-Methode
-  di: V(9.54),
-  diff: V(11.75),
-  integ: V(13.3),
-  poly: V(14.8),
-  expo: V(16.7),
+  di: W(2, 'D-I'),
+  diff: W(3, 'differentiate'),
+  integ: W(3, 'integrate'),
+  poly: W(4, 'polynomial'),
+  expo: W(4, 'exponential'),
   // Differenzieren
   links: A(5),
-  d1: V(25.6),
-  d2: V(27.3),
-  d3: V(28.45),
-  d4: V(29.7),
+  d1: W(6, 'three'),
+  d2: W(7, 'six'),
+  d3: W(8, 'six'),
+  d4: W(9, 'zero'),
   // Integrieren
   rechts: A(10),
   immer: A(11),
   stamm: A(12),
-  stammE: V(36.54),
-  halb: V(38.14),
-  teilen: V(42.0),
-  i2: V(43.9),
+  stammE: W(12, 'E'),
+  halb: W(12, 'one'),
+  teilen: W(13, 'divides'),
+  i2: W(13, 'one'),
   i3: A(14),
-  i4: V(46.45),
+  i4: W(15, 'one'),
   // Vorzeichen
-  plus: V(49.28),
-  wechsel: V(50.6),
+  plus: W(16, 'plus'),
+  wechsel: W(16, 'switch'),
   signEnd: E(16),
   // Trick
   trick2: A(17),
-  diag: V(56.12),
-  vorz: V(57.8),
+  diag: W(18, 'diagonally'),
+  vorz: W(18, 'keep'),
   also: A(19),
   // je Term: Vorzeichen, Faktor links, Faktor rechts, Satzende
   terms: [
-    {s: V(60.94), d: V(60.94), i: V(62.2), e: E(20)},
-    {s: V(64.54), d: V(65.08), i: V(66.6), e: E(21)},
-    {s: V(68.86), d: V(69.4), i: V(70.3), e: E(22)},
-    {s: V(73.0), d: V(73.45), i: V(74.2), e: E(23)},
+    {s: W(19, 'X'), d: W(19, 'X'), i: W(19, 'one'), e: E(19)},
+    {s: W(20, 'Minus'), d: W(20, 'three'), i: W(20, 'one'), e: E(20)},
+    {s: W(21, 'Plus'), d: W(21, 'six'), i: W(21, 'one'), e: E(21)},
+    {s: W(22, 'minus'), d: W(22, 'six'), i: W(22, 'one'), e: E(22)},
   ],
-  alle: E(23) + 0.75, // alle vier Pfeile gleichzeitig
+  alle: E(22) + 0.75, // alle vier Pfeile gleichzeitig
   // Ergebnis
-  kuerz: A(24),
-  aus: A(25),
-  ausk: V(79.2),
-  konst: V(80.4),
-  box: E(25) + 0.1,
-  schon: A(26),
-  formel: V(85.9),
+  kuerz: A(23),
+  aus: A(24),
+  ausk: W(24, 'E'),
+  konst: W(24, 'constant'),
+  box: E(24) + 0.1,
+  schon: A(25),
+  formel: W(25, 'without'),
   // CTA
-  cta: A(27),
-  stores: V(89.1),
+  cta: A(26),
+  stores: W(26, 'App'),
 };
 
-// Untertitel: [Start, Ende] in Sekunden der Sprachdatei, Text (^{…} wird hochgestellt). Im CTA keine.
-const SUB: [number, number, string][] = [
-  [0, 5.02, 'Für diese Mathe-1-Klausuraufgabe müsstest du normalerweise dreimal partiell integrieren.'],
-  [5.48, 7.88, 'Mit diesem Trick reicht eine einzige Tabelle.'],
-  [8.42, 10.52, 'Das Ganze nennt sich DI-Methode.'],
-  [11.08, 14.08, 'D steht für Differenzieren und I für Integrieren.'],
-  [14.64, 18.62, 'Das Polynom schreiben wir nach links und die Exponentialfunktion nach rechts.'],
-  [19.18, 23.62, 'Auf der linken Seite leiten wir jetzt einfach so lange ab, bis wir bei 0 angekommen sind.'],
-  [24.16, 26.62, 'Aus x^{3} wird 3x^{2},'],
-  [26.98, 28.92, 'dann 6x, dann 6'],
-  [29.28, 30.12, 'und schließlich 0.'],
-  [30.8, 35.0, 'Auf der rechten Seite machen wir genau das Gegenteil. Wir integrieren immer wieder.'],
-  [35.56, 39.68, 'Die Stammfunktion von e^{2x} ist 1/2 e^{2x}.'],
-  [40.1, 47.2, 'Und weil wir bei jeder weiteren Integration wieder durch 2 teilen, entstehen 1/4, 1/8 und schließlich 1/16.'],
-  [47.76, 52.0, 'Jetzt starten wir links mit einem Plus und wechseln in jeder Zeile das Vorzeichen.'],
-  [52.54, 54.24, 'Und jetzt kommt der eigentliche Trick.'],
-  [54.74, 59.76, 'Wir multiplizieren einfach diagonal nach rechts unten und übernehmen das jeweilige Vorzeichen.'],
-  [60.24, 63.92, 'Also x^{3} mal 1/2 e^{2x}.'],
-  [64.54, 68.22, 'Minus 3x^{2} mal 1/4 e^{2x}.'],
-  [68.86, 72.26, 'Plus 6x mal 1/8 e^{2x}.'],
-  [72.78, 76.36, 'Und minus 6 mal 1/16 e^{2x}.'],
-  [76.96, 82.02, 'Jetzt nur noch kürzen, e^{2x} ausklammern und die Integrationskonstante ergänzen.'],
-  [82.5, 87.76, 'Und schon haben wir dreimal partiell integriert, ohne einmal die lange Formel hinschreiben zu müssen.'],
+// Untertitel: [Start, Ende] im Video. Im CTA keine.
+export const SUBTITLES: [number, number, string][] = [
+  [A(0), E(0), "For this calculus exam problem, you'd normally have to integrate by parts three times."],
+  [A(1), E(1), 'With this trick, a single table is all you need.'],
+  [A(2), E(2), "It's called the DI method."],
+  [A(3), E(3), 'D stands for differentiate, and I stands for integrate.'],
+  [A(4), E(4), 'We write the polynomial on the left, and the exponential function on the right.'],
+  [A(5), E(5), 'On the left side, we simply keep differentiating until we reach 0.'],
+  [A(6), E(6), 'x^{3} becomes 3x^{2},'],
+  [A(7), E(8), 'then 6x, then 6,'],
+  [A(9), E(9), 'and finally 0.'],
+  [A(10), E(11), 'On the right side, we do exactly the opposite. We keep integrating.'],
+  [A(12), E(12), 'The antiderivative of e^{2x} is 1/2 e^{2x}.'],
+  [A(13), E(15), 'And since every further integration divides by 2 again, we get 1/4, 1/8, and finally 1/16.'],
+  [A(16), E(16), 'Now we start on the left with a plus, and switch the sign in every row.'],
+  [A(17), E(17), 'And now comes the real trick.'],
+  [A(18), E(18), 'We simply multiply diagonally, down to the right, and keep the sign of that row.'],
+  [A(19), E(19), 'So, x^{3} times 1/2 e^{2x}.'],
+  [A(20), E(20), 'Minus 3x^{2} times 1/4 e^{2x}.'],
+  [A(21), E(21), 'Plus 6x times 1/8 e^{2x}.'],
+  [A(22), E(22), 'And minus 6 times 1/16 e^{2x}.'],
+  [A(23), E(24), 'Now we just simplify, factor out e^{2x}, and add the constant of integration.'],
+  [A(25), E(25), "And just like that, we've integrated by parts three times, without ever writing out the long formula."],
 ];
-export const SUBTITLES: [number, number, string][] = SUB.map(([a, b, s]) => [V(a), V(b), s]);

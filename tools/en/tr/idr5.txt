@@ -35,5 +35,5 @@ s9=almost horizontal tangent → far away
 s11=two lines, slopes 1 and 1
 s12=quotient ≈ ratio of the slopes
 s13=at 0: 1/2
-s14=derivatives: 1/1 = 1
+s14=slopes: 1/1 = 1
 s15=don’t go through 0: not 0/0

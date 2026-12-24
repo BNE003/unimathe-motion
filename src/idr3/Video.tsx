@@ -42,7 +42,7 @@ export const VideoIDR3: React.FC = () => {
       <Lead x={X} y={560} size={34} width={600} p={s1 * prog(t, T.wo, 0.6)}>
         f′ &gt; 0: rises. f′ &lt; 0: falls.
       </Lead>
-      <Tex tex={String.raw`\cY{H(-1 \mid 2)}, \quad \cY{T(1 \mid -2)}`} x={X} y={660} size={36} opacity={s1 * prog(t, T.mEins + 1.0, 0.6)} />
+      <Tex tex={String.raw`\cY{\text{max }(-1, 2)}, \quad \cY{\text{min }(1, -2)}`} x={X} y={660} size={36} opacity={s1 * prog(t, T.mEins + 1.0, 0.6)} />
 
       <Tex tex={String.raw`f(x) = x^3,\;\; f'(0) = 0`} x={X} y={240} size={42} opacity={s2 * prog(t, T.x3, 0.6)} />
       <Lead x={X} y={350} size={32} width={600} p={s2 * prog(t, T.abl3, 0.6)} color={TEXT.secondary}>

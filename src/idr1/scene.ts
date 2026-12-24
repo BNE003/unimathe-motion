@@ -29,7 +29,7 @@ const phaseSchool = (ctx: Ctx, t: number) => {
   point(ctx, gp(GL, 1, 1), {alpha: aL, r: 9, color: YEL});
   const aX = aL * prog(t, T.tan3 + 3.0, 0.4);
   point(ctx, gp(GL, -2, -8), {alpha: aX, r: 11, color: KOR, glow: bump(t, T.tan3 + 3.2, 1.6)});
-  label(ctx, [gp(GL, -2, -8)[0] + 22, gp(GL, -2, -8)[1] + 4], '(−2 | −8)', {size: 22, color: KOR, alpha: aX, weight: 800, mono: true, align: 'left'});
+  label(ctx, [gp(GL, -2, -8)[0] + 22, gp(GL, -2, -8)[1] + 4], '(−2, −8)', {size: 22, color: KOR, alpha: aX, weight: 800, mono: true, align: 'left'});
   label(ctx, [1120, 330], 'crosses a second time', {size: 26, color: KOR, alpha: aX, weight: 800});
   label(ctx, gp(GL, 1.45, 3.2), 'x³', {size: 26, color: SKY, alpha: aL, weight: 800, mono: true});
   // rechts: Senkrechte durch den Scheitel

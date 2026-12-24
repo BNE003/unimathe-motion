@@ -98,7 +98,7 @@ const phaseHospital = (ctx: Ctx, t: number) => {
   label(ctx, gp(G3, 0.62, 1.32), 'x + 1', {size: 26, color: SKY, alpha: aB, weight: 800, mono: true});
   label(ctx, gp(G3, -0.95, 1.32), 'x + 2', {size: 26, color: LAV, alpha: aB, weight: 800, mono: true});
   label(ctx, [1660, 420], 'at 0: 1/2', {size: 34, color: YEL, alpha: aB * prog(t, T.beiX + 1.6, 0.5), weight: 800, mono: true});
-  label(ctx, [1660, 520], 'differentiated: 1/1 = 1', {size: 30, color: KOR, alpha: aB * prog(t, T.trotz, 0.5), weight: 800, mono: true});
+  label(ctx, [1660, 520], 'slopes: 1/1 = 1', {size: 30, color: KOR, alpha: aB * prog(t, T.trotz, 0.5), weight: 800, mono: true});
   cross(ctx, [1840, 520], 30, KOR, aB * prog(t, T.trotz + 1.4, 0.4));
   chip(ctx, [1300, 960], 'don’t go through 0: not 0/0', KOR, {alpha: aB * prog(t, T.falsch, 0.5), size: 26});
 };

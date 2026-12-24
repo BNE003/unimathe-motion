@@ -38,7 +38,7 @@ export const VideoIDR2: React.FC = () => {
         Is the derivative of a product the product of the derivatives?
       </Lead>
       <Lead x={X} y={420} size={38} width={600} p={s1 * prog(t, T.falsch, 0.6)}>
-        <Marker p={prog(t, T.falsch + 0.6, 0.6)}>No.</Marker> It already goes wrong for x · x.
+        <Marker p={prog(t, T.falsch + 0.6, 0.6)}>No.</Marker> It already goes wrong for x · x.
       </Lead>
 
       <Tex tex={String.raw`\Delta(uv) = \cM{v\,\Delta u} + \cL{u\,\Delta v} + \cK{\Delta u\,\Delta v}`} x={X} y={250} size={38} opacity={s2 * prog(t, T.ecke, 0.6)} />

@@ -48,10 +48,10 @@ const phaseRead = (ctx: Ctx, t: number) => {
   // Extrema
   const aH = a * prog(t, T.mEins + 1.0, 0.5) * (1 - k3);
   point(ctx, gp(GF0, -1, 2), {alpha: aH, r: 11, color: YEL, glow: bump(t, T.mEins + 1.2, 1.4)});
-  label(ctx, [gp(GF0, -1, 2)[0], gp(GF0, -1, 2)[1] - 32], 'H', {size: 28, color: YEL, alpha: aH, weight: 800});
+  label(ctx, [gp(GF0, -1, 2)[0], gp(GF0, -1, 2)[1] - 32], 'max', {size: 28, color: YEL, alpha: aH, weight: 800});
   const aT = a * prog(t, T.tief, 0.5) * (1 - k3);
   point(ctx, gp(GF0, 1, -2), {alpha: aT, r: 11, color: YEL, glow: bump(t, T.tief + 0.2, 1.4)});
-  label(ctx, [gp(GF0, 1, -2)[0], gp(GF0, 1, -2)[1] + 34], 'T', {size: 28, color: YEL, alpha: aT, weight: 800});
+  label(ctx, [gp(GF0, 1, -2)[0], gp(GF0, 1, -2)[1] + 34], 'min', {size: 28, color: YEL, alpha: aT, weight: 800});
   [-1, 1].forEach((x) => point(ctx, gp(GD, x, 0), {alpha: aH, r: 8, color: YEL}));
   // Falle x³
   const aX = a * k3;

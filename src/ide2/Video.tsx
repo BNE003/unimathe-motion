@@ -31,8 +31,8 @@ export const VideoIDE2: React.FC = () => {
       <Canvas3D t={t} draw={drawScene} />
       {Math.abs(d) > 0.05 && <Tex tex={de(d, Math.abs(d - Math.round(d)) < 0.02 ? 0 : 1)} x={c[0]} y={c[1]} align={0.5} valign={0.5} size={46} opacity={prog(t, T.eins, 0.6)} />}
 
-      <Kicker x={X} y={110} p={s13}>Drei Regeln</Kicker>
-      <Kicker x={X} y={110} p={s46}>Scheren bis zum Rechteck</Kicker>
+      <Kicker x={X} y={110} p={s13}>Three rules</Kicker>
+      <Kicker x={X} y={110} p={s46}>Shearing into a rectangle</Kicker>
       {rule(String.raw`(1)\ \ \det(e_1,\, e_2) = 1`, 250, T.eins)}
       {rule(String.raw`(2)\ \ \det(2\cS{a},\, \cK{b}) = 2\det(\cS{a},\, \cK{b})`, 330, T.zwei)}
       {rule(String.raw`\phantom{(2)}\ \ \det(\cS{a},\, \cK{b} + \lambda \cS{a}) = \det(\cS{a},\, \cK{b})`, 410, T.schieb)}
@@ -46,15 +46,15 @@ export const VideoIDE2: React.FC = () => {
         <Marker p={prog(t, T.flaeche + 0.8, 0.7)}>det = 3 · 5/3 = 5</Marker>
       </Lead>
       <Lead x={X} y={630} size={38} width={800} p={s46 * prog(t, T.gauss, 0.6)} color={TEXT.secondary}>
-        Gauß: Scheren ändert nichts, am Ende die Diagonale multiplizieren.
+        Gauss: shearing changes nothing; at the end, multiply along the diagonal.
       </Lead>
 
       <Takeaway x={X} y={280} width={820} size={44} p={clamp((t - T.genuegen) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Drei Regeln genügen: <Marker p={prog(t, T.genuegen + 1.4, 0.7)}>normiert, multilinear, alternierend.</Marker>
+        Three rules are enough: <Marker p={prog(t, T.genuegen + 1.4, 0.7)}>normalised, multilinear, alternating.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={[W2.ox, W2.oy]} step={W2.u} kicker="Determinanten · Kapitel 2" title="Drei Regeln für eine Fläche" size={118} lead={<>Scheren ändert <Marker p={prog(t, T.mark, 0.7)}>nichts.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[W2.ox, W2.oy]} step={W2.u} title="Die Grundeigenschaften" />
+      <TitleLayer t={t} T={T} origin={[W2.ox, W2.oy]} step={W2.u} kicker="Determinants · Chapter 2" title="Three rules for an area" size={118} lead={<>Shearing changes <Marker p={prog(t, T.mark, 0.7)}>nothing.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[W2.ox, W2.oy]} step={W2.u} title="The basic properties" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.flaeche + 0.8} src="sfx/lock.wav" vol={0.1} />

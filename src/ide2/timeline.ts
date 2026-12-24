@@ -2,14 +2,14 @@
 import AL from './alignment.json';
 import {Alignment, makeVoiceTimeline} from '../ivr2/voiceTimeline';
 
-export const VOICE = 'voice/ide2-take1-clean.wav';
+export const VOICE = 'voice/ide2-en-take1-clean.wav';
 const TL = makeVoiceTimeline(
   AL as Alignment,
   4.6,
   [
-    ['das Vorzeichen wechselt.', 1.4],
-    ['drei mal fünf Drittel, also fünf.', 1.4],
-    ['multipliziert man die Diagonale.', 1.4],
+    ['so the sign changes.', 1.4],
+    ['three times five thirds, so five.', 1.4],
+    ['you multiply along the diagonal.', 1.4],
   ],
   'DE-V2',
 );
@@ -22,22 +22,22 @@ export const T = {
   lead: 1.5,
   mark: 2.4,
   reveal: 3.3,
-  frage: W('Wie berechnet man eine Fläche'),
-  regeln: W('Wir halten drei Regeln'),
-  eins: W('Erstens hat das Einheitsquadrat'),
-  zwei: W('Zweitens: Streckt man'),
-  schieb: W('Und schiebt man eine Spalte'),
-  drittens: W('Drittens: Fallen beide'),
-  vertausch: W('Und vertauscht man die Spalten'),
-  rechnen: W('Mit diesen Regeln rechnen wir'),
-  schiebe: W('Wir schieben die zweite Spalte'),
-  wird: W('Aus eins, zwei wird'),
-  senkrecht: W('Jetzt steht die zweite Spalte'),
-  erste: W('Wir schieben noch die erste'),
-  rechteck: W('Aus dem Parallelogramm ist ein Rechteck'),
-  flaeche: W('Seine Fläche ist drei mal'),
-  gauss: W('Genau so arbeitet das Gauß-Verfahren'),
-  genuegen: W('Drei Regeln genügen also'),
+  frage: W('How do you calculate'),
+  regeln: W('We write down three rules'),
+  eins: W('First, the unit square'),
+  zwei: W('Second: if you stretch'),
+  schieb: W('And if you shift a column'),
+  drittens: W('Third: if both'),
+  vertausch: W('And if you swap the columns'),
+  rechnen: W('With these rules, we calculate'),
+  schiebe: W('We shift the second column'),
+  wird: W('One, two becomes'),
+  senkrecht: W('Now the second column'),
+  erste: W('We also shift the first'),
+  rechteck: W('The parallelogram has become a rectangle'),
+  flaeche: W('Its area is three times'),
+  gauss: W('This is exactly how Gaussian'),
+  genuegen: W('So three rules are enough'),
   voiceEnd: TL.voiceEnd,
 };
 export const OUTRO = T.voiceEnd + 2.8;

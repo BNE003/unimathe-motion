@@ -1,0 +1,26 @@
+How do you calculate an area without knowing a formula? We write down three rules that you can see directly in the parallelogram of the two columns.
+
+First, the unit square has area one. Second: if you stretch a column to double its length, the area doubles. And if you shift a column by a multiple of the other one, the parallelogram tilts, but its base and height stay the same. The area does not change.
+
+Third: if both columns fall onto one line, the area is zero. And if you swap the columns, the orientation is reversed, so the sign changes.
+
+With these rules, we calculate the determinant of the matrix with the columns three, one and one, two. We shift the second column back by one third of the first. One, two becomes zero, five thirds. The area stays the same.
+
+Now the second column is vertical. We also shift the first column along the second, until it is horizontal: three, zero. The parallelogram has become a rectangle, three wide and five thirds high. Its area is three times five thirds, so five.
+
+This is exactly how Gaussian elimination works for determinants: shearing changes nothing, and at the end you multiply along the diagonal.
+
+So three rules are enough: normalisation, linearity in every column, and zero for equal columns. Everything else follows from them.
+===
+so the sign changes. | three times five thirds, so five. | you multiply along the diagonal. | How do you calculate | We write down three rules | First, the unit square | Second: if you stretch | And if you shift a column | Third: if both | And if you swap the columns | With these rules, we calculate | We shift the second column | One, two becomes | Now the second column | We also shift the first | The parallelogram has become a rectangle | Its area is three times | This is exactly how Gaussian | So three rules are enough
+===
+V0=Three rules
+V1=Shearing into a rectangle
+V3=Gauss: shearing changes nothing; at the end, multiply along the diagonal.
+V4=Three rules are enough:
+V5=normalised, multilinear, alternating.
+V6=Determinants · Chapter 2
+V7=Three rules for an area
+V8=Shearing changes
+V9=nothing.
+V10=The basic properties

@@ -1,13 +1,13 @@
-Wie berechnet man eine Fläche, ohne eine Formel zu kennen? Wir halten drei Regeln fest, die man direkt am Parallelogramm der beiden Spalten sieht.
+How do you calculate an area without knowing a formula? We write down three rules that you can see directly in the parallelogram of the two columns.
 
-Erstens hat das Einheitsquadrat die Fläche eins. Zweitens: Streckt man eine Spalte auf das Doppelte, verdoppelt sich die Fläche. Und schiebt man eine Spalte um ein Vielfaches der anderen weiter, kippt das Parallelogramm, aber Grundseite und Höhe bleiben. Die Fläche ändert sich nicht.
+First, the unit square has area one. Second: if you stretch a column to double its length, the area doubles. And if you shift a column by a multiple of the other one, the parallelogram tilts, but its base and height stay the same. The area does not change.
 
-Drittens: Fallen beide Spalten auf eine Gerade, ist die Fläche null. Und vertauscht man die Spalten, dreht sich die Orientierung um, das Vorzeichen wechselt.
+Third: if both columns fall onto one line, the area is zero. And if you swap the columns, the orientation is reversed, so the sign changes.
 
-Mit diesen Regeln rechnen wir die Determinante der Matrix mit den Spalten drei, eins und eins, zwei aus. Wir schieben die zweite Spalte um ein Drittel der ersten zurück. Aus eins, zwei wird null, fünf Drittel. Die Fläche bleibt dabei gleich.
+With these rules, we calculate the determinant of the matrix with the columns three, one and one, two. We shift the second column back by one third of the first. One, two becomes zero, five thirds. The area stays the same.
 
-Jetzt steht die zweite Spalte senkrecht. Wir schieben noch die erste Spalte entlang der zweiten, bis sie waagerecht liegt: drei, null. Aus dem Parallelogramm ist ein Rechteck geworden, drei breit und fünf Drittel hoch. Seine Fläche ist drei mal fünf Drittel, also fünf.
+Now the second column is vertical. We also shift the first column along the second, until it is horizontal: three, zero. The parallelogram has become a rectangle, three wide and five thirds high. Its area is three times five thirds, so five.
 
-Genau so arbeitet das Gauß-Verfahren für Determinanten: Scheren ändert nichts, und am Ende multipliziert man die Diagonale.
+This is exactly how Gaussian elimination works for determinants: shearing changes nothing, and at the end you multiply along the diagonal.
 
-Drei Regeln genügen also: Normierung, Linearität in jeder Spalte und null bei gleichen Spalten. Alles andere folgt daraus.
+So three rules are enough: normalisation, linearity in every column, and zero for equal columns. Everything else follows from them.

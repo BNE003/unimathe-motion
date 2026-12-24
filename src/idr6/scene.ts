@@ -19,7 +19,7 @@ const phaseCopy = (ctx: Ctx, t: number) => {
   fgraph(ctx, G1, Math.exp, -2, 2.05, {alpha: a, yr: [-1.2, 8]});
   const cs = [LAV, MINT, YEL];
   const at = [T.tang + 0.6, T.poly + 0.4, T.poly + 3.6];
-  const names = ['Grad 1: Wert, Steigung', 'Grad 2: + Krümmung', 'Grad 3: + deren Änderung'];
+  const names = ['degree 1: value, slope', 'degree 2: + curvature', 'degree 3: + its change'];
   [1, 2, 3].forEach((n, i) => {
     const ai = a * prog(t, at[i], 0.6);
     fgraph(ctx, G1, E(n), -2, 2.05, {alpha: ai, color: cs[i], width: 3.5, yr: [-1.2, 8], dash: [10, 7]});
@@ -47,7 +47,7 @@ const phaseSine = (ctx: Ctx, t: number) => {
     const ab = a * prog(t, bt[i], 0.5);
     const y = -2.25 - 0.25 * i;
     linePx(ctx, gp(G2, -reach[i], y), gp(G2, reach[i], y), {color: cs[i], alpha: ab, width: 8});
-    label(ctx, [gp(G2, reach[i], y)[0] + 14, gp(G2, 0, y)[1]], `T${'₁₃₅'[i]} trägt bis ${String(reach[i]).replace('.', ',')}`, {size: 22, color: cs[i], alpha: ab, weight: 800, align: 'left'});
+    label(ctx, [gp(G2, reach[i], y)[0] + 14, gp(G2, 0, y)[1]], `T${'₁₃₅'[i]} holds up to ${String(reach[i])}`, {size: 22, color: cs[i], alpha: ab, weight: 800, align: 'left'});
   });
   // Werte bei x = 1
   const aW = a * prog(t, T.beiX, 0.5);
@@ -74,7 +74,7 @@ const phaseExp = (ctx: Ctx, t: number) => {
   fgraph(ctx, G3, Math.exp, -2.25, 2.3, {alpha: a, width: 5, yr: [-1.5, 9]});
   label(ctx, [1000, 230], `n = ${n}`, {size: 32, color: COLS[n], alpha: a * prog(t, T.tpoly, 0.4), weight: 800, mono: true, align: 'left'});
   label(ctx, gp(G3, 1.9, 8.6), 'eˣ', {size: 30, color: SKY, alpha: a, weight: 800, mono: true});
-  chip(ctx, [1380, 980], 'unendlich viele Summanden: die Funktion selbst', YEL, {alpha: a * prog(t, T.unendl, 0.5), size: 26});
+  chip(ctx, [1380, 980], 'infinitely many summands: the function itself', YEL, {alpha: a * prog(t, T.unendl, 0.5), size: 26});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

@@ -1,0 +1,42 @@
+Why is the derivative of a product not the product of the derivatives? A test: x times x is x squared, with derivative two x. The product of the derivatives would be one times one, so one. Wrong.
+
+Picture u times v as the area of a rectangle. If both sides grow a little, three parts are added: a strip of length v with width delta u, a strip of length u with width delta v, and a tiny corner piece. If you divide by delta x and let delta x go to zero, the two strips are left: u prime times v plus u times v prime. The corner piece is small times small and vanishes. And this very corner piece would be u prime times v prime, the only part that doesn't count.
+
+Now compositions. Under the magnifying glass, the inner function g stretches small pieces by the factor g prime. After that, f stretches, at the place where g has arrived, by f prime of g of x. Two stretches in a row multiply. This is the chain rule: outer derivative at the inner point times inner derivative.
+
+An example: sine of two x. The inner function two x doubles every small piece, so the sine oscillates twice as fast. The derivative is two times cosine of two x, not just cosine of two x. And E to the x squared? The outer function stays the same when differentiated, the inner one supplies the factor two x. So at x equals one, the slope is two times E, approximately five point four, not E.
+
+For a product, both strips count; for a composition, the stretches multiply.
+===
+that doesn't count. | times inner derivative. | not E. | Why is the | A test: x times | The product of the | Wrong. | Picture u times | If both sides grow | a strip of | a strip of#1 | and a tiny | If you divide by | u prime times | The corner piece is | And this very | Now compositions | After that, f stretches | Two stretches in | This is the chain rule | An example: sine of | The inner function | The derivative is two | And E to | The outer function | So at x equals one | For a product, both
+===
+V0=A test
+V1=The rectangle
+V2=Compositions
+V3=Two examples
+V4=Is the derivative of a product the product of the derivatives?
+V5=No.
+V6=It already goes wrong for x · x.
+V7=The corner piece is small times small and vanishes.
+V8=u′v′ is
+V9=exactly the corner piece.
+V10=Under the magnifying glass, g stretches by g′(x), then f by f′(g(x)).
+V11=Stretches
+V12=multiply.
+V13=x = 1\colon\;\; 2e \approx 5.4, \text{ not } e
+V14=For a product, both strips count. For a composition
+V15=the stretches multiply.
+V16=Differential calculus · Chapter 3
+V17=Rectangle and gears
+V18=Why products and compositions
+V19=need rules of their own.
+V20=Differentiation rules
+s0=product of the derivatives
+s1=area u · v
+s2=the only part that doesn’t count
+s3=small piece
+s4=together × ${G1} · ${F1} = ${G1 * F1}
+s5=sin x: slope 1
+s6=sin 2x: slope 2
+s7=slope 2e ≈ 5.4
+s8=slope e: wrong

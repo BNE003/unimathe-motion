@@ -16,7 +16,7 @@ const phaseProbe = (ctx: Ctx, t: number) => {
   if (a <= 0.005) return;
   label(ctx, [1380, 420], '(x · x)′ = (x²)′ = 2x', {size: 54, color: YEL, alpha: a * prog(t, T.probe, 0.5), weight: 800, mono: true});
   label(ctx, [1380, 600], '1 · 1 = 1', {size: 54, color: KOR, alpha: a * prog(t, T.produkt, 0.5), weight: 800, mono: true});
-  label(ctx, [1380, 530], 'Produkt der Ableitungen', {size: 26, color: MIST, alpha: a * prog(t, T.produkt, 0.5), weight: 700});
+  label(ctx, [1380, 530], 'product of the derivatives', {size: 26, color: MIST, alpha: a * prog(t, T.produkt, 0.5), weight: 700});
   cross(ctx, [1600, 600], 50, KOR, a * prog(t, T.falsch, 0.3));
 };
 
@@ -44,7 +44,7 @@ const phaseRect = (ctx: Ctx, t: number) => {
   fillRect(ctx, R(0, 0, U, V), SKY, a, 0.18);
   label(ctx, [O[0] + (U * K) / 2, O[1] + 30], 'u', {size: 32, color: SKY, alpha: a, italic: true, weight: 800});
   label(ctx, [O[0] - 26, O[1] - (V * K) / 2], 'v', {size: 32, color: SKY, alpha: a, italic: true, weight: 800});
-  label(ctx, [O[0] + (U * K) / 2, O[1] - (V * K) / 2], 'Fläche u · v', {size: 30, color: SKY, alpha: a, weight: 800});
+  label(ctx, [O[0] + (U * K) / 2, O[1] - (V * K) / 2], 'area u · v', {size: 30, color: SKY, alpha: a, weight: 800});
   const aG = a * prog(t, T.wachsen, 0.5);
   fillRect(ctx, R(U, 0, U + du, V), MINT, aG * prog(t, T.streifen, 0.5), 0.35);
   fillRect(ctx, R(0, V, U, V + dv), LAV, aG * prog(t, T.streifen2, 0.5), 0.35);
@@ -57,7 +57,7 @@ const phaseRect = (ctx: Ctx, t: number) => {
   point(ctx, [O[0] + (U + du / 2) * K, O[1] - (V + dv / 2) * K], {alpha: a * bump(t, T.eck + 0.6, 1.6), r: 8, color: KOR, glow: bump(t, T.eck + 0.6, 1.6)});
   const aU = a * prog(t, T.genau + 1.0, 0.5);
   label(ctx, [cp[0], cp[1] - 40], '≈ u′ · v′ · Δx²', {size: 26, color: KOR, alpha: aU, weight: 800, mono: true, align: 'left'});
-  chip(ctx, [1380, 200], 'der einzige Teil, der nicht zählt', KOR, {alpha: a * prog(t, T.genau + 2.4, 0.5), size: 28});
+  chip(ctx, [1380, 200], 'the only part that doesn’t count', KOR, {alpha: a * prog(t, T.genau + 2.4, 0.5), size: 28});
 };
 
 /* ---------- Akt 3: Streckungen ---------- */
@@ -82,8 +82,8 @@ const phaseChain = (ctx: Ctx, t: number) => {
       label(ctx, [1600, (LY[i - 1] + y) / 2], i === 1 ? `× g′(x) = ${G1}` : `× f′(g(x)) = ${F1}`, {size: 28, color: cols[i], alpha: ai, weight: 800, mono: true, align: 'left'});
     }
   });
-  label(ctx, [1380, LY[0] - 40], 'kleines Stück', {size: 24, color: MIST, alpha: a * prog(t, T.ketten, 0.5), weight: 700});
-  chip(ctx, [1380, 960], `zusammen × ${G1} · ${F1} = ${G1 * F1}`, YEL, {alpha: a * prog(t, T.zwei, 0.5), size: 30});
+  label(ctx, [1380, LY[0] - 40], 'small piece', {size: 24, color: MIST, alpha: a * prog(t, T.ketten, 0.5), weight: 700});
+  chip(ctx, [1380, 960], `together × ${G1} · ${F1} = ${G1 * F1}`, YEL, {alpha: a * prog(t, T.zwei, 0.5), size: 30});
 };
 
 /* ---------- Akt 4: zwei Beispiele ---------- */
@@ -98,8 +98,8 @@ const phaseExamples = (ctx: Ctx, t: number) => {
   const aT = a * prog(t, T.abl, 0.5);
   fgraph(ctx, GS, (x) => x, 0, 1.15, {alpha: aT, color: MIST, width: 3, dash: [8, 6], N: 4});
   fgraph(ctx, GS, (x) => 2 * x, 0, 0.62, {alpha: aT, color: LAV, width: 4, N: 4});
-  label(ctx, gp(GS, 1.2, 1.25), 'sin x: Steigung 1', {size: 22, color: MIST, alpha: aT, weight: 800, align: 'left'});
-  label(ctx, gp(GS, 0.7, 1.58), 'sin 2x: Steigung 2', {size: 22, color: LAV, alpha: aT, weight: 800, align: 'left'});
+  label(ctx, gp(GS, 1.2, 1.25), 'sin x: slope 1', {size: 22, color: MIST, alpha: aT, weight: 800, align: 'left'});
+  label(ctx, gp(GS, 0.7, 1.58), 'sin 2x: slope 2', {size: 22, color: LAV, alpha: aT, weight: 800, align: 'left'});
   // e^(x²)
   const aE = a * prog(t, T.ehoch, 0.5);
   axes(ctx, GE, [-1.45, 1.55], [0, 8], {alpha: aE, xt: [-1, 1], yt: [{v: Math.E, s: 'e'}], size: 20});
@@ -108,8 +108,8 @@ const phaseExamples = (ctx: Ctx, t: number) => {
   fgraph(ctx, GE, (x) => Math.E + Math.E * (x - 1), 0.1, 1.55, {alpha: aW * prog(t, T.beiX + 3.6, 0.5), color: KOR, width: 3, dash: [8, 6], N: 4, yr: [0, 8]});
   fgraph(ctx, GE, (x) => Math.E + E2 * (x - 1), 0.55, 1.5, {alpha: aW, color: LAV, width: 4, N: 4, yr: [0, 8]});
   point(ctx, gp(GE, 1, Math.E), {alpha: aE, r: 9, color: YEL});
-  label(ctx, gp(GE, 0.15, 6.8), 'Steigung 2e ≈ 5,4', {size: 24, color: LAV, alpha: aW, weight: 800, align: 'left'});
-  label(ctx, gp(GE, 0.15, 5.9), 'Steigung e: falsch', {size: 24, color: KOR, alpha: aW * prog(t, T.beiX + 3.6, 0.5), weight: 800, align: 'left'});
+  label(ctx, gp(GE, 0.15, 6.8), 'slope 2e ≈ 5.4', {size: 24, color: LAV, alpha: aW, weight: 800, align: 'left'});
+  label(ctx, gp(GE, 0.15, 5.9), 'slope e: wrong', {size: 24, color: KOR, alpha: aW * prog(t, T.beiX + 3.6, 0.5), weight: 800, align: 'left'});
   label(ctx, gp(GE, -1.05, 6.2), 'e^(x²)', {size: 26, color: SKY, alpha: aE, weight: 800, mono: true});
 };
 

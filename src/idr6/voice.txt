@@ -1,9 +1,9 @@
-Die Tangente stimmt mit der Funktion in zwei Dingen überein: im Wert und in der Steigung. Was, wenn man mehr verlangt? Ein Polynom zweiten Grades kann zusätzlich die Krümmung treffen, eines dritten Grades auch deren Änderung. Das sind Taylor-Polynome.
+The tangent agrees with the function in two things: in the value and in the slope. What if you ask for more? A polynomial of degree two can also match the curvature, one of degree three its change as well. These are Taylor polynomials.
 
-Für den Sinus bei null sind die Ableitungen null, eins, null, minus eins, und dann wiederholen sie sich. Daraus wird: x, dann x minus x hoch drei durch sechs, dann plus x hoch fünf durch hundertzwanzig. Schau auf die Graphen: Die Gerade folgt dem Sinus nur kurz. Das Polynom dritten Grades trägt bis etwa eins, das fünften Grades bis etwa zwei. Jeder neue Summand verlängert die Strecke, auf der Polynom und Sinus kaum zu unterscheiden sind.
+For the sine at zero, the derivatives are zero, one, zero, minus one, and then they repeat. This gives: x, then x minus x cubed over six, then plus x to the five over a hundred and twenty. Look at the graphs: the line follows the sine only briefly. The polynomial of degree three holds up to about one, the one of degree five up to about two. Every new summand lengthens the stretch on which the polynomial and the sine can hardly be told apart.
 
-Wie gut ist die Näherung? Bei x gleich eins ist Sinus von eins null Komma acht vier eins fünf. Die Gerade liefert eins, das Polynom dritten Grades null Komma acht drei drei, das fünften Grades null Komma acht vier eins sieben. Jede Stufe macht den Fehler mehr als zehnmal kleiner. So ähnlich rechnen Taschenrechner.
+How good is the approximation? At x equals one, sine of one is zero point eight four one five. The line gives one, the polynomial of degree three zero point eight three three, the one of degree five zero point eight four one seven. Every stage makes the error more than ten times smaller. This is similar to how calculators work.
 
-Bei E hoch x sind alle Ableitungen an der Stelle null gleich eins. Das Taylor-Polynom ist eins plus x plus x Quadrat halbe plus x hoch drei Sechstel und so weiter, die Exponentialreihe aus der Folgen-Lektion. Mit unendlich vielen Summanden ist es keine Näherung mehr, sondern die Funktion selbst.
+For E to the x, all the derivatives at zero are equal to one. The Taylor polynomial is one plus x plus x squared over two plus x cubed over six and so on, the exponential series from the lesson on sequences. With infinitely many summands, it is no longer an approximation, but the function itself.
 
-Die Tangente kopiert Wert und Steigung. Taylor-Polynome kopieren immer mehr Ableitungen, und je mehr sie kopieren, desto weiter tragen sie.
+The tangent copies the value and the slope. Taylor polynomials copy more and more derivatives, and the more they copy, the further they hold.

@@ -1,7 +1,7 @@
-Zoom in eine Kurve, immer weiter. Die Parabel x Quadrat, um den Punkt eins, eins. Bei zehnfacher Vergrößerung ist sie fast gerade, bei hundertfacher kann man sie von einer Geraden nicht mehr unterscheiden. Diese Gerade hat die Steigung zwei. Sie sagt, wie schnell sich die Funktion genau an dieser Stelle ändert. Das ist die Ableitung. Nicht jede Kurve wird so gerade: Der Betrag behält bei null seinen Knick, so weit man auch hineinzoomt.
+Zoom into a curve, further and further. The parabola x squared, around the point one, one. At ten times magnification it is almost straight, at a hundred times you can no longer tell it apart from a line. This line has slope two. It says how fast the function changes exactly at this point. This is the derivative. Not every curve becomes this straight: the absolute value keeps its kink at zero, no matter how far you zoom in.
 
-Fast alles in der Differentialrechnung folgt aus diesem einen Bild.
+Almost everything in differential calculus follows from this one picture.
 
-Du siehst, was eine Tangente wirklich ist. Warum Produkte und Verkettungen eigene Regeln brauchen. Wie man den Graphen der Ableitung liest. Warum ein Tacho irgendwann den Durchschnitt anzeigen muss. Wie man mit Tangenten rechnet. Und was man bekommt, wenn eine Gerade nicht mehr reicht.
+You'll see what a tangent really is. Why products and compositions need rules of their own. How to read the graph of the derivative. Why a speedometer has to show the average at some moment. How to calculate with tangents. And what you get when a straight line is no longer enough.
 
-Fangen wir an.
+Let's begin.

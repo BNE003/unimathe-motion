@@ -2,8 +2,8 @@
 import AL from './alignment.json';
 import {Alignment, makeVoiceTimeline} from '../ivr2/voiceTimeline';
 
-export const VOICE = 'voice/idr0-take1-clean.wav';
-const TL = makeVoiceTimeline(AL as Alignment, 4.2, [['diesem einen Bild.', 1.2]], 'DR-Intro');
+export const VOICE = 'voice/idr0-en-take1-clean.wav';
+const TL = makeVoiceTimeline(AL as Alignment, 4.2, [['from this one picture.', 1.2]], 'DR-Intro');
 const {W} = TL;
 export const VOICE_READY = TL.ready;
 export const CLIPS = TL.clips;
@@ -13,22 +13,22 @@ export const T = {
   lead: 1.5,
   mark: 2.3,
   reveal: 3.1,
-  zoom: W('Zoom in eine'),
-  parabel: W('Die Parabel x'),
-  zehn: W('Bei zehnfacher'),
-  gerade: W('Diese Gerade hat'),
-  sagt: W('Sie sagt, wie'),
-  ist: W('Das ist die'),
-  nicht: W('Nicht jede Kurve'),
-  betrag: W('Der Betrag behält'),
-  fast: W('Fast alles in'),
-  du: W('Du siehst, was'),
-  p2: W('Warum Produkte und'),
-  p3: W('Wie man den'),
-  p4: W('Warum ein Tacho'),
-  p5: W('Wie man mit'),
-  p6: W('Und was man'),
-  an: W('Fangen wir an'),
+  zoom: W('Zoom into a'),
+  parabel: W('The parabola x'),
+  zehn: W('At ten times'),
+  gerade: W('This line has'),
+  sagt: W('It says how'),
+  ist: W('This is the'),
+  nicht: W('Not every curve'),
+  betrag: W('the absolute value keeps'),
+  fast: W('Almost everything in'),
+  du: W("You'll see what"),
+  p2: W('Why products and'),
+  p3: W('How to read'),
+  p4: W('Why a speedometer'),
+  p5: W('How to calculate'),
+  p6: W('And what you'),
+  an: W("Let's begin"),
   voiceEnd: TL.voiceEnd,
 };
 export const OUTRO = T.voiceEnd + 0.8;

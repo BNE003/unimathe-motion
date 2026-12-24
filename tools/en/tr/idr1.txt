@@ -1,0 +1,48 @@
+In school, you often hear that a tangent touches the graph in exactly one point. That is neither necessary nor sufficient. The tangent to x cubed at the point one, one crosses the graph a second time, at minus two. And the vertical line through the vertex of the standard parabola meets it only once, but is not a tangent.
+
+So what is a tangent? Take x squared and the point at one. A secant through a second point at one plus h has the slope two plus h. For h equal to one, that is three, for h equal to zero point one, two point one. If you let h go to zero, the secant turns into a limiting position with slope two. This limiting position is the tangent, and its slope is the derivative.
+
+There is a second picture for this. Magnify the graph around the point. At ten times magnification, the parabola is already almost straight, at a hundred times you only see a line with slope two. Differentiable means: under the magnifying glass, the graph becomes a straight line.
+
+For the absolute value of x, this doesn't work. No matter how far you zoom in at zero, the kink stays a kink. From the right, the slope is one, from the left minus one, and the secants have no common limiting position. The absolute value is continuous at zero, but not differentiable. Conversely, every differentiable function is continuous: what becomes a straight line under the magnifying glass can't jump.
+
+A tangent is the limiting position of the secants, the line that is left under the magnifying glass. Whether it crosses the graph somewhere else doesn't matter.
+===
+is not a tangent. | becomes a straight line. | can't jump. | In school, you | That is neither | The tangent to | And the vertical | So what is a | Take x squared | A secant through | For h equal | If you let h | This limiting position is | There is a second | Magnify the graph | At ten times | Differentiable means | For the absolute value of | No matter how far | From the right, the | The absolute value is | Conversely, every | A tangent is the
+===
+V0=The school idea
+V1=Limiting position of the secants
+V2=The magnifying glass
+V3=A kink
+V4=“A tangent touches the graph in exactly one point.”
+V5=Neither necessary nor sufficient.
+V6=The tangent to x³ at 1 crosses the graph at −2.
+V7=The vertical line through the vertex meets the parabola once and is not a tangent.
+V8=The limiting position is the
+V9=tangent,
+V10=its slope the derivative.
+V11=×10: almost straight. ×100: a line with slope 2.
+V12=Differentiable means: under the magnifying glass, the graph becomes
+V13=a straight line.
+V14=Slope 1 from the right, −1 from the left. No common limiting position.
+V15=Continuous at 0, but
+V16=not differentiable.
+V17=\text{differentiable} \;\Rightarrow\; \text{continuous}
+V18=The tangent is the limiting position of the secants:
+V19=the line that is left under the magnifying glass.
+V20=Differential calculus · Chapter 2
+V21=What a tangent is
+V22=More than a
+V23=line that touches.
+V24=Tangent
+s0=touches in exactly one point
+s1=crosses a second time
+s2=tangent
+s3=meets it once, not a tangent
+s4=h = ${h > 0.995 ? '1' : h > 0.095 ? fmt(h, 1) : h > 0.0095 ? fmt(h, 2) : '→ 0'}   slope ${fmt(m, h > 0.095 ? 1 : h > 0.0095 ? 2 : 3)}
+s5=tangent, slope 2
+s6=slope 1
+s7=slope −1
+s8=×${Math.round(z)}: still a kink
+s9=continuous, but not differentiable
+s10=differentiable ⇒ continuous

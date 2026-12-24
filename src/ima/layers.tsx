@@ -49,7 +49,7 @@ export const OutroLayer: React.FC<{t: number; at: number; origin: [number, numbe
   at,
   origin,
   step,
-  kicker = 'Weiter in der Lektion',
+  kicker = 'Continue in the lesson',
   title,
 }) => {
   if (t < at) return null;

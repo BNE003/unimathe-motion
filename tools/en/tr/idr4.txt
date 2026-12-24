@@ -1,0 +1,43 @@
+You drive a hundred and twenty kilometres in exactly one hour. Sometimes you drive at a hundred, sometimes at a hundred and fifty, at the traffic light at zero. Does your speedometer show exactly a hundred and twenty at some moment? Draw the distance covered over time. The secant from start to finish has the slope a hundred and twenty kilometres per hour, the average speed. Shift this line parallel to itself until it only just touches the graph. There, the tangent is parallel to the secant, and the speedometer shows exactly a hundred and twenty. This is the mean value theorem: if f is differentiable on the interval, there is a point in between where the derivative equals the mean slope.
+
+Average speed cameras rely on it. Only the times at the start and at the end are measured. If a car covers ten kilometres in four minutes, its average is a hundred and fifty. So at some moment it was going at exactly a hundred and fifty.
+
+The theorem needs a graph without a kink. For the absolute value of x between minus one and two, the mean slope is one third, but the slope is only ever one or minus one.
+
+The most important consequence sounds harmless: if the derivative is zero everywhere on an interval, the function is constant. Because between any two points, the mean slope would be a derivative, so zero. It follows that two functions with the same derivative differ only by a constant. This is the plus C of integral calculus.
+
+The mean slope is taken on somewhere. In this way, the mean value theorem gets from the derivative back to the function.
+===
+equals the mean slope. | one or minus one. | of integral calculus. | You drive a hundred | Sometimes you drive | Does your speedometer | Draw the distance | The secant from | Shift this line | There, the tangent is | This is the mean | if f is differentiable | Average speed cameras | Only the times | If a car covers | So at some moment | The theorem needs | For the absolute value | The most important consequence | if the derivative is zero | Because between any two | It follows that | This is the plus | The mean slope is taken
+===
+V0=120 km in one hour
+V1=Average speed cameras
+V2=Without a kink
+V3=The most important consequence
+V4=Sometimes 100, sometimes 150, at the traffic light 0.
+V5=Does the speedometer show exactly 120 at some moment?
+V6=Where the tangent is parallel to the secant:
+V7=exactly 120.
+V9=So the car was going at
+V10=exactly 150
+V11=at some moment.
+V12=The theorem needs a graph without a kink.
+V13=|x| on [−1, 2]: mean slope ⅓, but only slope 1 or −1 everywhere.
+V14=f' = 0 \text{ on an interval} \;\Rightarrow\; f \text{ constant}
+V15=The
+V17=of integral calculus.
+V18=The mean slope is taken on somewhere.
+V19=From the derivative back to the function.
+V20=Differential calculus · Chapter 5
+V21=Exactly 120 at some moment
+V22=The
+V23=mean value theorem.
+V24=Mean value theorem
+s3=secant: 120 km/h
+s4=tangent parallel: exactly 120
+s7=so exactly 150 at some moment
+s8=mean slope 1/3
+s9=slope −1
+s10=slope 1
+s11=f′ = 0 everywhere → constant
+s12=same derivative → differ only by + C

@@ -1,0 +1,44 @@
+Drive along the graph of x cubed minus three x with a slope meter and read off the slope at every point. On the left it is strongly positive, at minus one zero, in between negative, at one zero again, after that positive. If you plot these slopes over x, you get the graph of the derivative, the parabola three x squared minus three. Where the derivative is positive, the function rises, where it is negative, it falls.
+
+At the zeros of the derivative, there is a horizontal tangent. At minus one, the derivative changes from plus to minus: a maximum. At one, from minus to plus: a minimum. But a horizontal tangent alone is not enough. x cubed has slope zero at zero and keeps rising anyway. The derivative three x squared only touches zero and stays positive. Without a sign change, there is no extremum.
+
+The second derivative measures how the slope changes. Imagine you are riding a bicycle along the graph from left to right. Where the second derivative is negative, you steer to the right, the graph is a roof. Where it is positive, you steer to the left, the graph is a bowl. For x cubed minus three x, the second derivative is six x. To the left of zero, you ride a right-hand bend, to the right of it a left-hand bend. At the origin, you briefly ride straight ahead: an inflection point.
+
+Here, too, zero alone is not enough. x to the four has second derivative zero at zero, but is a left-hand bend everywhere, without an inflection point.
+
+The first derivative says whether the graph rises or falls, the second how it bends. What decides is always the sign change.
+===
+there is no extremum. | an inflection point. | without an inflection point. | Drive along the | On the left it | If you plot these | Where the derivative is | At the zeros | At minus one, the | a minimum | But a horizontal | x cubed has | The derivative three | Without a sign | The second derivative measures | Imagine you | Where the second derivative is | Where it is positive | For x cubed minus three x, the | To the left of zero | At the origin | x to the four | The first derivative
+===
+V0=The slope meter
+V1=A trap
+V2=The handlebars
+V3=Another trap
+V4=The slopes plotted over x give the graph of f′.
+V5=f′ &gt; 0: rises. f′ &lt; 0: falls.
+V6=f′ = 3x² touches zero and stays positive.
+V7=Without a sign change
+V8=no extremum.
+V9=f″ &lt; 0: right-hand bend, a roof.
+V10=f″ &gt; 0: left-hand bend, a bowl.
+V11=f″ changes its sign at 0:
+V12=inflection point.
+V13=f″ = 12x² ≥ 0: left-hand bend everywhere,
+V14=no inflection point.
+V15=f′ says whether the graph rises or falls, f″ how it bends.
+V16=What decides is the sign change.
+V17=Differential calculus · Chapter 4
+V18=Reading the derivative
+V19=What f′ and f″
+V20=reveal about the graph.
+V21=Curve sketching
+s0=rises
+s1=falls
+s3=no sign change, no extremum
+s4=right-hand bend (roof)
+s5=left-hand bend (bowl)
+s6=straight ahead
+s7=left
+s8=right
+s9=inflection point
+s10=f″(0) = 0, but no inflection point

@@ -1,9 +1,9 @@
-Warum ist die Ableitung eines Produkts nicht das Produkt der Ableitungen? Probe: x mal x ist x Quadrat, mit der Ableitung zwei x. Das Produkt der Ableitungen wäre eins mal eins, also eins. Falsch.
+Why is the derivative of a product not the product of the derivatives? A test: x times x is x squared, with derivative two x. The product of the derivatives would be one times one, so one. Wrong.
 
-Stell dir u mal v als Fläche eines Rechtecks vor. Wachsen beide Seiten ein kleines Stück, kommen drei Teile dazu: ein Streifen der Länge v mit der Breite Delta u, ein Streifen der Länge u mit der Breite Delta v und ein winziges Eckstück. Teilt man durch Delta x und lässt Delta x gegen null gehen, bleiben die beiden Streifen übrig: u Strich mal v plus u mal v Strich. Das Eckstück ist klein mal klein und verschwindet. Und genau dieses Eckstück wäre u Strich mal v Strich, der einzige Teil, der nicht zählt.
+Picture u times v as the area of a rectangle. If both sides grow a little, three parts are added: a strip of length v with width delta u, a strip of length u with width delta v, and a tiny corner piece. If you divide by delta x and let delta x go to zero, the two strips are left: u prime times v plus u times v prime. The corner piece is small times small and vanishes. And this very corner piece would be u prime times v prime, the only part that doesn't count.
 
-Jetzt Verkettungen. Unter der Lupe streckt die innere Funktion g kleine Stücke um den Faktor g Strich. Danach streckt f, und zwar dort, wo g hingekommen ist, um f Strich von g von x. Zwei Streckungen hintereinander multiplizieren sich. Das ist die Kettenregel: äußere Ableitung an der inneren Stelle mal innere Ableitung.
+Now compositions. Under the magnifying glass, the inner function g stretches small pieces by the factor g prime. After that, f stretches, at the place where g has arrived, by f prime of g of x. Two stretches in a row multiply. This is the chain rule: outer derivative at the inner point times inner derivative.
 
-Beispiel: Sinus von zwei x. Die innere Funktion zwei x verdoppelt jedes kleine Stück, der Sinus schwingt deshalb doppelt so schnell. Die Ableitung ist zwei mal Kosinus von zwei x, nicht nur Kosinus von zwei x. Und E hoch x Quadrat? Die äußere Funktion bleibt beim Ableiten gleich, die innere liefert den Faktor zwei x. Bei x gleich eins ist die Steigung also zwei mal E, ungefähr fünf Komma vier, nicht E.
+An example: sine of two x. The inner function two x doubles every small piece, so the sine oscillates twice as fast. The derivative is two times cosine of two x, not just cosine of two x. And E to the x squared? The outer function stays the same when differentiated, the inner one supplies the factor two x. So at x equals one, the slope is two times E, approximately five point four, not E.
 
-Beim Produkt zählen beide Streifen, bei der Verkettung multiplizieren sich die Streckungen.
+For a product, both strips count; for a composition, the stretches multiply.

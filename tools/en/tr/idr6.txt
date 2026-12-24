@@ -1,0 +1,40 @@
+The tangent agrees with the function in two things: in the value and in the slope. What if you ask for more? A polynomial of degree two can also match the curvature, one of degree three its change as well. These are Taylor polynomials.
+
+For the sine at zero, the derivatives are zero, one, zero, minus one, and then they repeat. This gives: x, then x minus x cubed over six, then plus x to the five over a hundred and twenty. Look at the graphs: the line follows the sine only briefly. The polynomial of degree three holds up to about one, the one of degree five up to about two. Every new summand lengthens the stretch on which the polynomial and the sine can hardly be told apart.
+
+How good is the approximation? At x equals one, sine of one is zero point eight four one five. The line gives one, the polynomial of degree three zero point eight three three, the one of degree five zero point eight four one seven. Every stage makes the error more than ten times smaller. This is similar to how calculators work.
+
+For E to the x, all the derivatives at zero are equal to one. The Taylor polynomial is one plus x plus x squared over two plus x cubed over six and so on, the exponential series from the lesson on sequences. With infinitely many summands, it is no longer an approximation, but the function itself.
+
+The tangent copies the value and the slope. Taylor polynomials copy more and more derivatives, and the more they copy, the further they hold.
+===
+can hardly be told apart. | how calculators work. | the function itself. | The tangent agrees | What if you | A polynomial of degree two | These are Taylor polynomials | For the sine at | This gives: x | Look at the | the line follows | The polynomial of degree three | Every new summand | How good is | At x equals | The line gives | Every stage makes | For E to | The Taylor polynomial is | With infinitely many | The tangent copies
+===
+V7=More than value and slope
+V8=The sine
+V9=How good?
+V10=The exponential function
+V11=The tangent copies
+V12=value and slope.
+V13=Degree 2 also matches the curvature, degree 3 its change as well.
+V14=Derivatives at 0: 0, 1, 0, −1, …
+V15=Every summand
+V16=lengthens the stretch
+V17=on which it fits.
+V18=error ${e}
+V19=Every stage: error
+V20=more than ten times smaller.
+V21=With infinitely many summands:
+V22=the function itself.
+V23=The tangent copies the value and the slope.
+V24=Taylor polynomials copy more and hold further.
+V25=Differential calculus · Chapter 7
+V26=More than a straight line
+V27=Taylor polynomials as
+V28=better tangents.
+V29=Taylor
+s0=degree 1: value, slope
+s1=degree 2: + curvature
+s2=degree 3: + its change
+s3=T${'₁₃₅'[i]} holds up to ${String(reach[i])}
+s4=infinitely many summands: the function itself

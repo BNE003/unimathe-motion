@@ -1,0 +1,39 @@
+Under the magnifying glass, a differentiable function is almost a straight line. This can be turned into tools. The first: approximations. The square root of four point one? The tangent to the root function at four has slope one quarter. If you go zero point one to the right, it rises by zero point zero two five. The approximation two point zero two five is only fifteen hundred-thousandths away from the true value.
+
+The second: zeros. Newton's method lays a tangent on the curve and jumps to its zero. From there the next tangent, and so on. For x squared minus two, starting at two, you get one point five, then one point four one six seven, then one point four one four two one six. This is exactly Heron's method from the lesson on sequences. The number of correct places roughly doubles with every step. But be careful: if the tangent is almost horizontal, the next point shoots far away.
+
+The third: limits. Let the numerator and the denominator both be zero at a point. Under the magnifying glass, both are almost straight lines through the same point on the axis. Their quotient is then approximately the ratio of their slopes. This is L'Hôpital's rule: you replace the numerator and the denominator by their derivatives. Sine x over x becomes cosine x over one, so one.
+
+But the rule only holds if you really have zero over zero. For x plus one over x plus two at the point zero, you get one half. If you differentiate anyway, you get one over one, so one. Wrong, because under the magnifying glass, these lines don't go through zero at all.
+
+Approximation, zero, limit: all three tools replace the curve by its tangent.
+===
+shoots far away. | so one. | don't go through zero at all. | Under the magnifying glass, a | The first: approximations | The square root of four | The tangent to | If you go zero | The approximation two | The second: zeros | Newton's method lays | From there the | For x squared | This is exactly | The number of | But be careful | The third: limits | Let the numerator | Under the magnifying glass, both | Their quotient is | This is L'Hôpital's rule | Sine x over | But the rule | For x plus | If you differentiate anyway | Wrong, because under | Approximation, zero, limit
+===
+V0=Tool 1: approximation
+V1=Tool 2: zeros
+V2=Tool 3: limits
+V3=Only for 0/0
+V4=True value: 2.02485. Only 0.00015 off.
+V5=For x² − 2, this is
+V6=Heron’s method.
+V7=The correct places roughly double with every step.
+V8=Under the magnifying glass: two lines through the same point on the axis.
+V9=\lim \frac{f}{g} = \lim \frac{\cS{f'}}{\cL{g'}} \quad \text{for } \tfrac00
+V10=Wrong:
+V11=First check whether you have 0/0.
+V12=Approximation, zero, limit:
+V13=all three replace the curve by its tangent.
+V14=Differential calculus · Chapter 6
+V15=The tangent as a tool
+V16=Approximation, Newton
+V17=and L’Hôpital.
+V18=Applications
+s0=tangent, slope ¼
+s3=2.025 versus 2.02485
+s9=almost horizontal tangent → far away
+s11=two lines, slopes 1 and 1
+s12=quotient ≈ ratio of the slopes
+s13=at 0: 1/2
+s14=derivatives: 1/1 = 1
+s15=don’t go through 0: not 0/0

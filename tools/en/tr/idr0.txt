@@ -1,0 +1,36 @@
+Zoom into a curve, further and further. The parabola x squared, around the point one, one. At ten times magnification it is almost straight, at a hundred times you can no longer tell it apart from a line. This line has slope two. It says how fast the function changes exactly at this point. This is the derivative. Not every curve becomes this straight: the absolute value keeps its kink at zero, no matter how far you zoom in.
+
+Almost everything in differential calculus follows from this one picture.
+
+You'll see what a tangent really is. Why products and compositions need rules of their own. How to read the graph of the derivative. Why a speedometer has to show the average at some moment. How to calculate with tangents. And what you get when a straight line is no longer enough.
+
+Let's begin.
+===
+from this one picture. | Zoom into a | The parabola x | At ten times | This line has | It says how | This is the | Not every curve | the absolute value keeps | Almost everything in | You'll see what | Why products and | How to read | Why a speedometer | How to calculate | And what you | Let's begin
+===
+V0=slope 2: the derivative
+V1=|x|: the kink stays
+V2=What a tangent is
+V3=Rectangle and gears
+V4=Reading the derivative
+V5=Exactly 120 at some moment
+V6=The tangent as a tool
+V7=More than a straight line
+V8=Zooming into a curve
+V9=Not every curve
+V10=In this lesson
+V11=×10: almost straight. ×100:
+V12=a line.
+V13=Its slope says how fast the function changes exactly here.
+V14=This is the
+V15=derivative.
+V16=The absolute value keeps its kink at 0, no matter how far you zoom in.
+V17=Almost everything in differential calculus follows
+V18=from this picture.
+V19=Videos in this lesson
+V20=Differential calculus · Introduction
+V21=Straight on a small scale
+V22=What is left
+V23=under the magnifying glass.
+V24=Differential calculus
+V25=Let’s go

@@ -29,45 +29,45 @@ export const VideoIDR4: React.FC = () => {
       <Stage grid={false} light={[1380, 540]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>120 km in einer Stunde</Kicker>
-      <Kicker x={X} y={110} p={s2}>Abschnittskontrolle</Kicker>
-      <Kicker x={X} y={110} p={s3}>Ohne Knick</Kicker>
-      <Kicker x={X} y={110} p={s4}>Die wichtigste Folgerung</Kicker>
+      <Kicker x={X} y={110} p={s1}>120 km in one hour</Kicker>
+      <Kicker x={X} y={110} p={s2}>Average speed cameras</Kicker>
+      <Kicker x={X} y={110} p={s3}>Without a kink</Kicker>
+      <Kicker x={X} y={110} p={s4}>The most important consequence</Kicker>
 
       <Lead x={X} y={230} size={34} width={600} p={s1 * prog(t, T.mal, 0.6)} color={TEXT.secondary}>
-        Mal 100, mal 150, an der Ampel 0.
+        Sometimes 100, sometimes 150, at the traffic light 0.
       </Lead>
       <Lead x={X} y={320} size={36} width={600} p={s1 * prog(t, T.zeigt, 0.6)}>
-        Zeigt der Tacho irgendwann genau 120?
+        Does the speedometer show exactly 120 at some moment?
       </Lead>
       <Lead x={X} y={440} size={34} width={600} p={s1 * prog(t, T.dort, 0.6)}>
-        Wo die Tangente parallel zur Sekante ist: <Marker p={prog(t, T.dort + 1.4, 0.6)}>genau 120.</Marker>
+        Where the tangent is parallel to the secant: <Marker p={prog(t, T.dort + 1.4, 0.6)}>exactly 120.</Marker>
       </Lead>
       <Tex tex={String.raw`f'(\xi) = \frac{f(b) - f(a)}{b - a}`} x={X} y={590} size={42} opacity={s1 * prog(t, T.istF, 0.6)} />
 
       <Tex tex={String.raw`\frac{10\ \text{km}}{4\ \text{min}} = 150\ \tfrac{\text{km}}{\text{h}}`} x={X} y={260} size={42} opacity={s2 * prog(t, T.zehn, 0.6)} />
       <Lead x={X} y={400} size={36} width={600} p={s2 * prog(t, T.also, 0.6)}>
-        Also war das Auto <Marker p={prog(t, T.also + 1.0, 0.6)}>irgendwann genau 150</Marker> schnell.
+        So the car was going at <Marker p={prog(t, T.also + 1.0, 0.6)}>exactly 150</Marker> at some moment.
       </Lead>
 
       <Lead x={X} y={240} size={34} width={600} p={s3 * prog(t, T.braucht, 0.6)}>
-        Der Satz braucht einen Graphen ohne Knick.
+        The theorem needs a graph without a kink.
       </Lead>
       <Lead x={X} y={370} size={32} width={600} p={s3 * prog(t, T.betrag, 0.6)} color={TEXT.secondary}>
-        |x| auf [−1, 2]: mittlere Steigung ⅓, aber überall nur Steigung 1 oder −1.
+        |x| on [−1, 2]: mean slope ⅓, but only slope 1 or −1 everywhere.
       </Lead>
 
-      <Tex tex={String.raw`f' = 0 \text{ auf einem Intervall} \;\Rightarrow\; f \text{ konstant}`} x={X} y={250} size={34} opacity={s4 * prog(t, T.istAbl, 0.6) * f4} />
+      <Tex tex={String.raw`f' = 0 \text{ on an interval} \;\Rightarrow\; f \text{ constant}`} x={X} y={250} size={34} opacity={s4 * prog(t, T.istAbl, 0.6) * f4} />
       <Tex tex={String.raw`F' = G' \;\Rightarrow\; F = G + \cY{C}`} x={X} y={370} size={42} opacity={s4 * prog(t, T.daraus, 0.6) * f4} />
       <Lead x={X} y={480} size={36} width={600} p={s4 * prog(t, T.plusC, 0.6) * f4}>
-        Das <Marker p={prog(t, T.plusC + 0.8, 0.6)}>+ C</Marker> der Integralrechnung.
+        The <Marker p={prog(t, T.plusC + 0.8, 0.6)}>+ C</Marker> of integral calculus.
       </Lead>
       <Takeaway x={X} y={340} width={620} size={34} p={clamp((t - T.schluss) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Die mittlere Steigung wird irgendwo angenommen. <Marker p={prog(t, T.schluss + 2.6, 0.7)}>Von der Ableitung zurück zur Funktion.</Marker>
+        The mean slope is taken on somewhere. <Marker p={prog(t, T.schluss + 2.6, 0.7)}>From the derivative back to the function.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C1} step={60} kicker="Differentialrechnung · Kapitel 5" title="Irgendwann genau 120" size={110} lead={<>Der <Marker p={prog(t, T.mark, 0.7)}>Mittelwertsatz.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C1} step={60} title="Mittelwertsatz" />
+      <TitleLayer t={t} T={T} origin={C1} step={60} kicker="Differential calculus · Chapter 5" title="Exactly 120 at some moment" size={110} lead={<>The <Marker p={prog(t, T.mark, 0.7)}>mean value theorem.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C1} step={60} title="Mean value theorem" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.dort + 0.4} src="sfx/lock.wav" vol={0.08} />

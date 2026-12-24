@@ -41,7 +41,7 @@ const phaseRead = (ctx: Ctx, t: number) => {
   label(ctx, gp(GD, 1.85, 3.9), k3 > 0.5 ? 'f′ = 3x²' : 'f′ = 3x² − 3', {size: 26, color: MINT, alpha: a * prog(t, T.traegt, 0.5), weight: 800, mono: true, align: 'right'});
   // Vorzeichen
   const aV = a * prog(t, T.wo, 0.5) * (1 - k3);
-  [[-1.75, '+', MINT, 'steigt'], [0, '−', KOR, 'fällt'], [1.75, '+', MINT, 'steigt']].forEach(([x, s, c, w]) => {
+  [[-1.75, '+', MINT, 'rises'], [0, '−', KOR, 'falls'], [1.75, '+', MINT, 'rises']].forEach(([x, s, c, w]) => {
     label(ctx, gp(GD, x as number, -2.6), s as string, {size: 40, color: c as string, alpha: aV, weight: 800, mono: true});
     label(ctx, gp(GF0, x as number, -3.0), w as string, {size: 24, color: c as string, alpha: aV, weight: 800});
   });
@@ -59,7 +59,7 @@ const phaseRead = (ctx: Ctx, t: number) => {
   point(ctx, gp(GF0, 0, 0), {alpha: aX, r: 10, color: KOR});
   point(ctx, gp(GD, 0, 0), {alpha: aX * prog(t, T.abl3, 0.5), r: 9, color: KOR, glow: bump(t, T.abl3 + 1.0, 1.4)});
   label(ctx, gp(GF0, 0.95, 2.6), 'x³', {size: 30, color: SKY, alpha: aX, weight: 800, mono: true});
-  chip(ctx, [1650, 600], 'kein Vorzeichenwechsel, kein Extremum', KOR, {alpha: a * prog(t, T.ohne, 0.5), size: 24});
+  chip(ctx, [1650, 600], 'no sign change, no extremum', KOR, {alpha: a * prog(t, T.ohne, 0.5), size: 24});
 };
 
 /* ---------- Akt 2 und 3: das Lenkrad, x⁴ ---------- */
@@ -83,8 +83,8 @@ const phaseBend = (ctx: Ctx, t: number) => {
   };
   tint(-2.25, 0, KOR, aR);
   tint(0, 2.25, MINT, a * prog(t, T.pos, 0.5) * (1 - k4));
-  label(ctx, gp(GF0, -1.15, -2.9), 'Rechtskurve (Dach)', {size: 24, color: KOR, alpha: aR, weight: 800});
-  label(ctx, gp(GF0, 1.15, 2.9), 'Linkskurve (Schale)', {size: 24, color: MINT, alpha: a * prog(t, T.pos, 0.5) * (1 - k4), weight: 800});
+  label(ctx, gp(GF0, -1.15, -2.9), 'right-hand bend (roof)', {size: 24, color: KOR, alpha: aR, weight: 800});
+  label(ctx, gp(GF0, 1.15, 2.9), 'left-hand bend (bowl)', {size: 24, color: MINT, alpha: a * prog(t, T.pos, 0.5) * (1 - k4), weight: 800});
   fgraph(ctx, GF0, g, -2.25, 2.25, {alpha: a, yr: YR});
   fgraph(ctx, GD, g2, -2.25, 2.25, {alpha: a * prog(t, T.zweite + 0.6, 0.6), color: LAV, yr: YD});
   label(ctx, gp(GD, 1.85, 3.9), k4 > 0.5 ? 'f″ = 12x²' : 'f″ = 6x', {size: 26, color: LAV, alpha: a * prog(t, T.zweite + 0.6, 0.5), weight: 800, mono: true, align: 'right'});
@@ -104,17 +104,17 @@ const phaseBend = (ctx: Ctx, t: number) => {
   ctx.globalAlpha = 1;
   const ang = -Math.PI / 2 - turn * 0.9;
   linePx(ctx, c, [c[0] + 22 * Math.cos(ang), c[1] + 22 * Math.sin(ang)], {color: YEL, alpha: aB, width: 4});
-  label(ctx, [c[0], c[1] - 40], Math.abs(g2(xb)) < 0.6 ? 'geradeaus' : g2(xb) > 0 ? 'links' : 'rechts', {size: 22, color: YEL, alpha: aB, weight: 800});
+  label(ctx, [c[0], c[1] - 40], Math.abs(g2(xb)) < 0.6 ? 'straight ahead' : g2(xb) > 0 ? 'left' : 'right', {size: 22, color: YEL, alpha: aB, weight: 800});
   if (g2(xb) < YD[1] && g2(xb) > YD[0]) point(ctx, gp(GD, xb, g2(xb)), {alpha: aB, r: 8, color: YEL});
   // Wendepunkt
   const aW = a * prog(t, T.urspr + 1.4, 0.5) * (1 - k4);
   point(ctx, gp(GF0, 0, 0), {alpha: aW, r: 11, color: YEL, glow: bump(t, T.urspr + 1.6, 1.6)});
-  label(ctx, [gp(GF0, 0, 0)[0] + 20, gp(GF0, 0, 0)[1] + 32], 'Wendepunkt', {size: 24, color: YEL, alpha: aW, weight: 800, align: 'left'});
+  label(ctx, [gp(GF0, 0, 0)[0] + 20, gp(GF0, 0, 0)[1] + 32], 'inflection point', {size: 24, color: YEL, alpha: aW, weight: 800, align: 'left'});
   // x⁴
   const aX = a * k4;
   point(ctx, gp(GD, 0, 0), {alpha: aX, r: 9, color: KOR, glow: bump(t, T.x4 + 1.4, 1.4)});
   label(ctx, gp(GF0, 1.1, 2.6), 'x⁴', {size: 30, color: SKY, alpha: aX, weight: 800, mono: true});
-  chip(ctx, [1650, 600], 'f″(0) = 0, aber kein Wendepunkt', KOR, {alpha: aX * prog(t, T.x4 + 2.0, 0.5), size: 24});
+  chip(ctx, [1650, 600], 'f″(0) = 0, but no inflection point', KOR, {alpha: aX * prog(t, T.x4 + 2.0, 0.5), size: 24});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

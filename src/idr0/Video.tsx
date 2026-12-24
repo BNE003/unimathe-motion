@@ -56,7 +56,7 @@ const drawMain = (ctx: Ctx, t: number) => {
       point(ctx, gp(G, 1, 1), {alpha: aP, r: 9, color: YEL});
     });
     label(ctx, [1760, 220], `×${Math.round(z)}`, {size: 40, color: YEL, alpha: aP * prog(t, T.zehn - 0.6, 0.5), weight: 800, mono: true});
-    label(ctx, [1620, 960], 'Steigung 2: die Ableitung', {size: 34, color: LAV, alpha: aP * prog(t, T.ist, 0.5), weight: 800});
+    label(ctx, [1620, 960], 'slope 2: the derivative', {size: 34, color: LAV, alpha: aP * prog(t, T.ist, 0.5), weight: 800});
   }
   // Betrag um 0
   const aB = a * kb;
@@ -69,17 +69,17 @@ const drawMain = (ctx: Ctx, t: number) => {
       point(ctx, gp(G, 0, 0), {alpha: aB, r: 9, color: KOR});
     });
     label(ctx, [1760, 220], `×${Math.round(z)}`, {size: 40, color: YEL, alpha: aB, weight: 800, mono: true});
-    label(ctx, [1380, 960], '|x|: der Knick bleibt', {size: 34, color: KOR, alpha: aB * prog(t, T.betrag + 1.0, 0.5), weight: 800});
+    label(ctx, [1380, 960], '|x|: the kink stays', {size: 34, color: KOR, alpha: aB * prog(t, T.betrag + 1.0, 0.5), weight: 800});
   }
 };
 
 const PREVIEWS = [
-  {at: () => T.du, end: () => T.p2, src: () => T1.zehn - 1.0, speed: 1.0, draw: draw1, box: [880, 150, 1890, 1010], title: 'Was eine Tangente ist'},
-  {at: () => T.p2, end: () => T.p3, src: () => T2.wachsen, speed: 1.6, draw: draw2, box: [880, 150, 1890, 1010], title: 'Rechteck und Zahnräder'},
-  {at: () => T.p3, end: () => T.p4, src: () => T3.fahr + 2.0, speed: 3.0, draw: draw3, box: [880, 150, 1890, 1010], title: 'Die Ableitung lesen'},
-  {at: () => T.p4, end: () => T.p5, src: () => T4.versch, speed: 1.6, draw: draw4, box: [880, 150, 1890, 1010], title: 'Irgendwann genau 120'},
-  {at: () => T.p5, end: () => T.p6, src: () => T5.newton + 0.6, speed: 2.0, draw: draw5, box: [880, 150, 1890, 1010], title: 'Die Tangente als Werkzeug'},
-  {at: () => T.p6, end: () => T.an + 0.6, src: () => T6.daraus, speed: 1.6, draw: draw6, box: [880, 150, 1890, 1010], title: 'Mehr als eine Gerade'},
+  {at: () => T.du, end: () => T.p2, src: () => T1.zehn - 1.0, speed: 1.0, draw: draw1, box: [880, 150, 1890, 1010], title: 'What a tangent is'},
+  {at: () => T.p2, end: () => T.p3, src: () => T2.wachsen, speed: 1.6, draw: draw2, box: [880, 150, 1890, 1010], title: 'Rectangle and gears'},
+  {at: () => T.p3, end: () => T.p4, src: () => T3.fahr + 2.0, speed: 3.0, draw: draw3, box: [880, 150, 1890, 1010], title: 'Reading the derivative'},
+  {at: () => T.p4, end: () => T.p5, src: () => T4.versch, speed: 1.6, draw: draw4, box: [880, 150, 1890, 1010], title: 'Exactly 120 at some moment'},
+  {at: () => T.p5, end: () => T.p6, src: () => T5.newton + 0.6, speed: 2.0, draw: draw5, box: [880, 150, 1890, 1010], title: 'The tangent as a tool'},
+  {at: () => T.p6, end: () => T.an + 0.6, src: () => T6.daraus, speed: 1.6, draw: draw6, box: [880, 150, 1890, 1010], title: 'More than a straight line'},
 ];
 
 export const VideoIDR0: React.FC = () => {
@@ -110,24 +110,24 @@ export const VideoIDR0: React.FC = () => {
           );
         })}
 
-      <Kicker x={X} y={110} p={s1}>Zoom in eine Kurve</Kicker>
-      <Kicker x={X} y={110} p={s2}>Nicht jede Kurve</Kicker>
-      <Kicker x={X} y={110} p={s4}>In dieser Lektion</Kicker>
+      <Kicker x={X} y={110} p={s1}>Zooming into a curve</Kicker>
+      <Kicker x={X} y={110} p={s2}>Not every curve</Kicker>
+      <Kicker x={X} y={110} p={s4}>In this lesson</Kicker>
 
       <Lead x={X} y={230} size={36} width={600} p={s1 * prog(t, T.zehn, 0.6)}>
-        ×10: fast gerade. ×100: <Marker p={prog(t, T.zehn + 3.0, 0.6)}>eine Gerade.</Marker>
+        ×10: almost straight. ×100: <Marker p={prog(t, T.zehn + 3.0, 0.6)}>a line.</Marker>
       </Lead>
       <Lead x={X} y={380} size={34} width={600} p={s1 * prog(t, T.sagt, 0.6)} color={TEXT.secondary}>
-        Ihre Steigung sagt, wie schnell sich die Funktion genau hier ändert.
+        Its slope says how fast the function changes exactly here.
       </Lead>
       <Lead x={X} y={530} size={38} width={600} p={s1 * prog(t, T.ist, 0.6)}>
-        Das ist die <Marker p={prog(t, T.ist + 0.8, 0.6)}>Ableitung.</Marker>
+        This is the <Marker p={prog(t, T.ist + 0.8, 0.6)}>derivative.</Marker>
       </Lead>
       <Lead x={X} y={230} size={36} width={600} p={s2 * prog(t, T.betrag, 0.6)}>
-        Der Betrag behält bei 0 seinen Knick, so weit man auch hineinzoomt.
+        The absolute value keeps its kink at 0, no matter how far you zoom in.
       </Lead>
       <Lead x={X} y={420} size={36} width={600} p={s2 * prog(t, T.fast, 0.6)}>
-        Fast alles in der Differentialrechnung folgt <Marker p={prog(t, T.fast + 1.6, 0.6)}>aus diesem Bild.</Marker>
+        Almost everything in differential calculus follows <Marker p={prog(t, T.fast + 1.6, 0.6)}>from this picture.</Marker>
       </Lead>
 
       {PREVIEWS.map((p, i) => {
@@ -141,11 +141,11 @@ export const VideoIDR0: React.FC = () => {
         );
       })}
       <Lab x={FX} y={FY - 26} a={s4 * prog(t, T.du - 0.2, 0.5)} align={0} size={24}>
-        Videos dieser Lektion
+        Videos in this lesson
       </Lab>
 
-      <TitleLayer t={t} T={T} origin={[1340, 560]} step={60} kicker="Differentialrechnung · Einstieg" title="Im Kleinen gerade" size={116} lead={<>Was unter der Lupe <Marker p={prog(t, T.mark, 0.7)}>übrig bleibt.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={[1340, 560]} step={60} kicker="Differentialrechnung" title="Los geht’s" />
+      <TitleLayer t={t} T={T} origin={[1340, 560]} step={60} kicker="Differential calculus · Introduction" title="Straight on a small scale" size={116} lead={<>What is left <Marker p={prog(t, T.mark, 0.7)}>under the magnifying glass.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={[1340, 560]} step={60} kicker="Differential calculus" title="Let’s go" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.zehn} src="sfx/rise.wav" vol={0.06} />

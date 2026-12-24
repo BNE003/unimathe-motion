@@ -1,14 +1,13 @@
-Zurück zu unserem ersten Gleichungssystem. Die Matrix A hat die Spalten zwei, eins und eins, drei. Als Abbildung verformt sie die Ebene: E eins landet auf der ersten Spalte, E zwei auf der zweiten, und das ganze Gitter folgt.
+Back to our first system of equations. The matrix A has the columns two, one and one, three. As a map, it deforms the plane: E one lands on the first column, E two on the second, and the whole grid follows.
 
-Die Gleichung A mal X gleich B fragt jetzt: Welcher Punkt landet bei fünf, sieben? Im verformten Gitter kann man es ablesen. Fünf, sieben liegt eins Komma sechs Schritte entlang der ersten Spalte und eins Komma acht Schritte entlang der zweiten. Es sind dieselben Zahlen wie beim Schnittpunkt aus Kapitel drei.
+The equation A times X equals B now asks: which point lands on five, seven? In the deformed grid we can read it off. Five, seven lies one point six steps along the first column and one point eight steps along the second. These are the same numbers as for the intersection point in chapter three.
 
-Um X zu finden, spielen wir die Verformung rückwärts ab. Das Gitter zieht sich zurück, und der Punkt fünf, sieben wandert mit, bis er bei eins Komma sechs, eins Komma acht ankommt. Auch diese Rückwärts-Abbildung ist eine Matrix: die Inverse von A. Mit der Formel für Zwei-mal-zwei-Matrizen ist sie ein Fünftel mal drei, minus eins, minus eins, zwei. Also ist X gleich A hoch minus eins mal B.
+To find X, we play the deformation backwards. The grid pulls back, and the point five, seven moves with it, until it arrives at one point six, one point eight. This backwards map is a matrix, too: the inverse of A. By the formula for two-by-two matrices, it is one fifth times three, minus one, minus one, two. So X equals A to the minus one times B.
 
-Das klappt nicht bei jeder Matrix. Die Matrix Q hat die Spalten eins, zwei und zwei, vier. Die zweite Spalte ist das Doppelte der ersten. Q quetscht deshalb die ganze Ebene auf eine Gerade.
+This doesn't work for every matrix. The matrix Q has the columns one, two and two, four. The second column is twice the first. So Q squeezes the whole plane onto a line.
 
-Liegt B neben dieser Geraden, zum Beispiel wieder bei fünf, sieben, dann landet dort kein einziger Punkt. Die Gleichung Q mal X gleich B hat keine Lösung. Liegt B auf der Geraden, etwa bei zwei, vier, landen dort viele Punkte auf einmal: zwei, null, ebenso null, eins, und jeder Punkt auf der Geraden durch die beiden. Es gibt unendlich viele Lösungen.
+If B lies off this line, for example at five, seven again, then not a single point lands there. The equation Q times X equals B has no solution. If B lies on the line, say at two, four, then many points land there at once: two, zero, but also zero, one, and every point on the line through the two. There are infinitely many solutions.
 
-Rückwärts abspielen kann man das nicht. Vom Punkt zwei, vier aus weiß niemand, ob man von zwei, null kam oder von null, eins. Q hat keine Inverse. Der Grund ist derselbe wie beim Lösen: Die Spalten von Q sind linear abhängig, ihr Spann ist nur eine Gerade, und der Rang ist eins.
+This cannot be played backwards. Starting from the point two, four, nobody can tell whether you came from two, zero or from zero, one. Q has no inverse. The reason is the same as for solving: the columns of Q are linearly dependent, their span is only a line, and the rank is one.
 
-Bei A dagegen sind die Spalten unabhängig, und nichts wird zusammengequetscht. Invertierbar heißt: Die Abbildung verliert keine Information. Dann landet bei jedem B genau ein Punkt, und A mal X gleich B hat für jedes B genau eine Lösung.
-
+For A, on the other hand, the columns are independent, and nothing gets squeezed together. Invertible means: the map loses no information. Then for every B, exactly one point lands there, and A times X equals B has exactly one solution for every B.

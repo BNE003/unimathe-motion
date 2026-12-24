@@ -1,0 +1,42 @@
+Back to our first system of equations. The matrix A has the columns two, one and one, three. As a map, it deforms the plane: E one lands on the first column, E two on the second, and the whole grid follows.
+
+The equation A times X equals B now asks: which point lands on five, seven? In the deformed grid we can read it off. Five, seven lies one point six steps along the first column and one point eight steps along the second. These are the same numbers as for the intersection point in chapter three.
+
+To find X, we play the deformation backwards. The grid pulls back, and the point five, seven moves with it, until it arrives at one point six, one point eight. This backwards map is a matrix, too: the inverse of A. By the formula for two-by-two matrices, it is one fifth times three, minus one, minus one, two. So X equals A to the minus one times B.
+
+This doesn't work for every matrix. The matrix Q has the columns one, two and two, four. The second column is twice the first. So Q squeezes the whole plane onto a line.
+
+If B lies off this line, for example at five, seven again, then not a single point lands there. The equation Q times X equals B has no solution. If B lies on the line, say at two, four, then many points land there at once: two, zero, but also zero, one, and every point on the line through the two. There are infinitely many solutions.
+
+This cannot be played backwards. Starting from the point two, four, nobody can tell whether you came from two, zero or from zero, one. Q has no inverse. The reason is the same as for solving: the columns of Q are linearly dependent, their span is only a line, and the rank is one.
+
+For A, on the other hand, the columns are independent, and nothing gets squeezed together. Invertible means: the map loses no information. Then for every B, exactly one point lands there, and A times X equals B has exactly one solution for every B.
+===
+A to the minus one times B. | infinitely many solutions. | and the rank is one. | Back to our | The matrix A has | As a map, it deforms | E one lands | E two on the second | and the whole grid follows | The equation A times X | which point lands | In the deformed grid | Five, seven lies one point six | and one point eight steps | These are the same numbers | To find X | The grid pulls back | until it arrives at one point six | This backwards map | By the formula for | So X equals | This doesn't work | The matrix Q has | The second column is twice | So Q squeezes | If B lies off this | The equation Q times X equals B has no | If B lies on the line | then many points land | two, zero, but also | and every point on the line | There are infinitely many | This cannot be played backwards | Starting from the point | Q has no inverse | The reason is the same | and the rank is one | For A, on the other | Invertible means | Then for every B
+===
+V0=Q\,x = (5,\,7):\ \ \text{no solution}
+V1=Q \text{ has no inverse}
+V2=\operatorname{rank} Q = 1
+V3=Intersection point from Chapter 3
+V4=Which point lands on b?
+V5=The inverse
+V6=Not reversible
+V7=Invertible
+V8=The inverse plays the deformation
+V9=backwards
+V10=.
+V11=The second column is twice the first.
+V12=Infinitely many solutions.
+V13=Dependent columns: the span is only a line.
+V14=A · rank 2
+V15=Q · rank 1
+V16=one solution for every b
+V17=none or infinitely many
+V18=Invertible means: the map
+V19=loses no information.
+V20=Then Ax = b has exactly one solution for every b.
+V21=Matrices · Chapter 7
+V22=Backwards through the map
+V23=Inverse, solvability and rank:
+V24=one picture.
+V25=The calculation behind it

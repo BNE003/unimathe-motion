@@ -1,0 +1,27 @@
+Two maps: B has determinant three, A has determinant two. What happens if we first apply B and then A?
+
+B turns the unit square into a parallelogram with area three. A stretches everything to twice its size in the X-direction, including this parallelogram. In the end, it has area six.
+
+So the determinant of A times B is the determinant of A times the determinant of B. Area factors are multiplied, no matter in which order.
+
+More follows from this right away. The inverse of A has to undo the doubling, so it halves every area. Its determinant is one half, the reciprocal.
+
+And here is a trap: if you double the whole matrix, you stretch in both directions. The square becomes two wide and two high, its area is four, not two. So in the plane, the determinant of two A is four times the determinant of A.
+
+Finally, the area factor does not depend on which grid you measure with. That's why the same map has the same determinant in every basis.
+
+Remember: for products, the determinants multiply. For sums, this is not true.
+===
+In the end, it has area six. | one half, the reciprocal. | four times the determinant of A. | Two maps | What happens if we first | B turns the unit square | A stretches everything | In the end, it has area six | So the determinant of A times B is | Area factors are multiplied | More follows from | The inverse of A has | Its determinant is one half | And here is a trap | if you double the whole matrix | its area is four | So in the plane, the determinant | Finally, the area factor | That's why the same map | Remember: for products | For sums, this is not true
+===
+V0=First B, then A
+V1=Consequences
+V2=Independent of the grid
+V3=Area factors are multiplied.
+V4=Twice as wide and twice as high:
+V5=area times 4.
+V6=The slanted cell also becomes twice as large.
+V7=det(AB) = det A · det B. But
+V9=Determinants · Chapter 4
+V10=Factors multiply
+V13=Rules and invertibility

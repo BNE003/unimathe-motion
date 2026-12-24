@@ -1,0 +1,50 @@
+V three is V one plus V two. Rearranged, this says: V one plus V two minus V three equals zero. What does an equation like this mean in the picture?
+
+Read the left-hand side as directions for a walk. First go along V one, then V two, then V three backwards. You end up back at the origin. A linear combination that gives zero is a round trip: it leads from the origin back to the origin. The coefficients one, one and minus one are its directions.
+
+It works just as well with double steps: two, two, minus two. With half steps, too. If there is one round trip, then there are infinitely many.
+
+By the way, there is always one round trip: not setting off at all. All coefficients zero. This trivial round trip tells us nothing. The question is whether there is a real one, where you actually move.
+
+With V one and V two alone, that's impossible. If you go A times V one, then you can only continue in the direction of V two, so along this dashed line. It misses the origin, no matter how you choose A. Only for A equal to zero does it pass through the origin, and then B must be zero as well.
+V one and V two have no real round trip. That is exactly what it means to say: they are linearly independent.
+
+Beware of a tempting conclusion. Among the three arrows, no two are parallel. Still, all three together close up into a round trip. So checking in pairs is not enough.
+
+In space, the same idea works. B one, B two and the vector one, one, two all lie in the plane E. There we find a round trip: minus B one, minus B two, plus one, one, two.
+Now take the vector one, one, zero instead. It points out of the plane and ends two units below it, measured vertically. Every step with B one or B two stays in the plane. Only the new vector changes the distance to the plane. At the origin, the distance is zero. So the new vector cannot appear in a round trip at all. That leaves B one and B two, and they have no real round trip.
+The three vectors B one, B two and one, one, zero are linearly independent.
+
+Finally, a consequence we'll need for bases. Back to the plane, to the point W equals four, five. Now two paths lead there: one times V one plus two times V two, or V two plus V three. The difference between the two paths is exactly our round trip. Where there is a real round trip, the path to a point is not unique.
+===
+back at the origin. | they are linearly independent. | zero are linearly independent. | V three is V one | Rearranged, this says | What does an equation | Read the left-hand | First go along V one | then V two, | then V three backwards | You end up back | A linear combination that gives | is a round trip | The coefficients one, one | It works just as well | two, two, minus two | With half steps | If there is one round trip | By the way, there is always | not setting off | All coefficients zero | This trivial round trip | The question is whether | With V one and V two alone | If you go A times V one | only continue in the direction | so along this dashed | It misses the origin | Only for A equal | and then B must | V one and V two have no | That is exactly what | linearly independent. | Beware of a tempting | Among the three arrows | Still, all three | So checking in pairs | In space, the same | B one, B two and the vector | There we find a round trip | minus B one, minus B two | plus one, one, two | Now take the vector | It points out of the plane | and ends two units | Every step with B one | Only the new vector | At the origin, the distance | So the new vector | That leaves B one | The three vectors B one | zero are linearly independent | Finally, a consequence | Back to the plane | to the point W | Now two paths lead | one times V one plus | or V two plus V three | The difference between | Where there is a real
+===
+V0=\text{distance} = \tfrac{3\,|a|}{\sqrt5}
+V2=\text{round trip} \;\Rightarrow\; \gamma = 0 \;\Rightarrow\; a = b = 0
+V3=Vector Spaces · Chapter 6
+V4=Round trips
+V5=to the origin
+V6=What
+V7=linearly independent
+V8=means in the picture.
+V9=Continue in the lesson
+V10=The definition
+V11=An equation as a path
+V12=Infinitely many
+V13=The trivial round trip
+V14=No real round trip
+V15=Beware
+V16=In space
+V17=Two paths
+V19=A linear combination that gives 0 is a
+V20=round trip
+V22=Trivial solution: not setting off at all.
+V24=\cY{\text{round trip}}
+V25=\cN{\text{trivial solution}}
+V28=₁ and
+V30=₂ are
+V33=not parallel ✓
+V34=Still, there is a
+V36=. Checking pairs is not enough.
+V43=are
+V46=Linearly independent means: there is no real round trip. Then every path is unique.

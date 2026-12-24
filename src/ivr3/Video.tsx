@@ -24,10 +24,10 @@ const F = {
   coefH: String.raw`\tfrac12\cdot\cS{v_1} + \tfrac12\cdot\cK{v_2} + (-\tfrac12)\cdot\cL{v_3} = 0`,
   triv: String.raw`\cN{0\cdot v_1 + 0\cdot v_2 + 0\cdot v_3 = 0}`,
   ind: String.raw`a\,\cS{v_1} + b\,\cK{v_2} = 0 \;\Rightarrow\; a = b = 0`,
-  gap: String.raw`\text{Abstand} = \tfrac{3\,|a|}{\sqrt5}`,
+  gap: String.raw`\text{distance} = \tfrac{3\,|a|}{\sqrt5}`,
   hdef: String.raw`h = z - (x + y)`,
   hlin: String.raw`h\big(a\cS{b_1} + b\cK{b_2} + \gamma\,\cL{(1,1,0)}\big) = -2\gamma`,
-  hconc: String.raw`\text{Rundreise} \;\Rightarrow\; \gamma = 0 \;\Rightarrow\; a = b = 0`,
+  hconc: String.raw`\text{round trip} \;\Rightarrow\; \gamma = 0 \;\Rightarrow\; a = b = 0`,
   w1: String.raw`\cM{w} = 1\,\cS{v_1} + 2\,\cK{v_2} + 0\,\cL{v_3}`,
   w2: String.raw`\phantom{\cM{w}} = 0\,\cS{v_1} + 1\,\cK{v_2} + 1\,\cL{v_3}`,
   diff: String.raw`(1,\,2,\,0) - (0,\,1,\,1) = \cY{(1,\,1,\,-1)}`,
@@ -42,15 +42,15 @@ const TitleLayer: React.FC<{t: number}> = ({t}) => {
       <BrandSurface grid={{origin: ORIGIN, step: U_TOP}}>
         <div style={{opacity: 1 - out, transform: `translateY(${-24 * out}px)`}}>
           <Kicker x={X} y={300} p={prog(t, T.kick, 0.6)} onBrand>
-            Vektorräume · Kapitel 6
+            Vector Spaces · Chapter 6
           </Kicker>
           <Title x={X - 6} y={360} size={130} p={prog(t, T.title, 0.8)} color={TEXT.onBrand}>
-            Rundreisen
+            Round trips
             <br />
-            zum Ursprung
+            to the origin
           </Title>
           <Lead x={X} y={650} size={46} p={prog(t, T.lead, 0.7)} color={TEXT.onBrand} width={1100} style={{fontWeight: 600}}>
-            Was <Marker p={prog(t, T.mark, 0.7)}>linear unabhängig</Marker> im Bild bedeutet.
+            What <Marker p={prog(t, T.mark, 0.7)}>linearly independent</Marker> means in the picture.
           </Lead>
         </div>
       </BrandSurface>
@@ -64,10 +64,10 @@ const OutroLayer: React.FC<{t: number}> = ({t}) => {
     <AbsoluteFill style={{clipPath: `circle(${r}px at ${ORIGIN[0]}px ${ORIGIN[1]}px)`}}>
       <BrandSurface grid={{origin: ORIGIN, step: U_TOP}}>
         <Kicker x={X} y={420} p={prog(t, OUTRO + 0.6, 0.6)} onBrand>
-          Weiter in der Lektion
+          Continue in the lesson
         </Kicker>
         <Title x={X - 4} y={480} size={TYPE.h1} p={prog(t, OUTRO + 0.8, 0.7)} color={TEXT.onBrand}>
-          Die Definition
+          The definition
         </Title>
       </BrandSurface>
     </AbsoluteFill>
@@ -114,13 +114,13 @@ export const VideoIVR3: React.FC = () => {
       {label('y', P([0, 7.6, 0]), prog(t, T.reveal + 0.6, 0.8) * (0.4 + 0.6 * d2), 40)}
 
       {/* Kapitelzeile */}
-      <Kicker x={X} y={120} p={life(t, T.v3ist, T.doppelt, 0.6, 0.5)}>Gleichung als Weg</Kicker>
-      <Kicker x={X} y={120} p={life(t, T.doppelt, T.immer, 0.6, 0.5)}>Unendlich viele</Kicker>
-      <Kicker x={X} y={120} p={life(t, T.immer, T.allein, 0.6, 0.5)}>Die triviale Rundreise</Kicker>
-      <Kicker x={X} y={120} p={life(t, T.allein, T.vorsicht, 0.6, 0.5)}>Keine echte Rundreise</Kicker>
-      <Kicker x={X} y={120} p={life(t, T.vorsicht, T.raum, 0.6, 0.5)}>Vorsicht</Kicker>
-      <Kicker x={X} y={120} p={life(t, T.raum, T.schluss, 0.6, 0.5)}>Im Raum</Kicker>
-      <Kicker x={X} y={120} p={life(t, T.schluss, OUTRO + 0.4, 0.6, 0.4)}>Zwei Wege</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.v3ist, T.doppelt, 0.6, 0.5)}>An equation as a path</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.doppelt, T.immer, 0.6, 0.5)}>Infinitely many</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.immer, T.allein, 0.6, 0.5)}>The trivial round trip</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.allein, T.vorsicht, 0.6, 0.5)}>No real round trip</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.vorsicht, T.raum, 0.6, 0.5)}>Beware</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.raum, T.schluss, 0.6, 0.5)}>In space</Kicker>
+      <Kicker x={X} y={120} p={life(t, T.schluss, OUTRO + 0.4, 0.6, 0.4)}>Two paths</Kicker>
 
       {/* S1–S4 */}
       <TexMorph from={F.eq1} to={F.eq2} p={prog(t, T.umgestellt, 1.4, (x) => x)} x={X} y={260} size={68} opacity={s12} />
@@ -138,10 +138,10 @@ export const VideoIVR3: React.FC = () => {
       <Tex tex={F.coef} x={X} y={380} size={60} opacity={s12 * k1b} />
       <Tex tex={F.triv} x={X} y={380} size={60} opacity={s12 * prog(t, T.alle0, 0.6)} />
       <Lead x={X} y={470} size={38} width={780} p={s12 * life(t, T.rundreise, T.immer, 0.7, 0.4)}>
-        Eine Linearkombination, die 0 ergibt, ist eine <span style={{color: MATH.yellow.base, fontWeight: 700}}>Rundreise</span>.
+        A linear combination that gives 0 is a <span style={{color: MATH.yellow.base, fontWeight: 700}}>round trip</span>.
       </Lead>
       <Lead x={X} y={470} size={38} width={780} p={s12 * prog(t, T.trivial, 0.7)}>
-        Triviale Lösung: gar nicht losgehen.
+        Trivial solution: not setting off at all.
       </Lead>
       {['1', '1', '-1'].map((c, i) => (
         <React.Fragment key={i}>
@@ -152,8 +152,8 @@ export const VideoIVR3: React.FC = () => {
       {label(String.raw`\cS{v_1}`, P([1.25, 0.25, 0]), life(t, T.v3ist + 0.3, T.geh1, 0.5, 0.5), 44, 22, 22)}
       {label(String.raw`\cK{v_2}`, P([0.3, 1.25, 0]), life(t, T.v3ist + 0.7, T.geh1, 0.5, 0.5), 44, -28, -10)}
       {label(String.raw`\cL{v_3}`, P([3, 3, 0]), life(t, T.v3ist + 1.1, T.geh1, 0.5, 0.5), 44, 36, -10)}
-      {label(String.raw`\cY{\text{Rundreise}}`, P([2.6 * k, 1.0 * k, 0]), life(t, T.rundreise, T.doppelt, 0.5, 0.5) * d2, 40, 120, 40)}
-      {label(String.raw`\cN{\text{triviale Lösung}}`, P(O), life(t, T.trivial, T.allein, 0.5, 0.5), 38, 0, 52)}
+      {label(String.raw`\cY{\text{round trip}}`, P([2.6 * k, 1.0 * k, 0]), life(t, T.rundreise, T.doppelt, 0.5, 0.5) * d2, 40, 120, 40)}
+      {label(String.raw`\cN{\text{trivial solution}}`, P(O), life(t, T.trivial, T.allein, 0.5, 0.5), 38, 0, 52)}
 
       {/* S5 */}
       <Tex tex={String.raw`a = ${a.toFixed(1).replace('-0.0', '0.0')}`} x={X} y={260} size={64} color={MATH.sky.base} opacity={s5 * prog(t, T.amal, 0.6)} />
@@ -167,8 +167,8 @@ export const VideoIVR3: React.FC = () => {
       <Tex tex={F.gap} x={X} y={440} size={60} color={TEXT.secondary} opacity={s5 * life(t, T.vorbei, T.nurA0 + 1, 0.6, 0.5)} />
       <Tex tex={F.ind} x={X} y={440} size={60} opacity={s5 * prog(t, T.b0, 0.6)} />
       <Lead x={X} y={530} size={40} width={800} p={s5 * prog(t, T.heisst, 0.7)}>
-        <span style={{fontFamily: 'KaTeX_Math', fontStyle: 'italic', color: MATH.sky.base}}>v</span>₁ und{' '}
-        <span style={{fontFamily: 'KaTeX_Math', fontStyle: 'italic', color: MATH.coral.base}}>v</span>₂ sind <Marker p={prog(t, T.unabh, 0.7)}>linear unabhängig</Marker>.
+        <span style={{fontFamily: 'KaTeX_Math', fontStyle: 'italic', color: MATH.sky.base}}>v</span>₁ and{' '}
+        <span style={{fontFamily: 'KaTeX_Math', fontStyle: 'italic', color: MATH.coral.base}}>v</span>₂ are <Marker p={prog(t, T.unabh, 0.7)}>linearly independent</Marker>.
       </Lead>
       {label(String.raw`\cS{a\,v_1}`, P([2 * a, 1 * a, 0]), s5 * prog(t, T.amal, 0.6) * d2, 42, 30, 30)}
 
@@ -182,11 +182,11 @@ export const VideoIVR3: React.FC = () => {
           <span style={{position: 'relative', width: 200, height: 60}}>
             <Tex tex={tex as string} x={0} y={30} size={56} />
           </span>
-          <span style={{fontFamily: FONT.body, fontSize: 38, color: TEXT.secondary}}>nicht parallel ✓</span>
+          <span style={{fontFamily: FONT.body, fontSize: 38, color: TEXT.secondary}}>not parallel ✓</span>
         </div>
       ))}
       <Lead x={X} y={530} size={40} width={800} p={s6 * prog(t, T.trotzdem + 1.4, 0.7)}>
-        Trotzdem gibt es eine <span style={{color: MATH.yellow.base, fontWeight: 700}}>Rundreise</span>. Paarweise reicht nicht.
+        Still, there is a <span style={{color: MATH.yellow.base, fontWeight: 700}}>round trip</span>. Checking pairs is not enough.
       </Lead>
 
       {/* S7 */}
@@ -206,7 +206,7 @@ export const VideoIVR3: React.FC = () => {
       <Lead x={X} y={580} size={40} width={820} p={s7 * prog(t, T.drei, 0.7)}>
         <span style={{fontFamily: 'KaTeX_Math', fontStyle: 'italic', color: MATH.sky.base}}>b</span>₁,{' '}
         <span style={{fontFamily: 'KaTeX_Math', fontStyle: 'italic', color: MATH.coral.base}}>b</span>₂,{' '}
-        <span style={{color: MATH.lavender.base}}>(1, 1, 0)</span> sind <Marker p={prog(t, T.unabh3, 0.7)}>linear unabhängig</Marker>.
+        <span style={{color: MATH.lavender.base}}>(1, 1, 0)</span> are <Marker p={prog(t, T.unabh3, 0.7)}>linearly independent</Marker>.
       </Lead>
 
       {/* S8 */}
@@ -215,7 +215,7 @@ export const VideoIVR3: React.FC = () => {
       <Tex tex={F.diff} x={X} y={480} size={60} opacity={s8 * prog(t, T.unterschied, 0.6) * (1 - prog(t, TAKE, 0.4))} />
       {label(String.raw`\cM{w = (4,\,5)}`, P(W), s8 * prog(t, T.w45, 0.6) * d2, 42, 0, -46)}
       <Takeaway x={X} y={480} width={820} size={44} p={clamp((t - TAKE) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Linear unabhängig heißt: Es gibt keine echte Rundreise. Dann ist jeder Weg eindeutig.
+        Linearly independent means: there is no real round trip. Then every path is unique.
       </Takeaway>
 
       {t < T.reveal + 1.5 && <TitleLayer t={t} />}

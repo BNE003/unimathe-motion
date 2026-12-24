@@ -1,18 +1,18 @@
-V drei ist V eins plus V zwei. Umgestellt heißt das: V eins plus V zwei minus V drei ergibt null. Was bedeutet eine solche Gleichung im Bild?
+V three is V one plus V two. Rearranged, this says: V one plus V two minus V three equals zero. What does an equation like this mean in the picture?
 
-Lies die linke Seite als Wegbeschreibung. Erst V eins gehen, dann V zwei, dann V drei rückwärts. Du landest wieder im Ursprung. Eine Linearkombination, die null ergibt, ist eine Rundreise: Sie führt vom Ursprung zurück zum Ursprung. Die Koeffizienten eins, eins und minus eins sind ihre Wegbeschreibung.
+Read the left-hand side as directions for a walk. First go along V one, then V two, then V three backwards. You end up back at the origin. A linear combination that gives zero is a round trip: it leads from the origin back to the origin. The coefficients one, one and minus one are its directions.
 
-Mit doppelten Schritten klappt es genauso: zwei, zwei, minus zwei. Mit halben auch. Gibt es eine Rundreise, dann gibt es gleich unendlich viele.
+It works just as well with double steps: two, two, minus two. With half steps, too. If there is one round trip, then there are infinitely many.
 
-Eine Rundreise gibt es übrigens immer: gar nicht erst losgehen. Alle Koeffizienten null. Diese triviale Rundreise sagt nichts aus. Die Frage ist, ob es eine echte gibt, bei der man sich bewegt.
+By the way, there is always one round trip: not setting off at all. All coefficients zero. This trivial round trip tells us nothing. The question is whether there is a real one, where you actually move.
 
-Mit V eins und V zwei allein geht das nicht. Gehst du A mal V eins, dann kannst du danach nur noch in Richtung V zwei laufen, also auf dieser gestrichelten Geraden. Sie führt am Ursprung vorbei, egal wie du A wählst. Nur bei A gleich null geht sie durch den Ursprung, und dann muss auch B null sein.
-V eins und V zwei haben keine echte Rundreise. Genau das heißt: Sie sind linear unabhängig.
+With V one and V two alone, that's impossible. If you go A times V one, then you can only continue in the direction of V two, so along this dashed line. It misses the origin, no matter how you choose A. Only for A equal to zero does it pass through the origin, and then B must be zero as well.
+V one and V two have no real round trip. That is exactly what it means to say: they are linearly independent.
 
-Vorsicht bei einem naheliegenden Schluss. Von den drei Pfeilen sind keine zwei parallel. Trotzdem schließt sich mit allen dreien eine Rundreise. Paarweise zu prüfen reicht also nicht.
+Beware of a tempting conclusion. Among the three arrows, no two are parallel. Still, all three together close up into a round trip. So checking in pairs is not enough.
 
-Im Raum funktioniert dieselbe Idee. B eins, B zwei und der Vektor eins, eins, zwei liegen alle in der Ebene E. Dort gibt es eine Rundreise: minus B eins, minus B zwei, plus eins, eins, zwei.
-Nimm stattdessen den Vektor eins, eins, null. Er zeigt aus der Ebene heraus und liegt zwei Einheiten unter ihr, senkrecht gemessen. Jeder Schritt mit B eins oder B zwei bleibt in der Ebene. Nur der neue Vektor ändert den Abstand zur Ebene. Im Ursprung ist der Abstand null. Also darf der neue Vektor in einer Rundreise gar nicht vorkommen. Dann bleiben B eins und B zwei, und die haben keine echte Rundreise.
-Die drei Vektoren B eins, B zwei und eins, eins, null sind linear unabhängig.
+In space, the same idea works. B one, B two and the vector one, one, two all lie in the plane E. There we find a round trip: minus B one, minus B two, plus one, one, two.
+Now take the vector one, one, zero instead. It points out of the plane and ends two units below it, measured vertically. Every step with B one or B two stays in the plane. Only the new vector changes the distance to the plane. At the origin, the distance is zero. So the new vector cannot appear in a round trip at all. That leaves B one and B two, and they have no real round trip.
+The three vectors B one, B two and one, one, zero are linearly independent.
 
-Zum Schluss eine Folge, die wir bei der Basis brauchen. Zurück in die Ebene, zum Punkt W gleich vier, fünf. Dorthin führen jetzt zwei Wege: einmal V eins plus zweimal V zwei, oder V zwei plus V drei. Der Unterschied zwischen beiden Wegen ist genau unsere Rundreise. Wo es eine echte Rundreise gibt, ist der Weg zu einem Punkt nicht eindeutig.
+Finally, a consequence we'll need for bases. Back to the plane, to the point W equals four, five. Now two paths lead there: one times V one plus two times V two, or V two plus V three. The difference between the two paths is exactly our round trip. Where there is a real round trip, the path to a point is not unique.

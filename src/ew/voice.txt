@@ -1,35 +1,35 @@
-Für diese Mathe-eins-Klausuraufgabe müsstest du normalerweise ein Polynom dritten Grades lösen. Aber wenn du genau hinschaust, kannst du den ersten Eigenwert direkt ablesen.
+For this linear algebra exam problem, you'd normally have to find the roots of a cubic polynomial. But if you look closely, you can read off the first eigenvalue right away.
 
-Schau dir einmal die einzelnen Zeilen dieser Matrix an.
+Take a look at the individual rows of this matrix.
 
-Vier plus eins plus eins ergibt sechs.
+Four plus one plus one equals six.
 
-Eins plus drei plus zwei ergibt ebenfalls sechs.
+One plus three plus two also equals six.
 
-Und auch die letzte Zeile ergibt sechs.
+And the last row adds up to six as well.
 
-Und jetzt kommt der Trick. Wenn alle Zeilensummen einer Matrix gleich sind, dann ist genau diese Summe ein Eigenwert.
+And here comes the trick. If all the row sums of a matrix are equal, then exactly that sum is an eigenvalue.
 
-Warum? Multiplizieren wir die Matrix mit einem Vektor aus lauter Einsen, erhalten wir genau denselben Vektor, nur mit sechs multipliziert. Und das ist genau die Definition eines Eigenvektors zum Eigenwert sechs.
+Why? If we multiply the matrix by a vector of all ones, we get exactly the same vector, just multiplied by six. And that is exactly the definition of an eigenvector with eigenvalue six.
 
-Aber wie finden wir jetzt die beiden anderen Eigenwerte? Dafür nutzen wir zwei weitere Eigenschaften.
+But how do we find the other two eigenvalues? For that, we use two more properties.
 
-Die Summe aller Eigenwerte entspricht der Spur der Matrix. Also der Summe ihrer Hauptdiagonale.
+The sum of all eigenvalues equals the trace of the matrix. That is, the sum of its main diagonal.
 
-Vier plus drei plus drei ergibt zehn. Da wir einen Eigenwert bereits kennen, müssen die beiden anderen zusammen vier ergeben.
+Four plus three plus three equals ten. Since we already know one eigenvalue, the other two must add up to four.
 
-Die zweite Eigenschaft ist, dass das Produkt aller Eigenwerte der Determinante entspricht.
+The second property is that the product of all eigenvalues equals the determinant.
 
-Und die berechnen wir mit der Regel von Sarrus.
+And we calculate that using the rule of Sarrus.
 
-Wir multiplizieren die drei absteigenden Diagonalen und addieren die Ergebnisse. Anschließend ziehen wir die Produkte der drei aufsteigenden Diagonalen ab.
+We multiply along the three downward diagonals and add the results. Then we subtract the products of the three upward diagonals.
 
-Damit erhalten wir achtzehn.
+That gives us eighteen.
 
-Und jetzt bist du dran. Welche beiden Zahlen ergeben addiert vier und multipliziert drei?
+And now it's your turn. Which two numbers add up to four and multiply to three?
 
-Genau. Eins und drei.
+Exactly. One and three.
 
-Und damit haben wir alle drei Eigenwerte bestimmt, ohne das charakteristische Polynom aufstellen zu müssen.
+And with that, we've found all three eigenvalues, without ever having to set up the characteristic polynomial.
 
-UniMathe im App- und Play Store – für deine nächste Matheklausur.
+UniMathe, on the App Store and Google Play. For your next math exam.

@@ -10,7 +10,7 @@ import {C, H, W} from '../theme';
 import {F, useTexFonts} from '../fonts';
 import {bump, clamp, easeInOutCubic, easeOutCubic, lerp, sec, springOS} from '../math';
 import {Backdrop, Grain, Tex, useSec} from '../ui';
-import {A as SA, E as SE, MUSIC, T, V, VOICE, VOICE_PIECES} from './timeline';
+import {A as SA, E as SE, MUSIC, T, W as SW, VOICE, VOICE_PIECES} from './timeline';
 import {Atom, atomAt, frac, hide, layoutState, mix, MState, Morph, Node, rgba, Row, shadow, show, stateIndex, useTexReady} from './kit';
 import {ease} from './common';
 import {AppPill, Cta, GridBg, LogoCta, Subtitles} from './shell';
@@ -182,8 +182,8 @@ const Hook: React.FC = () => {
   const barsO = show(t, T.mat - 0.1, 0.4) * (1 - e);
   return (
     <>
-      <div style={{position: 'absolute', left: 0, width: 1040, top: 302, textAlign: 'center', fontFamily: F.mono, fontWeight: 600, fontSize: 34, letterSpacing: '.1em', color: WH, opacity: 1 - ease(t, T.zeilen, 0.4)}}>MATHE 1 KLAUSURAUFGABE</div>
-      <div style={{position: 'absolute', left: 0, width: 1040, top: lerp(350, 304, small), textAlign: 'center', fontFamily: F.display, fontWeight: 700, fontSize: 50, letterSpacing: '-.02em', color: C.vec, opacity: end, transform: `scale(${lerp(1, 0.74, small)})`, transformOrigin: '520px 0'}}>Eigenwerte bestimmen</div>
+      <div style={{position: 'absolute', left: 0, width: 1040, top: 302, textAlign: 'center', fontFamily: F.mono, fontWeight: 600, fontSize: 34, letterSpacing: '.1em', color: WH, opacity: 1 - ease(t, T.zeilen, 0.4)}}>LINEAR ALGEBRA EXAM PROBLEM</div>
+      <div style={{position: 'absolute', left: 0, width: 1040, top: lerp(350, 304, small), textAlign: 'center', fontFamily: F.display, fontWeight: 700, fontSize: 50, letterSpacing: '-.02em', color: C.vec, opacity: end, transform: `scale(${lerp(1, 0.74, small)})`, transformOrigin: '520px 0'}}>Find the eigenvalues</div>
       {out < 1 && t < T.zeilen ? (
         <div style={{position: 'absolute', left: 0, top: 0, width: 1040, height: H, opacity: dim * (1 - out), transform: `translateY(${-90 * out}px) scale(${1 - 0.3 * out})`, transformOrigin: '520px 900px'}}>
           <Num x={CX} y={868} tex="\det(A-\lambda I) = 0" size={62} o={show(t, T.det, 0.5)} />
@@ -256,9 +256,9 @@ const Fly: React.FC<{tex: string; color: string; from: Src; to: Src; at: number;
 const RS = 92;
 // Wortzeiten: n = die drei Zahlen, p = die beiden Plus, e = „=“, r = „sechs“
 const ROWS = [
-  {n: [V(13.9), V(14.63), V(15.37)], p: [V(14.34), V(15.11)], e: V(15.85), r: V(16.26), from: T.r1 - 0.45, end: SE(4)},
-  {n: [V(17.38), V(18.05), V(18.79)], p: [V(17.76), V(18.37)], e: V(19.3), r: V(20.14), from: T.r2 - 0.4, end: SE(5)},
-  {n: [V(21.25), V(21.42), V(21.59)], p: [V(21.4), V(21.57)], e: V(22.0), r: V(22.37), from: T.r3 - 0.4, end: SE(6)},
+  {n: [SW(4, 'Four'), SW(4, 'one'), SW(4, 'one', 1)], p: [SW(4, 'plus'), SW(4, 'plus', 1)], e: SW(4, 'equals'), r: SW(4, 'six'), from: T.r1 - 0.45, end: SE(4)},
+  {n: [SW(5, 'One'), SW(5, 'three'), SW(5, 'two')], p: [SW(5, 'plus'), SW(5, 'plus', 1)], e: SW(5, 'equals'), r: SW(5, 'six'), from: T.r2 - 0.4, end: SE(5)},
+  {n: [SA(6) + 0.27, SA(6) + 0.44, SA(6) + 0.61], p: [SA(6) + 0.42, SA(6) + 0.59], e: SW(6, 'up'), r: SW(6, 'six'), from: T.r3 - 0.4, end: SE(6)},
 ].map((r, i, all) => ({...r, to: all[i + 1] ? all[i + 1].from : r.end + 1.0}));
 const rowNodes = (i: number): Node[] => [a('n0', `${MAT[i][0]}`), a('p0', '+'), a('n1', `${MAT[i][1]}`), a('p1', '+'), a('n2', `${MAT[i][2]}`), a('e', '='), a('r', `${ROWSUM[i]}`)];
 const SIDE_X = 800;
@@ -450,7 +450,7 @@ const QP = {pad: 0.3};
 const SQ = 0.9; // lange Zeilen etwas kleiner (Safe Area)
 const SUMQ: MState[] = [
   {at: T.sum - 0.1, scale: SQ, nodes: [a('l1', L1, BL), a('s1', '+'), a('l2', L2, YE), a('s2', '+'), a('l3', L3, TQ)]},
-  {at: T.spur - 0.25, dur: 0.5, scale: SQ, nodes: eqS([a('r', '\\mathrm{Spur}(A)', WH, {delay: 0.3})], l1n, 0.3)},
+  {at: T.spur - 0.25, dur: 0.5, scale: SQ, nodes: eqS([a('r', '\\mathrm{tr}(A)', WH, {delay: 0.3})], l1n, 0.3)},
   {at: T_TEN, dur: 0.6, scale: SQ, nodes: eqS([a('r', `${TRACE}`)], l1n)},
   {at: T.kennen, dur: 0.6, scale: SQ, nodes: eqS([a('r', `${TRACE}`)], [a('l1', '6', BL), a('s1', '+')])},
   {at: T.minus, dur: 0.5, scale: 0.87, nodes: [a('l1', '6', BL), a('s1', '+'), a('l2', L2, YE), a('s2', '+'), a('l3', L3, TQ), a('m1', '-', BL, {delay: 0.3}), a('x1', '6', BL, {delay: 0.3}), a('e', '='), a('r', `${TRACE}`), a('m2', '-', BL, {delay: 0.3}), a('x2', '6', BL, {delay: 0.3})]},
@@ -459,7 +459,7 @@ const SUMQ: MState[] = [
   {at: T.dran + 0.25, dur: 0.6, nodes: [], rows: [abs(sumEq(L2, L3, 1, {}, 'q'), BIG.y1, BIG.s, YS, QS)]},
   {at: T.welche, dur: 0.6, nodes: [], rows: [abs(sumEq('?', '?', 0, QP, 'q'), BIG.y1, BIG.s, YS, QS)]},
 ];
-const SPUR: Node[] = [a('sp', '\\mathrm{Spur}(A)'), a('e', '='), a('n0', `${MAT[0][0]}`), a('p0', '+'), a('n1', `${MAT[1][1]}`), a('p1', '+'), a('n2', `${MAT[2][2]}`), a('e2', '='), a('r', `${TRACE}`)];
+const SPUR: Node[] = [a('sp', '\\mathrm{tr}(A)'), a('e', '='), a('n0', `${MAT[0][0]}`), a('p0', '+'), a('n1', `${MAT[1][1]}`), a('p1', '+'), a('n2', `${MAT[2][2]}`), a('e2', '='), a('r', `${TRACE}`)];
 const Trace: React.FC = () => {
   const t = useSec();
   if (t < T.wie || t > T.prod) return null;
@@ -489,14 +489,14 @@ const Trace: React.FC = () => {
         nodes={SPUR}
         y={YT}
         size={TS}
-        at={{sp: SA(18) + 0.1, e: SA(18) + 0.3, n0: V(56.62) - 0.42, p0: V(56.95), n1: V(57.25) - 0.42, p1: V(57.59), n2: V(57.88) - 0.42, e2: V(58.3), ...(t < T_TEN ? {r: T.zehn} : {})}}
+        at={{sp: SA(18) + 0.1, e: SA(18) + 0.3, n0: SW(19, 'Four') - 0.42, p0: SW(19, 'plus'), n1: SW(19, 'three') - 0.42, p1: SW(19, 'plus', 1), n2: SW(19, 'three', 1) - 0.42, e2: SW(19, 'equals'), ...(t < T_TEN ? {r: T.zehn} : {})}}
         src={{n0: p0, n1: cell(tt, 1, 1), n2: p1}}
         glow={{r: T.zehn}}
         o={o}
       />
       <Fly tex={`${TRACE}`} color={WH} from={{x: L.r.x, y: L.r.y, s: TS}} to={{x: ten.x, y: ten.y, s: QS * SQ}} at={T_TEN} dur={0.6} />
       <Fly tex="6" color={BL} from={{x: six.x, y: six.y, s: MEMO_S}} to={{x: l1.x, y: l1.y, s: QS * SQ}} at={T.kennen - 0.25} dur={0.75} arcX={-60} />
-      <Num x={CX} y={YT} tex={`\\bigl|\\; -${col(BL, '6')} \\text{ auf beiden Seiten}`} size={44} color={C.vec} o={show(t, T.minus + 0.1, 0.4) * hide(t, T.zus4 - 0.2, 0.3)} />
+      <Num x={CX} y={YT} tex={`\\bigl|\\; -${col(BL, '6')} \\text{ on both sides}`} size={44} color={C.vec} o={show(t, T.minus + 0.1, 0.4) * hide(t, T.zus4 - 0.2, 0.3)} />
     </>
   );
 };
@@ -550,7 +550,7 @@ const Sarrus: React.FC = () => {
       </Svg>
       {[0, 1].map((k) => (
         <Centered key={k} x={PX[k]} y={757} o={head(k, k ? T.rot : T.gruen)}>
-          <span style={{fontFamily: F.display, fontWeight: 700, fontSize: 36, color: k ? RD : GN, textShadow: shadow}}>{k ? '−  abziehen' : '+  addieren'}</span>
+          <span style={{fontFamily: F.display, fontWeight: 700, fontSize: 36, color: k ? RD : GN, textShadow: shadow}}>{k ? '−  subtract' : '+  add'}</span>
         </Centered>
       ))}
       {DIAGS.map((q, i) => {
@@ -677,9 +677,9 @@ const Quiz: React.FC = () => {
 /* ---------- Szene 7: Ergebnis und Zusammenfassung ---------- */
 
 const RULES: {l: string; r: string; tex: string}[] = [
-  {l: 'Gleiche Zeilensummen', r: 'Eigenwert', tex: `4{+}1{+}1 \\,=\\, 1{+}3{+}2 \\,=\\, 1{+}2{+}3 \\,=\\, ${col(BL, '6')}`},
-  {l: 'Spur', r: 'Summe der Eigenwerte', tex: `4+3+3 \\,=\\, 10 \\,=\\, ${col(BL, '6')}+${col(YE, '1')}+${col(TQ, '3')}`},
-  {l: 'Determinante', r: 'Produkt der Eigenwerte', tex: `\\det(A) \\,=\\, 18 \\,=\\, ${col(BL, '6')}\\cdot${col(YE, '1')}\\cdot${col(TQ, '3')}`},
+  {l: 'Equal row sums', r: 'eigenvalue', tex: `4{+}1{+}1 \\,=\\, 1{+}3{+}2 \\,=\\, 1{+}2{+}3 \\,=\\, ${col(BL, '6')}`},
+  {l: 'Trace', r: 'sum of the eigenvalues', tex: `4+3+3 \\,=\\, 10 \\,=\\, ${col(BL, '6')}+${col(YE, '1')}+${col(TQ, '3')}`},
+  {l: 'Determinant', r: 'product of the eigenvalues', tex: `\\det(A) \\,=\\, 18 \\,=\\, ${col(BL, '6')}\\cdot${col(YE, '1')}\\cdot${col(TQ, '3')}`},
 ];
 const Final: React.FC = () => {
   const t = useSec();
@@ -745,9 +745,9 @@ const SFX: S3[] = [
   [T.sechs + 0.35, 'click', 0.22],
   [T.defL, 'accent_small', 0.16],
   [T.haupt - 0.1, 'whoosh', 0.14],
-  [V(56.62), 'tick', 0.14],
-  [V(57.25), 'tick', 0.14],
-  [V(57.88), 'tick', 0.14],
+  [SW(19, 'Four'), 'tick', 0.14],
+  [SW(19, 'three'), 'tick', 0.14],
+  [SW(19, 'three', 1), 'tick', 0.14],
   [T.zehn, 'click', 0.2],
   [T.kennen + 0.45, 'tick', 0.16],
   [T.zus4, 'lock', 0.24],
@@ -829,7 +829,7 @@ const Stage: React.FC = () => {
       <Final />
       <Lam1 />
       <Centered y={1045} o={note}>
-        <div style={NOTE}>Gilt nur, wenn alle Zeilensummen gleich sind.</div>
+        <div style={NOTE}>Only works if all row sums are equal.</div>
       </Centered>
       <Frame states={SUMQ} cy={YS} size={QS} at={T.zus4 + 0.35} out={T.dran - 0.05} color={WH} memo={T.legS} />
       {t > T.sum - 0.2 && t < T.alle + 0.5 ? <Morph t={t} states={SUMQ} cx={CX} cy={YS} size={QS} o={hide(t, T.alle - 0.35, 0.35)} /> : null}

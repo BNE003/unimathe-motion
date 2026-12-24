@@ -57,9 +57,9 @@ const Centered: React.FC<{y: number; at: number; size: number; color?: string; w
 };
 
 const FEATURES: [string, number][] = [
-  ['Probeklausuren', T.cta + 1.5],
-  ['Übungsaufgaben', T.cta + 1.9],
-  ['Erklärvideos', T.cta + 2.3],
+  ['Practice exams', T.cta + 1.5],
+  ['Practice problems', T.cta + 1.9],
+  ['Explainer videos', T.cta + 2.3],
 ];
 export const Cta: React.FC = () => {
   const t = useSec();
@@ -67,7 +67,7 @@ export const Cta: React.FC = () => {
   return (
     <AbsoluteFill>
       <Centered y={400} at={T.cta + 0.1} size={46} weight={700} color={C.txt2}>
-        Für deine nächste Matheklausur
+        For your next math exam
       </Centered>
       <Centered y={826} at={T.cta + 0.18} size={104}>
         UniMathe
@@ -85,7 +85,7 @@ export const Cta: React.FC = () => {
         })}
       </div>
       <Centered y={1090} at={T.stores - 0.15} size={44} weight={700} color={WH}>
-        Im <span style={{color: C.blue}}>App Store</span> &amp; bei <span style={{color: GN}}>Google Play</span>
+        On the <span style={{color: C.blue}}>App Store</span> &amp; <span style={{color: GN}}>Google Play</span>
       </Centered>
     </AbsoluteFill>
   );

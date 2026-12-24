@@ -1,0 +1,58 @@
+On the clock with six hours, you can not only add, but also multiply. What does times two do? Every hour jumps to its double. One to two, two to four, three to six, and six is zero here. Four jumps to two, five to four. On the number line, times two was a stretch. On the clock, stretching means: the band becomes twice as long and winds around twice. In the process, two hours always fall onto each other.
+
+Times three winds around three times, and only zero and three are left. And times five? Here, nothing falls onto anything else. Times five reflects the clock, because on this clock five is the same as minus one.
+
+Let's see what lands on zero with times two: zero and three. Two times three is zero, although neither of the two factors is zero. Such elements are called zero divisors. In the words of the lesson on groups: times two has a kernel that is larger than just zero.
+
+This has consequences. Two times one is two, and two times four is two as well. Cancelling would claim that one equals four. You may only cancel if times A lets nothing fall together, and that is the case exactly when the kernel consists only of zero. Here, the difference of four and one, so three, lies in the kernel.
+
+Where do the zero divisors come from? Three steps of length two lead once all the way around, because six is two times three. This is true on every clock. If the path of a number returns to zero before the full lap, the number is a zero divisor, and the number of steps is its partner.
+
+On the clock with seven hours, this never happens, because seven is a prime number. Every multiplication brings all the hours to different places, and you may cancel. A commutative ring without zero divisors is called an integral domain. The integers are one, and so are the polynomials.
+
+A zero divisor folds the clock. Where nothing is folded, you may cancel.
+===
+the same as minus one. | larger than just zero. | is its partner. | On the clock with six hours | What does times two do | Every hour jumps | One to two | three to six | Four jumps | On the number line, times two was | On the clock, stretching | In the process, two | Times three winds | And times five | Times five reflects | Let's see what | Two times three is zero | Such elements are | times two has a kernel | This has consequences | Two times one is two | Cancelling would claim | You may only cancel | Here, the difference | Where do the zero divisors | Three steps of length two | This is true on every clock | If the path of a number | On the clock with seven | Every multiplication brings | A commutative ring without | The integers are | A zero divisor folds
+===
+V0=Multiplying on the clock
+V1=Zero divisors
+V2=Cancelling
+V3=Where zero divisors come from
+V4=Integral domains
+V5=Times 2: every hour jumps to its double.
+V6=On the clock, stretching means: the band winds around.
+V7=Times 5 doesn’t fold, it reflects: 5 = −1.
+V8=What lands on
+V9=zero?
+V10=Zero divisor: a ≠ 0, and there is b ≠ 0 with ab = 0.
+V11=Where things fall together, you may not cancel.
+V12=Cancelling a is allowed ⇔ the kernel of times a is
+V13=.
+V14=Three steps of length 2 make a full lap.
+V15=If the path of a returns to 0 before the full lap, a is a zero divisor.
+V16=With 7 hours, no multiplication folds.
+V17=Integral domain: no zero divisors, cancelling allowed.
+V18=A zero divisor folds the clock. Where nothing is folded,
+V19=you may cancel.
+V20=Rings · Chapter 3
+V21=When the clock folds
+V22=Zero divisors and
+V23=cancelling.
+s0=× ${a}:
+s1=wound around twice
+s2=two hours in one place
+s3=row 2 of the table
+s4=left: 0 and 3
+s5=nothing falls together
+s6=5 = −1: reflecting
+s7=kernel of times 2:
+s8=zero divisors: 2 and 3
+s9=kernel of ×3: {0, 2, 4}
+s10=kernel of ×5: {0}
+s11=but 1 ≠ 4
+s12=4 − 1 = 3 lies in the kernel
+s13=path returns to 0 before the full lap
+s14=⇒ zero divisor, partner = number of steps
+s15=times ${fa}: all different
+s16=folded: 0 of 6
+s17=integral domain

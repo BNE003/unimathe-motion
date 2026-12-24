@@ -1,0 +1,65 @@
+Times five reflects the clock with six hours. This movement can be undone, you simply reflect once more. Five times five is twenty-five, and on this clock that is one. Times two, on the other hand, cannot be taken back. Two arrows arrive at two, from one and from four. Where should the way back lead? And one is never hit.
+
+An element A for which times A can be undone is called a unit. For that, it is enough to hit one. If A times B equals one, then times B takes times A back again.
+
+On a clock, folding and hitting are closely connected. Six hours send six arrows to six places. If no arrow falls onto another, every place is hit, including one. That's why on a clock, every element is either zero, a unit or a zero divisor. On the number line, this argument doesn't work. There, times two lets nothing fall together and still doesn't hit any odd number. In the integers, two is neither a unit nor a zero divisor.
+
+Which numbers are units on the clock with twelve hours? Times A hits exactly the hours that the path with step size A reaches. These are the multiples of the greatest common divisor of A and twelve. One is only among them if this divisor is one. So the units are one, five, seven and eleven, the four stars from the lesson on groups. What generated the whole clock there can be reversed here.
+
+The inverse lies on the star. With step size seven, you stand on one after seven steps. Seven times seven is forty-nine, so four full laps and one. On large clocks, you don't walk along the star, you calculate with the Euclidean algorithm.
+
+The units form a group. Two reversible movements one after the other can be reversed again, backwards, like socks and shoes. On the clock with seven hours, every number except zero is a unit. There you can divide by everything except zero. A commutative ring like this is called a field, and it is the topic of the next lesson.
+
+For a unit, multiplying can be undone. On a clock, this is the case exactly when the number and the number of hours are coprime.
+===
+one is never hit. | neither a unit nor a zero divisor. | can be reversed here. | Times five reflects the clock with | This movement can be | Five times five is | Times two, on | Two arrows arrive | Where should | And one is never | An element A for which | For that, it is enough | If A times B equals one | On a clock, folding | Six hours send | If no arrow | That's why on a clock | On the number line, this | There, times two lets | In the integers, two | Which numbers are units | Times A hits exactly | These are the multiples | One is only among | So the units are | What generated the whole | The inverse lies | With step size seven | Seven times seven is | On large clocks | The units form a group | Two reversible movements | On the clock with seven hours | There you can divide | A commutative ring like this | For a unit, multiplying
+===
+V0=Taking back
+V1=Zero, unit or zero divisor
+V2=The units of ℤ/12
+V3=The inverse
+V4=The group of units
+V5=Times 5 can be taken back, times 2 cannot.
+V6=Unit: times a can be undone.
+V7=a \in R^\times \iff \text{there is } b \text{ with } \cY{ab = 1}
+V8=Six arrows, six places.
+V9=If nothing falls together, every place is hit, including 1.
+V10=This only works for finitely many places.
+V11=Times a hits the
+V12=multiples of the gcd.
+V13=a \in (\mathbb{Z}/n)^\times \iff \gcd(a, n) = 1
+V14=In “Groups” they generated the clock, here they can be reversed.
+V15=The inverse lies on the star.
+V16=The units form a group.
+V17=In ℤ/7, all except 0 are units. There you can divide.
+V18=For a unit, multiplying
+V19=can be undone.
+V20=Rings · Chapter 4
+V21=What can be reversed
+V22=Units and the
+V23=gcd.
+V24=Units
+s0=times 5
+s1=times 2
+s2=no x with 2x = 1
+s3=unit
+s4=not a unit
+s6=zero divisor
+s7=free places: ${free}
+s8=nothing falls together
+s9=odd numbers: never hit
+s10=2 in ℤ: neither unit nor zero divisor
+s11=times 8 hits 0, 4, 8
+s12=multiples of gcd = 4
+s13=1 is missing
+s14=generators of (ℤ/12, +)
+s15=units of (ℤ/12, ·)
+s16=gcd(a, 12) = 1
+s17=Steps: ${steps}
+s18=Laps: ${Math.floor((7 * steps) / 12)}
+s20=large clocks:
+s21=Euclidean algorithm
+s22=every product is a unit again
+s23=(ab)⁻¹ = b⁻¹a⁻¹  like socks and shoes
+s24=all except 0 reversible
+s25=field

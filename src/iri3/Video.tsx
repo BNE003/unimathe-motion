@@ -29,55 +29,55 @@ export const VideoIRI3: React.FC = () => {
       <Stage grid={false} light={[1300, 520]} />
       <Canvas3D t={t} draw={draw} />
 
-      <Kicker x={X} y={110} p={s1}>Zurücknehmen</Kicker>
-      <Kicker x={X} y={110} p={s2}>Null, Einheit oder Nullteiler</Kicker>
-      <Kicker x={X} y={110} p={s3}>Die Einheiten von ℤ/12</Kicker>
-      <Kicker x={X} y={110} p={s4}>Das Inverse</Kicker>
-      <Kicker x={X} y={110} p={s5}>Die Einheitengruppe</Kicker>
+      <Kicker x={X} y={110} p={s1}>Taking back</Kicker>
+      <Kicker x={X} y={110} p={s2}>Zero, unit or zero divisor</Kicker>
+      <Kicker x={X} y={110} p={s3}>The units of ℤ/12</Kicker>
+      <Kicker x={X} y={110} p={s4}>The inverse</Kicker>
+      <Kicker x={X} y={110} p={s5}>The group of units</Kicker>
 
       <Lead x={X} y={210} size={40} width={600} p={s1 * prog(t, T.m5, 0.6)}>
-        Mal 5 lässt sich zurücknehmen, mal 2 nicht.
+        Times 5 can be taken back, times 2 cannot.
       </Lead>
       <Lead x={X} y={370} size={32} width={560} p={s1 * prog(t, T.einheit, 0.6)} color={TEXT.secondary}>
-        Einheit: Mal a lässt sich rückgängig machen.
+        Unit: times a can be undone.
       </Lead>
-      <Tex tex={String.raw`a \in R^\times \iff \text{es gibt } b \text{ mit } \cY{ab = 1}`} x={X} y={500} size={34} opacity={s1 * prog(t, T.genuegt, 0.6)} />
+      <Tex tex={String.raw`a \in R^\times \iff \text{there is } b \text{ with } \cY{ab = 1}`} x={X} y={500} size={34} opacity={s1 * prog(t, T.genuegt, 0.6)} />
 
       <Lead x={X} y={210} size={40} width={600} p={s2 * prog(t, T.uhr, 0.6)}>
-        Sechs Pfeile, sechs Plätze.
+        Six arrows, six places.
       </Lead>
       <Lead x={X} y={330} size={32} width={560} p={s2 * prog(t, T.faellt, 0.6)} color={TEXT.secondary}>
-        Fällt nichts aufeinander, wird jeder Platz getroffen, auch die 1.
+        If nothing falls together, every place is hit, including 1.
       </Lead>
       <Lead x={X} y={480} size={32} width={560} p={s2 * prog(t, T.gerade, 0.6)} color={TEXT.secondary}>
-        Das gilt nur für endlich viele Plätze.
+        This only works for finitely many places.
       </Lead>
 
       <Lead x={X} y={210} size={40} width={600} p={s3 * prog(t, T.trifft, 0.6)}>
-        Mal a trifft die <Marker p={prog(t, T.vielf + 0.6, 0.6)}>Vielfachen des ggT.</Marker>
+        Times a hits the <Marker p={prog(t, T.vielf + 0.6, 0.6)}>multiples of the gcd.</Marker>
       </Lead>
-      <Tex tex={String.raw`a \in (\mathbb{Z}/n)^\times \iff \operatorname{ggT}(a, n) = 1`} x={X} y={400} size={38} opacity={s3 * prog(t, T.einh, 0.6)} />
+      <Tex tex={String.raw`a \in (\mathbb{Z}/n)^\times \iff \gcd(a, n) = 1`} x={X} y={400} size={38} opacity={s3 * prog(t, T.einh, 0.6)} />
       <Lead x={X} y={500} size={30} width={560} p={s3 * prog(t, T.was, 0.6)} color={TEXT.secondary}>
-        In „Gruppen“ erzeugten sie die Uhr, hier lassen sie sich umkehren.
+        In “Groups” they generated the clock, here they can be reversed.
       </Lead>
 
       <Lead x={X} y={210} size={40} width={600} p={s4 * prog(t, T.inv, 0.6)}>
-        Das Inverse liegt auf dem Stern.
+        The inverse lies on the star.
       </Lead>
       <Tex tex={String.raw`7 \cdot \cY{7} = 49 \equiv 1, \quad 7^{-1} = 7`} x={X} y={390} size={40} opacity={s4 * prog(t, T.sxs, 0.6)} />
 
       <Lead x={X} y={210} size={40} width={600} p={s5 * prog(t, T.gruppe, 0.6)}>
-        Die Einheiten bilden eine Gruppe.
+        The units form a group.
       </Lead>
       <Lead x={X} y={330} size={30} width={560} p={s5 * prog(t, T.teilen, 0.6)} color={TEXT.secondary}>
-        In ℤ/7 sind alle außer 0 Einheiten. Dort kann man teilen.
+        In ℤ/7, all except 0 are units. There you can divide.
       </Lead>
       <Takeaway x={X} y={480} width={620} size={38} p={clamp((t - T.schluss) / 1.4) * (1 - prog(t, OUTRO, 0.4))}>
-        Bei einer Einheit lässt sich das Multiplizieren <Marker p={prog(t, T.schluss + 2.2, 0.7)}>rückgängig machen.</Marker>
+        For a unit, multiplying <Marker p={prog(t, T.schluss + 2.2, 0.7)}>can be undone.</Marker>
       </Takeaway>
 
-      <TitleLayer t={t} T={T} origin={C3} step={60} kicker="Ringe · Kapitel 4" title="Wer sich umkehren lässt" size={116} lead={<>Einheiten und der <Marker p={prog(t, T.mark, 0.7)}>ggT.</Marker></>} />
-      <OutroLayer t={t} at={OUTRO} origin={C3} step={60} title="Einheiten" />
+      <TitleLayer t={t} T={T} origin={C3} step={60} kicker="Rings · Chapter 4" title="What can be reversed" size={116} lead={<>Units and the <Marker p={prog(t, T.mark, 0.7)}>gcd.</Marker></>} />
+      <OutroLayer t={t} at={OUTRO} origin={C3} step={60} title="Units" />
       <VoiceTrack clips={CLIPS} src={VOICE} ready={VOICE_READY} />
       <Sfx at={T.reveal} src="sfx/whoosh.wav" vol={0.12} />
       <Sfx at={T.fxf + 0.8} src="sfx/tick.wav" vol={0.08} />

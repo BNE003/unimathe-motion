@@ -1,7 +1,7 @@
-Zu den ganzen Zahlen gehören zwei Rechenarten. Plus verschiebt die Zahlengerade. Mal streckt sie, und mal minus eins spiegelt sie sogar. Beide hängen über eine einzige Regel zusammen, das Distributivgesetz.
+Two operations belong to the integers. Plus shifts the number line. Times stretches it, and times minus one even reflects it. Both are connected by one single rule, the distributive law.
 
-Eine Menge mit Plus und Mal, die so zusammenarbeiten, heißt Ring. Ringe gibt es überall: auf der Uhr, bei Polynomen, bei Matrizen. Und nicht überall gelten die gewohnten Regeln. Auf der Uhr mit sechs Stunden ist zwei mal drei gleich null.
+A set with plus and times that work together like this is called a ring. Rings are everywhere: on the clock, with polynomials, with matrices. And the usual rules don't hold everywhere. On the clock with six hours, two times three equals zero.
 
-In dieser Lektion siehst du, warum minus mal minus plus ist. Warum man auf manchen Uhren nicht kürzen darf. Welche Zahlen sich umkehren lassen. Warum Polynome rechnen wie Zahlen. Und wie man eine große Rechnung im Kleinen kontrolliert.
+In this lesson, you'll see why minus times minus is plus. Why you may not cancel on some clocks. Which numbers can be reversed. Why polynomials calculate like numbers. And how to check a large calculation on a small scale.
 
-Fangen wir an.
+Let's begin.

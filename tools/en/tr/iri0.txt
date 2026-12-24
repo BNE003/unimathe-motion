@@ -1,0 +1,37 @@
+Two operations belong to the integers. Plus shifts the number line. Times stretches it, and times minus one even reflects it. Both are connected by one single rule, the distributive law.
+
+A set with plus and times that work together like this is called a ring. Rings are everywhere: on the clock, with polynomials, with matrices. And the usual rules don't hold everywhere. On the clock with six hours, two times three equals zero.
+
+In this lesson, you'll see why minus times minus is plus. Why you may not cancel on some clocks. Which numbers can be reversed. Why polynomials calculate like numbers. And how to check a large calculation on a small scale.
+
+Let's begin.
+===
+the distributive law. | Two operations belong | Plus shifts the | Times stretches it | and times minus one | Both are connected | A set with plus and times | Rings are everywhere | And the usual rules | On the clock with six | In this lesson, you'll see | Why you may not | Which numbers can | Why polynomials calculate | And how to check a large | Let's begin
+===
+V0=times 2: stretch
+V1=times −1: reflect
+V3=Ring
+V4=Clock
+V5=Polynomials
+V6=Matrices
+V7=Stretching, reflecting, distributing
+V8=When the clock folds
+V9=What can be reversed
+V10=Numbers without carries
+V11=Calculating on a small scale
+V12=Two operations
+V13=One structure
+V14=In this lesson
+V15=Plus shifts,
+V16=times stretches.
+V17=The distributive law connects the two.
+V18=Plus and times that work together like this: a
+V19=ring.
+V20=The usual rules don’t hold everywhere.
+V21=Videos in this lesson
+V22=Rings · Introduction
+V23=Plus and times
+V24=Two operations,
+V25=one rule in between.
+V26=Rings
+V27=Let’s go

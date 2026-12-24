@@ -28,7 +28,7 @@ const phaseSquare = (ctx: Ctx, t: number) => {
   label(ctx, [XC, YT], fmt(C), {size: 50, color: CHALK, alpha: top, weight: 800, mono: true});
   label(ctx, [XC + 190, YT], '?', {size: 56, color: KOR, alpha: top * (1 - prog(t, T.beide, 0.5)), weight: 800});
   label(ctx, [1360, 220], 'in ℤ', {size: 28, color: MIST, alpha: a * prog(t, T.schneller, 0.5), weight: 700});
-  label(ctx, [1360, YB + 110], 'auf der Uhr mit 9 Stunden', {size: 28, color: MIST, alpha: a * prog(t, T.schneller + 0.8, 0.5), weight: 700});
+  label(ctx, [1360, YB + 110], 'on the clock with 9 hours', {size: 28, color: MIST, alpha: a * prog(t, T.schneller + 0.8, 0.5), weight: 700});
   // Pfeile nach unten
   const down = (x: number, at: number, v: string, col: string) => {
     const k = a * prog(t, at, 0.5);
@@ -43,14 +43,14 @@ const phaseSquare = (ctx: Ctx, t: number) => {
   label(ctx, [1360, YB], '= 8', {size: 56, color: YEL, alpha: a * prog(t, T.exe + 0.6, 0.4), weight: 800, mono: true});
   label(ctx, [1500, YB], '=', {size: 56, color: YEL, alpha: a * prog(t, T.beide, 0.4), weight: 800});
   check(ctx, [XC + 150, YB], 52, YEL, a * prog(t, T.beide + 0.4, 0.5), prog(t, T.beide + 0.4, 0.6));
-  chip(ctx, [1330, 870], 'Ringhomomorphismus:  + und · werden mitgenommen, 1 bleibt 1', LAV, {alpha: a * prog(t, T.so, 0.5), size: 26});
+  chip(ctx, [1330, 870], 'ring homomorphism:  + and · are taken along, 1 stays 1', LAV, {alpha: a * prog(t, T.so, 0.5), size: 26});
 };
 
 /* ---------- Akt 2: Quersumme aus dem Ziffernpolynom ---------- */
 const phaseDigits = (ctx: Ctx, t: number) => {
   const a = prog(t, T.aber - 0.2, 0.6) * (1 - prog(t, T.haette - 0.3, 0.5));
   if (a <= 0.005) return;
-  label(ctx, [1330, 250], 'Ziffernpolynom x³ + 2x² + 3x + 4 bei x = 10', {size: 30, color: MIST, alpha: a * prog(t, T.ausd + 0.8, 0.5), weight: 700});
+  label(ctx, [1330, 250], 'digit polynomial x³ + 2x² + 3x + 4 at x = 10', {size: 30, color: MIST, alpha: a * prog(t, T.ausd + 0.8, 0.5), weight: 700});
   const parts = [
     ['1 · ', '10³'],
     [' + 2 · ', '10²'],
@@ -75,22 +75,22 @@ const phaseDigits = (ctx: Ctx, t: number) => {
   });
   chip(ctx, [1330, 480], '10 = 9 + 1  ≡  1', MINT, {alpha: a * prog(t, T.auf9 + 0.6, 0.5), size: 34});
   label(ctx, [1330, 600], '1234  ≡  1 + 2 + 3 + 4 = 10  ≡  1', {size: 44, color: YEL, alpha: a * prog(t, T.jede + 1.6, 0.5), weight: 800, mono: true});
-  label(ctx, [1330, 720], 'Rest der Zahl = Rest der Quersumme', {size: 36, color: YEL, alpha: a * prog(t, T.derR, 0.5), weight: 800});
-  label(ctx, [1330, 800], 'Neunerprobe = Ziffernpolynom bei x = 1', {size: 30, color: MINT, alpha: a * prog(t, T.derR + 2.0, 0.5), weight: 700});
+  label(ctx, [1330, 720], 'remainder of the number = remainder of the digit sum', {size: 36, color: YEL, alpha: a * prog(t, T.derR, 0.5), weight: 800});
+  label(ctx, [1330, 800], 'casting out nines = digit polynomial at x = 1', {size: 30, color: MINT, alpha: a * prog(t, T.derR + 2.0, 0.5), weight: 700});
 };
 
 /* ---------- Akt 3: Rechenfehler und Zahlendreher ---------- */
 const ROWS = [
-  {n: C, at: () => T.haette - 0.2, ok: true, note: 'richtig', col: YEL},
-  {n: WRONG, at: () => T.haette + 0.6, ok: false, note: 'sicher falsch', col: KOR},
-  {n: SWAP, at: () => T.vorsicht + 1.6, ok: true, note: 'Zahlendreher: trotzdem falsch', col: KOR},
+  {n: C, at: () => T.haette - 0.2, ok: true, note: 'right', col: YEL},
+  {n: WRONG, at: () => T.haette + 0.6, ok: false, note: 'definitely wrong', col: KOR},
+  {n: SWAP, at: () => T.vorsicht + 1.6, ok: true, note: 'swapped digits: still wrong', col: KOR},
 ];
 const phaseErrors = (ctx: Ctx, t: number) => {
   const a = prog(t, T.haette - 0.2, 0.6) * (1 - prog(t, T.hier - 0.3, 0.5));
   if (a <= 0.005) return;
-  label(ctx, [1330, 240], 'Die Probe verlangt Rest 1 · 8 = 8', {size: 32, color: MIST, alpha: a, weight: 700});
-  label(ctx, [1130, 320], 'Quersumme', {size: 24, color: MIST, alpha: a, weight: 700});
-  label(ctx, [1300, 320], 'Rest', {size: 24, color: MIST, alpha: a, weight: 700});
+  label(ctx, [1330, 240], 'The test requires remainder 1 · 8 = 8', {size: 32, color: MIST, alpha: a, weight: 700});
+  label(ctx, [1130, 320], 'digit sum', {size: 24, color: MIST, alpha: a, weight: 700});
+  label(ctx, [1300, 320], 'remainder', {size: 24, color: MIST, alpha: a, weight: 700});
   ROWS.forEach((r, i) => {
     const y = 410 + i * 120;
     const k = a * prog(t, r.at(), 0.5);
@@ -108,7 +108,7 @@ const phaseErrors = (ctx: Ctx, t: number) => {
     if (i === 2) linePx(ctx, [820, y], [1050, y], {color: KOR, alpha: nk, width: 4});
   });
   // die vertauschten Ziffern
-  label(ctx, [940, 690], '0 und 6 vertauscht', {size: 24, color: KOR, alpha: a * prog(t, T.vorsicht + 2.2, 0.5) * (0.6 + 0.4 * bump(t, T.vorsicht + 2.4, 1.2)), weight: 700});
+  label(ctx, [940, 690], '0 and 6 swapped', {size: 24, color: KOR, alpha: a * prog(t, T.vorsicht + 2.2, 0.5) * (0.6 + 0.4 * bump(t, T.vorsicht + 2.4, 1.2)), weight: 700});
 };
 
 /* ---------- Akt 4: die Elferprobe ---------- */
@@ -117,7 +117,7 @@ const phaseEleven = (ctx: Ctx, t: number) => {
   if (a <= 0.005) return;
   chip(ctx, [1330, 240], '10 = 11 − 1  ≡  −1', SKY, {alpha: a * prog(t, T.dort + 0.4, 0.5), size: 34});
   label(ctx, [1330, 330], '1234 ≡ 4 − 3 + 2 − 1 = 2      5678 ≡ 8 − 7 + 6 − 5 = 2', {size: 30, color: CHALK, alpha: a * prog(t, T.aus + 1.0, 0.5), weight: 700, mono: true});
-  label(ctx, [1330, 390], 'Die Probe verlangt Rest 2 · 2 = 4', {size: 30, color: MIST, alpha: a * prog(t, T.aus + 2.4, 0.5), weight: 700});
+  label(ctx, [1330, 390], 'The test requires remainder 2 · 2 = 4', {size: 30, color: MIST, alpha: a * prog(t, T.aus + 2.4, 0.5), weight: 700});
   const rows = [
     {n: C, s: '2 − 5 + 6 − 6 + 0 − 0 + 7 = 4', ok: true, at: T.richtige},
     {n: SWAP, s: '2 − 5 + 6 − 0 + 6 − 0 + 7 = 16 ≡ 5', ok: false, at: T.faellt},
@@ -130,19 +130,19 @@ const phaseEleven = (ctx: Ctx, t: number) => {
     if (r.ok) check(ctx, [1780, y], 40, YEL, k * prog(t, r.at + 0.6, 0.4), prog(t, r.at + 0.6, 0.5));
     else cross(ctx, [1800, y], 34, KOR, k * prog(t, r.at + 0.8, 0.4));
   });
-  label(ctx, [1330, 800], 'Die Elferprobe findet den Zahlendreher.', {size: 32, color: YEL, alpha: a * prog(t, T.faellt + 1.0, 0.5), weight: 800});
+  label(ctx, [1330, 800], 'Casting out elevens finds the swapped digits.', {size: 32, color: YEL, alpha: a * prog(t, T.faellt + 1.0, 0.5), weight: 800});
 };
 
 /* ---------- Akt 5: Teilbarkeitsregeln ---------- */
 const CARDS = [
-  {n: 'durch 9', r: 'Quersumme', x: 'x = 1', col: MINT},
-  {n: 'durch 3', r: 'Quersumme', x: 'x = 1', col: MINT},
-  {n: 'durch 11', r: 'alternierende Quersumme', x: 'x = −1', col: SKY},
+  {n: 'by 9', r: 'digit sum', x: 'x = 1', col: MINT},
+  {n: 'by 3', r: 'digit sum', x: 'x = 1', col: MINT},
+  {n: 'by 11', r: 'alternating digit sum', x: 'x = −1', col: SKY},
 ];
 const phaseRules = (ctx: Ctx, t: number) => {
   const a = prog(t, T.daher - 0.2, 0.6) * (1 - prog(t, T.voiceEnd + 1.6, 0.8));
   if (a <= 0.005) return;
-  label(ctx, [1330, 260], 'Einsetzen in das Ziffernpolynom', {size: 38, color: YEL, alpha: a * prog(t, T.jedeR, 0.5), weight: 800});
+  label(ctx, [1330, 260], 'substituting into the digit polynomial', {size: 38, color: YEL, alpha: a * prog(t, T.jedeR, 0.5), weight: 800});
   CARDS.forEach((c, i) => {
     const x = 960 + i * 370;
     const k = a * prog(t, T.eine + i * 1.6, 0.5);

@@ -1,0 +1,59 @@
+Is this right? One thousand two hundred and thirty-four times five thousand six hundred and seventy-eight equals seven million six thousand six hundred and fifty-two. Recalculating takes time. It is faster to check on a small scale, on a clock with nine hours.
+
+The remainder on division by nine takes addition and multiplication along, and one stays one. Such a map between rings is called a ring homomorphism. One thousand two hundred and thirty-four leaves the remainder one, five thousand six hundred and seventy-eight the remainder eight. One times eight is eight. And the alleged result also leaves the remainder eight. Both ways lead to eight, the calculation passes the test.
+
+But how do you find the remainder so quickly? From the last video, we know: a number is its digit polynomial, into which ten has been substituted. On the clock with nine hours, ten is the same as one. Every power of ten becomes one, and what is left is the sum of the digits. The remainder of a number is the remainder of its digit sum.
+
+If we had got seven million six thousand six hundred and forty-two, the digit sum would be twenty-five and the remainder seven. Seven is not eight. This calculation is definitely wrong, because a homomorphism never turns a correct calculation into a wrong one. Be careful in the other direction: if you swap two digits, the digit sum stays the same. The swapped digits pass the test with nine, although the result is wrong.
+
+Here the clock with eleven hours helps. There, ten is the same as minus one. The digit sum becomes the alternating digit sum, from the right with alternating plus and minus. The correct calculation passes this test, too. The swapped digits fail it.
+
+This is where the divisibility rules from school come from. A number is divisible by nine or by three if its digit sum is, and by eleven if its alternating digit sum is. Each of these rules substitutes into the digit polynomial: one for nine and three, minus one for eleven.
+
+A ring homomorphism calculates along on a small scale. What is wrong on the small scale is also wrong on the large one.
+===
+passes the test. | although the result is wrong. | The swapped digits fail it. | Is this right | Recalculating takes | It is faster to | The remainder on division by nine | Such a map between | One thousand two hundred and thirty-four leaves | five thousand six hundred and seventy-eight the remainder | One times eight is eight | And the alleged result | Both ways lead | But how do you find | From the last video | On the clock with nine hours, ten | Every power of ten | The remainder of a number is | If we had got | Seven is not eight | This calculation is definitely | Be careful in the other | The swapped digits pass | Here the clock | There, ten is the same | The digit sum becomes | The correct calculation passes | The swapped digits fail | This is where the divisibility | A number is divisible by nine | Each of these rules | A ring homomorphism calculates along
+===
+V0=Casting out nines
+V1=Why the digit sum
+V2=What the test can do
+V3=Casting out elevens
+V4=Divisibility rules
+V5=Is the calculation right? Check it
+V6=on a small scale
+V7=.
+V8=The remainder mod 9 is a ring homomorphism.
+V9=Modulo 9, every 10 becomes
+V11=What is left is the digit sum.
+V12=Failed means: definitely wrong.
+V13=Passed does not mean: right.
+V14=Modulo 11, every 10 becomes
+V16=Alternating digit sum, from the right with alternating plus and minus.
+V17=Every divisibility rule is a ring homomorphism.
+V18=A ring homomorphism calculates along on a small scale. What is wrong on the small scale
+V19=is also wrong on the large one.
+V20=Rings · Chapter 6
+V21=Calculating on a small scale
+V22=Casting out nines and
+V23=divisibility rules.
+V24=Ring homomorphisms
+s0=in ℤ
+s1=on the clock with 9 hours
+s3=ring homomorphism:  + and · are taken along, 1 stays 1
+s4=digit polynomial x³ + 2x² + 3x + 4 at x = 10
+s5=remainder of the number = remainder of the digit sum
+s6=casting out nines = digit polynomial at x = 1
+s7=right
+s8=definitely wrong
+s9=swapped digits: still wrong
+s10=The test requires remainder 1 · 8 = 8
+s11=digit sum
+s12=remainder
+s13=0 and 6 swapped
+s14=The test requires remainder 2 · 2 = 4
+s15=Casting out elevens finds the swapped digits.
+s16=by 9
+s18=by 3
+s20=by 11
+s21=alternating digit sum
+s22=substituting into the digit polynomial

@@ -1,0 +1,55 @@
+Eleven to the three is one thousand three hundred and thirty-one. Write the place values below it: one times a thousand, three times a hundred, three times ten, one times one. Now replace ten by X. The result is X to the three plus three X squared plus three X plus one, and that is exactly X plus one, to the three. A number in the decimal system is a polynomial into which ten has been substituted.
+
+Multiplying works the same way, too. Twelve times thirteen in a rectangle: a hundred, thirty, twenty and six, altogether one hundred and fifty-six. With X instead of ten, X plus two times X plus three gives exactly X squared plus five X plus six. The same digits. For seventeen times eighteen, we get X squared plus fifteen X plus fifty-six. Only when ten is substituted do you have to carry. Polynomials calculate like numbers, only without carries. Instead of the number of digits, the degree counts, and in multiplication the degrees add up.
+
+There is also division with remainder. One thousand three hundred and thirty-one divided by eleven gives one hundred and twenty-one, step by step. Polynomial division by X plus one takes exactly the same steps and gives X squared plus two X plus one. For numbers, the remainder is smaller than the divisor; for polynomials, it has a smaller degree.
+
+If you divide by X minus A, only a number is left as the remainder. And it is a familiar one. This polynomial divided by X minus four leaves the remainder six. If you substitute four, you also get six. When four is substituted, X minus four becomes zero, the whole first part disappears, and only the remainder is left. The remainder is the value.
+
+So at a root, the remainder is zero, and X minus A divides the polynomial. Our polynomial has the roots one, two and three. Each one splits off a factor, and the degree drops by one each time. That's why a non-zero polynomial of degree N has at most N roots.
+
+But this only holds without zero divisors. On the clock with six hours, X squared minus X has four roots: zero, one, three and four. There, a product can be zero although no factor is zero.
+
+Polynomials calculate like numbers without carries. Every root splits off a linear factor.
+===
+ten has been substituted. | only without carries. | The remainder is the value. | Eleven to the three is | Write the place values | Now replace ten | The result is X to | and that is exactly X plus one | A number in the decimal | Multiplying works | Twelve times thirteen in a rectangle | altogether one hundred | With X instead of ten | The same digits | For seventeen times | Only when ten is substituted | Polynomials calculate like numbers, only | Instead of the number | There is also division | One thousand three hundred and thirty-one divided | Polynomial division by | For numbers, the remainder | If you divide by X minus A | And it is a familiar | This polynomial divided | If you substitute four | When four is substituted | The remainder is the value | So at a root | Our polynomial has | Each one splits off | That's why a non-zero | But this only holds | On the clock with six hours | There, a product | Polynomials calculate like numbers without
+===
+V0=Number and polynomial
+V1=Multiplying
+V2=Division with remainder
+V3=The remainder is the value
+V4=Roots
+V5=Only without zero divisors
+V6=A number, digit by digit.
+V7=Replace 10 by
+V9=A number is a polynomial into which 10 has been substituted.
+V10=The same rectangle, the same digits.
+V11=Polynomials calculate like numbers, only
+V12=without carries.
+V13=The same steps as in long division.
+V14=If you divide by x − a, a number is left as the remainder.
+V15=The remainder is the value.
+V16=Root a ⇒ x − a divides the polynomial.
+V17=Degree n: at most n roots.
+V18=With zero divisors, the rule fails.
+V19=Polynomials calculate like numbers without carries. Every root
+V20=splits off a linear factor.
+V21=Rings · Chapter 5
+V22=Numbers without carries
+V23=Polynomials calculate
+V24=like numbers.
+V25=Polynomial rings
+s0=number = digit polynomial at x = 10
+s1== 306  (carry)
+s2=polynomials: never a carry
+s3=degrees add up:  x · x = x²
+s4=remainder < divisor
+s5=degree of remainder < degree of divisor
+s6=f(4) = 6 = remainder
+s7=remainder 0
+s8=degree ${t < T.jede ? 3 : Math.max(0, deg)}
+s9=at most 3
+s10=roots
+s12=degree 2
+s13=4 roots
+s14=zero divisors

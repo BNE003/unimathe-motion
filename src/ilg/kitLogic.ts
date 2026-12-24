@@ -212,7 +212,7 @@ export const roleChip = (ctx: Ctx, p: XY, who: 'gegner' | 'du', o: {alpha: numbe
   const {alpha, active = 0, size = 28} = o;
   if (alpha <= 0.005) return;
   const col = who === 'gegner' ? MATH.coral.base : MATH.mint.base;
-  const text = o.text ?? (who === 'gegner' ? 'Gegner' : 'du');
+  const text = o.text ?? (who === 'gegner' ? 'opponent' : 'you');
   ctx.font = `700 ${size}px "${FONT.body}"`;
   const w = ctx.measureText(text).width + size * 1.4;
   const h = size * 1.7;

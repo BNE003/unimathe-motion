@@ -16,7 +16,7 @@ const IX = 1480; // Spalte rechts
 // Zeile der Tafel als Band „mal a: …“
 const rowBand = (ctx: Ctx, y: number, a: number, n: number, shown: (k: number) => number, alpha: number) => {
   if (alpha <= 0.005) return;
-  label(ctx, [IX, y], `mal ${a}:`, {size: 30, color: LAV, alpha, weight: 800, align: 'left'});
+  label(ctx, [IX, y], `× ${a}:`, {size: 30, color: LAV, alpha, weight: 800, align: 'left'});
   ROW(n, a).forEach((v, k) => label(ctx, [IX + 120 + k * 36, y], String(v), {size: 30, color: v === 0 ? MINT : CHALK, alpha: alpha * shown(k), weight: 700, mono: true}));
 };
 
@@ -53,11 +53,11 @@ const phaseTwo = (ctx: Ctx, t: number) => {
       label(ctx, q, String(h), {size: 30, color: turn ? SKY : CHALK, alpha: bA, weight: 700, mono: true});
     }
     [0, 2, 4].forEach((j) => pulse(ctx, clockPos(C2, R, 6, j), KOR, bA * col * (0.4 + 0.6 * bump(t, T.fallen + 1.0 + j * 0.25, 1.2)), 26));
-    label(ctx, [IX, 640], 'zweimal herumgewickelt', {size: 30, color: LAV, alpha: bA * prog(t, T.band + 1.4, 0.5), weight: 700, align: 'left'});
-    label(ctx, [IX, 700], 'zwei Stunden auf einem Platz', {size: 28, color: KOR, alpha: bA * prog(t, T.fallen + 0.6, 0.5), weight: 700, align: 'left'});
+    label(ctx, [IX, 640], 'wound around twice', {size: 30, color: LAV, alpha: bA * prog(t, T.band + 1.4, 0.5), weight: 700, align: 'left'});
+    label(ctx, [IX, 700], 'two hours in one place', {size: 28, color: KOR, alpha: bA * prog(t, T.fallen + 0.6, 0.5), weight: 700, align: 'left'});
   }
   rowBand(ctx, 300, 2, 6, (k) => prog(t, at[k] + 0.4, 0.4), a * prog(t, T.jede, 0.5));
-  label(ctx, [IX, 360], 'Zeile 2 der Tafel', {size: 24, color: MIST, alpha: a * prog(t, T.jede + 0.4, 0.5), weight: 600, align: 'left'});
+  label(ctx, [IX, 360], 'row 2 of the table', {size: 24, color: MIST, alpha: a * prog(t, T.jede + 0.4, 0.5), weight: 600, align: 'left'});
 };
 
 /* ---------- Akt 2: mal 3 und mal 5 ---------- */
@@ -77,7 +77,7 @@ const phaseThreeFive = (ctx: Ctx, t: number) => {
       label(ctx, bandPos(C2, R + 46 + 36 * turn * col, 6, 3, wind, 26, col, th), String(h), {size: 28, color: c, alpha: a * a3, weight: 700, mono: true});
     }
     rowBand(ctx, 300, 3, 6, () => 1, a * a3);
-    label(ctx, [IX, 640], 'übrig: 0 und 3', {size: 30, color: KOR, alpha: a * a3 * prog(t, T.m3 + 3.0, 0.5), weight: 700, align: 'left'});
+    label(ctx, [IX, 640], 'left: 0 and 3', {size: 30, color: KOR, alpha: a * a3 * prog(t, T.m3 + 3.0, 0.5), weight: 700, align: 'left'});
   }
   const a5 = prog(t, T.m5, 0.5);
   if (a5 > 0.005) {
@@ -85,8 +85,8 @@ const phaseThreeFive = (ctx: Ctx, t: number) => {
     [0, 1, 2, 3, 4, 5].forEach((k) => mulArrow(ctx, C2, R, 6, k, 5, {alpha: a * a5, draw: prog(t, T.m5 + 0.4 + k * 0.2, 0.6), color: LAV, width: 4}));
     linePx(ctx, [C2[0], C2[1] - R - 70], [C2[0], C2[1] + R + 70], {color: CHALK, alpha: a * a5 * 0.6 * prog(t, T.spiegelt, 0.5), width: 2.5, dash: [10, 8]});
     rowBand(ctx, 300, 5, 6, () => 1, a * a5);
-    label(ctx, [IX, 640], 'nichts fällt aufeinander', {size: 30, color: YEL, alpha: a * a5 * prog(t, T.m5 + 1.8, 0.5), weight: 700, align: 'left'});
-    chip(ctx, [IX + 110, 730], '5 = −1: spiegeln', LAV, {alpha: a * a5 * prog(t, T.spiegelt + 1.2, 0.5), size: 30});
+    label(ctx, [IX, 640], 'nothing falls together', {size: 30, color: YEL, alpha: a * a5 * prog(t, T.m5 + 1.8, 0.5), weight: 700, align: 'left'});
+    chip(ctx, [IX + 110, 730], '5 = −1: reflecting', LAV, {alpha: a * a5 * prog(t, T.spiegelt + 1.2, 0.5), size: 30});
   }
 };
 
@@ -113,17 +113,17 @@ const phaseKernel = (ctx: Ctx, t: number) => {
   });
   rowBand(ctx, 300, 2, 6, () => 1, a);
   const kk = a * (1 - s4);
-  label(ctx, [IX, 420], 'Kern von mal 2:', {size: 30, color: MIST, alpha: kk * kA, weight: 700, align: 'left'});
+  label(ctx, [IX, 420], 'kernel of times 2:', {size: 30, color: MIST, alpha: kk * kA, weight: 700, align: 'left'});
   label(ctx, [IX, 470], '{0, 3}', {size: 40, color: MINT, alpha: kk * kA, weight: 800, mono: true, align: 'left'});
   label(ctx, [IX, 550], '2 · 3 = 0', {size: 38, color: YEL, alpha: kk * prog(t, T.zm3, 0.5), weight: 800, mono: true, align: 'left'});
-  label(ctx, [IX, 610], 'Nullteiler: 2 und 3', {size: 30, color: KOR, alpha: kk * prog(t, T.solche + 0.6, 0.5), weight: 700, align: 'left'});
-  label(ctx, [IX, 690], 'Kern von mal 3: {0, 2, 4}', {size: 26, color: MIST, alpha: kk * prog(t, T.kern + 1.2, 0.5), weight: 600, align: 'left', mono: true});
-  label(ctx, [IX, 735], 'Kern von mal 5: {0}', {size: 26, color: MIST, alpha: kk * prog(t, T.kern + 1.8, 0.5), weight: 600, align: 'left', mono: true});
+  label(ctx, [IX, 610], 'zero divisors: 2 and 3', {size: 30, color: KOR, alpha: kk * prog(t, T.solche + 0.6, 0.5), weight: 700, align: 'left'});
+  label(ctx, [IX, 690], 'kernel of ×3: {0, 2, 4}', {size: 26, color: MIST, alpha: kk * prog(t, T.kern + 1.2, 0.5), weight: 600, align: 'left', mono: true});
+  label(ctx, [IX, 735], 'kernel of ×5: {0}', {size: 26, color: MIST, alpha: kk * prog(t, T.kern + 1.8, 0.5), weight: 600, align: 'left', mono: true});
   // Kürzen
   label(ctx, [IX, 430], '2 · 1 = 2 · 4', {size: 38, color: YEL, alpha: a * s4 * prog(t, T.zm1, 0.5), weight: 800, mono: true, align: 'left'});
-  label(ctx, [IX, 495], 'aber 1 ≠ 4', {size: 34, color: KOR, alpha: a * s4 * prog(t, T.kuerzen, 0.5), weight: 800, align: 'left'});
+  label(ctx, [IX, 495], 'but 1 ≠ 4', {size: 34, color: KOR, alpha: a * s4 * prog(t, T.kuerzen, 0.5), weight: 800, align: 'left'});
   clockArc(ctx, C2, R, 6, 1, 3, {alpha: a * diff, color: SKY, draw: prog(t, T.hier + 0.3, 1.2), off: 70, width: 4, dash: [10, 8]});
-  label(ctx, [IX, 590], '4 − 1 = 3 liegt im Kern', {size: 30, color: MINT, alpha: a * prog(t, T.hier + 1.4, 0.5), weight: 700, align: 'left'});
+  label(ctx, [IX, 590], '4 − 1 = 3 lies in the kernel', {size: 30, color: MINT, alpha: a * prog(t, T.hier + 1.4, 0.5), weight: 700, align: 'left'});
 };
 
 /* ---------- Akt 4: woher ---------- */
@@ -145,8 +145,8 @@ const phaseWhere = (ctx: Ctx, t: number) => {
     clockPath(ctx, C12, 120, 12, walk(12, 8), {alpha: g, color: YEL, draw: d8, width: 4});
     label(ctx, [C12[0], C12[1] + 200], '3 · 8 = 24 = 0', {size: 30, color: YEL, alpha: g * prog(t, T.gilt + 2.4, 0.5), weight: 800, mono: true});
   }
-  label(ctx, [1420, 190], 'Weg kehrt vor der vollen Runde zur 0 zurück', {size: 28, color: CHALK, alpha: a * prog(t, T.kehrt, 0.5), weight: 700});
-  label(ctx, [1420, 240], '⇒ Nullteiler, Partner = Zahl der Schritte', {size: 28, color: KOR, alpha: a * prog(t, T.kehrt + 2.0, 0.5), weight: 700});
+  label(ctx, [1420, 190], 'path returns to 0 before the full lap', {size: 28, color: CHALK, alpha: a * prog(t, T.kehrt, 0.5), weight: 700});
+  label(ctx, [1420, 240], '⇒ zero divisor, partner = number of steps', {size: 28, color: KOR, alpha: a * prog(t, T.kehrt + 2.0, 0.5), weight: 700});
 };
 
 /* ---------- Akt 5: ℤ/7 ---------- */
@@ -160,10 +160,10 @@ const phaseSeven = (ctx: Ctx, t: number) => {
   const ts = t0 + slot * 2.6;
   clockFace(ctx, C2, R, 7, {alpha: a, dot: 12, size: 32, col: (k) => (k === 0 ? MINT : CHALK)});
   for (let k = 0; k < 7; k++) mulArrow(ctx, C2, R, 7, k, fa, {alpha: a * life(t, ts, slot === 2 ? 1e9 : ts + 2.6, 0.3, 0.3), draw: prog(t, ts + k * 0.08, 0.6), color: LAV, width: 4});
-  label(ctx, [IX, 300], `mal ${fa}: alle verschieden`, {size: 30, color: LAV, alpha: a * prog(t, t0, 0.4), weight: 800, align: 'left'});
-  label(ctx, [IX, 370], `gefaltet: 0 von 6`, {size: 30, color: YEL, alpha: a * prog(t, T.jedeM, 0.5), weight: 700, align: 'left', mono: true});
+  label(ctx, [IX, 300], `times ${fa}: all different`, {size: 30, color: LAV, alpha: a * prog(t, t0, 0.4), weight: 800, align: 'left'});
+  label(ctx, [IX, 370], 'folded: 0 of 6', {size: 30, color: YEL, alpha: a * prog(t, T.jedeM, 0.5), weight: 700, align: 'left', mono: true});
   const ia = a * prog(t, T.integ, 0.5);
-  label(ctx, [IX, 500], 'Integritätsring', {size: 36, color: YEL, alpha: ia, weight: 800, align: 'left'});
+  label(ctx, [IX, 500], 'integral domain', {size: 36, color: YEL, alpha: ia, weight: 800, align: 'left'});
   ['ℤ/7', 'ℤ', 'ℝ[x]'].forEach((s, i) => chip(ctx, [IX + 50 + i * 120, 580], s, CHALK, {alpha: a * prog(t, (i === 0 ? T.integ : T.ganzen) + i * 0.4, 0.5), size: 30}));
   void clamp;
 };

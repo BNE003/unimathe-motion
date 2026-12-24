@@ -33,7 +33,7 @@ const phaseDigits = (ctx: Ctx, t: number) => {
   label(ctx, [C4[0], 610], 'x³ + 3x² + 3x + 1', {size: 50, color: CHALK, alpha: a * prog(t, T.heraus, 0.5), weight: 800, mono: true});
   label(ctx, [C4[0], 690], '= (x + 1)³', {size: 50, color: YEL, alpha: a * prog(t, T.genau + 0.6, 0.5), weight: 800, mono: true});
   chip(ctx, [C4[0], 800], 'x = 10:  x + 1 = 11', SKY, {alpha: a * prog(t, T.genau + 1.6, 0.5), size: 30});
-  label(ctx, [C4[0], 900], 'Zahl = Ziffernpolynom bei x = 10', {size: 36, color: YEL, alpha: a * prog(t, T.eine, 0.5), weight: 800});
+  label(ctx, [C4[0], 900], 'number = digit polynomial at x = 10', {size: 36, color: YEL, alpha: a * prog(t, T.eine, 0.5), weight: 800});
 };
 
 /* ---------- Akt 2: Rechteckschema ---------- */
@@ -93,14 +93,14 @@ const phaseGrid = (ctx: Ctx, t: number) => {
   label(ctx, [RX, 450], 'x² + 15x + 56', {size: 40, color: YEL, alpha: a * prog(t, T.sieb + 1.6, 0.5), weight: 800, mono: true, align: 'left'});
   label(ctx, [RX, 530], 'x = 10:', {size: 30, color: SKY, alpha: a * prog(t, T.erst, 0.5), weight: 700, align: 'left'});
   label(ctx, [RX, 590], '100 + 150 + 56', {size: 36, color: CHALK, alpha: a * prog(t, T.erst + 0.6, 0.5), weight: 700, mono: true, align: 'left'});
-  label(ctx, [RX, 650], '= 306  (Übertrag)', {size: 36, color: KOR, alpha: a * prog(t, T.erst + 1.6, 0.5), weight: 800, mono: true, align: 'left'});
-  chip(ctx, [1360, 800], 'Polynome: nie Übertrag', YEL, {alpha: a * prog(t, T.ohne, 0.5), size: 32});
-  chip(ctx, [1360, 890], 'Grade addieren sich:  x · x = x²', LAV, {alpha: a * prog(t, T.grad + 1.0, 0.5), size: 30});
+  label(ctx, [RX, 650], '= 306  (carry)', {size: 36, color: KOR, alpha: a * prog(t, T.erst + 1.6, 0.5), weight: 800, mono: true, align: 'left'});
+  chip(ctx, [1360, 800], 'polynomials: never a carry', YEL, {alpha: a * prog(t, T.ohne, 0.5), size: 32});
+  chip(ctx, [1360, 890], 'degrees add up:  x · x = x²', LAV, {alpha: a * prog(t, T.grad + 1.0, 0.5), size: 30});
 };
 
 /* ---------- Akt 3: schriftliche Division ---------- */
-const NUM = ['1331 : 11 = 121', '−11', ' 23', '−22', '  11', ' −11', '   0'];
-const POL = ['(x³+3x²+3x+1) : (x+1) = x²+2x+1', '−(x³+x²)', '   2x²+3x', ' −(2x²+2x)', '        x+1', '      −(x+1)', '           0'];
+const NUM = ['1331 ÷ 11 = 121', '−11', ' 23', '−22', '  11', ' −11', '   0'];
+const POL = ['(x³+3x²+3x+1) ÷ (x+1) = x²+2x+1', '−(x³+x²)', '   2x²+3x', ' −(2x²+2x)', '        x+1', '      −(x+1)', '           0'];
 const ROWC = [CHALK, SKY, SKY, LAV, LAV, YEL, YEL];
 const phaseDiv = (ctx: Ctx, t: number) => {
   const a = prog(t, T.div - 0.2, 0.6) * (1 - prog(t, T.teilt - 0.3, 0.5));
@@ -112,8 +112,8 @@ const phaseDiv = (ctx: Ctx, t: number) => {
     label(ctx, [1110, 300 + i * 62], POL[i], {size: 28, color: ROWC[i], alpha: k2, weight: 700, mono: true, align: 'left'});
   });
   linePx(ctx, [1075, 270], [1075, 720], {color: MIST, alpha: a * 0.4, width: 2});
-  label(ctx, [860, 800], 'Rest < Teiler', {size: 32, color: MINT, alpha: a * prog(t, T.rest, 0.5), weight: 700});
-  label(ctx, [1380, 800], 'Grad des Rests < Grad des Teilers', {size: 32, color: MINT, alpha: a * prog(t, T.rest + 1.6, 0.5), weight: 700});
+  label(ctx, [860, 800], 'remainder < divisor', {size: 32, color: MINT, alpha: a * prog(t, T.rest, 0.5), weight: 700});
+  label(ctx, [1380, 800], 'degree of remainder < degree of divisor', {size: 32, color: MINT, alpha: a * prog(t, T.rest + 1.6, 0.5), weight: 700});
 };
 
 /* ---------- Akt 4 und 5: Rest = Wert, Nullstellen ---------- */
@@ -168,22 +168,22 @@ const phaseGraph = (ctx: Ctx, t: number) => {
     ctx.fillRect(top[0] - 10, top[1], 20, GYo - top[1]);
     ctx.globalAlpha = 1;
     dotPx(ctx, P(4, 6), 11, YEL, bA * bh, bump(t, T.setzt + 1.3, 1.6) + bump(t, T.wert + 0.2, 1.6));
-    label(ctx, [P(4, 6)[0] - 30, P(4, 6)[1] - 30], 'f(4) = 6 = Rest', {size: 30, color: YEL, alpha: bA * prog(t, T.setzt + 1.0, 0.5), weight: 800, align: 'right'});
+    label(ctx, [P(4, 6)[0] - 30, P(4, 6)[1] - 30], 'f(4) = 6 = remainder', {size: 30, color: YEL, alpha: bA * prog(t, T.setzt + 1.0, 0.5), weight: 800, align: 'right'});
   }
   // Nullstellen
   [1, 2, 3].forEach((r, i) => {
     const k = a * g2 * prog(t, T.unser + 0.6 + i * 0.5, 0.4);
     dotPx(ctx, P(r, 0), 12, MINT, k, bump(t, T.unser + 0.8 + i * 0.5, 1.2));
-    label(ctx, [P(r, 0)[0], GYo + 64], 'Rest 0', {size: 22, color: MINT, alpha: k, weight: 700});
+    label(ctx, [P(r, 0)[0], GYo + 64], 'remainder 0', {size: 22, color: MINT, alpha: k, weight: 700});
   });
   const f1 = prog(t, T.jede, 0.5);
   const f2 = prog(t, T.jede + 2.2, 0.5);
   label(ctx, [1360, 250], 'f = (x − 1)(x² − 5x + 6)', {size: 34, color: MINT, alpha: a * g2 * f1 * (1 - f2), weight: 800, mono: true});
   label(ctx, [1360, 250], 'f = (x − 1)(x − 2)(x − 3)', {size: 34, color: MINT, alpha: a * g2 * f2, weight: 800, mono: true});
   const deg = 3 - Math.floor(clamp((t - T.jede - 0.4) / 0.9) * 3 + 0.001);
-  label(ctx, [1200, 380], `Grad ${t < T.jede ? 3 : Math.max(0, deg)}`, {size: 36, color: LAV, alpha: a * g2 * prog(t, T.jede, 0.5), weight: 800, mono: true});
-  label(ctx, [1200, 440], 'höchstens 3', {size: 28, color: YEL, alpha: a * g2 * prog(t, T.deshalb, 0.5), weight: 700});
-  label(ctx, [1200, 480], 'Nullstellen', {size: 28, color: YEL, alpha: a * g2 * prog(t, T.deshalb, 0.5), weight: 700});
+  label(ctx, [1200, 380], `degree ${t < T.jede ? 3 : Math.max(0, deg)}`, {size: 36, color: LAV, alpha: a * g2 * prog(t, T.jede, 0.5), weight: 800, mono: true});
+  label(ctx, [1200, 440], 'at most 3', {size: 28, color: YEL, alpha: a * g2 * prog(t, T.deshalb, 0.5), weight: 700});
+  label(ctx, [1200, 480], 'roots', {size: 28, color: YEL, alpha: a * g2 * prog(t, T.deshalb, 0.5), weight: 700});
 };
 
 /* ---------- Akt 6: ℤ/6 ---------- */
@@ -195,10 +195,10 @@ const phaseZ6 = (ctx: Ctx, t: number) => {
   clockFace(ctx, C6, 210, 6, {alpha: a, dot: 12, size: 32, col: (k) => (isR(k) && t > T.uhr + 1.2 + ROOTS6.indexOf(k) * 0.5 ? KOR : MIST)});
   ROOTS6.forEach((k, i) => pulse(ctx, clockPos(C6, 210, 6, k), KOR, a * prog(t, T.uhr + 1.2 + i * 0.5, 0.3) * (0.5 + 0.5 * bump(t, T.uhr + 1.4 + i * 0.5, 1.0)), 24));
   label(ctx, [C6[0], 200], 'x² − x = x(x − 1)  in ℤ/6', {size: 34, color: CHALK, alpha: a * prog(t, T.uhr, 0.5), weight: 800, mono: true});
-  label(ctx, [1500, 420], 'Grad 2', {size: 34, color: LAV, alpha: a * prog(t, T.uhr + 3.0, 0.5), weight: 800, align: 'left'});
-  label(ctx, [1500, 480], '4 Nullstellen', {size: 34, color: KOR, alpha: a * prog(t, T.uhr + 3.0, 0.5), weight: 800, align: 'left'});
+  label(ctx, [1500, 420], 'degree 2', {size: 34, color: LAV, alpha: a * prog(t, T.uhr + 3.0, 0.5), weight: 800, align: 'left'});
+  label(ctx, [1500, 480], '4 roots', {size: 34, color: KOR, alpha: a * prog(t, T.uhr + 3.0, 0.5), weight: 800, align: 'left'});
   label(ctx, [1500, 600], 'x = 3:  3 · 2 = 0', {size: 30, color: KOR, alpha: a * prog(t, T.dort, 0.5), weight: 700, mono: true, align: 'left'});
-  label(ctx, [1500, 650], 'Nullteiler', {size: 30, color: KOR, alpha: a * prog(t, T.dort + 0.6, 0.5), weight: 700, align: 'left'});
+  label(ctx, [1500, 650], 'zero divisors', {size: 30, color: KOR, alpha: a * prog(t, T.dort + 0.6, 0.5), weight: 700, align: 'left'});
 };
 
 export const drawScene = (ctx: Ctx, t: number) => {

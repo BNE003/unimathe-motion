@@ -1,13 +1,13 @@
-Stimmt das? Zwölfhundertvierunddreißig mal fünftausendsechshundertachtundsiebzig gleich sieben Millionen sechstausendsechshundertzweiundfünfzig. Nachrechnen dauert. Schneller geht es, wenn man im Kleinen nachrechnet, auf einer Uhr mit neun Stunden.
+Is this right? One thousand two hundred and thirty-four times five thousand six hundred and seventy-eight equals seven million six thousand six hundred and fifty-two. Recalculating takes time. It is faster to check on a small scale, on a clock with nine hours.
 
-Der Rest beim Teilen durch neun nimmt Addition und Multiplikation mit, und die Eins bleibt eins. So eine Abbildung zwischen Ringen heißt Ringhomomorphismus. Zwölfhundertvierunddreißig lässt den Rest eins, fünftausendsechshundertachtundsiebzig den Rest acht. Eins mal acht ist acht. Und das angebliche Ergebnis lässt ebenfalls den Rest acht. Beide Wege führen zur Acht, die Rechnung besteht die Probe.
+The remainder on division by nine takes addition and multiplication along, and one stays one. Such a map between rings is called a ring homomorphism. One thousand two hundred and thirty-four leaves the remainder one, five thousand six hundred and seventy-eight the remainder eight. One times eight is eight. And the alleged result also leaves the remainder eight. Both ways lead to eight, the calculation passes the test.
 
-Aber wie findet man den Rest so schnell? Aus dem letzten Video wissen wir: Eine Zahl ist ihr Ziffernpolynom, in das man zehn eingesetzt hat. Auf der Uhr mit neun Stunden ist zehn dasselbe wie eins. Jede Zehnerpotenz wird zur Eins, und übrig bleibt die Summe der Ziffern. Der Rest einer Zahl ist der Rest ihrer Quersumme.
+But how do you find the remainder so quickly? From the last video, we know: a number is its digit polynomial, into which ten has been substituted. On the clock with nine hours, ten is the same as one. Every power of ten becomes one, and what is left is the sum of the digits. The remainder of a number is the remainder of its digit sum.
 
-Hätte man sieben Millionen sechstausendsechshundertzweiundvierzig herausbekommen, wäre die Quersumme fünfundzwanzig und der Rest sieben. Sieben ist nicht acht. Diese Rechnung ist sicher falsch, denn ein Homomorphismus macht aus einer richtigen Rechnung nie eine falsche. Vorsicht in der anderen Richtung: Vertauscht man zwei Ziffern, bleibt die Quersumme gleich. Der Zahlendreher besteht die Neunerprobe, obwohl er falsch ist.
+If we had got seven million six thousand six hundred and forty-two, the digit sum would be twenty-five and the remainder seven. Seven is not eight. This calculation is definitely wrong, because a homomorphism never turns a correct calculation into a wrong one. Be careful in the other direction: if you swap two digits, the digit sum stays the same. The swapped digits pass the test with nine, although the result is wrong.
 
-Hier hilft die Uhr mit elf Stunden. Dort ist zehn dasselbe wie minus eins. Aus der Quersumme wird die alternierende Quersumme, von rechts abwechselnd plus und minus. Die richtige Rechnung besteht auch diese Probe. Der Zahlendreher fällt durch.
+Here the clock with eleven hours helps. There, ten is the same as minus one. The digit sum becomes the alternating digit sum, from the right with alternating plus and minus. The correct calculation passes this test, too. The swapped digits fail it.
 
-Daher kommen die Teilbarkeitsregeln aus der Schule. Eine Zahl ist durch neun oder durch drei teilbar, wenn ihre Quersumme es ist, und durch elf, wenn ihre alternierende Quersumme es ist. Jede dieser Regeln setzt in das Ziffernpolynom ein: eins für neun und drei, minus eins für elf.
+This is where the divisibility rules from school come from. A number is divisible by nine or by three if its digit sum is, and by eleven if its alternating digit sum is. Each of these rules substitutes into the digit polynomial: one for nine and three, minus one for eleven.
 
-Ein Ringhomomorphismus rechnet im Kleinen mit. Was im Kleinen falsch ist, ist auch im Großen falsch.
+A ring homomorphism calculates along on a small scale. What is wrong on the small scale is also wrong on the large one.

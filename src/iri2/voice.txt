@@ -1,13 +1,13 @@
-Auf der Uhr mit sechs Stunden kann man nicht nur addieren, sondern auch multiplizieren. Was macht mal zwei? Jede Stunde springt auf ihr Doppeltes. Die Eins auf die Zwei, die Zwei auf die Vier, die Drei auf die Sechs, und die Sechs ist hier die Null. Die Vier springt auf die Zwei, die Fünf auf die Vier. Auf der Zahlengeraden war mal zwei ein Strecken. Auf der Uhr bedeutet Strecken: Das Band wird doppelt so lang und wickelt sich zweimal herum. Dabei fallen immer zwei Stunden aufeinander.
+On the clock with six hours, you can not only add, but also multiply. What does times two do? Every hour jumps to its double. One to two, two to four, three to six, and six is zero here. Four jumps to two, five to four. On the number line, times two was a stretch. On the clock, stretching means: the band becomes twice as long and winds around twice. In the process, two hours always fall onto each other.
 
-Mal drei wickelt dreimal herum, übrig bleiben nur die Null und die Drei. Und mal fünf? Hier fällt nichts aufeinander. Mal fünf spiegelt die Uhr, denn fünf ist auf dieser Uhr dasselbe wie minus eins.
+Times three winds around three times, and only zero and three are left. And times five? Here, nothing falls onto anything else. Times five reflects the clock, because on this clock five is the same as minus one.
 
-Schauen wir, was bei mal zwei auf der Null landet: die Null und die Drei. Zwei mal drei ist null, obwohl keiner der beiden Faktoren null ist. Solche Elemente heißen Nullteiler. Mit dem Wort aus der Lektion Gruppen: Mal zwei hat einen Kern, der größer ist als nur die Null.
+Let's see what lands on zero with times two: zero and three. Two times three is zero, although neither of the two factors is zero. Such elements are called zero divisors. In the words of the lesson on groups: times two has a kernel that is larger than just zero.
 
-Das hat Folgen. Zwei mal eins ist zwei, und zwei mal vier ist auch zwei. Kürzen würde behaupten, dass eins gleich vier ist. Kürzen darf man nur, wenn mal A nichts aufeinanderfallen lässt, und das ist genau dann so, wenn der Kern nur aus der Null besteht. Hier liegt die Differenz von vier und eins, also drei, im Kern.
+This has consequences. Two times one is two, and two times four is two as well. Cancelling would claim that one equals four. You may only cancel if times A lets nothing fall together, and that is the case exactly when the kernel consists only of zero. Here, the difference of four and one, so three, lies in the kernel.
 
-Woher kommen die Nullteiler? Drei Schritte der Länge zwei führen einmal ganz herum, denn sechs ist zwei mal drei. Das gilt auf jeder Uhr. Kehrt der Weg einer Zahl schon vor der vollen Runde zur Null zurück, ist die Zahl ein Nullteiler, und die Zahl der Schritte ist ihr Partner.
+Where do the zero divisors come from? Three steps of length two lead once all the way around, because six is two times three. This is true on every clock. If the path of a number returns to zero before the full lap, the number is a zero divisor, and the number of steps is its partner.
 
-Auf der Uhr mit sieben Stunden passiert das nie, denn sieben ist eine Primzahl. Jede Multiplikation bringt alle Stunden auf verschiedene Plätze, und man darf kürzen. Ein Ring ohne Nullteiler heißt Integritätsring. Die ganzen Zahlen sind einer, die Polynome auch.
+On the clock with seven hours, this never happens, because seven is a prime number. Every multiplication brings all the hours to different places, and you may cancel. A commutative ring without zero divisors is called an integral domain. The integers are one, and so are the polynomials.
 
-Ein Nullteiler faltet die Uhr. Wo nichts gefaltet wird, darf man kürzen.
+A zero divisor folds the clock. Where nothing is folded, you may cancel.

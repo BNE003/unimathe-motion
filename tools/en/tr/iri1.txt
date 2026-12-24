@@ -1,0 +1,61 @@
+On the number line, plus and times have completely different faces. Plus three shifts everything three to the right. Times two, on the other hand, stretches. Every number moves twice as far away from zero. One lands on two, three on six, and zero stays where it is.
+
+What connects the two? Put the arrows two and three one after the other. They end at five. Now stretch everything by the factor two. The arrows become four and six, they still lie one after the other and end at ten, so at two times five. Adding first and then stretching gives the same as stretching first and then adding. This is exactly what the distributive law says. In the words of the lesson on groups: times A is a homomorphism of addition.
+
+And several things follow from this. First, zero stays where it is. Zero plus zero is zero. After stretching, this means: the arrow A times zero, attached to itself, is as long as before. Only an arrow of length zero can do that. Second, an arrow and its opposite arrow still cancel each other out after stretching. A times minus B is the negative of A times B.
+
+Now times minus one. This movement has to take addition along and send one to minus one. Because every integer is a sum of ones, all the other numbers have to follow: two goes to minus two, three to minus three. This is the reflection at zero. And minus one lands on one. Minus times minus is plus, because reflecting twice changes nothing. Times minus two means reflecting and stretching. Minus three is reflected to three and stretched to six.
+
+What if minus times minus were minus? Then one and minus one would both fall onto minus one. One plus minus one is zero, and zero times minus one is zero. But if you calculate one by one, you get minus one plus minus one, so minus two. The distributive law would be broken.
+
+None of this depends on numbers. All we used is the distributive law and the rules of addition. That's why zero times A equals zero and minus times minus equals plus hold in every ring: for polynomials, for matrices and on every clock.
+
+The distributive law turns every multiplication into a map that takes addition along. From this it follows that minus times minus is plus.
+===
+a homomorphism of addition. | reflecting twice changes nothing. | would be broken. | On the number line, plus | Plus three shifts | Times two, on | Every number moves | One lands on | and zero stays | What connects the two | Put the arrows | They end at five | Now stretch everything | The arrows become four | Adding first and then | This is exactly what | times A is a homomorphism | And several things | Zero plus zero is zero | After stretching, this | Only an arrow | Second, an arrow | A times minus B is | Now times minus one | This movement has to | Because every integer | This is the reflection | And minus one lands | Minus times minus is plus, because | Times minus two means | Minus three is reflected | What if minus | Then one and minus one | One plus minus one is zero | But if you calculate | The distributive law would | None of this depends | All we used is | That's why zero times | The distributive law turns every
+===
+V0=Plus and times
+V1=The distributive law
+V2=What follows from it
+V3=Times minus one
+V4=The cross-check
+V5=In every ring
+V6=Plus
+V7=shifts.
+V8=Times
+V9=stretches.
+V10=Zero stays where it is.
+V11=Add first, then stretch, or the other way round: the same.
+V12=Times a is a homomorphism of (R, +).
+V13=What a homomorphism takes along is preserved.
+V14=Times −1 takes addition along and sends 1 to −1.
+V15=That can only be the
+V16=reflection
+V17=.
+V18=Reflecting twice changes nothing.
+V19=Suppose minus times minus were minus.
+V20=The distributive law would be violated.
+V21=The proofs use no special property of numbers.
+V22=The distributive law turns every multiplication into a map that
+V23=takes addition along.
+V24=Rings · Chapter 2
+V25=Stretching, reflecting, distributing
+V26=Why
+V27=minus times minus
+V28=is plus.
+V29=Rules of calculation in a ring
+s0=zero stays
+s1=everything · 2
+s2=add first, then stretch:
+s3=stretch first, then add:
+s4=times a takes addition along
+s5=equally long?
+s7=cancel out, before and after stretching
+s8=reflect
+s9=fallen together
+s10=together: 0
+s11=one by one: −2
+s12=Polynomials
+s13=Matrices
+s14=Clock
+s16=used: only the distributive law and addition

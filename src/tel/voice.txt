@@ -1,14 +1,15 @@
-Bei dieser Mathe-zwei-Klausuraufgabe sollst du unendlich viele Brüche addieren. Aber mit einem kleinen Trick bleiben am Ende gerade einmal drei Summanden übrig.
-Der Trick besteht darin, jeden einzelnen Bruch zunächst in zwei einfachere Brüche zu zerlegen.
-Dafür schreiben wir die Drei einfach als N plus drei minus N.
-Jetzt setzen wir diese Darstellung in unsere Reihe ein und schreiben die ersten Summanden einmal untereinander.
-Und jetzt schau dir an, was passiert.
-Das negative Viertel aus der ersten Zeile hebt sich mit dem positiven Viertel aus der vierten Zeile auf.
-Das Gleiche passiert mit einem Fünftel, einem Sechstel und allen weiteren Brüchen, die ein entsprechendes Gegenstück besitzen.
-Für eine endliche Anzahl an Summanden bleiben also die ersten drei positiven und die letzten drei negativen Brüche übrig.
-Eine solche Reihe nennt man übrigens Teleskopreihe.
-Da wir aber unendlich viele Summanden addieren, lassen wir N gegen unendlich gehen.
-Und damit gehen die letzten drei Brüche alle gegen null.
-Und von dieser unendlichen Summe bleiben tatsächlich nur noch diese drei Summanden übrig.
-Zusammen ergibt das elf Sechstel.
-UniMathe im App- und Play Store – für deine nächste Matheklausur.
+This calculus exam question asks you to add infinitely many fractions. But with one simple trick, only three terms survive.
+The trick is to split each fraction into two simpler ones.
+To do that, we can rewrite three as N plus three minus N.
+Now let's substitute this back into our series and write out the first few terms.
+Now watch what happens.
+The negative one-fourth in the first row cancels with the positive one-fourth in the fourth row.
+The same thing happens with one-fifth, one-sixth, and every other fraction that has a matching term.
+For any partial sum with at least three terms, we're left with the first three positive terms and the last three negative ones.
+This is called a telescoping series.
+But since we're adding infinitely many terms, we take the limit as N approaches infinity.
+And all three remaining fractions at the end approach zero.
+And out of that entire infinite series, only these three terms remain.
+Adding them up gives us eleven sixths.
+UniMath, on the App Store and Google Play.
+For your next math exam.

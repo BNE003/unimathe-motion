@@ -1,42 +1,42 @@
-// Gemessen mit tools/voicemap.mjs aus alignment.json und public/voice/kp.wav: Abschnitte [Beginn, Ende, Text], Schnittstellen, Wortanfänge.
-export const VOICE = 'voice/kp.wav';
-export const VOICE_END = 64.72;
+// Gemessen mit tools/voicemap.mjs aus alignment.json und public/voice/kp-en.wav: Abschnitte [Beginn, Ende, Text], Schnittstellen, Wortanfänge.
+export const VOICE = 'voice/kp-en.wav';
+export const VOICE_END = 53.36;
 export const S: [number, number, string][] = [
-  [0, 5.99, "Wie berechnest du in deiner Mathe-eins-Klausur diese komplexe Zahl hoch hundert – ganz ohne Taschenrechner?"], // 0
-  [6.91, 13.32, "Anstatt die Zahl hundertmal miteinander zu multiplizieren, schauen wir uns zunächst einfach an, was passiert, wenn wir sie quadrieren."], // 1
-  [14, 17.43, "Und jetzt nutzen wir die wichtigste Eigenschaft der imaginären Einheit."], // 2
-  [18, 19.83, "I Quadrat ist minus eins."], // 3
-  [20.31, 23, "Die beiden Einsen heben sich also gegenseitig auf."], // 4
-  [23.43, 24.92, "Übrig bleibt zweimal I."], // 5
-  [25.7, 29.47, "Diese Erkenntnis setzen wir jetzt einfach in unsere ursprüngliche Aufgabe ein."], // 6
-  [30.02, 33.81, "Und mit den Potenzgesetzen können wir die Zwei und das I getrennt betrachten."], // 7
-  [34.4, 36.09, "Und jetzt kommt der eigentliche Trick."], // 8
-  [36.64, 39.81, "Die Potenzen von I wiederholen sich nach genau vier Schritten."], // 9
-  [40.37, 44.25, "I, minus eins, minus I und schließlich wieder eins."], // 10
-  [44.9, 48.27, "Die fünfzig lässt sich als zwölf mal vier plus zwei schreiben."], // 11
-  [48.77, 52.45, "Nach zwölf vollständigen Umdrehungen bleiben also noch zwei Schritte übrig."], // 12
-  [52.91, 54.83, "Und damit landen wir bei minus eins."], // 13
-  [55.35, 60.02, "Und damit haben wir diese riesige Potenz auf eine einzige reelle Zahl reduziert."], // 14
-  [60.71, 62.57, "UniMathe im App- und Play Store –"], // 15
-  [62.91, 64.51, "für deine nächste Matheklausur."], // 16
+  [0, 4.39, "How do you raise this complex number to the hundredth power without using a calculator?"], // 0
+  [4.99, 10.26, "Instead of multiplying this number by itself a hundred times, let's first see what happens when we square it."], // 1
+  [10.75, 13.7, "Now we use the defining property of the imaginary unit."], // 2
+  [14.14, 15.85, "I squared equals negative one."], // 3
+  [16.34, 17.36, "The ones cancel out,"], // 4
+  [17.59, 19.14, "leaving us with just two I."], // 5
+  [19.68, 22.58, "Now we can substitute that back into our original expression."], // 6
+  [23.02, 27.09, "And using the exponent rules, we can separate the two from the imaginary unit."], // 7
+  [27.54, 28.18, "Here's the trick."], // 8
+  [28.67, 31.28, "The powers of I repeat every four steps."], // 9
+  [31.73, 35.47, "I, negative one, negative I, and finally back to one."], // 10
+  [35.97, 38.39, "Fifty is twelve times four plus two."], // 11
+  [38.89, 42.1, "So after twelve full rotations, we have two more steps to go."], // 12
+  [42.56, 44.05, "And that takes us to negative one."], // 13
+  [44.53, 48.57, "And just like that, we've reduced this huge power to a single real number."], // 14
+  [49.11, 51.54, "UniMath, on the App Store and Google Play."], // 15
+  [51.94, 53.04, "For your next math exam."], // 16
 ];
-export const CUT = [6.317, 13.703, 17.705, 20.113, 23.226, 25.238, 29.728, 34.071, 36.367, 40.101, 44.552, 48.52, 52.766, 55.067, 60.346, 62.774];
+export const CUT = [4.705, 10.526, 13.889, 16.257, 17.546, 19.614, 22.939, 27.463, 28.377, 31.493, 35.84, 38.63, 42.286, 44.423, 48.924, 51.855];
 export const WORDS: [string, number][][] = [
-  [["Wie", 0], ["berechnest", 0.24], ["du", 0.76], ["in", 0.84], ["deiner", 0.96], ["Mathe-eins-Klausur", 1.2], ["diese", 2.32], ["komplexe", 2.64], ["Zahl", 3.28], ["hoch", 3.56], ["hundert", 3.8], ["ganz", 4.693], ["ohne", 5.04], ["Taschenrechner", 5.28]],
-  [["Anstatt", 6.88], ["die", 7.28], ["Zahl", 7.4], ["hundertmal", 7.72], ["miteinander", 8.32], ["zu", 8.8], ["multiplizieren", 8.96], ["schauen", 10.04], ["wir", 10.267], ["uns", 10.4], ["zunächst", 10.56], ["einfach", 11], ["an", 11.36], ["was", 11.627], ["passiert", 11.76], ["wenn", 12.347], ["wir", 12.48], ["sie", 12.64], ["quadrieren", 12.84]],
-  [["Und", 14], ["jetzt", 14.28], ["nutzen", 14.56], ["wir", 14.827], ["die", 14.96], ["wichtigste", 15.12], ["Eigenschaft", 15.68], ["der", 16.2], ["imaginären", 16.32], ["Einheit", 16.96]],
-  [["I", 18], ["Quadrat", 18.16], ["ist", 18.88], ["minus", 19.12], ["eins", 19.52]],
-  [["Die", 20.48], ["beiden", 20.64], ["Einsen", 20.96], ["heben", 21.44], ["sich", 21.68], ["also", 21.84], ["gegenseitig", 22.08], ["auf", 22.72]],
-  [["Übrig", 23.44], ["bleibt", 23.92], ["zweimal", 24.24], ["I", 24.72]],
-  [["Diese", 25.68], ["Erkenntnis", 26], ["setzen", 26.56], ["wir", 26.88], ["jetzt", 27.04], ["einfach", 27.28], ["in", 27.68], ["unsere", 27.84], ["ursprüngliche", 28.16], ["Aufgabe", 28.8], ["ein", 29.28]],
-  [["Und", 30], ["mit", 30.16], ["den", 30.28], ["Potenzgesetzen", 30.4], ["können", 31.36], ["wir", 31.6], ["die", 31.68], ["Zwei", 31.84], ["und", 32.24], ["das", 32.48], ["I", 32.64], ["getrennt", 32.88], ["betrachten", 33.32]],
-  [["Und", 34.4], ["jetzt", 34.64], ["kommt", 34.96], ["der", 35.12], ["eigentliche", 35.32], ["Trick", 35.84]],
-  [["Die", 36.64], ["Potenzen", 36.8], ["von", 37.36], ["I", 37.6], ["wiederholen", 37.92], ["sich", 38.4], ["nach", 38.56], ["genau", 38.8], ["vier", 39.2], ["Schritten", 39.44]],
-  [["I", 40.4], ["minus", 41.04], ["eins", 41.36], ["minus", 42.08], ["I", 42.4], ["und", 42.96], ["schließlich", 43.16], ["wieder", 43.68], ["eins", 43.92]],
-  [["Die", 44.88], ["fünfzig", 45.04], ["lässt", 45.6], ["sich", 45.84], ["als", 46], ["zwölf", 46.32], ["mal", 46.72], ["vier", 47.04], ["plus", 47.28], ["zwei", 47.6], ["schreiben", 47.84]],
-  [["Nach", 48.8], ["zwölf", 49.04], ["vollständigen", 49.36], ["Umdrehungen", 50], ["bleiben", 50.64], ["also", 51.08], ["noch", 51.28], ["zwei", 51.44], ["Schritte", 51.68], ["übrig", 52.08]],
-  [["Und", 52.88], ["damit", 53.16], ["landen", 53.52], ["wir", 53.867], ["bei", 54], ["minus", 54.16], ["eins", 54.56]],
-  [["Und", 55.36], ["damit", 55.64], ["haben", 56], ["wir", 56.24], ["diese", 56.4], ["riesige", 56.64], ["Potenz", 57.12], ["auf", 57.68], ["eine", 57.92], ["einzige", 58.16], ["reelle", 58.72], ["Zahl", 59.2], ["reduziert", 59.48]],
-  [["UniMathe", 60.72], ["im", 61.44], ["App", 61.6], ["und", 61.84], ["Play", 62], ["Store", 62.24]],
-  [["für", 63.04], ["deine", 63.16], ["nächste", 63.493], ["Matheklausur", 63.84]],
+  [["How", 0], ["do", 0.2], ["you", 0.32], ["raise", 0.52], ["this", 0.8], ["complex", 1.04], ["number", 1.52], ["to", 1.84], ["the", 1.96], ["hundredth", 2.08], ["power", 2.56], ["without", 3.04], ["using", 3.52], ["a", 3.813], ["calculator", 3.92]],
+  [["Instead", 4.96], ["of", 5.32], ["multiplying", 5.44], ["this", 6], ["number", 6.16], ["by", 6.4], ["itself", 6.6], ["a", 7.08], ["hundred", 7.2], ["times", 7.44], ["let's", 8.24], ["first", 8.48], ["see", 8.8], ["what", 8.92], ["happens", 9.04], ["when", 9.44], ["we", 9.6], ["square", 9.76], ["it", 10.16]],
+  [["Now", 10.8], ["we", 11.12], ["use", 11.36], ["the", 11.52], ["defining", 11.6], ["property", 12.08], ["of", 12.56], ["the", 12.68], ["imaginary", 12.88], ["unit", 13.44]],
+  [["I", 14.16], ["squared", 14.4], ["equals", 14.88], ["negative", 15.28], ["one", 15.68]],
+  [["The", 16.32], ["ones", 16.48], ["cancel", 16.92], ["out", 17.24]],
+  [["leaving", 17.6], ["us", 17.92], ["with", 18.16], ["just", 18.32], ["two", 18.64], ["I", 18.96]],
+  [["Now", 19.68], ["we", 20], ["can", 20.16], ["substitute", 20.32], ["that", 20.92], ["back", 21.12], ["into", 21.36], ["our", 21.6], ["original", 21.88], ["expression", 22.16]],
+  [["And", 23.04], ["using", 23.44], ["the", 23.72], ["exponent", 23.84], ["rules", 24.32], ["we", 24.84], ["can", 24.96], ["separate", 25.2], ["the", 25.6], ["two", 25.76], ["from", 25.92], ["the", 26.12], ["imaginary", 26.32], ["unit", 26.8]],
+  [["Here's", 27.52], ["the", 27.8], ["trick", 27.92]],
+  [["The", 28.64], ["powers", 28.8], ["of", 29.2], ["I", 29.36], ["repeat", 29.76], ["every", 30.08], ["four", 30.56], ["steps", 30.8]],
+  [["I", 31.76], ["negative", 32.4], ["one", 32.8], ["negative", 33.52], ["I", 33.84], ["and", 34.28], ["finally", 34.48], ["back", 34.88], ["to", 35.12], ["one", 35.28]],
+  [["Fifty", 36], ["is", 36.48], ["twelve", 36.72], ["times", 37.12], ["four", 37.52], ["plus", 37.84], ["two", 38.16]],
+  [["So", 38.92], ["after", 39.04], ["twelve", 39.36], ["full", 39.84], ["rotations", 40.12], ["we", 40.76], ["have", 40.88], ["two", 41.12], ["more", 41.28], ["steps", 41.52], ["to", 41.8], ["go", 41.92]],
+  [["And", 42.56], ["that", 42.72], ["takes", 43], ["us", 43.2], ["to", 43.36], ["negative", 43.52], ["one", 43.92]],
+  [["And", 44.6], ["just", 44.8], ["like", 45.08], ["that", 45.32], ["we've", 45.64], ["reduced", 45.84], ["this", 46.24], ["huge", 46.48], ["power", 47], ["to", 47.28], ["a", 47.44], ["single", 47.6], ["real", 48], ["number", 48.32]],
+  [["UniMath", 49.2], ["on", 50.04], ["the", 50.16], ["App", 50.32], ["Store", 50.48], ["and", 50.84], ["Google", 50.96], ["Play", 51.28]],
+  [["For", 51.96], ["your", 52.08], ["next", 52.32], ["math", 52.56], ["exam", 52.92]],
 ];

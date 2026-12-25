@@ -1,12 +1,13 @@
-Wie berechnest du in deiner Mathe-eins-Klausur diese komplexe Zahl hoch hundert – ganz ohne Taschenrechner?
-Anstatt die Zahl hundertmal miteinander zu multiplizieren, schauen wir uns zunächst einfach an, was passiert, wenn wir sie quadrieren.
-Und jetzt nutzen wir die wichtigste Eigenschaft der imaginären Einheit. I Quadrat ist minus eins.
-Die beiden Einsen heben sich also gegenseitig auf. Übrig bleibt zweimal I.
-Diese Erkenntnis setzen wir jetzt einfach in unsere ursprüngliche Aufgabe ein.
-Und mit den Potenzgesetzen können wir die Zwei und das I getrennt betrachten.
-Und jetzt kommt der eigentliche Trick. Die Potenzen von I wiederholen sich nach genau vier Schritten.
-I, minus eins, minus I und schließlich wieder eins.
-Die fünfzig lässt sich als zwölf mal vier plus zwei schreiben.
-Nach zwölf vollständigen Umdrehungen bleiben also noch zwei Schritte übrig. Und damit landen wir bei minus eins.
-Und damit haben wir diese riesige Potenz auf eine einzige reelle Zahl reduziert.
-UniMathe im App- und Play Store – für deine nächste Matheklausur.
+How do you raise this complex number to the hundredth power without using a calculator?
+Instead of multiplying this number by itself a hundred times, let's first see what happens when we square it.
+Now we use the defining property of the imaginary unit. I squared equals negative one.
+The ones cancel out, leaving us with just two I.
+Now we can substitute that back into our original expression.
+And using the exponent rules, we can separate the two from the imaginary unit.
+Here's the trick. The powers of I repeat every four steps.
+I, negative one, negative I, and finally back to one.
+Fifty is twelve times four plus two.
+So after twelve full rotations, we have two more steps to go. And that takes us to negative one.
+And just like that, we've reduced this huge power to a single real number.
+UniMath, on the App Store and Google Play.
+For your next math exam.

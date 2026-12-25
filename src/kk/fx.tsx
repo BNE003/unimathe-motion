@@ -31,7 +31,7 @@ export const Svg: React.FC<{children: React.ReactNode; o?: number}> = ({children
   );
 export const Num: React.FC<{x: number; y: number; tex: string; size: number; color?: string; o?: number; glow?: number; k?: number}> = ({x, y, tex, size, color = WH, o = 1, glow = 0, k = 1}) =>
   o <= 0.01 ? null : (
-    <div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%, -50%) scale(${k * (1 + 0.08 * glow)})`, opacity: o, whiteSpace: 'nowrap', textShadow: glow > 0.02 ? `0 0 ${12 + 26 * glow}px ${color}, ${shadow}` : shadow}}>
+    <div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%, -50%) scale(${k * (1 + 0.08 * glow)})`, opacity: o, whiteSpace: 'nowrap', textShadow: glow > 0.02 ? `0 0 ${12 + 26 * glow}px ${rgba(color, clamp(glow / 0.3))}, ${shadow}` : shadow}}>
       <Tex tex={tex} size={size} style={{color}} />
     </div>
   );

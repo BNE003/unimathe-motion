@@ -1,7 +1,7 @@
 # Welches Konvergenzkriterium muss ich verwenden? / Which Convergence Test Should You Use? (9:16, 60 fps)
 
 Erklärvideo der zweiten Video-Identität (Konzepte statt Einzelaufgabe), zugleich visueller Lernzettel. Sprechtext aus dem Briefing.
-Deutsch: Branch `video/konvergenzkriterien`, 155,6 s, `out/konvergenzkriterien-v1.mp4`. Englisch: Branch `video/konvergenzkriterien-en`, 140,8 s, `out/konvergenzkriterien-v1-en.mp4`.
+Deutsch: Branch `video/konvergenzkriterien`, 155,6 s, `out/konvergenzkriterien-v2.mp4`. Englisch: Branch `video/konvergenzkriterien-en`, 140,8 s, `out/konvergenzkriterien-v2-en.mp4`.
 Code in `src/kk/`, Mathematik mit Assertions in `src/kk/math.ts`. Kompositionen `Konvergenzkriterien`, `Konvergenzkriterien-Pruefung` (Layoutprüfung), `Konvergenzkriterien-ohneMusik`.
 
 Beide Sprachen teilen den ganzen Szenencode. Nur `text.ts` (auch die Zuordnung der Abschnitte `SEC`), `voice.ts`, `voice.txt`, `alignment.json`, die Stimme und die Musik unterscheiden sich.
@@ -23,7 +23,7 @@ Gelb = Erkennungsmerkmal, Blau = Kriterium, Türkis = Umformung, Grün = Konverg
 
 ## Szenen
 
-1. Hook: Überschrift ab dem ersten Bild, vier Reihen, fünf Kriterien schweben und ordnen sich zu einem Zuordnungsrätsel
+1. Hook: Überschrift ab dem ersten Bild, vier Reihen, fünf Kriterien erscheinen ruhig stehend und ordnen sich zu einem Zuordnungsrätsel
 2. Nullfolge: a_n → 2/3, Balken, divergent; Gegenbeispiel harmonische Reihe
 3. Fakultäten → Quotientenkriterium
 4. Ganzer Ausdruck hoch n → Wurzelkriterium; Gegenüberstellung mit und ohne Exponent

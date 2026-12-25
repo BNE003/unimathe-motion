@@ -6,7 +6,7 @@ import {bump, clamp, easeInOutCubic, easeOutExpo, lerp} from '../math';
 import {useSec} from '../ui';
 import {ease} from './common';
 import {BL, CX, GN, Num, RD, Svg, WH, YE} from './fx';
-import {mix, rgba, shadow, show, hide} from './kit';
+import {fontsReady, mix, rgba, shadow, show, hide} from './kit';
 import {withSup} from './shell';
 import {TX} from './text';
 import {A, T} from './timeline';
@@ -27,14 +27,14 @@ export const txtW = (s: string, size: number, weight = 800, track = 0) => {
   document.body.appendChild(e);
   const w = e.getBoundingClientRect().width;
   document.body.removeChild(e);
-  if (document.fonts.check(`${weight} 20px ${F.display}`)) cache.set(key, w);
+  if (fontsReady()) cache.set(key, w); // erst merken, wenn die echte Schrift gemessen wird
   return w;
 };
 export const fit = (s: string, size: number, max: number, weight = 800, track = 0) => Math.min(size, (size * max) / txtW(s, size, weight, track));
 
 export const Txt: React.FC<{x?: number; y: number; size: number; color?: string; o?: number; weight?: number; track?: number; glow?: number; anchor?: 'm' | 'l' | 'r'; k?: number; children: React.ReactNode}> = ({x = CX, y, size, color = WH, o = 1, weight = 700, track = -0.01, glow = 0, anchor = 'm', k = 1, children}) =>
   o <= 0.01 ? null : (
-    <div data-b="1" style={{position: 'absolute', left: x, top: y, transform: `translate(${anchor === 'm' ? '-50%' : anchor === 'l' ? '0' : '-100%'}, -50%) scale(${k})`, opacity: o, whiteSpace: 'nowrap', fontFamily: F.display, fontWeight: weight, fontSize: size, lineHeight: 1.1, letterSpacing: `${track}em`, color, textShadow: glow > 0.02 ? `0 0 ${12 + 26 * glow}px ${color}, ${shadow}` : shadow}}>
+    <div data-b="1" style={{position: 'absolute', left: x, top: y, transform: `translate(${anchor === 'm' ? '-50%' : anchor === 'l' ? '0' : '-100%'}, -50%) scale(${k})`, opacity: o, whiteSpace: 'nowrap', fontFamily: F.display, fontWeight: weight, fontSize: size, lineHeight: 1.1, letterSpacing: `${track}em`, color, textShadow: glow > 0.02 ? `0 0 ${12 + 26 * glow}px ${rgba(color, clamp(glow / 0.3))}, ${shadow}` : shadow}}>
       {children}
     </div>
   );

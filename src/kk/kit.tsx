@@ -6,6 +6,7 @@
 import React, {useEffect, useState} from 'react';
 import katex from 'katex';
 import {continueRender, delayRender} from 'remotion';
+import {loadFont as loadInterTight} from '@remotion/google-fonts/InterTight';
 import {C} from '../theme';
 import {clamp, easeInOutCubic, easeOutExpo, lerp} from '../math';
 import {Tex} from '../ui';
@@ -13,7 +14,7 @@ import {Tex} from '../ui';
 export const shadow = `0 0 14px ${C.bg}, 0 0 30px ${C.bg}`;
 export const show = (t: number, at: number, d = 0.4) => easeOutExpo(clamp((t - at) / d));
 export const hide = (t: number, at: number, d = 0.35) => 1 - easeInOutCubic(clamp((t - at) / d));
-export const glowShadow = (g: number, color: string) => (g > 0.02 ? `0 0 ${10 + 26 * g}px ${color}, ${shadow}` : shadow);
+export const glowShadow = (g: number, color: string) => (g > 0.02 ? `0 0 ${10 + 26 * g}px ${rgba(color, clamp(g / 0.3))}, ${shadow}` : shadow);
 
 /* ---------- Farben mischen ---------- */
 
@@ -30,11 +31,21 @@ export const rgba = (h: string, a: number) => `rgba(${hex(h).join(',')},${a})`;
 /* ---------- Breite einer Formel, im Browser gemessen ---------- */
 
 const texCache = new Map<string, number>();
+// Inter Tight kommt erst nach dem Laden in document.fonts. Ohne dieses Warten misst ein Render-Tab die Ersatzschrift
+// und rechnet mit anderen Schriftgrößen als die übrigen Tabs: Der Text zittert von Bild zu Bild.
+const WEIGHTS = ['600', '700', '800'] as const;
+const interTight = async () => {
+  await loadInterTight('normal', {weights: [...WEIGHTS], subsets: ['latin']}).waitUntilDone();
+  const have = new Set<string>();
+  document.fonts.forEach((f) => { if (f.family.replace(/["']/g, '') === 'Inter Tight' && f.status === 'loaded') have.add(f.weight); });
+  if (!WEIGHTS.every((w) => have.has(w))) throw new Error('Inter Tight ist nicht geladen');
+};
+export const fontsReady = () => fontsLoaded;
 let fontsLoaded = false;
 const fontsP: Promise<unknown> =
   typeof document === 'undefined'
     ? Promise.resolve()
-    : Promise.all(['48px KaTeX_Main', 'bold 48px KaTeX_Main', 'italic 48px KaTeX_Math', '48px KaTeX_Size1', '48px KaTeX_Size2', '48px KaTeX_Size3', '48px KaTeX_Size4', '48px KaTeX_AMS'].map((f) => document.fonts.load(f))).then(() => {
+    : Promise.all([interTight(), ...['48px KaTeX_Main', 'bold 48px KaTeX_Main', 'italic 48px KaTeX_Math', '48px KaTeX_Size1', '48px KaTeX_Size2', '48px KaTeX_Size3', '48px KaTeX_Size4', '48px KaTeX_AMS'].map((f) => document.fonts.load(f))]).then(() => {
         fontsLoaded = true;
         texCache.clear();
       });

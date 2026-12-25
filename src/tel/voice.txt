@@ -1,0 +1,14 @@
+Bei dieser Mathe-zwei-Klausuraufgabe sollst du unendlich viele Brüche addieren. Aber mit einem kleinen Trick bleiben am Ende gerade einmal drei Summanden übrig.
+Der Trick besteht darin, jeden einzelnen Bruch zunächst in zwei einfachere Brüche zu zerlegen.
+Dafür schreiben wir die Drei einfach als N plus drei minus N.
+Jetzt setzen wir diese Darstellung in unsere Reihe ein und schreiben die ersten Summanden einmal untereinander.
+Und jetzt schau dir an, was passiert.
+Das negative Viertel aus der ersten Zeile hebt sich mit dem positiven Viertel aus der vierten Zeile auf.
+Das Gleiche passiert mit einem Fünftel, einem Sechstel und allen weiteren Brüchen, die ein entsprechendes Gegenstück besitzen.
+Für eine endliche Anzahl an Summanden bleiben also die ersten drei positiven und die letzten drei negativen Brüche übrig.
+Eine solche Reihe nennt man übrigens Teleskopreihe.
+Da wir aber unendlich viele Summanden addieren, lassen wir N gegen unendlich gehen.
+Und damit gehen die letzten drei Brüche alle gegen null.
+Und von dieser unendlichen Summe bleiben tatsächlich nur noch diese drei Summanden übrig.
+Zusammen ergibt das elf Sechstel.
+UniMathe im App- und Play Store – für deine nächste Matheklausur.

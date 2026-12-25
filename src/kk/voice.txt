@@ -1,0 +1,29 @@
+Quotientenkriterium, Wurzelkriterium oder Leibniz? Woher weißt du in deiner Matheklausur eigentlich, welches Konvergenzkriterium du verwenden sollst?
+
+Bevor du überhaupt ein Kriterium auswählst, solltest du immer zuerst überprüfen, ob die einzelnen Summanden gegen null gehen. Wenn das nicht der Fall ist, divergiert die Reihe bereits.
+
+Aber Vorsicht. Nur weil die Summanden gegen null gehen, muss die Reihe noch lange nicht konvergieren.
+
+Entdeckst du Fakultäten oder eine Kombination aus Fakultäten und Potenzen, ist das Quotientenkriterium häufig eine gute Wahl. Denn wenn wir den nächsten Summanden durch den aktuellen teilen, lässt sich meistens sehr viel kürzen.
+
+Übrig bleibt drei durch N plus eins. Der Grenzwert ist null, also kleiner als eins. Die Reihe konvergiert absolut.
+
+Steht dagegen ein ganzer Ausdruck hoch N, solltest du an das Wurzelkriterium denken. Denn mit der N-ten Wurzel können wir den Exponenten direkt entfernen.
+
+Diesen Grenzwert kennen wir bereits aus dem ersten Beispiel. Zwei Drittel ist kleiner als eins. Also konvergiert auch diese Reihe absolut.
+
+Für beide Kriterien gilt übrigens dieselbe Regel. Kleiner als eins bedeutet absolute Konvergenz. Größer als eins bedeutet Divergenz. Und bei genau eins kannst du keine Aussage treffen.
+
+Wechseln sich bei einer Reihe positive und negative Vorzeichen ab, bietet sich das Leibniz-Kriterium an. Dafür müssen die Beträge der Summanden monoton fallen und gegen null gehen.
+
+Beide Bedingungen sind erfüllt. Die Reihe konvergiert.
+
+Bei Brüchen aus Polynomen lohnt sich häufig ein Vergleich mit einer bereits bekannten Reihe. Dafür schaust du dir zunächst nur die höchsten Potenzen im Zähler und Nenner an.
+
+Wir vermuten also, dass sich unsere Reihe ähnlich wie eins durch N Quadrat verhält. Um das zu beweisen, konstruieren wir eine größere, konvergente Vergleichsreihe.
+
+Da die größere Reihe konvergiert, muss auch unsere ursprüngliche Reihe konvergieren. Das ist das Majorantenkriterium.
+
+Und hier hast du nochmal alle wichtigen Erkennungsmerkmale auf einen Blick. Speicher dir die Übersicht für deine nächste Matheklausur. Das sind Faustregeln. Manchmal führen auch mehrere Kriterien zum Ziel.
+
+UniMathe im App- und Play Store – für deine nächste Matheklausur.

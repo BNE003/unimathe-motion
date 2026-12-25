@@ -1,0 +1,39 @@
+Du kannst wahrscheinlich die Determinante einer Matrix berechnen. Aber weißt du eigentlich, was diese Zahl bedeutet?
+
+Warum ausgerechnet fünf? Um das zu verstehen, stellen wir uns zunächst ein ganz normales Quadrat vor.
+
+Beide Seiten haben die Länge eins. Der Flächeninhalt beträgt also ebenfalls eins.
+
+Eine Matrix kannst du dir als eine Transformation des Raumes vorstellen.
+
+Dabei verrät uns die erste Spalte der Matrix, wo unser erster Basisvektor landet.
+
+Und die zweite Spalte verrät uns, wo der zweite Basisvektor landet.
+
+Und jetzt schau dir an, was mit unserem Quadrat passiert ist.
+
+Aus einer Flächeneinheit sind plötzlich fünf geworden.
+
+Die Fläche ist also genau fünfmal so groß. Und genau das beschreibt der Betrag der Determinante.
+
+Aber Moment mal. Eine Determinante kann doch auch negativ sein. Wie kann eine Fläche negativ werden?
+
+Die Fläche selbst bleibt natürlich positiv. Das Minuszeichen verrät uns, dass sich die Orientierung umgekehrt hat.
+
+In diesem Beispiel hat sich die Fläche verdoppelt und die Figur wurde gleichzeitig gespiegelt.
+
+Und jetzt verstehst du auch, warum eine Matrix mit Determinante null keine Inverse besitzt.
+
+Schau dir an, was bei dieser Matrix passiert.
+
+Der gesamte zweidimensionale Raum wird auf eine einzige Gerade zusammengedrückt. Eine komplette Dimension geht verloren.
+
+Dadurch können verschiedene Punkte plötzlich auf demselben Punkt landen.
+
+Wenn du jetzt zurückgehen möchtest, weißt du nicht mehr, welcher der beiden Punkte ursprünglich gemeint war. Genau deshalb gibt es keine inverse Matrix.
+
+Der Betrag der Determinante beschreibt also, wie sich Flächen verändern. Das Vorzeichen verrät dir etwas über die Orientierung.
+
+Und im dreidimensionalen Raum funktioniert das Gleiche mit Volumen.
+
+UniMathe im App- und Play Store – für deine nächste Matheklausur.

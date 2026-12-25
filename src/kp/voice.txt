@@ -1,0 +1,12 @@
+Wie berechnest du in deiner Mathe-eins-Klausur diese komplexe Zahl hoch hundert – ganz ohne Taschenrechner?
+Anstatt die Zahl hundertmal miteinander zu multiplizieren, schauen wir uns zunächst einfach an, was passiert, wenn wir sie quadrieren.
+Und jetzt nutzen wir die wichtigste Eigenschaft der imaginären Einheit. I Quadrat ist minus eins.
+Die beiden Einsen heben sich also gegenseitig auf. Übrig bleibt zweimal I.
+Diese Erkenntnis setzen wir jetzt einfach in unsere ursprüngliche Aufgabe ein.
+Und mit den Potenzgesetzen können wir die Zwei und das I getrennt betrachten.
+Und jetzt kommt der eigentliche Trick. Die Potenzen von I wiederholen sich nach genau vier Schritten.
+I, minus eins, minus I und schließlich wieder eins.
+Die fünfzig lässt sich als zwölf mal vier plus zwei schreiben.
+Nach zwölf vollständigen Umdrehungen bleiben also noch zwei Schritte übrig. Und damit landen wir bei minus eins.
+Und damit haben wir diese riesige Potenz auf eine einzige reelle Zahl reduziert.
+UniMathe im App- und Play Store – für deine nächste Matheklausur.

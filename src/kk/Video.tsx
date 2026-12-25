@@ -38,7 +38,7 @@ const fr = (id: string, n: string, d: string, c = WH, x: {glow?: number; from?: 
 const HK: string[] = [`${SUM}\\frac{3^{n}}{n!}`, `${SUM}\\left(\\frac{2n+1}{3n+2}\\right)^{\\!n}`, `${SUM}\\frac{(-1)^{n+1}}{n}`, `${SUM}\\frac{2n+1}{n^3+1}`].map((x) => `\\displaystyle ${x}`);
 const HY = (k: number) => 588 + k * 186;
 const WY = (k: number) => 592 + k * 138;
-const SC: [number, number, number][] = [[690, 640, -4], [720, 812, 5], [640, 985, -6], [745, 1085, 4], [700, 1215, -3]];
+const SC: [number, number][] = [[690, 640], [720, 780], [670, 930], [740, 1060], [700, 1200]]; // stehen still: langsames Schweben lässt Text zittern
 const PAIRS: [number, number][] = [[0, 3], [3, 0], [1, 2], [2, 4], [0, 1], [3, 2], [1, 0], [2, 3]];
 const Hook: React.FC = () => {
   const t = useSec();
@@ -60,20 +60,21 @@ const Hook: React.FC = () => {
           return o <= 0.01 ? null : <path key={k} d={`M438 ${HY(i)} C 470 ${HY(i)}, 470 ${WY(j)}, 498 ${WY(j)}`} fill="none" stroke={BL} strokeOpacity={0.85 * o} strokeWidth={5} strokeLinecap="round" />;
         })}
       </Svg>
-      {HK.map((x, k) => (
-        <Num key={k} x={262} y={HY(k)} tex={x} size={48} o={k === 0 ? 1 : show(t, k * 0.42, 0.45)} glow={0.5 * bump(t, g0 + k * 0.16, 0.7)} />
-      ))}
+      {HK.map((x, k) => {
+        const g = 0.5 * bump(t, g0 + k * 0.16, 0.7);
+        return <Num key={k} x={262} y={HY(k)} tex={x} size={48} o={k === 0 ? 1 : show(t, k * 0.42, 0.45)} glow={g} k={1 / (1 + 0.08 * g)} />;
+      })}
       {TX.words.map((w, k) => {
         const e = goto(k);
-        const [sx, sy, sr] = SC[k];
+        const [sx, sy] = SC[k];
         const o = show(t, at[k], 0.4);
         const s = fit(w, 40, 380, 700);
-        const x = lerp(sx + 10 * Math.sin(t * 1.1 + k), 718, e);
-        const y = lerp(sy + 10 * Math.cos(t * 1.3 + 2 * k), WY(k), e);
+        const x = lerp(sx, 718, e);
+        const y = lerp(sy, WY(k), e);
         return o <= 0.01 ? null : (
           <React.Fragment key={k}>
             <div style={{position: 'absolute', left: 718 - 212, top: WY(k) - 46, width: 424, height: 92, boxSizing: 'border-box', borderRadius: 22, border: `2px solid ${rgba(BL, 0.55)}`, background: 'rgba(20,24,60,.72)', opacity: clamp(e * 2 - 1)}} />
-            <div style={{position: 'absolute', left: x, top: y, transform: `rotate(${sr * (1 - e)}deg)`}}>
+            <div style={{position: 'absolute', left: x, top: y}}>
               <Txt x={0} y={0} size={s} weight={700} color={mix(C.vec, BL, 0.4 + 0.6 * bump(t, at[k], 1.2))} o={o} glow={0.6 * bump(t, at[k], 1)}>{w}</Txt>
             </div>
           </React.Fragment>

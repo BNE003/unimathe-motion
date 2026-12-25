@@ -1,12 +1,13 @@
-Wie berechnest du die Determinante dieser Vier-mal-vier-Matrix in wenigen Sekunden? Mit der Regel von Sarrus kommst du hier nämlich nicht weiter.
-Dafür nutzen wir eine besonders praktische Eigenschaft von Determinanten.
-Wenn wir ein Vielfaches einer Zeile zu einer anderen Zeile addieren, verändert sich die Determinante nicht.
-Wir ziehen jetzt einfach die erste Zeile von jeder der drei anderen Zeilen ab.
-Und schau dir an, wie viele Nullen dadurch plötzlich entstehen.
-Jetzt müssen wir nur noch die drei Einsen in der ersten Zeile loswerden.
-Dafür ziehen wir die zweite, dritte und vierte Zeile nacheinander von der ersten Zeile ab.
-Und damit haben wir eine untere Dreiecksmatrix erzeugt.
-Das Praktische daran ist, dass wir für ihre Determinante nur noch die Einträge auf der Hauptdiagonale miteinander multiplizieren müssen.
-Fünf mal eins mal eins mal eins ergibt fünf.
-Und damit haben wir die Determinante dieser Vier-mal-vier-Matrix berechnet, ohne eine einzige Unterdeterminante auszurechnen.
-UniMathe im App- und Play Store – für deine nächste Matheklausur.
+How do you find the determinant of this four-by-four matrix in just a few seconds? The rule of Sarrus won't work here.
+Instead, we'll use a particularly useful property of determinants.
+Adding a multiple of one row to another leaves the determinant unchanged.
+Let's subtract the first row from each of the other three rows.
+And watch how many zeros suddenly appear.
+Now we just need to eliminate the three ones in the first row.
+To do that, we subtract the second, third, and fourth rows from the first row, one at a time.
+And now we've created a lower triangular matrix.
+The great thing about triangular matrices is that their determinant is simply the product of the diagonal entries.
+Five times one times one times one gives us five.
+And that's the determinant of our four-by-four matrix, without calculating a single minor.
+UniMath, on the App Store and Google Play.
+For your next math exam.

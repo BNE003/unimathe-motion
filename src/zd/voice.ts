@@ -1,36 +1,36 @@
-// Gemessen mit tools/voicemap.mjs aus alignment.json und public/voice/zd.wav: Abschnitte [Beginn, Ende, Text], Schnittstellen, Wortanfänge.
-export const VOICE = 'voice/zd.wav';
-export const VOICE_END = 61.12;
+// Gemessen mit tools/voicemap.mjs aus alignment.json und public/voice/zd-en.wav: Abschnitte [Beginn, Ende, Text], Schnittstellen, Wortanfänge.
+export const VOICE = 'voice/zd-en.wav';
+export const VOICE_END = 53.6;
 export const S: [number, number, string][] = [
-  [0, 4.55, "Wie berechnest du die Determinante dieser Vier-mal-vier-Matrix in wenigen Sekunden?"], // 0
-  [5.06, 7.63, "Mit der Regel von Sarrus kommst du hier nämlich nicht weiter."], // 1
-  [8.05, 11.66, "Dafür nutzen wir eine besonders praktische Eigenschaft von Determinanten."], // 2
-  [12.19, 17.78, "Wenn wir ein Vielfaches einer Zeile zu einer anderen Zeile addieren, verändert sich die Determinante nicht."], // 3
-  [18.29, 22.28, "Wir ziehen jetzt einfach die erste Zeile von jeder der drei anderen Zeilen ab."], // 4
-  [22.77, 25.54, "Und schau dir an, wie viele Nullen dadurch plötzlich entstehen."], // 5
-  [26.08, 29.32, "Jetzt müssen wir nur noch die drei Einsen in der ersten Zeile loswerden."], // 6
-  [29.77, 34.79, "Dafür ziehen wir die zweite, dritte und vierte Zeile nacheinander von der ersten Zeile ab."], // 7
-  [35.26, 38.21, "Und damit haben wir eine untere Dreiecksmatrix erzeugt."], // 8
-  [38.69, 45.44, "Das Praktische daran ist, dass wir für ihre Determinante nur noch die Einträge auf der Hauptdiagonale miteinander multiplizieren müssen."], // 9
-  [45.97, 49.09, "Fünf mal eins mal eins mal eins ergibt fünf."], // 10
-  [49.58, 56.36, "Und damit haben wir die Determinante dieser Vier-mal-vier-Matrix berechnet, ohne eine einzige Unterdeterminante auszurechnen."], // 11
-  [57.07, 58.96, "UniMathe im App- und Play Store –"], // 12
-  [59.31, 60.93, "für deine nächste Matheklausur."], // 13
+  [0, 4.12, "How do you find the determinant of this four-by-four matrix in just a few seconds?"], // 0
+  [4.69, 6.23, "The rule of Sarrus won't work here."], // 1
+  [6.81, 10.36, "Instead, we'll use a particularly useful property of determinants."], // 2
+  [11, 15.02, "Adding a multiple of one row to another leaves the determinant unchanged."], // 3
+  [15.5, 18.74, "Let's subtract the first row from each of the other three rows."], // 4
+  [19.17, 21.1, "And watch how many zeros suddenly appear."], // 5
+  [21.64, 24.64, "Now we just need to eliminate the three ones in the first row."], // 6
+  [25.27, 30.33, "To do that, we subtract the second, third, and fourth rows from the first row, one at a time."], // 7
+  [30.94, 33.7, "And now we've created a lower triangular matrix."], // 8
+  [34.11, 39.52, "The great thing about triangular matrices is that their determinant is simply the product of the diagonal entries."], // 9
+  [40.1, 43.33, "Five times one times one times one gives us five."], // 10
+  [43.95, 48.61, "And that's the determinant of our four-by-four matrix, without calculating a single minor."], // 11
+  [49.31, 51.78, "UniMath, on the App Store and Google Play."], // 12
+  [52.22, 53.33, "For your next math exam."], // 13
 ];
-export const CUT = [4.763, 7.862, 11.93, 17.964, 22.647, 25.784, 29.493, 35.139, 38.453, 45.67, 49.346, 56.613, 59.187];
+export const CUT = [4.354, 6.528, 10.619, 15.353, 19.056, 21.494, 24.976, 30.679, 33.958, 39.788, 43.662, 49.05, 52.109];
 export const WORDS: [string, number][][] = [
-  [["Wie", 0], ["berechnest", 0.24], ["du", 0.72], ["die", 0.84], ["Determinante", 1.12], ["dieser", 1.76], ["Vier-mal-vier-Matrix", 2.16], ["in", 3.36], ["wenigen", 3.64], ["Sekunden", 4]],
-  [["Mit", 5.04], ["der", 5.2], ["Regel", 5.28], ["von", 5.6], ["Sarrus", 5.76], ["kommst", 6.24], ["du", 6.48], ["hier", 6.587], ["nämlich", 6.72], ["nicht", 7.04], ["weiter", 7.28]],
-  [["Dafür", 8.24], ["nutzen", 8.64], ["wir", 8.907], ["eine", 9.04], ["besonders", 9.28], ["praktische", 9.76], ["Eigenschaft", 10.28], ["von", 10.8], ["Determinanten", 11.08]],
-  [["Wenn", 12.32], ["wir", 12.507], ["ein", 12.64], ["Vielfaches", 12.88], ["einer", 13.52], ["Zeile", 13.84], ["zu", 14.24], ["einer", 14.48], ["anderen", 14.72], ["Zeile", 15.12], ["addieren", 15.44], ["verändert", 16.12], ["sich", 16.56], ["die", 16.76], ["Determinante", 16.88], ["nicht", 17.52]],
-  [["Wir", 18.24], ["ziehen", 18.44], ["jetzt", 18.68], ["einfach", 18.92], ["die", 19.36], ["erste", 19.52], ["Zeile", 19.92], ["von", 20.32], ["jeder", 20.56], ["der", 20.88], ["drei", 21], ["anderen", 21.28], ["Zeilen", 21.68], ["ab", 22.08]],
-  [["Und", 22.72], ["schau", 22.92], ["dir", 23.12], ["an", 23.36], ["wie", 23.6], ["viele", 23.76], ["Nullen", 24.08], ["dadurch", 24.4], ["plötzlich", 24.68], ["entstehen", 25.12]],
-  [["Jetzt", 26.08], ["müssen", 26.4], ["wir", 26.613], ["nur", 26.773], ["noch", 26.96], ["die", 27.08], ["drei", 27.2], ["Einsen", 27.44], ["in", 27.88], ["der", 28], ["ersten", 28.12], ["Zeile", 28.48], ["loswerden", 28.8]],
-  [["Dafür", 29.76], ["ziehen", 30.16], ["wir", 30.4], ["die", 30.48], ["zweite", 30.64], ["dritte", 31.387], ["und", 31.76], ["vierte", 32], ["Zeile", 32.32], ["nacheinander", 32.88], ["von", 33.6], ["der", 33.76], ["ersten", 33.92], ["Zeile", 34.32], ["ab", 34.64]],
-  [["Und", 35.28], ["damit", 35.44], ["haben", 35.84], ["wir", 36.027], ["eine", 36.16], ["untere", 36.56], ["Dreiecksmatrix", 36.8], ["erzeugt", 37.76]],
-  [["Das", 38.64], ["Praktische", 38.88], ["daran", 39.32], ["ist", 39.72], ["dass", 40.213], ["wir", 40.373], ["für", 40.56], ["ihre", 40.68], ["Determinante", 40.88], ["nur", 41.76], ["noch", 41.92], ["die", 42.12], ["Einträge", 42.24], ["auf", 42.8], ["der", 42.92], ["Hauptdiagonale", 43.04], ["miteinander", 43.96], ["multiplizieren", 44.4], ["müssen", 45.12]],
-  [["Fünf", 46], ["mal", 46.4], ["eins", 46.64], ["mal", 47.04], ["eins", 47.28], ["mal", 47.6], ["eins", 47.84], ["ergibt", 48.4], ["fünf", 48.8]],
-  [["Und", 49.6], ["damit", 49.76], ["haben", 50.08], ["wir", 50.28], ["die", 50.44], ["Determinante", 50.68], ["dieser", 51.36], ["Vier-mal-vier-Matrix", 51.76], ["berechnet", 52.84], ["ohne", 53.6], ["eine", 53.92], ["einzige", 54.24], ["Unterdeterminante", 54.72], ["auszurechnen", 55.68]],
-  [["UniMathe", 57.04], ["im", 57.76], ["App", 58], ["und", 58.24], ["Play", 58.4], ["Store", 58.64]],
-  [["für", 59.387], ["deine", 59.52], ["nächste", 59.893], ["Matheklausur", 60.24]],
+  [["How", 0], ["do", 0.2], ["you", 0.32], ["find", 0.48], ["the", 0.64], ["determinant", 0.72], ["of", 1.32], ["this", 1.44], ["four-by-four", 1.68], ["matrix", 2.32], ["in", 2.88], ["just", 3.12], ["a", 3.36], ["few", 3.44], ["seconds", 3.68]],
+  [["The", 4.64], ["rule", 4.8], ["of", 4.96], ["Sarrus", 5.12], ["won't", 5.6], ["work", 5.84], ["here", 6.08]],
+  [["Instead", 6.8], ["we'll", 7.6], ["use", 7.76], ["a", 7.92], ["particularly", 8.36], ["useful", 8.8], ["property", 9.2], ["of", 9.64], ["determinants", 9.72]],
+  [["Adding", 10.96], ["a", 11.28], ["multiple", 11.36], ["of", 11.84], ["one", 12], ["row", 12.24], ["to", 12.56], ["another", 12.88], ["leaves", 13.36], ["the", 13.64], ["determinant", 13.76], ["unchanged", 14.32]],
+  [["Let's", 15.68], ["subtract", 16.04], ["the", 16.28], ["first", 16.48], ["row", 16.8], ["from", 17.12], ["each", 17.36], ["of", 17.56], ["the", 17.68], ["other", 17.84], ["three", 18.08], ["rows", 18.4]],
+  [["And", 19.12], ["watch", 19.36], ["how", 19.6], ["many", 19.76], ["zeros", 20], ["suddenly", 20.44], ["appear", 20.92]],
+  [["Now", 21.84], ["we", 22.08], ["just", 22.24], ["need", 22.4], ["to", 22.56], ["eliminate", 22.64], ["the", 23.16], ["three", 23.36], ["ones", 23.68], ["in", 23.96], ["the", 24.04], ["first", 24.16], ["row", 24.48]],
+  [["To", 25.28], ["do", 25.4], ["that", 25.52], ["we", 26.12], ["subtract", 26.24], ["the", 26.68], ["second", 26.8], ["third", 27.44], ["and", 27.76], ["fourth", 28], ["rows", 28.32], ["from", 28.64], ["the", 28.76], ["first", 28.96], ["row", 29.28], ["one", 29.76], ["at", 29.88], ["a", 30], ["time", 30.08]],
+  [["And", 30.96], ["now", 31.12], ["we've", 31.4], ["created", 31.8], ["a", 32.08], ["lower", 32.24], ["triangular", 32.56], ["matrix", 33.2]],
+  [["The", 34.24], ["great", 34.44], ["thing", 34.64], ["about", 34.8], ["triangular", 35.04], ["matrices", 35.6], ["is", 36.4], ["that", 36.56], ["their", 36.68], ["determinant", 36.8], ["is", 37.44], ["simply", 37.6], ["the", 37.92], ["product", 38.08], ["of", 38.44], ["the", 38.52], ["diagonal", 38.64], ["entries", 39.28]],
+  [["Five", 40.08], ["times", 40.48], ["one", 40.88], ["times", 41.2], ["one", 41.6], ["times", 42], ["one", 42.24], ["gives", 42.72], ["us", 42.88], ["five", 43.04]],
+  [["And", 44], ["that's", 44.16], ["the", 44.44], ["determinant", 44.52], ["of", 45.08], ["our", 45.24], ["four-by-four", 45.48], ["matrix", 46.08], ["without", 46.88], ["calculating", 47.12], ["a", 47.72], ["single", 47.92], ["minor", 48.32]],
+  [["UniMath", 49.36], ["on", 50.24], ["the", 50.36], ["App", 50.48], ["Store", 50.72], ["and", 51.08], ["Google", 51.2], ["Play", 51.52]],
+  [["For", 52.24], ["your", 52.4], ["next", 52.6], ["math", 52.8], ["exam", 53.04]],
 ];

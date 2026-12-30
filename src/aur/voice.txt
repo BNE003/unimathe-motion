@@ -1,0 +1,15 @@
+Vier Mengen, und jedes Mal dieselbe Frage: Ist das ein Untervektorraum? Pro Teil gibt es zwei Punkte, aber nur mit Beweis oder Gegenbeispiel.
+
+Du prüfst immer drei Dinge. Liegt der Nullvektor in der Menge? Bleibt die Summe von zwei Elementen drin? Und bleibt jedes Vielfache drin? Schau aber zuerst auf die Bedingung. Eine lineare Gleichung ohne feste Zahl spricht für ja. Bleibt eine Zahl wie plus eins übrig, spricht das für nein.
+
+Teil a, Matrizen mit der Bedingung a plus d gleich b minus c. Hier steht keine feste Zahl, also versuchst du den Beweis. Der Nullvektor ist die Nullmatrix, und null plus null ist null minus null. Für die Summe nimmst du zwei Matrizen aus der Menge und schreibst auf, was für sie gilt. Jetzt addierst du beide Gleichungen. Du sortierst um, und da steht dieselbe Bedingung für die Summe. Beim Vielfachen nimmst du die ganze Gleichung mal Lambda, und sie bleibt richtig. M eins ist ein Untervektorraum.
+
+Teil b, Polynome. Die Ableitung bei eins soll so groß sein wie der Wert bei null, plus eins. Da ist die feste Zahl, also testest du sofort den Nullvektor. Das ist hier das Nullpolynom. Seine Ableitung ist überall null, links steht also null. Rechts steht null plus eins, also eins. Das passt nicht zusammen. Das Nullpolynom fehlt in der Menge, und M zwei ist kein Untervektorraum. Mehr musst du nicht zeigen.
+
+Teil c, Folgen. Jedes Glied ist die Summe der beiden davor, zum Beispiel eins, eins, zwei, drei, fünf. Die Nullfolge passt, denn null ist null plus null. Nimm jetzt eine zweite Folge mit derselben Regel und addiere beide Glied für Glied. Du setzt für jede Folge ihre Regel ein und sortierst um. Also entsteht auch in der Summe jedes Glied aus den beiden davor. Genauso bleibt die Regel richtig, wenn du alles mal Lambda nimmst. Schreib unbedingt dazu, dass das für alle n gilt. M drei ist ein Untervektorraum.
+
+Teil d. Hier soll x plus y eine ganze Zahl sein. Im Raum sind das lauter parallele Ebenen. Der Nullvektor passt, denn null ist ganz. Auch die Summe passt, denn ganz plus ganz bleibt ganz. Viele hören hier auf und schreiben ja. Aber eine Prüfung fehlt noch. Welcher Faktor macht die Bedingung kaputt?
+
+Nimm den Vektor eins, null, null. Er liegt in der Menge, denn eins plus null ist eins. Jetzt halbierst du ihn. Dann ist x plus y nur noch ein halb, und das ist nicht ganz. Der Pfeil endet zwischen zwei Ebenen. M vier ist also kein Untervektorraum.
+
+Merk dir für die Klausur zwei Dinge. Für ein Ja beweist du alle drei Prüfungen allgemein, für ein Nein reicht ein Gegenbeispiel. Und teste beim Vielfachen auch Brüche und negative Zahlen.

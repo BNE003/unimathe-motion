@@ -1,0 +1,17 @@
+Eine Funktion in zwei Variablen, zehn Punkte. Gesucht sind die kritischen Punkte, ihre Art und am Ende die globalen Extrema. Der Faktor e hoch minus x sieht unangenehm aus. Er hilft dir aber, denn er wird nie null.
+
+Teil a, die kritischen Punkte. Du brauchst beide partiellen Ableitungen. Nach x nimmst du die Produktregel, denn x steht in beiden Faktoren. Die Klammer abgeleitet gibt zwei x. Und die Ableitung von e hoch minus x bringt ein Minus mit. Klammere e hoch minus x sofort aus. Dann bleibt zwei x minus x Quadrat minus y Quadrat. Nach y ist e hoch minus x nur eine Zahl, und du bekommst zwei y mal e hoch minus x.
+
+Jetzt setzt du beides gleich null. Weil e hoch minus x nie null ist, müssen die Faktoren davor null sein. Schreib das dazu. Fang mit der einfachen Gleichung an: Aus zwei y gleich null folgt, dass y null ist. Das setzt du oben ein und klammerst x aus. Es bleibt x mal zwei minus x gleich null. Also ist x null oder zwei. Die kritischen Punkte sind der Ursprung und der Punkt zwei null.
+
+Teil b, die Art der Punkte. Dafür brauchst du die zweiten Ableitungen. Zweimal nach x: Hier kommt wieder die Produktregel. Viele leiten nur die Klammer ab, und genau da gehen Punkte verloren. Die Klammer liefert zwei minus zwei x, und davon ziehst du die ganze alte Klammer ab. Zusammen ist das zwei minus vier x plus x Quadrat plus y Quadrat. Erst nach x, dann nach y gibt minus zwei y. Zweimal nach y gibt zwei. In beiden Punkten ist y null, also fällt die gemischte Ableitung weg.
+
+Im Ursprung ist e hoch null gleich eins. Auf der Diagonalen der Hesse-Matrix steht zweimal die Zwei. Die Determinante ist vier, und oben links steht eine positive Zahl. Das ist ein lokales Minimum mit dem Wert null.
+
+Im Punkt zwei null steht in der Klammer zwei minus acht plus vier, also minus zwei. Unten rechts bleibt die positive Zwei. Was für ein Punkt ist das, wenn die Vorzeichen verschieden sind?
+
+Die Determinante ist negativ, also ist es ein Sattelpunkt. Im Bild siehst du es: In x-Richtung geht es von dort nach unten, in y-Richtung nach oben. Der Funktionswert ist vier mal e hoch minus zwei, ungefähr null Komma fünf vier.
+
+Teil c, die globalen Extrema. x Quadrat plus y Quadrat ist nie negativ, und e hoch minus x ist immer positiv. Also ist f überall mindestens null. Im Ursprung wird die Null erreicht, also liegt dort auch das globale Minimum. Und ein Maximum? Geh auf der y-Achse nach außen. Dort ist x null, und f ist einfach y Quadrat. Das wächst über jede Schranke. Ein globales Maximum gibt es also nicht.
+
+Merk dir für die Klausur zwei Dinge. Klammere die e-Funktion nach jedem Ableiten aus und schreib dazu, dass sie nie null wird. Und denk auch bei der zweiten Ableitung an die Produktregel.

@@ -1,0 +1,13 @@
+Eine Kurvendiskussion mit Logarithmus: f von x ist x Quadrat mal Logarithmus x, und x ist positiv. Elf Punkte, vier Teile. Rechts wächst der Graph mit jedem Ergebnis.
+
+Teil a, Nullstellen und Ränder. Ein Produkt ist null, wenn ein Faktor null ist. x Quadrat ist für positive x nie null. Also muss der Logarithmus null sein, und das passiert nur bei x gleich eins. Geht x gegen unendlich, wachsen beide Faktoren über alle Grenzen, also auch f. Am linken Rand darfst du die Null nicht einsetzen. x Quadrat geht gegen null, der Logarithmus gegen minus unendlich. Das ist unbestimmt. Schreib x Quadrat als x hoch minus zwei in den Nenner. Dann hast du minus unendlich durch unendlich, und die Regel von L'Hôpital ist erlaubt. Oben und unten leitest du einzeln ab: x hoch minus eins durch minus zwei x hoch minus drei. Gekürzt ist das minus x Quadrat halbe, und das geht gegen null. Der Graph startet also am Ursprung, ohne dass der Punkt dazugehört.
+
+Teil b, die Monotonie. Die Produktregel ergibt zwei x mal Logarithmus x, plus x Quadrat mal eins durch x. Klammere x aus, dann bleibt zwei mal Logarithmus x plus eins. Weil x positiv ist, entscheidet nur die Klammer über das Vorzeichen. Sie ist null, wenn der Logarithmus minus ein halb ist. Gibt es so ein x überhaupt?
+
+Ja. Der Logarithmus darf negativ sein, nur das x darin nicht. Wer hier keine Lösung hinschreibt, verliert Punkte. Es ist x gleich e hoch minus ein halb, ungefähr null Komma sechs. Links davon ist die Ableitung negativ, f fällt. Rechts davon ist sie positiv, f wächst. Also liegt dort ein Tiefpunkt. Für die Höhe setzt du ein: x Quadrat ist eins durch e, und das mal minus ein halb ergibt minus eins durch zwei e. Er ist sogar global, denn davor fällt f überall, und danach wächst f überall.
+
+Teil c, der Wendepunkt. Leite f Strich noch einmal ab. Das ergibt zwei mal Logarithmus x plus drei. Null wird das, wenn der Logarithmus minus drei halbe ist, also bei e hoch minus drei halbe. Die zweite Ableitung wechselt dort von minus nach plus, also ist es wirklich ein Wendepunkt. Für die Höhe brauchst du wieder x Quadrat, das ist e hoch minus drei. Mal minus drei halbe ergibt das minus drei durch zwei e hoch drei. Bis hierhin fällt der Graph immer steiler, danach immer flacher.
+
+Teil d, die Wertemenge. Der kleinste Wert ist die Höhe des Tiefpunkts. Nach oben gibt es keine Grenze. Weil f stetig ist, kommt auch jeder Wert dazwischen vor. Die Wertemenge reicht also von minus eins durch zwei e bis unendlich.
+
+Merk dir für die Klausur zwei Dinge. Beim Logarithmus gehört der Grenzwert gegen null immer dazu. Und klammere nach dem Ableiten x aus, dann bleibt eine einfache Gleichung.

@@ -1,0 +1,17 @@
+Eine Matrix mit fünf Spalten, und gesucht sind zwei Basen. Acht Punkte, drei Teile. Das Schöne daran: Ein einziges Gauß-Verfahren beantwortet fast alles.
+
+Teil a, Kern und Bild. Du bringst A auf reduzierte Stufenform. Zeile drei minus zweimal Zeile eins, und Zeile vier plus Zeile eins. Damit ist die erste Spalte unter der Eins leer. Jetzt ziehst du von Zeile drei und von Zeile vier jeweils Zeile zwei ab. Die beiden unteren Zeilen sind nun Vielfache voneinander. Du teilst Zeile drei durch minus drei, und Zeile vier wird zur Nullzeile. Hör hier noch nicht auf. Wenn auch über der letzten Eins Nullen stehen, kannst du alles direkt ablesen. Also ziehst du Zeile drei von Zeile eins und von Zeile zwei ab.
+
+Die Pivots stehen in den Spalten eins, zwei und vier. Die Spalten drei und fünf haben keinen, also sind x drei und x fünf frei. Das liefert dir den Kern. Zeile eins sagt: x eins ist minus zwei x drei. Zeile zwei sagt: x zwei ist x drei minus zwei x fünf. Und Zeile drei: x vier ist gleich x fünf. Setz zuerst x drei gleich eins und x fünf gleich null. Das ist der erste Basisvektor. Dann machst du es umgekehrt und hast den zweiten.
+
+Für das Bild nimmst du die Spalten mit Pivot, also eins, zwei und vier. Aber hol sie aus A und nicht aus der Stufenform. Dort ist der letzte Eintrag immer null, in A steht bei der ersten Spalte aber minus eins. Das ist der typische Fehler. Zur Kontrolle: Zwei plus drei ist fünf, und so viele Spalten hat A.
+
+Teil b geht jetzt in zwei Sätzen. Im Kern liegt mehr als der Nullvektor, also ist die Abbildung nicht injektiv. Das Bild hat Dimension drei, der Zielraum hat Dimension vier, also ist sie auch nicht surjektiv.
+
+Teil c. Gehen auch andere Spalten als Basis? Das Bild hat Dimension drei. Drei Spalten sind also genau dann eine Basis, wenn sie linear unabhängig sind. Einen neuen Gauß brauchst du dafür nicht. Schau noch einmal auf die beiden Kernvektoren. Was verraten sie über die Spalten von A?
+
+Ein Kernvektor enthält die Zahlen, mit denen sich die Spalten zu null addieren. Der erste sagt: Minus zwei a eins plus a zwei plus a drei ist null. Also ist a drei gleich zwei a eins minus a zwei. Der zweite sagt genauso: a fünf ist zwei a zwei minus a vier. Damit liegt a fünf in der Ebene von a zwei und a vier. Diese drei Spalten sind abhängig, also keine Basis.
+
+Und a eins, a drei, a fünf? Setz eine Linearkombination gleich null, mit Lambda, Mü und Nü. Jetzt ersetzt du a drei und a fünf und sortierst nach a eins, a zwei und a vier. Diese drei sind unabhängig, also muss jeder Vorfaktor null sein. Vor a vier steht minus Nü, also ist Nü null. Dann ist auch Mü null, und zuletzt Lambda. Diese drei Spalten sind also eine Basis.
+
+Merk dir für die Klausur zwei Dinge. Die Pivots nennen dir nur die Nummern, die Spalten holst du aus A. Und der Kern verrät dir, wie die Spalten zusammenhängen.

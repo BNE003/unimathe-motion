@@ -1,0 +1,17 @@
+Eine typische Klausuraufgabe zur Diagonalisierung. Acht Punkte, zwei Teile. Erst zeigst du das charakteristische Polynom, dann suchst du S und D.
+
+Teil a. Auf der Diagonalen ziehst du Lambda ab, und davon brauchst du die Determinante. Das Ziel steht schon in der Aufgabe, und es ist ein Produkt. Darum multiplizierst du nicht sofort aus, sondern erzeugst zuerst einen gemeinsamen Faktor. Zieh von Zeile drei das Doppelte von Zeile eins ab. Die Determinante bleibt dabei gleich. Vorn steht dann zwei plus zwei Lambda, in der Mitte null, und hinten minus eins minus Lambda. In jedem Eintrag steckt eins plus Lambda. Diesen Faktor ziehst du vor die Determinante, und in der letzten Zeile bleiben zwei, null und minus eins.
+
+Wegen der Null entwickelst du nach dieser Zeile. Der erste Teil ergibt zwei plus zwei Lambda. Der zweite Teil ergibt Lambda minus Lambda Quadrat plus zwei. Zusammen zerfällt das in eins plus Lambda mal vier minus Lambda. Mit dem Faktor von vorhin steht das gesuchte Polynom da. Die minus eins ist also ein doppelter Eigenwert, die Vier ein einfacher. Zur Probe die Spur: Minus eins minus eins plus vier ist zwei. Die Diagonale von A ergibt auch zwei.
+
+Teil b. Entscheidend ist der doppelte Eigenwert. Zur minus eins brauchst du zwei unabhängige Eigenvektoren, sonst ist A nicht diagonalisierbar. Bei der Vier reicht einer, und den gibt es immer. Minus eins abziehen heißt eins addieren. Du rechnest also mit A plus E. Wer hier A minus E nimmt, verliert Punkte. Schau dir jetzt die drei Zeilen an. Wie viele verschiedene Gleichungen sind das wirklich?
+
+Nur eine. Zeile zwei ist gleich Zeile eins, und Zeile drei ist das Doppelte. Der Rang ist eins, und drei minus eins ist zwei. Der Eigenraum hat also Dimension zwei, er ist eine Ebene. Geometrische und algebraische Vielfachheit sind gleich. Diesen Vergleich schreibst du hin, denn er ist die Begründung. Also ist A diagonalisierbar.
+
+Jetzt die Eigenvektoren. Die Gleichung lautet x gleich minus zwei y minus z. Mit y gleich eins und z gleich null bekommst du minus zwei, eins, null. Mit y gleich null und z gleich eins bekommst du minus eins, null, eins.
+
+Zur Vier ziehst du auf der Diagonalen vier ab. Zieh dann Zeile zwei von Zeile eins ab, so fällt z weg. Es bleibt minus fünf x plus fünf y gleich null, also ist y gleich x. Aus Zeile zwei folgt z gleich zwei x. Mit x gleich eins ist das der Vektor eins, eins, zwei. Dieser Eigenraum ist eine Gerade.
+
+Die Eigenvektoren sind jetzt die Spalten von S. In D stehen die Eigenwerte in derselben Reihenfolge: minus eins, minus eins, vier. Zur Probe vergleichst du A mal S mit S mal D. Die ersten beiden Spalten wechseln das Vorzeichen, die dritte wird mal vier genommen. Das passt.
+
+Merk dir für die Klausur zwei Dinge. Prüfe zuerst den mehrfachen Eigenwert, denn dort entscheidet sich alles. Und schreib Eigenvektoren und Eigenwerte in derselben Reihenfolge auf.

@@ -1,0 +1,17 @@
+Welche Punkte dieser Kurve liegen am nächsten am Ursprung, und welche am weitesten weg? Acht Punkte, zwei Teile. Teil a sorgt dafür, dass es diese Punkte überhaupt gibt.
+
+Teil a, die Kompaktheit. Zeig zuerst die Ungleichung. Bei so einer Aufgabe ziehst du die rechte Seite von der linken ab. Übrig bleibt ein halb mal x Quadrat plus zwei x y plus y Quadrat. Das ist eine binomische Formel, also ein halb mal x plus y zum Quadrat. Ein Quadrat ist nie negativ, damit ist die Ungleichung gezeigt.
+
+Und jetzt nutzt du sie. Auf der Kurve ist die linke Seite drei. Also ist x Quadrat plus y Quadrat höchstens sechs. Die Kurve liegt in einem Kreis, sie ist beschränkt. Abgeschlossen ist sie auch, denn sie ist die Nullstellenmenge einer stetigen Funktion. Beides zusammen heißt kompakt. Leer ist sie auch nicht, zum Beispiel liegt eins, eins darauf. Eine stetige Funktion nimmt darauf Minimum und Maximum an.
+
+Teil b. Der Abstand hat eine Wurzel, und die stört beim Ableiten. Nimm deshalb sein Quadrat, also f gleich x Quadrat plus y Quadrat. Es wird an denselben Stellen am größten und am kleinsten. Im Bild sind das Kreise um den Ursprung. Lass einen Kreis wachsen. Er berührt die Kurve zum ersten Mal, und später zum letzten Mal. An beiden Stellen zeigen die Gradienten in dieselbe Richtung. Das ist die Idee von Lagrange.
+
+Prüfe zuerst die Voraussetzung. Der Gradient von g ist nur im Ursprung null, und der liegt nicht auf der Kurve. Diesen Punkt vergessen viele. Jetzt stellst du die Gleichungen auf. Zwei x ist gleich Lambda mal zwei x plus y. Zwei y ist gleich Lambda mal x plus zwei y. Dazu kommt die Nebenbedingung. Wie wirst du Lambda los, ohne durch null zu teilen?
+
+Du multiplizierst über Kreuz. Die erste Zeile mit x plus zwei y, die zweite mit zwei x plus y. Dann steht rechts beide Male dasselbe, also sind auch die linken Seiten gleich. Vier x y fällt weg, und es bleibt x Quadrat gleich y Quadrat. Also ist y gleich x oder y gleich minus x.
+
+Beides setzt du in die Nebenbedingung ein. Für y gleich x steht da drei x Quadrat gleich drei, also ist x plus oder minus eins. Für y gleich minus x bleibt x Quadrat gleich drei, also ist x plus oder minus Wurzel drei. Das sind vier Kandidaten. Sie erfüllen auch die ersten beiden Gleichungen, mit Lambda gleich zwei Drittel und Lambda gleich zwei.
+
+Jetzt vergleichst du die Werte. Bei den ersten beiden ist f gleich zwei, bei den anderen beiden sechs. Das sind aber die Quadrate der Abstände. Zieh noch die Wurzel. Der kleinste Abstand ist Wurzel zwei, der größte ist Wurzel sechs.
+
+Merk dir für die Klausur zwei Dinge. Rechne mit dem Quadrat des Abstands, und zieh am Ende die Wurzel. Und multipliziere über Kreuz, dann teilst du nie durch null.

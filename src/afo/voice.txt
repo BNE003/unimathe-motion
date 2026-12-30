@@ -1,0 +1,15 @@
+Eine rekursive Folge, zwölf Punkte, und die Teilaufgaben sind schon der Fahrplan: erst die Schranken, dann die Monotonie, dann der Grenzwert.
+
+Rechne auf dem Schmierblatt zuerst ein paar Glieder aus. Die Folge startet bei vier, und das nächste Glied ist immer fünf minus sechs durch das vorige. Also kommt drei Komma fünf, danach ungefähr drei Komma zwei neun. Sie fällt also. Im Bild siehst du das als Treppe zwischen der Kurve und der Winkelhalbierenden.
+
+Teil a. Zeig, dass jedes Folgenglied zwischen drei und vier liegt. Aussagen für alle n bei einer Rekursion, das ist ein Fall für die Induktion. Der Anfang ist kurz: a eins ist vier, und das passt. Jetzt der Schritt. Du nimmst an, dass a n zwischen drei und vier liegt. Dann bildest du sechs geteilt durch a n. Je größer der Nenner, desto kleiner der Bruch. Die Reihenfolge dreht sich also um, und der Bruch liegt zwischen sechs Vierteln und zwei. Jetzt ziehst du ihn von fünf ab. Dabei dreht sich die Reihenfolge noch einmal um. Das nächste Glied liegt also zwischen drei und drei Komma fünf, und damit erst recht unter vier. Wer das Umdrehen vergisst, verliert hier Punkte.
+
+Teil b, die Monotonie. Dafür untersuchst du das Vorzeichen der Differenz von zwei Nachbarn. Bring alles auf den Nenner a n und zieh ein Minus heraus. Im Zähler steht dann a n Quadrat minus fünf a n plus sechs. Das zerfällt in a n minus zwei mal a n minus drei. Und jetzt hilft dir Teil a: Weil a n mindestens drei ist, wird kein Faktor negativ. Mit dem Minus davor ist die Differenz höchstens null. Die Folge fällt monoton.
+
+Teil c, der Grenzwert. Die Folge fällt und ist nach unten durch drei beschränkt. Also konvergiert sie. Diesen Satz musst du hinschreiben, sonst darfst du mit dem Grenzwert gar nicht rechnen. Nenn ihn a. Er ist mindestens drei, also nicht null, und du darfst auf beiden Seiten zum Grenzwert übergehen. So entsteht die Fixpunktgleichung: a ist gleich fünf minus sechs durch a. Mal a genommen ist das dieselbe quadratische Gleichung wie eben, mit den Lösungen zwei und drei. Eine Folge hat aber nur einen Grenzwert. Welcher von beiden ist es, und warum?
+
+Es ist die Drei. Alle Folgenglieder sind mindestens drei, also kann auch der Grenzwert nicht darunter liegen. Die Zwei scheidet aus. Schreib diese Begründung unbedingt dazu.
+
+Teil d. Jetzt startet die Folge bei zwei. Fünf minus sechs Halbe ist fünf minus drei, also wieder zwei. Die Zwei ist ein Fixpunkt, die Regel verändert sie nicht. Die Folge bleibt konstant und konvergiert gegen zwei. Die Regel ist dieselbe, nur der Startwert ist anders, und schon ändert sich der Grenzwert.
+
+Merk dir für die Klausur zwei Dinge. Erst die Konvergenz begründen, dann die Fixpunktgleichung lösen. Und die Gleichung liefert nur Kandidaten, die Schranken entscheiden.

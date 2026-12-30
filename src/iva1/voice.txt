@@ -1,0 +1,11 @@
+Jede Farbe auf deinem Bildschirm besteht aus drei Zahlen: Rot, Grün und Blau. Drei Zahlen sind ein Punkt im Raum. Ein ganzes Foto wird so zu einer Wolke aus Punkten, und sie schwebt in einem Würfel, dessen Kanten von null bis zweihundertfünfundfünfzig reichen.
+
+Ein Filter, der das Bild wärmer macht, addiert zu jeder Farbe denselben Vektor. Die ganze Wolke verschiebt sich. Himmel und Mauer haben genug Platz. Die Blume stößt in die Kante des Würfels und wird zu einem Strich zusammengedrückt. Schau dir diese beiden Gelbtöne an. Eben waren sie noch verschieden, jetzt liegen sie auf demselben Punkt.
+
+Nun schieben wir alles um denselben Vektor zurück. Wird die Blume wieder, wie sie war?
+
+Nein. Sie wandert zurück, aber sie bleibt ein Strich. Zwei Farben, die einmal zusammengefallen sind, kann keine Verschiebung mehr trennen. Plus vierzig und minus vierzig heben sich hier nicht auf, weil zwischendurch abgeschnitten wurde. Die Assoziativität ist kaputt.
+
+Jetzt nehmen wir die Wände weg. Die Wolke darf aus dem Würfel hinaus, bis zu Rot zweihundertachtzig und Blau minus zehn. Solche Farben kann kein Bildschirm zeigen, aber rechnen kann man mit ihnen. Und wenn wir zurückschieben, sitzt jeder Punkt wieder genau an seinem Platz.
+
+Der Würfel ist zu klein zum Rechnen. Der ganze Raum ist ein Vektorraum. Rechne dort, und schneide erst ab, wenn du das Bild anschaust.

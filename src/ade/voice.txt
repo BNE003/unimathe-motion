@@ -1,0 +1,15 @@
+Eine Determinante mit vier Zeilen, und darin steht noch ein Buchstabe. Acht Punkte, drei Teile, und fast alles hängt am ersten Schritt.
+
+Teil a. Du sollst zeigen, dass die Determinante gleich a Quadrat mal a minus zwei mal a plus zwei ist. Die Regel von Sarrus gilt nur bei drei Zeilen, hier hilft sie nicht. Und wenn du sofort entwickelst, landest du bei einem Polynom vierten Grades. Such also zuerst einen Faktor, den du herausziehen kannst. Zähl dazu in jeder Spalte alle vier Einträge zusammen. Was fällt dir auf?
+
+In jeder Spalte kommt a plus zwei heraus. Das nutzt du aus: Addiere die Zeilen zwei, drei und vier zur ersten. Die Determinante ändert sich dabei nicht, und oben steht jetzt überall a plus zwei. Diesen Faktor ziehst du vor die Determinante. In der ersten Zeile bleiben lauter Einsen.
+
+Aus Einsen machst du leicht Nullen. Zieh die erste Spalte von den drei anderen ab. Auch das ändert die Determinante nicht, und oben bleibt nur die Eins ganz links. Entwickle jetzt nach der ersten Zeile, dann bleiben nur noch drei Zeilen übrig. In der letzten Spalte steht jetzt nur das a, und zwar unten rechts, also bei einem Plus. Du entwickelst nach dieser Spalte und holst das a nach vorn.
+
+Den Rest rechnest du direkt aus. Diagonale minus Gegendiagonale, das ist a minus eins zum Quadrat, minus eins. Ausmultipliziert bleibt a Quadrat minus zwei a, also a mal a minus zwei. Jetzt setzt du alles zusammen, und da steht genau das, was du zeigen solltest.
+
+Teil b. Eine Matrix ist genau dann invertierbar, wenn ihre Determinante nicht null ist. Zeichne die Determinante als Kurve über a. Null wird sie nur, wenn einer der Faktoren null ist, also bei minus zwei, bei null und bei zwei. Für alle anderen Werte ist die Matrix invertierbar. Vergiss die Null nicht, sie steckt im a Quadrat.
+
+Teil c. Für a gleich null ist die Determinante null, also gibt es mehr als nur die Nulllösung. Setz null ein und schau auf die Zeilen. Die erste und die vierte sind gleich: x zwei plus x drei ist null. Auch die zweite und die dritte sind gleich: x eins plus x vier ist null. Das sind vier Unbekannte, aber nur zwei verschiedene Gleichungen. Zwei Unbekannte darfst du also frei wählen. Nimm x drei gleich s und x vier gleich r. Dann ist x zwei gleich minus s und x eins gleich minus r. Sortiert nach s und r stehen da zwei Richtungen. Wer nur eine angibt, verliert Punkte.
+
+Merk dir für die Klausur zwei Dinge. Steht ein Buchstabe in der Matrix, prüf zuerst die Summen der Zeilen und Spalten. Und lass gefundene Faktoren stehen, denn am Produkt liest du die Nullstellen sofort ab.

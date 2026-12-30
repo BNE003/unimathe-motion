@@ -1,0 +1,19 @@
+Zwei Doppelintegrale, sieben Punkte. In beiden Teilen tauschst du die Reihenfolge der Integration. Und beide Male gilt: erst zeichnen, dann tauschen.
+
+Teil a. Innen steht Kosinus von y hoch drei, und du sollst zuerst nach y integrieren. Dafür gibt es keine elementare Stammfunktion. Substituieren klappt nicht, denn der Faktor y Quadrat fehlt. Das ist das Signal: Hier musst du die Reihenfolge tauschen.
+
+Lies dafür das Gebiet aus den Grenzen ab. x läuft von null bis eins. Für jedes x läuft y von Wurzel x hinauf bis eins. Das sind senkrechte Streifen. Das Gebiet liegt also über der Wurzelkurve und unter der Geraden y gleich eins. Viele nehmen hier aus Versehen die Fläche unter der Kurve.
+
+Jetzt drehst du die Streifen um. Du hältst y fest und gehst waagerecht durch das Gebiet. Links startest du immer an der y Achse, also bei x gleich null. Wo hört der Streifen rechts auf?
+
+Er endet auf der Kurve. Aus y gleich Wurzel x wird durch Quadrieren x gleich y Quadrat. Außen läuft y von null bis eins. Im neuen Integral steht innen dx, und für x ist Kosinus von y hoch drei nur eine Zahl. Du nimmst sie also mal die Länge des Streifens, und die ist y Quadrat. Genau dieser Faktor hat vorhin gefehlt. Eine Stammfunktion ist jetzt ein Drittel Sinus von y hoch drei. Leite sie zur Kontrolle ab, dann kürzt sich die Drei. Mit den Grenzen eins und null kommt ein Drittel Sinus von eins heraus, ungefähr null Komma zwei acht. Stell den Taschenrechner dafür auf Bogenmaß.
+
+Passt die Größe? Das Gebiet hat die Fläche ein Drittel, und der Kosinus ist dort höchstens eins. Das Ergebnis muss also kleiner als ein Drittel sein. Das stimmt.
+
+Teil b. Jetzt ist f unbekannt, es geht nur um die Grenzen. Zeichne wieder zuerst. y läuft von der Geraden y gleich x hinauf zur Geraden y gleich zwei minus x. Beide treffen sich im Punkt eins eins. Das Gebiet ist ein Dreieck mit den Ecken null null, eins eins und null zwei.
+
+Nun wieder waagerecht. Jeder Streifen beginnt an der y Achse. Aber sein rechtes Ende wechselt die Gerade. Unten, für y von null bis eins, endet er bei x gleich y. Oben, für y von eins bis zwei, endet er bei x gleich zwei minus y. Deshalb brauchst du zwei Integrale, eins für jeden Bereich. Wer überall x gleich y nimmt, ragt oben aus dem Dreieck heraus und verliert Punkte.
+
+Zur Probe setzt du f gleich eins, dann kommt die Fläche heraus. Vorher ist sie eins. Nachher ist es ein halb plus ein halb, also auch eins.
+
+Merk dir für die Klausur zwei Dinge. Findest du innen keine Stammfunktion, dann zeichne das Gebiet und tausche. Und wenn das Ende des Streifens die Kurve wechselt, teilst du das Integral auf.

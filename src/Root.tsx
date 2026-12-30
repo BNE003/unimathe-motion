@@ -14,6 +14,7 @@ import {VideoIVR2} from './ivr2/Video';
 import {TOTAL as TOTAL_IVR2} from './ivr2/timeline';
 import {VideoIVR4} from './ivr4/Video';
 import {TOTAL as TOTAL_IVR4} from './ivr4/timeline';
+import {TOTAL as TOTAL_AEW31, VideoAEW31} from './aew31/Video';
 import {VideoIUR1} from './iur1/Video';
 import {TOTAL as TOTAL_IUR1} from './iur1/timeline';
 import * as DS from './ds/tokens';
@@ -32,6 +33,7 @@ export const Root: React.FC = () => (
     <Composition id="InApp-Eigenvektoren-ohneMusik" {...baseIV} defaultProps={{music: false} as IVProps} />
     <Composition id="InApp-VR-V2" component={VideoIVR2} durationInFrames={Math.round(TOTAL_IVR2 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-VR-V4" component={VideoIVR4} durationInFrames={Math.round(TOTAL_IVR4 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
+    <Composition id="Aufgabe-EW31" component={VideoAEW31} durationInFrames={Math.round(TOTAL_AEW31 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-UR-V1" component={VideoIUR1} durationInFrames={Math.round(TOTAL_IUR1 * DS.FPS)} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="InApp-Styleguide" component={Styleguide} durationInFrames={60} fps={DS.FPS} width={DS.W} height={DS.H} />
     <Composition id="Eigenvektoren" {...base} defaultProps={{music: true, voice: true} as VideoProps} />

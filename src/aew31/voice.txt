@@ -1,0 +1,17 @@
+So sieht eine typische Klausuraufgabe zu Eigenwerten aus. Dreizehn Punkte, vier Teile, und jeder Teil hilft dir beim nächsten.
+
+Teil a. Ist dieser Vektor ein Eigenvektor? Dafür brauchst du kein Polynom. Du setzt ihn einfach ein. Die erste Zeile ergibt drei minus zwei minus zwei, also minus eins. Die zweite ergibt minus zwei, die dritte zwei. Das ist genau minus eins mal unser Vektor. Er ist also ein Eigenvektor, und der Eigenwert ist minus eins.
+
+Teil b, das charakteristische Polynom. Du ziehst auf der Diagonalen Lambda ab und berechnest die Determinante. Viele multiplizieren jetzt sofort alles aus. Dann stehen sie vor einem Polynom dritten Grades und müssen Nullstellen raten. Schau lieber zuerst auf die Zeilen zwei und drei. Was passiert, wenn du sie addierst?
+
+Vorn entsteht eine Null, und dahinter steht zweimal zwei minus Lambda. Diesen Faktor ziehst du vor die Determinante. Damit hast du die erste Nullstelle schon in der Hand. Jetzt entwickelst du nach der ersten Spalte, und dank der Null bleiben nur zwei kleine Determinanten. Das ergibt Lambda Quadrat minus Lambda minus zwei, und das zerfällt in Lambda minus zwei mal Lambda plus eins. Zusammen mit dem Faktor von vorhin ist die Zwei eine doppelte Nullstelle, und die minus eins aus Teil a ist auch dabei. Zur Probe die Spur: Zwei plus zwei minus eins ist drei. Auf der Diagonalen von A steht auch drei.
+
+Teil c, die Eigenräume. Für die Zwei ziehst du auf der Diagonalen zwei ab. Jetzt sind alle Zeilen Vielfache der ersten. Es bleibt eine einzige Gleichung: x ist gleich y minus z. Zwei Unbekannte sind frei, also gibt es zwei Basisvektoren. Der Eigenraum ist eine ganze Ebene. Wer hier nur einen Vektor angibt, verliert Punkte.
+
+Für die minus eins addierst du auf der Diagonalen eins. Zeile zwei plus Zeile drei gibt drei y plus drei z gleich null, also ist y gleich minus z. Das setzt du in Zeile zwei ein und bekommst x gleich minus ein halb z. Mit z gleich minus zwei steht da genau der Vektor aus Teil a. Dieser Eigenraum ist eine Gerade.
+
+Teil d, der Beweis. Nimm eine Linearkombination der drei Vektoren, die null ergibt. Die ersten beiden Summanden nennst du u. Dieses u liegt in der Ebene, also im Eigenraum zur Zwei. Es ist aber auch ein Vielfaches des dritten Vektors, also liegt es im Eigenraum zur minus eins. Was macht A dann mit u? Es muss u verdoppeln und es zugleich umdrehen. Das geht nur, wenn u der Nullvektor ist.
+
+Damit ist c drei gleich null. Und weil die ersten beiden Vektoren eine Basis der Ebene sind, sind auch c eins und c zwei gleich null. Die drei Vektoren sind linear unabhängig.
+
+Merk dir für die Klausur zwei Dinge. Erzeuge zuerst einen Faktor, bevor du ausmultiplizierst. Und zähle bei jedem Eigenwert die freien Unbekannten, denn so viele Basisvektoren brauchst du.

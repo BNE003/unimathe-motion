@@ -1,0 +1,11 @@
+Zwei Rohre münden in ein drittes. Zwei Liter und drei Liter fließen hinein, fünf fließen hinaus. Dieser Zustand ist ein Pfeil im Raum. Vier und eins hinein, fünf hinaus, das ist ein zweiter.
+
+Alle möglichen Zustände zusammen bilden eine Ebene, und sie geht durch den Ursprung. Addieren wir die beiden Pfeile, landen wir wieder auf der Ebene. Zehn hinein, zehn hinaus.
+
+Jetzt bekommt der Knoten ein Leck. Langsam geht Wasser verloren, bis zu einem Liter pro Minute. Hinaus kommt weniger, also sinkt die ganze Ebene. Beide Zustände sinken mit. Und wo liegt jetzt ihre Summe?
+
+Unter der Ebene. Jeder der beiden Pfeile hat einen Liter verloren, der Summe fehlen also zwei. Die Ebene ist aber nur um einen gesunken. Egal wie klein das Leck ist: Die Summe sinkt immer doppelt so weit. Nur wenn gar nichts verloren geht, passt beides zusammen.
+
+Ist damit alles Rechnen vorbei? Schau auf den Weg vom ersten Zustand zum zweiten. Beiden fehlt dasselbe, also fällt es beim Abziehen weg. Die Ebene hebt und senkt sich, aber der Unterschied rührt sich nicht. Er liegt immer in der alten, dichten Ebene.
+
+Darum genügt eine einzige Messung. Alle anderen Zustände bekommst du, indem du einen Pfeil aus der dichten Ebene dazuzählst. So eine verschobene Ebene heißt affiner Raum. Sie ist kein Untervektorraum, aber sie hat einen im Gepäck.

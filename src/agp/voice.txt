@@ -1,0 +1,13 @@
+In diesem Gleichungssystem stehen zwei Zahlen, die du nicht kennst: a und b. Acht Punkte, drei Teile. Gesucht sind trotzdem nur x, y und z. Mit a und b rechnest du wie mit gewöhnlichen Zahlen und wartest ab, wo sie am Ende landen.
+
+Teil a, die Zeilenstufenform. Du schreibst die erweiterte Matrix auf. Beide Buchstaben stehen nur in der dritten Zeile. Deshalb kommen sie nicht in die ersten beiden Pivots. Zuerst räumst du die erste Spalte auf. Zeile zwei minus zweimal Zeile eins ergibt null, eins, drei und rechts zwei. Zeile drei plus Zeile eins ergibt null, zwei, a plus zwei und rechts b plus eins. In der zweiten Spalte stört noch die Zwei. Also ziehst du von Zeile drei zweimal die zweite Zeile ab. a plus zwei minus sechs ist a minus vier. Und b plus eins minus vier ist b minus drei. Fertig. Teile dabei nie durch einen Ausdruck mit a. Er könnte null sein, und dann ist die Umformung falsch.
+
+Teil b, die Fälle. Lies die letzte Zeile als Gleichung: a minus vier, mal z, ist gleich b minus drei. Rechts siehst du beide Seiten als Geraden. Die linke Seite ist blau. Je weiter a von der Vier weg ist, desto steiler wird sie. Die rechte Seite ist orange und immer waagerecht. Wo sich beide treffen, liest du z ab. Bei welchem a geht das schief?
+
+Bei a gleich vier, denn dann steht vor z eine Null. Fang aber mit dem normalen Fall an. Ist a nicht vier, dann ist die blaue Gerade schräg. Sie trifft die orange genau einmal, egal welchen Wert b hat. Es gibt genau eine Lösung. Ist a gleich vier, dann liegt die blaue Gerade flach auf der Achse. Jetzt entscheidet b. Ist b nicht drei, treffen sich die Geraden nie. Links steht null, rechts nicht. Es gibt keine Lösung. Ist b gleich drei, liegen beide aufeinander. Die Zeile heißt null gleich null, z ist frei, und es gibt unendlich viele Lösungen.
+
+Hier siehst du alle Paare aus a und b auf einmal. Neben der Linie a gleich vier ist alles eindeutig lösbar. Viele halten b gleich drei schon allein für einen Sonderfall. Das kostet Punkte. Ist a nicht vier, folgt daraus nur z gleich null, eine ganz normale Lösung.
+
+Teil c, die Lösungsmenge für a gleich vier und b gleich drei. z ist frei, also nennst du es t. Aus Zeile zwei folgt y gleich zwei minus drei t. Zeile eins löst du nach x auf: eins plus y minus zwei z. Eingesetzt ergibt das drei minus fünf t. Jetzt sortierst du. Die festen Zahlen bilden den Stützvektor: drei, zwei, null. Die Zahlen vor dem t bilden den Richtungsvektor: minus fünf, minus drei, eins. Die Probe machst du in der dritten Gleichung. Der Stützvektor ergibt drei, wie verlangt. Der Richtungsvektor ergibt null. Beides passt.
+
+Merk dir für die Klausur zwei Dinge. Frag zuerst, wann der Pivot null wird. Und schau erst in diesem Fall auf die rechte Seite.

@@ -1,0 +1,15 @@
+Drei Integrale, zwölf Punkte. Such zuerst die Problemstellen. Bei a und c ist es die Null, denn dort laufen die Funktionen ins Unendliche. Bei b ist es die obere Grenze, sie ist selbst unendlich.
+
+Teil a. Statt null nimmst du eine bewegliche Grenze, sie heißt a. In der Funktion steckt ein Logarithmus. Er verschwindet beim Ableiten, also rechnest du mit partieller Integration. Der Logarithmus wird abgeleitet, das gibt eins durch x. Eins durch Wurzel x wird integriert, das gibt zwei mal Wurzel x. Im neuen Integral bleibt nach dem Kürzen zwei durch Wurzel x, und die Stammfunktion davon ist vier mal Wurzel x. Jetzt setzt du die Grenzen eins und a ein.
+
+Dann lässt du a gegen null wandern. Vier mal Wurzel a geht gegen null. Und Wurzel a mal Logarithmus von a? Auch das geht gegen null, denn jede positive Potenz gewinnt bei null gegen den Logarithmus. Schreib diesen Grund hin, dafür gibt es einen Punkt. Das Integral konvergiert, und der Wert ist minus vier.
+
+Teil b. Wieder ein Logarithmus, aber diesmal steht kein zweiter Faktor da. Wie kannst du trotzdem partiell integrieren?
+
+Du schreibst einfach eine Eins davor. Die Eins integrierst du zu x, und den Logarithmus leitest du mit der Kettenregel ab. Im neuen Integral kürzt sich das x, und aus zweimal Minus wird Plus. Übrig bleibt zwei durch x Quadrat plus eins, und das führt auf den Arkustangens.
+
+Jetzt wandert b gegen unendlich. Im Randterm steht dann unendlich mal null. Das ist noch kein Ergebnis, hier brauchst du eine Abschätzung. Der Logarithmus von eins plus t ist höchstens t. Damit ist der Randterm höchstens eins durch b, und das geht gegen null. An der unteren Grenze ziehst du den Logarithmus von zwei ab. Der Arkustangens liefert Pi minus Pi halbe. Zusammen ist das Pi halbe minus Logarithmus von zwei, ungefähr null Komma acht acht.
+
+Teil c. Hier ist kein Wert verlangt, also reicht ein Vergleich. Nahe bei null ist e hoch x minus eins ungefähr x. Du vermutest also Divergenz, wie bei eins durch x. Dafür suchst du eine kleinere Funktion, die schon divergiert. Schreib e hoch x minus eins als Integral über e hoch t. Zwischen null und eins ist e hoch t höchstens e, also ist das Integral höchstens e mal x. Ein größerer Nenner macht den Bruch kleiner. Darum liegt eins durch e mal x unter unserer Funktion. Schon diese kleinere Fläche wächst über jede Schranke. Nach dem Minorantenkriterium divergiert also auch unser Integral.
+
+Merk dir für die Klausur zwei Dinge. Begründe jeden Randterm, denn null mal unendlich ist kein Ergebnis. Und wenn kein Wert verlangt ist, dann vergleiche, statt lange zu rechnen.

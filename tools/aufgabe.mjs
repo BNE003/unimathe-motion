@@ -3,7 +3,7 @@
 //   node tools/aufgabe.mjs render <kürzel> <out.mp4>
 // Erwartet src/<kürzel>/entry.tsx (registerRoot mit genau einer Composition id „Aufgabe“) und public/voice/<kürzel>-take1-clean.wav.
 import {bundle} from '@remotion/bundler';
-import {renderMedia, renderStill, selectComposition} from '@remotion/renderer';
+import {openBrowser, renderMedia, renderStill, selectComposition} from '@remotion/renderer';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -18,7 +18,7 @@ const voice = `voice/${k}-take1-clean.wav`;
 if (fs.existsSync('public/' + voice)) fs.cpSync('public/' + voice, path.join(pub, voice));
 
 // Warteschlange über alle Arbeitsordner: höchstens so viele Läufe gleichzeitig, wie es Plätze gibt
-const SLOTS = cmd === 'render' ? ['render'] : ['still-a', 'still-b'];
+const SLOTS = cmd === 'render' ? ['render'] : ['still-a'];
 const LOCKS = path.join(os.tmpdir(), 'unimathe-aufgaben-locks');
 fs.mkdirSync(LOCKS, {recursive: true});
 const alive = (pid) => {
@@ -54,18 +54,20 @@ try {
   if (cmd === 'stills') {
     fs.mkdirSync(out, {recursive: true});
     const todo = [...secs];
+    const puppeteerInstance = await openBrowser('chrome');
     const run = async () => {
       while (todo.length) {
         const s = todo.shift();
         const frame = Math.min(composition.durationInFrames - 1, Math.round(Number(s) * composition.fps));
-        await renderStill({serveUrl, composition, frame, output: path.join(out, `t${String(s).replace('.', '_')}.png`), scale: 0.5});
+        await renderStill({serveUrl, composition, puppeteerInstance, frame, output: path.join(out, `t${String(s).replace('.', '_')}.png`), scale: 0.5});
       }
     };
-    await Promise.all([run(), run(), run()]);
+    await Promise.all([run(), run()]);
+    await puppeteerInstance.close({silent: true});
   } else {
     let last = -1;
     await renderMedia({
-      serveUrl, composition, codec: 'h264', crf: 18, pixelFormat: 'yuv420p', outputLocation: out, concurrency: 6,
+      serveUrl, composition, codec: 'h264', crf: 18, pixelFormat: 'yuv420p', outputLocation: out, concurrency: 5,
       onProgress: ({progress}) => {
         const p = Math.floor(progress * 10);
         if (p !== last) console.log(`${(last = p) * 10}%`);

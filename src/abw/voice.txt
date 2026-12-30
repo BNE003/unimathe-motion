@@ -1,0 +1,15 @@
+Hier sind Startraum und Zielraum verschieden. Deshalb bekommst du zwei Basen: B für den Raum und C für die Ebene. Zwölf Punkte, vier Teile.
+
+Teil a, die Abbildungsmatrix. Der Weg ist immer gleich. Du bildest die Vektoren aus B ab, drückst die Ergebnisse in C aus und schreibst sie als Spalten auf. Fang mit b eins an. Eins plus zwei ist drei, und zwei plus eins ist auch drei. b zwei geht auf eins, zwei. Und b drei geht auf null, drei.
+
+Viele schreiben diese Zahlen direkt in die Matrix und verlieren damit Punkte. Du brauchst erst die Koordinaten bezüglich C. Bei drei Vektoren lohnt sich dafür die inverse Matrix. Schreib c eins und c zwei als Spalten in eine Matrix S. Ihre Determinante ist zwei minus eins, also eins. Für die Inverse tauschst du die Diagonale und drehst bei den anderen beiden Zahlen das Vorzeichen um. Jetzt multiplizierst du sie mit allen drei Bildern auf einmal. Oben: Sechs minus drei ist drei, zwei minus zwei ist null, null minus drei ist minus drei. Unten: Minus drei plus drei ist null, minus eins plus zwei ist eins, null plus drei ist drei. Prüfe kurz die dritte Spalte. Minus dreimal c eins plus dreimal c zwei ergibt null, drei. Genau dort landet b drei.
+
+Teil b. Jetzt nutzt du die Matrix. Du multiplizierst sie mit den Koordinaten eins, drei, eins. Oben bleibt drei minus drei, also null. Unten steht drei plus drei, also sechs. Das sind die Koordinaten in C. Der Vektor selbst ist sechsmal c zwei, also sechs, zwölf.
+
+Teil c, der Kern. Gesucht sind alle Vektoren, die auf null gehen. Setz also die Matrix mal die Koordinaten Lambda gleich null. Die erste Zeile sagt: Lambda eins ist gleich Lambda drei. Die zweite sagt: Lambda zwei ist minus drei Lambda drei. Eine Zahl ist frei, also ist der Kern eine Gerade. Mit Lambda drei gleich eins bekommst du eins, minus drei, eins. Ist das schon dein Kernvektor?
+
+Nein. Das sind nur Koordinaten bezüglich B. Du musst sie zurückübersetzen: b eins minus dreimal b zwei plus b drei. Das ergibt zwei, minus zwei, minus zwei. Den Faktor zwei kannst du weglassen, die Gerade bleibt dieselbe. Eine Basis des Kerns ist also eins, minus eins, minus eins.
+
+Teil d dreht die Frage um. Die Matrix steht fest, und du suchst die Basen. Lies sie Spalte für Spalte. Der erste neue Vektor geht auf c eins Strich, der zweite auf c zwei Strich, und der dritte geht auf null. Er muss also im Kern liegen, und den kennst du schon. Dazu nimmst du zwei Vektoren, die ihn zu einer Basis ergänzen. Am einfachsten sind e eins und e zwei. Das klappt, weil der Kernvektor nicht in ihrer Ebene liegt. In die neue Basis C kommen einfach ihre Bilder: eins, zwei und zwei, eins. Sie sind keine Vielfachen voneinander, also bilden sie eine Basis.
+
+Merk dir für die Klausur zwei Dinge. Koordinaten sind noch nicht der Vektor, übersetze sie am Ende zurück. Und wenn du beide Basen wählen darfst, beginne mit dem Kern.

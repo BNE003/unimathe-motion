@@ -1,0 +1,17 @@
+Für welche x konvergiert diese Reihe? Sieben Punkte, und der Weg ist bei jeder Potenzreihe derselbe: Mitte, Radius, Ränder.
+
+Schau zuerst auf die Klammer. Da steht zwei x plus drei und nicht x minus eine Zahl. So kannst du weder die Mitte noch den Koeffizienten ablesen. Zieh deshalb die Zwei heraus. Dann steht in der Klammer x plus drei Halbe, und davor zwei hoch k, denn die Zwei wird mit potenziert. Wer das vergisst, bekommt einen falschen Radius. Die Klammer wird null bei minus drei Halbe. Das ist die Mitte. Alles vor der Klammer ist der Koeffizient.
+
+Jetzt der Radius. Du teilst jeden Koeffizienten durch den nächsten. Der frühere steht also oben. Fast alles kürzt sich. Von den Potenzen bleibt oben eine Fünf und unten eine Zwei. Dazu kommt zwei k plus drei durch zwei k plus eins, und dieser Bruch geht gegen eins. Also ist der Radius fünf Halbe.
+
+Geh von der Mitte fünf Halbe nach links und nach rechts. Du landest bei minus vier und bei eins. Dazwischen konvergiert die Reihe, außerhalb divergiert sie. Über die beiden Enden selbst sagt der Radius nichts. Du musst sie einzeln einsetzen, und zwar in die ursprüngliche Reihe.
+
+Rechter Rand, x gleich eins. Zwei plus drei ist fünf. Fünf hoch k kürzt sich weg, und es bleibt die Summe über eins durch zwei k plus eins. Also eins plus ein Drittel plus ein Fünftel und so weiter. Das sieht fast aus wie die harmonische Reihe. Aber fast reicht nicht, du brauchst einen Vergleich. Wie kannst du den Nenner nach oben abschätzen?
+
+Für k ab eins ist zwei k plus eins höchstens drei k. Ein größerer Nenner macht den Bruch kleiner. Unsere Summanden sind also mindestens ein Drittel mal eins durch k. Und diese Reihe divergiert, denn sie ist ein Drittel der harmonischen Reihe. Nach dem Minorantenkriterium divergiert auch unsere. Die Eins gehört nicht dazu.
+
+Linker Rand, x gleich minus vier. Minus acht plus drei ist minus fünf. Geteilt durch fünf bleibt minus eins hoch k. Das Vorzeichen wechselt also bei jedem Schritt. Die Beträge fallen, und sie gehen gegen null. Schreib beides hin, denn genau das verlangt das Leibniz Kriterium. Die Reihe konvergiert, und minus vier gehört dazu.
+
+Damit hast du den ganzen Bereich: alle x von minus vier bis eins, mit der minus vier und ohne die Eins. Zur Probe: Beide Enden sind gleich weit von der Mitte entfernt.
+
+Merk dir für die Klausur zwei Dinge. Zum Ablesen formst du die Klammer um, zum Einsetzen nimmst du die ursprüngliche Reihe. Und dass eine Reihe der harmonischen ähnlich sieht, ist noch kein Argument. Schreib den Vergleich hin.
